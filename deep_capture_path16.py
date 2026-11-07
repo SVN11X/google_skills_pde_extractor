@@ -18,6 +18,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urljoin, urlparse
 
+from rise_svg_asset import is_safe_svg_document
+
 from recover_path_resources import (
     json_write, live_bundle_urls, page_resources,
     quiz_has_questions, rise_frame_metadata, rise_lesson_id,
@@ -44,7 +46,7 @@ QUIZ_BLOCK = re.compile(r'(?:quiz|knowledge.check|assessment|test.question|'
                         r'block-question|block-quiz|graded)', re.I)
 IMAGE_HOSTS = {'storage.googleapis.com', 'cdn.qwiklabs.com'}
 IMAGE_EXTENSIONS = {'image/png': '.png', 'image/jpeg': '.jpg',
-                    'image/webp': '.webp', 'image/gif': '.gif'}
+                    'image/webp': '.webp', 'image/gif': '.gif', 'image/svg+xml': '.svg'}
 MAX_IMAGE_BYTES = 4 * 1024 * 1024
 MAX_VISIBLE_TEXT = 18000
 
@@ -264,7 +266,8 @@ def _save_training_images(page, images: list[dict], folder: Path, max_images: in
                 failures += 1
                 continue
             raw = response.body()
-            if not raw or len(raw) > MAX_IMAGE_BYTES:
+            if (not raw or len(raw) > MAX_IMAGE_BYTES or
+                    (mime == 'image/svg+xml' and not is_safe_svg_document(raw))):
                 failures += 1
                 continue
             digest = hashlib.sha256(raw).hexdigest()[:16]
