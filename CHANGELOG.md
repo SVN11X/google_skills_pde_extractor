@@ -17,6 +17,7 @@ All notable changes to this project are documented here. The format follows [Kee
 ### Fixed
 - `python src/cli.py all` keeps running after a stage with partial coverage (exit code 3, for example videos without HQ) and returns 3 at the end.
 - Paths without a seed catalog get `initial_catalog.json` from their crawled path page, so `audit` can check each activity.
+- Video transcripts embedded in a lab land in their course module instead of `98_unmapped_path_items`.
 
 ### Changed
 - Reorganized all 18 core pipeline Python modules into `src/` while preserving `export_pde/` and `.google_skills_browser/` untouched.

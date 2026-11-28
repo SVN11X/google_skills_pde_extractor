@@ -225,7 +225,10 @@ def classify_chunk(chunk: dict, curriculum: dict, path_id: str) -> dict:
             if is_skills_host(urlparse(str(u)).hostname)
         ]
         if skills_sources:
-            ref_url = skills_sources[0]
+            ref_url = next(
+                (u for u in skills_sources if _canonical_skills_url(u) in curriculum['submodules_by_url']),
+                next((u for u in skills_sources if '/course_templates/' in urlparse(str(u)).path), skills_sources[0]),
+            )
 
     parsed = urlparse(str(ref_url))
     if chunk.get('source_scope') == 'reference_external' or not is_skills_host(parsed.hostname):

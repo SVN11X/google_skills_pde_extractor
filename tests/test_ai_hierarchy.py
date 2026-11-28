@@ -9,7 +9,7 @@ import zipfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
-from build_ai_corpus import build
+from build_ai_corpus import build, classify_chunk
 
 
 def _write_json(path: Path, data) -> None:
@@ -189,6 +189,35 @@ class AiHierarchyTests(unittest.TestCase):
                 self.assertIn('by_path/path_16/hierarchy.json', names)
                 self.assertIn(mod2['full_module_file'], names)
                 self.assertIn(sub2['file'], names)
+
+    def test_video_transcript_prefers_course_template_source_page(self):
+        curriculum = {
+            'path_title': 'PCD',
+            'courses': {
+                '559': {
+                    'module_order': 5,
+                    'module_id': 'course_templates_559',
+                    'module_title': 'Cloud Run',
+                    'module_dir': '05_cloud-run',
+                    'course_id': '559',
+                },
+            },
+            'focuses': {},
+            'submodules_by_url': {},
+            'submodules_by_key': {},
+        }
+        chunk = {
+            'kind': 'video_transcript',
+            'video_id': 's2TIWIzCftM',
+            'title': 'Lab video',
+            'source_url': 'https://www.youtube.com/watch?v=s2TIWIzCftM',
+            'source_pages': [
+                'https://partner.skills.google/paths/82/course_sessions/47910672/labs/564964',
+                'https://partner.skills.google/paths/82/course_templates/559/labs/564964',
+            ],
+        }
+        info = classify_chunk(chunk, curriculum, '82')
+        self.assertEqual(info['module_id'], 'course_templates_559')
 
 
 if __name__ == '__main__':
