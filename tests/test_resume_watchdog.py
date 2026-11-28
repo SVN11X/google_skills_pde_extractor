@@ -13,7 +13,7 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / 'src'))
 from extractor import START, canonical, plan_resume_queue
 import watchdog_runner as watchdog
 from watchdog_runner import phase_from_log

@@ -8,7 +8,7 @@ import zipfile
 import io
 from unittest.mock import patch
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
 from recover_path_resources import (
     safe_asset_url, resource_type, page_resources, write_inventory, download_asset,
     quiz_has_questions, find_download_urls, find_bundle_urls, collect_embed_text,

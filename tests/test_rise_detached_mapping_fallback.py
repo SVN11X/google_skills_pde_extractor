@@ -1,9 +1,11 @@
 """Regression: a slow first iframe can be verified in its own trusted Rise tab."""
+import sys
 import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
 from recover_path_resources import merge_embed_evidence, run, sanitized_origin, rise_lesson_id, live_bundle_urls, collect_embed_text
 
 URL = 'https://www.skills.google/paths/16/course_templates/52/html_bundles/592746'

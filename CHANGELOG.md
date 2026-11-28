@@ -1,0 +1,24 @@
+# Changelog
+
+All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/2.0.0/) and versions follow [Semantic Versioning](https://semver.org/).
+
+## [Unreleased]
+
+### Added
+- Unified CLI entry point (`src/cli.py`) covering `setup`, `crawl`, `recover`, `deep-rise`, `transcribe`, `audit`, `build-ai`, `package`, `multi-path`, and end-to-end `all`.
+- Single Windows bootstrapper (`scripts/run_windows.bat`) replacing 24 fragmented `.bat` launchers.
+- Standard `SVN11X/standards` `software` profile scaffolding (`.standard.yml`, `AGENTS.md`, `docs/how-it-works.md`, `docs/goals.md`, `docs/glossary.md`).
+- CLI unit tests (`tests/test_cli.py`) and unified `unittest` compatibility across all test modules in `tests/`.
+
+### Changed
+- Reorganized all 18 core pipeline Python modules into `src/` while preserving `export_pde/` and `.google_skills_browser/` untouched.
+- Moved `paths.txt` and `seed_catalog.json` into `config/` and updated module defaults accordingly.
+- Untracked `.tools/deno/deno.exe` from Git (downloaded locally at runtime by `src/bootstrap_deno.py`).
+
+### Removed
+- 24 intermediate Windows `.bat` wrappers, 16 one-off hotfix `.md`/`.txt` notes, obsolete `manifest.json`, and 3 ad-hoc diagnostic/patch scripts (`youtube_probe.py`, `preparar_20_rise_sin_interacciones.py`, `reparar_svg_rise_path16.py`).
+
+## [1.1.0] - 2026-11-04
+
+### Added
+- Resumable Google Skills Path 16 crawler, Articulate Rise deep evidence capture, isolated CPU Whisper HQ transcription, offline integrity audits, and cited AI corpus builder.
