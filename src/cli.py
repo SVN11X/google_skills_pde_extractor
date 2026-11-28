@@ -4,6 +4,7 @@ Exit codes:
   0  Requested stage or full pipeline completed successfully.
   1  A pipeline stage returned a non-zero exit code or failed at runtime.
   2  Invalid CLI arguments or missing configuration.
+  3  Finished, but coverage is partial (for example videos without an HQ transcript). Stage reports name what is missing.
 """
 from __future__ import annotations
 
@@ -51,7 +52,11 @@ def run_stage(
     )
     cmd = [python_exe, '-u', str(script_path), *(stage_args or [])]
     proc = subprocess.run(cmd, cwd=str(REPO_ROOT), env=env, check=False)
-    return 0 if proc.returncode == 0 else 1
+    if proc.returncode == 0:
+        return 0
+    if proc.returncode == 3:
+        return 3
+    return 1
 
 
 def _add_common_io(parser: argparse.ArgumentParser) -> None:
@@ -78,7 +83,7 @@ def build_parser() -> argparse.ArgumentParser:
         prog='google-skills-pde',
         description=(
             'End-to-end Google Skills PDE extractor, verifier, and AI corpus builder. '
-            'Exit codes: 0=success, 1=stage/runtime error, 2=invalid arguments.'
+            'Exit codes: 0=success, 1=stage/runtime error, 2=invalid arguments, 3=partial coverage.'
         ),
     )
     sub = parser.add_subparsers(dest='command', required=True)
@@ -401,12 +406,17 @@ def dispatch(args: argparse.Namespace, runner: Callable[[str, list[str]], int] =
                 *(['--include-source-media'] if args.include_source_media else []),
             ],
         ))
+        partial = False
         for script, flags in stages:
             rc = runner(script, flags)
+            if rc == 3:
+                print(f'WARNING: Stage {script} finished with partial coverage. Continuing.', file=sys.stderr)
+                partial = True
+                continue
             if rc != 0:
                 print(f'ERROR: Stage {script} failed with exit code {rc}.', file=sys.stderr)
                 return rc
-        return 0
+        return 3 if partial else 0
     return 2
 
 

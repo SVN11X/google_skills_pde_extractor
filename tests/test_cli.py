@@ -73,6 +73,40 @@ class CliTests(unittest.TestCase):
         rc = cli.run_stage('nonexistent_module.py')
         self.assertEqual(rc, 1)
 
+    def test_all_continues_after_partial_stage(self):
+        seen = []
+
+        def fake_runner(script, args):
+            seen.append(script)
+            return 3 if script == 'complete_hq.py' else 0
+
+        args = cli.build_parser().parse_args(['all', '--out', 'custom_out'])
+        rc = cli.dispatch(args, runner=fake_runner)
+        self.assertEqual(rc, 3)
+        self.assertEqual(
+            seen,
+            [
+                'bootstrap_deno.py',
+                'extractor.py',
+                'recover_path_resources.py',
+                'deep_capture_path16.py',
+                'complete_hq.py',
+                'audit_complete_path.py',
+                'auditar_rise_deep.py',
+                'build_ai_corpus.py',
+                'package_full_export.py',
+            ],
+        )
+
+    def test_run_stage_keeps_partial_code(self):
+        with patch.object(Path, 'is_file', return_value=True), \
+                patch.object(cli.subprocess, 'run', side_effect=[
+                    subprocess.CompletedProcess([], 3),
+                    subprocess.CompletedProcess([], 5),
+                ]):
+            self.assertEqual(cli.run_stage('complete_hq.py'), 3)
+            self.assertEqual(cli.run_stage('complete_hq.py'), 1)
+
     def test_audit_runs_rise_audit_only_when_manifest_exists(self):
         seen = []
 
