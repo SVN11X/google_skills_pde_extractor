@@ -23,6 +23,8 @@ from urllib.parse import urljoin, urlparse, parse_qs, urlunparse
 from bs4 import BeautifulSoup, Tag
 from markdownify import markdownify as to_markdown
 
+from skills_paths import default_out_dir, find_certification_by_url, is_skills_host, parse_path_url
+
 BASE = 'https://www.skills.google'
 START = BASE + '/paths/16'
 UA = 'PDE-Study-Archiver/1.0 (interactive browser; personal study)'
@@ -90,16 +92,18 @@ def canonical(url: str) -> str:
     p = urlparse(url)
     # Deduplicate contextual paths like /paths/16/course_templates/53 and /course_templates/53.
     path = re.sub(r'^/paths/\d+(?=/course_templates/)', '', p.path)
-    if p.hostname == 'www.skills.google' and ('/focuses/' in path or '/course_templates/' in path):
+    if is_skills_host(p.hostname) and ('/focuses/' in path or '/course_templates/' in path):
         return f'{p.scheme}://{p.netloc}{path}'
-    if p.hostname == 'www.skills.google':
+    if is_skills_host(p.hostname):
         return f'{p.scheme}://{p.netloc}{path}'
     return url
 
 
 def is_learning_url(url: str) -> bool:
     p = urlparse(url)
-    if p.hostname != 'www.skills.google' or any(p.path.startswith(a) for a in AVOID):
+    if not is_skills_host(p.hostname) or p.hostname != urlparse(START).hostname:
+        return False
+    if any(p.path.startswith(a) for a in AVOID):
         return False
     if ACTION_ENDPOINT.search(p.path):
         return False
@@ -586,10 +590,10 @@ def process_videos(pages:dict,out:Path,frames=False,whisper=False,model='small',
 
 
 def main_cli():
-    global START
+    global START, BASE
     ap=argparse.ArgumentParser(description='Extrae enlaces, cursos, texto, imágenes y videos públicos/accesibles de Google Skills PDE')
-    ap.add_argument('--out',default=None,help='Carpeta de salida (default: export_pde para /16; export_paths/path_ID para otras rutas)')
-    ap.add_argument('--path-url',default=START,help='URL de la ruta: https://www.skills.google/paths/NUMERO')
+    ap.add_argument('--out',default=None,help='Carpeta de salida (default: out_dir de config/certifications.json, o export_paths/path_ID si la ruta no está registrada)')
+    ap.add_argument('--path-url',default=START,help='URL de la ruta: https://www.skills.google/paths/NUMERO o https://partner.skills.google/paths/NUMERO')
     ap.add_argument('--seed-html',help='HTML de la ruta guardado desde Chrome; opcional')
     ap.add_argument('--seed-file',default=str(Path(__file__).resolve().parents[1]/'config'/'seed_catalog.json'))
     ap.add_argument('--offline-seed-only',action='store_true',help='Solo inventario desde HTML semilla, sin navegador ni red')
@@ -613,13 +617,14 @@ def main_cli():
     ap.add_argument('--refresh',action='store_true',help='Volver a visitar URLs exitosas de una ejecución anterior')
     ap.add_argument('--skip-video',action='store_true',help='Solo inventariar URLs de video, no buscar subtítulos ni frames')
     args=ap.parse_args()
-    parsed = urlparse(args.path_url)
-    if parsed.scheme != 'https' or parsed.hostname != 'www.skills.google' or not re.fullmatch(r'/paths/\d+/?', parsed.path) or parsed.query or parsed.fragment:
-        ap.error('--path-url debe ser https://www.skills.google/paths/NUMERO')
-    START = BASE + parsed.path.rstrip('/')
-    path_id = START.rsplit('/', 1)[-1]
+    try:
+        host, path_id, START = parse_path_url(args.path_url)
+    except ValueError:
+        ap.error('--path-url debe ser https://www.skills.google/paths/NUMERO o https://partner.skills.google/paths/NUMERO')
+    BASE = f'https://{host}'
     if args.out is None:
-        args.out = 'export_pde' if path_id == '16' else str(Path('export_paths') / ('path_' + path_id))
+        cert = find_certification_by_url(START)
+        args.out = cert['out_dir'] if cert else str(default_out_dir(START))
     if args.all:
         args.download_images = True
         args.page_screenshots = True

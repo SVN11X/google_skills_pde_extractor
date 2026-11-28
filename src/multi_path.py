@@ -1,34 +1,25 @@
 """Sequential Google Skills learning-path manager, with isolated exports per path.
 
 Never shares crawl state, manifests, or exported media across paths. Reuses the
-same local browser profile sequentially, never concurrently.
+same local browser profile sequentially, never concurrently. Accepts paths on
+www.skills.google and partner.skills.google.
 """
 from __future__ import annotations
 
 import argparse
-import re
 import subprocess
 import sys
 from pathlib import Path
-from urllib.parse import urlparse
 
+from skills_paths import LEGACY_PDE_URL, find_certification_by_url, parse_path_url
 
 SRC_DIR = Path(__file__).resolve().parent
 
 
 def parse_path(value: str) -> tuple[str, str]:
-    text = value.strip()
-    if not text or text.startswith('#'):
-        raise ValueError('vacío')
-    if text.isdecimal():
-        return text, f'https://www.skills.google/paths/{text}'
-    url = urlparse(text)
-    if url.scheme != 'https' or url.hostname != 'www.skills.google':
-        raise ValueError('Solo admite https://www.skills.google/paths/NUMERO')
-    match = re.fullmatch(r'/paths/(\d+)/?', url.path)
-    if not match or url.query or url.fragment:
-        raise ValueError('URL de ruta inválida; formato esperado: /paths/NUMERO')
-    return match.group(1), f'https://www.skills.google/paths/{match.group(1)}'
+    """Return (path_id, canonical_url) for a path URL or a bare numeric id."""
+    _, path_id, url = parse_path_url(value)
+    return path_id, url
 
 
 def load_paths(source: Path) -> list[tuple[str, str]]:
@@ -39,12 +30,20 @@ def load_paths(source: Path) -> list[tuple[str, str]]:
         if not line or line.startswith('#'):
             continue
         path_id, url = parse_path(line)
-        if path_id not in seen:
-            seen.add(path_id)
+        if url not in seen:
+            seen.add(url)
             items.append((path_id, url))
     if not items:
         raise ValueError('El archivo de rutas no contiene rutas válidas')
     return items
+
+
+def output_for(root: Path, path_id: str, url: str) -> Path:
+    """Use the registered certification folder when there is one."""
+    cert = find_certification_by_url(url)
+    if cert and cert.get('out_dir') and cert['out_dir'] != 'export_pde':
+        return Path(cert['out_dir']).resolve()
+    return root / ('path_' + path_id)
 
 
 def main() -> int:
@@ -54,7 +53,7 @@ def main() -> int:
     parser.add_argument('--profile-dir', default='.google_skills_browser')
     parser.add_argument('--mode', choices=['crawl', 'ai-only'], default='crawl')
     parser.add_argument('--legacy-dir', type=Path, default=Path('export_pde'),
-                        help='Si path 16 ya existe aquí, reutilizarlo en vez de extraer nuevamente')
+                        help='Si www.skills.google/paths/16 ya existe aquí, reutilizarlo en vez de extraer nuevamente')
     parser.add_argument('--whisper-model', default='large-v3')
     args = parser.parse_args()
     try:
@@ -63,10 +62,11 @@ def main() -> int:
         parser.error(str(exc))
     root = args.root.resolve()
     legacy_used = False
+    outputs = []
     for path_id, url in paths:
-        out = root / ('path_' + path_id)
+        out = output_for(root, path_id, url)
         legacy = args.legacy_dir.resolve()
-        if path_id == '16' and (legacy / 'videos_manifest.json').is_file():
+        if url == LEGACY_PDE_URL and (legacy / 'videos_manifest.json').is_file():
             print('[REUTILIZAR] Path 16: usando export_pde existente sin volver a navegar.', flush=True)
             res = subprocess.run([sys.executable, str(SRC_DIR / 'build_ai_corpus.py'), '--out', str(legacy)], check=False)
             if res.returncode:
@@ -80,7 +80,7 @@ def main() -> int:
                    '--max-pages', '2000', '--delay', '2']
         else:
             cmd = [sys.executable, str(SRC_DIR / 'build_ai_corpus.py'), '--out', str(out)]
-        print(f'\n=== PATH {path_id} ({args.mode}) ===', flush=True)
+        print(f'\n=== PATH {path_id} ({url}, {args.mode}) ===', flush=True)
         result = subprocess.run(cmd, check=False)
         if result.returncode:
             print(f'[PARCIAL] Ruta {path_id}: código {result.returncode}. No se borró el avance.', flush=True)
@@ -89,6 +89,9 @@ def main() -> int:
             built = subprocess.run([sys.executable, str(SRC_DIR / 'build_ai_corpus.py'), '--out', str(out)], check=False)
             if built.returncode:
                 return built.returncode
+        outputs.append(out)
+    if not outputs and not legacy_used:
+        return 0
     combine_cmd = [sys.executable, str(SRC_DIR / 'build_ai_corpus.py'), '--combine', str(root)]
     if legacy_used:
         combine_cmd.extend(['--legacy-out', str(legacy)])

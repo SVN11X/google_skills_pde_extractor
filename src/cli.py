@@ -20,6 +20,18 @@ REPO_ROOT = SRC_DIR.parent
 if str(SRC_DIR) not in sys.path:
     sys.path.insert(0, str(SRC_DIR))
 
+from skills_paths import (  # noqa: E402
+    DEFAULT_PATHS_TXT,
+    DEFAULT_REGISTRY,
+    LEGACY_PDE_URL,
+    add_certification,
+    default_out_dir,
+    find_certification_by_url,
+    get_certification,
+    load_certifications,
+    parse_path_url,
+)
+
 
 def run_stage(
     script_name: str,
@@ -43,7 +55,12 @@ def run_stage(
 
 
 def _add_common_io(parser: argparse.ArgumentParser) -> None:
-    parser.add_argument('--out', default='export_pde', help='Output directory (default: export_pde)')
+    parser.add_argument(
+        '--out', default=None,
+        help='Output directory (default: the certification out_dir, or export_pde for Path 16)',
+    )
+    parser.add_argument('--cert', default=None, help='Certification slug from config/certifications.json (e.g. pde, pcd)')
+    parser.add_argument('--registry', type=Path, default=DEFAULT_REGISTRY, help=argparse.SUPPRESS)
 
 
 def _add_browser_args(parser: argparse.ArgumentParser) -> None:
@@ -71,13 +88,13 @@ def build_parser() -> argparse.ArgumentParser:
     p_crawl = sub.add_parser('crawl', help='Stage 1: crawl path pages, media, and base transcripts')
     _add_common_io(p_crawl)
     _add_browser_args(p_crawl)
-    p_crawl.add_argument('--path-url', default='https://www.skills.google/paths/16')
+    p_crawl.add_argument('--path-url', default=None, help='Path URL on www.skills.google or partner.skills.google')
     p_crawl.add_argument('--max-pages', type=int, default=2000)
     p_crawl.add_argument('--login-only', action='store_true', help='Open browser to sign in and exit')
     p_crawl.add_argument('--offline-seed-only', action='store_true', help='Export seed catalog only')
     p_crawl.add_argument('--all', action='store_true', help='Capture text, images, screenshots, frames, and Whisper')
     p_crawl.add_argument('--retry-failed', action='store_true', help='Retry previously failed URLs')
-    p_crawl.add_argument('--watchdog', action='store_true', help='Run Path 16 crawl under watchdog supervisor')
+    p_crawl.add_argument('--watchdog', action='store_true', help='Run the crawl under the watchdog supervisor')
 
     p_rec = sub.add_parser('recover', help='Stage 2a: recover documents, HTML bundles, and quizzes')
     _add_common_io(p_rec)
@@ -138,7 +155,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_all = sub.add_parser('all', help='Run complete 5-stage pipeline end-to-end')
     _add_common_io(p_all)
     _add_browser_args(p_all)
-    p_all.add_argument('--path-url', default='https://www.skills.google/paths/16')
+    p_all.add_argument('--path-url', default=None, help='Path URL on www.skills.google or partner.skills.google')
     p_all.add_argument('--max-pages', type=int, default=2000)
     p_all.add_argument('--whisper-model', default='large-v3')
     p_all.add_argument('--watchdog', action='store_true', help='Use watchdog supervisor for crawl stage')
@@ -146,12 +163,50 @@ def build_parser() -> argparse.ArgumentParser:
     p_all.add_argument('--fetch-missing-audio', action='store_true', help='Allow bounded audio-only downloads for missing HQ')
     p_all.add_argument('--include-source-media', action='store_true')
 
+    p_list = sub.add_parser('list-certs', help='List certifications in config/certifications.json')
+    p_list.add_argument('--registry', type=Path, default=DEFAULT_REGISTRY, help=argparse.SUPPRESS)
+
+    p_add = sub.add_parser('add-cert', help='Register a certification path for later runs')
+    p_add.add_argument('--slug', required=True, help='Short id, for example pcd')
+    p_add.add_argument('--name', required=True, help='Certification name')
+    p_add.add_argument('--path-url', required=True, help='https://www.skills.google/paths/N or https://partner.skills.google/paths/N')
+    p_add.add_argument('--out', default=None, help='Output directory (default: export_paths/<slug>_path_<N>)')
+    p_add.add_argument('--registry', type=Path, default=DEFAULT_REGISTRY, help=argparse.SUPPRESS)
+    p_add.add_argument('--paths-file', type=Path, default=DEFAULT_PATHS_TXT, help=argparse.SUPPRESS)
+
     return parser
+
+
+def _resolve_target(args: argparse.Namespace) -> None:
+    """Fill args.out and args.path_url from --cert, --path-url or the Path 16 default."""
+    if not hasattr(args, 'out'):
+        return
+    cert = get_certification(args.cert, args.registry) if getattr(args, 'cert', None) else None
+    path_url = getattr(args, 'path_url', None) or (cert['path_url'] if cert else None)
+    if path_url:
+        path_url = parse_path_url(path_url)[2]
+    if cert and path_url != parse_path_url(cert['path_url'])[2]:
+        raise ValueError(f"--path-url does not match certification {cert['slug']} ({cert['path_url']})")
+    if not cert and path_url:
+        cert = find_certification_by_url(path_url, args.registry)
+    if args.out is None:
+        if cert:
+            args.out = cert['out_dir']
+        elif path_url:
+            args.out = default_out_dir(path_url).as_posix()
+        else:
+            args.out = 'export_pde'
+    if hasattr(args, 'path_url'):
+        args.path_url = path_url or LEGACY_PDE_URL
+
+
+def _watchdog_args(args: argparse.Namespace) -> list[str]:
+    return ['--out', str(args.out), '--path-url', args.path_url, '--profile-dir', args.profile_dir]
 
 
 def _crawl_args(args: argparse.Namespace) -> tuple[str, list[str]]:
     if getattr(args, 'watchdog', False):
-        return 'watchdog_runner.py', []
+        return 'watchdog_runner.py', _watchdog_args(args)
     flags = [
         '--out', str(args.out),
         '--path-url', args.path_url,
@@ -238,6 +293,16 @@ def _transcribe_args(args: argparse.Namespace) -> tuple[str, list[str]]:
 
 def dispatch(args: argparse.Namespace, runner: Callable[[str, list[str]], int] = run_stage) -> int:
     cmd = args.command
+    if cmd == 'list-certs':
+        for cert in load_certifications(args.registry):
+            print(f"{cert['slug']}\t{cert['name']}\t{cert['path_url']}\t{cert['out_dir']}")
+        return 0
+    if cmd == 'add-cert':
+        entry = add_certification(args.slug, args.name, args.path_url, args.out,
+                                  registry_path=args.registry, paths_txt=args.paths_file)
+        print(f"Registered {entry['slug']}: {entry['path_url']} -> {entry['out_dir']}")
+        return 0
+    _resolve_target(args)
     if cmd == 'setup':
         return runner('bootstrap_deno.py', [])
     if cmd == 'crawl':
@@ -285,7 +350,7 @@ def dispatch(args: argparse.Namespace, runner: Callable[[str, list[str]], int] =
             ('bootstrap_deno.py', []),
             (
                 'watchdog_runner.py' if args.watchdog else 'extractor.py',
-                [] if args.watchdog else [
+                _watchdog_args(args) if args.watchdog else [
                     '--out', str(args.out),
                     '--path-url', args.path_url,
                     '--profile-dir', args.profile_dir,
@@ -348,7 +413,10 @@ def dispatch(args: argparse.Namespace, runner: Callable[[str, list[str]], int] =
 def main(argv: list[str] | None = None) -> int:
     parser = build_parser()
     args = parser.parse_args(argv)
-    return dispatch(args)
+    try:
+        return dispatch(args)
+    except (KeyError, ValueError) as exc:
+        parser.error(str(exc.args[0]) if exc.args else str(exc))
 
 
 if __name__ == '__main__':

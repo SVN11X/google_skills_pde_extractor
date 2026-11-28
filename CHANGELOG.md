@@ -10,6 +10,9 @@ All notable changes to this project are documented here. The format follows [Kee
 - Single Windows bootstrapper (`scripts/run_windows.bat`) replacing 24 fragmented `.bat` launchers.
 - Standard `SVN11X/standards` `software` profile scaffolding (`.standard.yml`, `AGENTS.md`, `docs/how-it-works.md`, `docs/goals.md`, `docs/glossary.md`).
 - CLI unit tests (`tests/test_cli.py`) and unified `unittest` compatibility across all test modules in `tests/`.
+- Certification registry (`config/certifications.json`, `src/skills_paths.py`) with `--cert`, `list-certs` and `add-cert` in `src/cli.py`. Each certification exports to its own folder.
+- Professional Cloud Developer Certification (`pcd`, `https://partner.skills.google/paths/82`) registered next to Professional Data Engineer (`pde`).
+- Support for `partner.skills.google` learning paths in the crawler, recovery, Rise capture, watchdog and AI corpus builder.
 
 ### Changed
 - Reorganized all 18 core pipeline Python modules into `src/` while preserving `export_pde/` and `.google_skills_browser/` untouched.

@@ -19,6 +19,7 @@ from pathlib import Path
 from urllib.parse import urljoin, urlparse
 
 from rise_svg_asset import is_safe_svg_document
+from skills_paths import is_skills_host, is_skills_netloc
 
 from recover_path_resources import (
     json_write, live_bundle_urls, page_resources,
@@ -100,10 +101,10 @@ def repair_targets_from_manifest(out: Path, entries: dict, only_url: str | None 
     if only_url:
         requested = sanitized_origin(only_url)
         if not re.fullmatch(
-            r'https://www\.skills\.google/paths/16/course_templates/\d+/'
+            r'https://(?:www|partner)\.skills\.google/paths/\d+/course_templates/\d+/'
             r'(?:documents|html_bundles)/\d+', requested
         ):
-            raise ValueError('La URL debe ser una lección Rise del Path 16 en www.skills.google')
+            raise ValueError('La URL debe ser una lección Rise de una ruta en www.skills.google o partner.skills.google')
 
     targets = []
     for url, entry in entries.items():
@@ -118,10 +119,10 @@ def repair_targets_from_manifest(out: Path, entries: dict, only_url: str | None 
             continue
         parsed = urlparse(url)
         match = re.fullmatch(
-            r'/paths/16/course_templates/\d+/(documents|html_bundles)/\d+',
+            r'/paths/\d+/course_templates/\d+/(documents|html_bundles)/\d+',
             parsed.path,
         )
-        if (parsed.scheme != 'https' or parsed.netloc != 'www.skills.google' or
+        if (parsed.scheme != 'https' or not is_skills_netloc(parsed.netloc) or
                 parsed.query or parsed.fragment or not match):
             continue
         kind = 'document' if match.group(1) == 'documents' else 'html_bundle'
@@ -641,8 +642,8 @@ def run(out: Path, profile_dir: str, *, only_url=None, kind='rise',
         targets = [t for t in targets if (t['kind'] == 'quiz' if kind == 'quiz' else rise_target(t))]
         if only_url:
             clean = sanitized_origin(only_url)
-            if urlparse(clean).hostname != 'www.skills.google':
-                raise ValueError('La URL debe pertenecer a www.skills.google')
+            if not is_skills_host(urlparse(clean).hostname):
+                raise ValueError('La URL debe pertenecer a www.skills.google o partner.skills.google')
             targets = [t for t in targets if t['url'] == clean]
             if not targets:
                 raise ValueError('El recurso no está presente en el inventario local del Path 16.')
@@ -685,7 +686,7 @@ def run(out: Path, profile_dir: str, *, only_url=None, kind='rise',
                         result['reason'] = f'HTTP_{response.status}_access_restricted'
                     elif response and response.status >= 400:
                         result['reason'] = f'HTTP_{response.status}'
-                    elif urlparse(page.url).hostname != 'www.skills.google':
+                    elif not is_skills_host(urlparse(page.url).hostname):
                         result['reason'] = 'not_on_authorized_lms'
                     elif target['kind'] == 'quiz':
                         result.update(_safe_quiz_preview(page, out, folder))

@@ -127,6 +127,32 @@ class QualityMultiPathTests(unittest.TestCase):
         finally:
             extractor.START = old
 
+    def test_partner_path_stays_on_partner_site(self):
+        old = extractor.START
+        try:
+            extractor.START = 'https://partner.skills.google/paths/82'
+            self.assertTrue(extractor.is_learning_url('https://partner.skills.google/paths/82/course_templates/9'))
+            self.assertFalse(extractor.is_learning_url('https://www.skills.google/paths/82/course_templates/9'))
+        finally:
+            extractor.START = old
+
+    def test_registered_partner_path_uses_cert_folder(self):
+        self.assertEqual(multi_path.parse_path('https://partner.skills.google/paths/82'),
+                         ('82', 'https://partner.skills.google/paths/82'))
+        root = Path('export_paths').resolve()
+        self.assertEqual(multi_path.output_for(root, '82', 'https://partner.skills.google/paths/82'),
+                         (Path('export_paths') / 'pcd_path_82').resolve())
+        self.assertEqual(multi_path.output_for(root, '7', 'https://www.skills.google/paths/7'), root / 'path_7')
+
+    def test_combine_includes_named_cert_folders(self):
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            for name, chunk_id in (('path_7', 'a'), ('pcd_path_82', 'b')):
+                lib = root / name / 'ai_library'
+                lib.mkdir(parents=True)
+                (lib / 'study_corpus.jsonl').write_text(json.dumps({'id': chunk_id}) + '\n', encoding='utf-8')
+            self.assertEqual(ai.combine(root)['paths'], 2)
+
 
 if __name__ == '__main__':
     unittest.main()

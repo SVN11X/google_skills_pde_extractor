@@ -1,9 +1,13 @@
 """Offline tests for the unified pipeline CLI."""
 from __future__ import annotations
 
+import io
+import json
 import subprocess
 import sys
+import tempfile
 import unittest
+from contextlib import redirect_stdout
 from pathlib import Path
 from unittest.mock import patch
 
@@ -82,6 +86,81 @@ class CliTests(unittest.TestCase):
         self.assertEqual(rc, 0)
         self.assertEqual(seen, ['audit_complete_path.py'])
 
+
+    def _registry(self, td: str) -> Path:
+        registry = Path(td) / 'certifications.json'
+        registry.write_text(json.dumps({'certifications': [
+            {'slug': 'pde', 'name': 'PDE', 'path_url': 'https://www.skills.google/paths/16', 'out_dir': 'export_pde'},
+            {'slug': 'pcd', 'name': 'PCD', 'path_url': 'https://partner.skills.google/paths/82',
+             'out_dir': 'export_paths/pcd_path_82'},
+        ]}), encoding='utf-8')
+        return registry
+
+    def test_cert_sets_path_url_and_out_for_crawl(self):
+        seen = []
+        with tempfile.TemporaryDirectory() as td:
+            args = cli.build_parser().parse_args(
+                ['crawl', '--cert', 'pcd', '--registry', str(self._registry(td))])
+            rc = cli.dispatch(args, runner=lambda script, flags: seen.append((script, flags)) or 0)
+        self.assertEqual(rc, 0)
+        script, flags = seen[0]
+        self.assertEqual(script, 'extractor.py')
+        self.assertEqual(flags[flags.index('--path-url') + 1], 'https://partner.skills.google/paths/82')
+        self.assertEqual(flags[flags.index('--out') + 1], 'export_paths/pcd_path_82')
+
+    def test_registered_path_url_uses_its_out_dir(self):
+        with tempfile.TemporaryDirectory() as td:
+            args = cli.build_parser().parse_args(
+                ['crawl', '--path-url', 'https://partner.skills.google/paths/82/',
+                 '--registry', str(self._registry(td))])
+            cli.dispatch(args, runner=lambda script, flags: 0)
+        self.assertEqual(args.out, 'export_paths/pcd_path_82')
+
+    def test_cert_only_sets_out_for_later_stages(self):
+        seen = []
+        with tempfile.TemporaryDirectory() as td:
+            args = cli.build_parser().parse_args(
+                ['build-ai', '--cert', 'pcd', '--registry', str(self._registry(td))])
+            cli.dispatch(args, runner=lambda script, flags: seen.append(flags) or 0)
+        self.assertEqual(seen, [['--out', 'export_paths/pcd_path_82']])
+
+    def test_watchdog_receives_path_out_and_profile(self):
+        seen = []
+        with tempfile.TemporaryDirectory() as td:
+            args = cli.build_parser().parse_args(
+                ['crawl', '--cert', 'pcd', '--watchdog', '--registry', str(self._registry(td))])
+            cli.dispatch(args, runner=lambda script, flags: seen.append((script, flags)) or 0)
+        self.assertEqual(seen, [('watchdog_runner.py', [
+            '--out', 'export_paths/pcd_path_82',
+            '--path-url', 'https://partner.skills.google/paths/82',
+            '--profile-dir', '.google_skills_browser',
+        ])])
+
+    def test_unknown_cert_or_mismatched_url_exits_two(self):
+        with tempfile.TemporaryDirectory() as td:
+            registry = str(self._registry(td))
+            for argv in (
+                ['crawl', '--cert', 'nope', '--registry', registry],
+                ['crawl', '--cert', 'pcd', '--path-url', 'https://www.skills.google/paths/16', '--registry', registry],
+            ):
+                with self.subTest(argv=argv), self.assertRaises(SystemExit) as ctx:
+                    cli.main(argv)
+                self.assertEqual(ctx.exception.code, 2)
+
+    def test_add_cert_then_list_certs(self):
+        with tempfile.TemporaryDirectory() as td:
+            registry = Path(td) / 'certifications.json'
+            paths_txt = Path(td) / 'paths.txt'
+            rc = cli.main(['add-cert', '--slug', 'pca', '--name', 'Cloud Architect',
+                           '--path-url', 'https://partner.skills.google/paths/12',
+                           '--registry', str(registry), '--paths-file', str(paths_txt)])
+            self.assertEqual(rc, 0)
+            out = io.StringIO()
+            with redirect_stdout(out):
+                self.assertEqual(cli.main(['list-certs', '--registry', str(registry)]), 0)
+            self.assertIn('pca\tCloud Architect\thttps://partner.skills.google/paths/12\texport_paths/pca_path_12',
+                          out.getvalue())
+            self.assertEqual(paths_txt.read_text(encoding='utf-8'), 'https://partner.skills.google/paths/12\n')
 
 if __name__ == '__main__':
     unittest.main()

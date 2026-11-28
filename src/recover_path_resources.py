@@ -25,10 +25,11 @@ from bs4 import BeautifulSoup
 from markdownify import markdownify
 
 from extractor import extract_page, json_write, page_key, slug
+from skills_paths import ALLOWED_SKILLS_HOSTS, is_skills_host
 
 RESOURCE_KINDS = {'quizzes': 'quiz', 'documents': 'document', 'html_bundles': 'html_bundle'}
 SAFE_ASSET_HOSTS = {
-    'storage.googleapis.com', 'cdn.qwiklabs.com', 'www.skills.google',
+    'storage.googleapis.com', 'cdn.qwiklabs.com', *ALLOWED_SKILLS_HOSTS,
     'cloud.google.com', 'docs.cloud.google.com',
 }
 SAFE_MIMES = {
@@ -137,7 +138,7 @@ def safe_asset_url(url: str) -> bool:
 
 def resource_type(url: str) -> str | None:
     p = urlparse(url)
-    if p.hostname != 'www.skills.google':
+    if not is_skills_host(p.hostname):
         return None
     for path_piece, kind in RESOURCE_KINDS.items():
         if re.search(rf'/{path_piece}/\d+(?:/|$)', p.path):
@@ -949,8 +950,8 @@ def run(out: Path, profile_dir: str, *, headless=False, include_quiz_start=False
         targets = [target for target in targets if target['kind'] == only]
     if only_url:
         normalized = sanitized_origin(only_url)
-        if not normalized or urlparse(normalized).hostname != 'www.skills.google':
-            raise ValueError('--only-url requiere una URL HTTPS de www.skills.google')
+        if not normalized or not is_skills_host(urlparse(normalized).hostname):
+            raise ValueError('--only-url requiere una URL HTTPS de www.skills.google o partner.skills.google')
         targets = [target for target in targets if sanitized_origin(target['url']) == normalized]
         if not targets:
             raise ValueError('La URL solicitada no figura entre los recursos guardados en export_pde/pages')
@@ -995,7 +996,7 @@ def run(out: Path, profile_dir: str, *, headless=False, include_quiz_start=False
                         entry.update(status='blocked', reason=f'HTTP {status}', http_status=status)
                     elif status >= 400:
                         entry.update(status='failed', reason=f'HTTP {status}', http_status=status)
-                    elif urlparse(page.url).hostname not in ('www.skills.google',):
+                    elif not is_skills_host(urlparse(page.url).hostname):
                         entry.update(status='blocked', reason='redirected_away_from_skills_or_login')
                     else:
                         page.wait_for_timeout(600)

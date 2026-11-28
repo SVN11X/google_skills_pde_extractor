@@ -5,6 +5,7 @@ hijo creado por este supervisor si deja de responder. No borra la extracción pr
 """
 from __future__ import annotations
 
+import argparse
 import json
 import os
 import re
@@ -136,12 +137,28 @@ def phase_from_log(line):
     return None
 
 
-def run():
-    print('\n=== CONTINUACIÓN SUPERVISADA GOOGLE SKILLS PDE ===', flush=True)
-    print('Conserva export_pde y .google_skills_browser: NO se borrará tu avance.', flush=True)
+def configure_output(out: Path) -> None:
+    """Point every supervisor file at the chosen certification folder."""
+    global OUT, LOG, INFLIGHT, SKIPPED, STATE, STATUS
+    OUT = out.resolve()
+    OUT.mkdir(parents=True, exist_ok=True)
+    LOG = OUT / 'execution.log'
+    INFLIGHT = OUT / 'inflight_page.json'
+    SKIPPED = OUT / 'skip_urls.json'
+    STATE = OUT / 'crawl_state.json'
+    STATUS = OUT / 'runtime_status.json'
+
+
+def run(path_url: str | None = None, profile_dir: str | None = None):
+    print('\n=== CONTINUACIÓN SUPERVISADA GOOGLE SKILLS ===', flush=True)
+    print(f'Conserva {OUT.name} y el perfil del navegador: NO se borrará tu avance.', flush=True)
     print('Se informará si Chrome, la sesión o la lectura de datos se bloquean.', flush=True)
     flags = ['--all', '--retry-failed', '--max-pages', '2000', '--delay', '2',
-             '--frame-method', 'both', '--frame-seconds', '10']
+             '--frame-method', 'both', '--frame-seconds', '10', '--out', str(OUT)]
+    if path_url:
+        flags += ['--path-url', path_url]
+    if profile_dir:
+        flags += ['--profile-dir', profile_dir]
 
     for restart in range(MAX_RESTARTS + 1):
         start_size = LOG.stat().st_size if LOG.exists() else 0
@@ -207,16 +224,16 @@ def run():
                               'extractor anterior. No borres el perfil ni los datos.', flush=True)
                     break
         except KeyboardInterrupt:
-            print('\n[DETENIDO] Se conservaron los archivos de export_pde.', flush=True)
+            print(f'\n[DETENIDO] Se conservaron los archivos de {OUT.name}.', flush=True)
             terminate_tree(proc)
             return 130
         code = proc.poll()
         if code == 0:
-            print('\n[OK] Terminado. Informe: export_pde\\coverage_report.json', flush=True)
+            print(f'\n[OK] Terminado. Informe: {OUT / "coverage_report.json"}', flush=True)
             return 0
         if restart >= MAX_RESTARTS:
             print('\n[ERROR] Se agotaron los reintentos. '
-                  'Revisa export_pde\\execution.log y runtime_status.json.', flush=True)
+                  f'Revisa {LOG} y runtime_status.json.', flush=True)
             return 1
         if not timed_out:
             print(f'[ERROR] El extractor terminó con código {code}. '
@@ -226,5 +243,16 @@ def run():
     return 1
 
 
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description='Supervisa la extracción base y la reanuda si se bloquea')
+    parser.add_argument('--path-url', default=None, help='Ruta a extraer (default: www.skills.google/paths/16)')
+    parser.add_argument('--out', type=Path, default=None, help='Carpeta de salida (default: export_pde)')
+    parser.add_argument('--profile-dir', default=None, help='Perfil local de Playwright')
+    args = parser.parse_args(argv)
+    if args.out is not None:
+        configure_output(args.out)
+    return run(args.path_url, args.profile_dir)
+
+
 if __name__ == '__main__':
-    sys.exit(run())
+    sys.exit(main())

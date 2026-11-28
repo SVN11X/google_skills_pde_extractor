@@ -1,6 +1,6 @@
 # Google Skills PDE Extractor
 
-Local, resumable extraction and verification pipeline that turns authorized Google Skills learning paths (`https://www.skills.google/paths/16` and additional paths in `config/paths.txt`) into a source-grounded, timestamped corpus ready for AI consumption.
+Local, resumable extraction and verification pipeline that turns authorized Google Skills learning paths on `www.skills.google` and `partner.skills.google` into a source-grounded, timestamped corpus ready for AI consumption. Each certification is registered in `config/certifications.json` and exported to its own folder.
 
 ## End-to-End Pipeline
 
@@ -38,6 +38,17 @@ python src/cli.py audit --out export_pde
 python src/cli.py build-ai --out export_pde
 python src/cli.py package --out export_pde
 ```
+
+Certifications (registered in `config/certifications.json`, one output folder each):
+
+```powershell
+python src/cli.py list-certs
+python src/cli.py crawl --cert pcd --login-only
+python src/cli.py all --cert pcd
+python src/cli.py add-cert --slug pca --name "Professional Cloud Architect Certification" --path-url https://partner.skills.google/paths/NUMBER
+```
+
+`--cert` sets both the path URL and the output folder. It works with every stage, for example `python src/cli.py build-ai --cert pcd`. Without `--cert` the stages keep using Path 16 and `export_pde`.
 
 Multi-path sequential extraction (configured in `config/paths.txt`):
 

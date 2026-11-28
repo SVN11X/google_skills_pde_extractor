@@ -19,6 +19,7 @@ from pathlib import Path
 from urllib.parse import urlparse, urlunparse
 
 from package_security import redact_signed_urls
+from skills_paths import find_certification_by_url, is_skills_host
 
 
 KIND_PRIORITY = {
@@ -53,15 +54,15 @@ def slugify(text: str, max_len: int = 56) -> str:
 
 def _canonical_skills_url(url: str) -> str:
     parsed = urlparse(str(url or ''))
-    if parsed.hostname != 'www.skills.google':
+    if not is_skills_host(parsed.hostname):
         return str(url or '')
     clean_path = parsed.path.rstrip('/') or '/'
-    return urlunparse(('https', 'www.skills.google', clean_path, '', '', ''))
+    return urlunparse(('https', parsed.hostname, clean_path, '', '', ''))
 
 
 def _parse_skills_route(url: str) -> dict | None:
     parsed = urlparse(str(url or ''))
-    if parsed.hostname != 'www.skills.google':
+    if not is_skills_host(parsed.hostname):
         return None
     path = parsed.path.rstrip('/')
     if m := re.fullmatch(r'/paths/(\d+)', path):
@@ -91,9 +92,12 @@ def build_curriculum(out: Path, path_id: str) -> dict:
     """Build ordered module and submodule lookup tables from local export metadata."""
     catalog = read_json(out / 'initial_catalog.json', {})
     path_meta = read_json(out / 'pages' / f'paths__{path_id}' / 'metadata.json', {})
+    coverage = read_json(out / 'coverage_report.json', {})
+    registered = find_certification_by_url(str(coverage.get('path', ''))) if isinstance(coverage, dict) else None
     path_title = (
         (catalog.get('title') if isinstance(catalog, dict) else None)
         or (path_meta.get('title') if isinstance(path_meta, dict) else None)
+        or (registered.get('name') if registered else None)
         or f'Path {path_id}'
     )
 
@@ -218,13 +222,13 @@ def classify_chunk(chunk: dict, curriculum: dict, path_id: str) -> dict:
     if chunk.get('kind') == 'video_transcript':
         skills_sources = [
             u for u in (chunk.get('source_pages') or [])
-            if urlparse(str(u)).hostname == 'www.skills.google'
+            if is_skills_host(urlparse(str(u)).hostname)
         ]
         if skills_sources:
             ref_url = skills_sources[0]
 
     parsed = urlparse(str(ref_url))
-    if chunk.get('source_scope') == 'reference_external' or parsed.hostname != 'www.skills.google':
+    if chunk.get('source_scope') == 'reference_external' or not is_skills_host(parsed.hostname):
         parts = [seg for seg in parsed.path.split('/') if seg]
         section = slugify(parts[0], 32) if parts else 'general'
         info = {
@@ -588,7 +592,7 @@ def build(out: Path) -> dict:
         for index, chunk in enumerate(split_paragraphs(raw), 1):
             corpus.append({'id': sha(f'{path_id}|{meta["url"]}|{index}|{chunk}'),
                            'path_id': path_id, 'kind': 'page',
-                           'source_scope': 'path_content' if urlparse(meta['url']).hostname == 'www.skills.google' else 'reference_external',
+                           'source_scope': 'path_content' if is_skills_host(urlparse(meta['url']).hostname) else 'reference_external',
                            'title': meta.get('title') or meta['url'],
                            'source_url': meta['url'], 'source_file': safe_relative(source_file, out),
                            'chunk_number': index, 'text': chunk,
@@ -920,7 +924,7 @@ Prepara preguntas de opción múltiple de dificultad de examen explicando cada a
 
 def combine(root: Path, legacy: Path | None = None) -> dict:
     root = root.resolve()
-    paths = sorted(root.glob('path_*/ai_library/study_corpus.jsonl'))
+    paths = sorted(root.glob('*path_*/ai_library/study_corpus.jsonl'))
     if legacy and (legacy / 'ai_library' / 'study_corpus.jsonl').is_file():
         paths.insert(0, (legacy / 'ai_library' / 'study_corpus.jsonl').resolve())
     if not paths:
