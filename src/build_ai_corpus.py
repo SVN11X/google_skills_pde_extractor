@@ -354,13 +354,20 @@ def write_hierarchical_library(ai: Path, path_id: str, curriculum: dict, corpus:
         mod_order, mod_dir, mod_id, mod_title = mod_key
         mod_path = by_path_dir / mod_dir
         mod_path.mkdir(parents=True, exist_ok=True)
+        full_mod_rel = f'{mod_dir}/00_FULL_MODULE.md'
+        full_mod_ai = f'by_path/path_{path_id}/{full_mod_rel}'
         index_lines.append(f'## {mod_order:02d}. {mod_title} (`{mod_id}`)')
         index_lines.append('')
+        index_lines.append(f'- [Archivo consolidado del módulo]({full_mod_rel}) (`00_FULL_MODULE.md`)')
         sub_entries: list[dict] = []
+        mod_toc: list[str] = []
+        mod_sections: list[str] = []
+        total_mod_chunks = 0
 
         for sub_key in sorted(grouped[mod_key]):
             sub_order, sub_file, sub_id, sub_kind, sub_title = sub_key
             items = grouped[mod_key][sub_key]
+            total_mod_chunks += len(items)
             target = mod_path / sub_file
             rel_from_by_path = f'{mod_dir}/{sub_file}'
             rel_from_ai = f'by_path/path_{path_id}/{rel_from_by_path}'
@@ -378,6 +385,12 @@ def write_hierarchical_library(ai: Path, path_id: str, curriculum: dict, corpus:
                 lines.append(f'- Sources: {", ".join(source_urls[:5])}')
             lines.append('')
 
+            mod_toc.append(f'- {sub_order:02d}. {sub_title} (`{sub_kind}`, {len(items)} chunks)')
+            mod_sections.append(f'## {sub_order:02d}. {sub_title} (`{sub_kind}`)')
+            if source_urls:
+                mod_sections.append(f'Sources: {", ".join(source_urls[:5])}')
+            mod_sections.append('')
+
             for it in items:
                 header = f"## [{it['kind']}] {it['title']}"
                 lines.append(header)
@@ -386,6 +399,13 @@ def write_hierarchical_library(ai: Path, path_id: str, curriculum: dict, corpus:
                     lines.append(f"Time: {it['start_seconds']}-{it['end_seconds']}s | {it['timestamp_url']}")
                 lines.append(f"ID: `{it['id']}` | Provenance: `{it['provenance']}`")
                 lines.extend(['', it['text'], ''])
+
+                mod_sections.append(f"### [{it['kind']}] {it['title']}")
+                mod_sections.append(f"Source: {it['source_url']}")
+                if 'timestamp_url' in it:
+                    mod_sections.append(f"Time: {it['start_seconds']}-{it['end_seconds']}s | {it['timestamp_url']}")
+                mod_sections.append(f"ID: `{it['id']}` | Provenance: `{it['provenance']}`")
+                mod_sections.extend(['', it['text'], ''])
 
             target.write_text('\n'.join(lines) + '\n', encoding='utf-8')
             generated_rel_paths.append(rel_from_ai)
@@ -402,12 +422,28 @@ def write_hierarchical_library(ai: Path, path_id: str, curriculum: dict, corpus:
                 'kinds': kinds,
             })
 
+        full_mod_lines = [
+            f'# {mod_order:02d}. {mod_title}',
+            '',
+            f'- Path: `{path_id}` | Module ID: `{mod_id}`',
+            f'- Submodules: {len(sub_entries)} | Total chunks: {total_mod_chunks}',
+            '',
+            '## Tabla de contenidos',
+            '',
+            *mod_toc,
+            '',
+            *mod_sections,
+        ]
+        (mod_path / '00_FULL_MODULE.md').write_text('\n'.join(full_mod_lines) + '\n', encoding='utf-8')
+        generated_rel_paths.append(full_mod_ai)
+
         index_lines.append('')
         hierarchy_modules.append({
             'order': mod_order,
             'id': mod_id,
             'title': mod_title,
             'dir': f'by_path/path_{path_id}/{mod_dir}',
+            'full_module_file': full_mod_ai,
             'submodules': sub_entries,
         })
 
@@ -750,24 +786,77 @@ def build(out: Path) -> dict:
              'submodule_files_count': hierarchy_stats['submodule_files_count'],
              'note': 'La calidad de ASR no se valida automáticamente. Conservar referencias al material original.'}
     (ai / 'index.json').write_text(json.dumps(stats, ensure_ascii=False, indent=2), encoding='utf-8')
-    (ai / 'INSTRUCCIONES_IA.md').write_text(f'''# Cómo estudiar con esta biblioteca
+    (ai / 'INSTRUCCIONES_IA.md').write_text(f'''# Guía paso a paso para alimentar una IA (archivo por archivo)
 
-Empieza navegando por `by_path/path_{path_id}/INDEX.md` o `by_path/path_{path_id}/hierarchy.json` para ubicar cada módulo y submódulo en orden del temario.
-También puedes adjuntar `study_corpus.md` o `study_corpus.jsonl` completo a una IA que admita archivos.
+Esta biblioteca está organizada en `by_path/path_{path_id}/` siguiendo el orden del temario oficial:
 
-## Instrucción recomendada
+- `by_path/path_{path_id}/INDEX.md`: mapa completo de módulos y submódulos.
+- `by_path/path_{path_id}/<NN_modulo>/00_FULL_MODULE.md`: archivo único por módulo completo (ideal cuando la IA limita la cantidad de adjuntos o quieres procesar un curso entero en 1 turno).
+- `by_path/path_{path_id}/<NN_modulo>/<NN_submodulo>.md`: archivo individual por lección, video, laboratorio o quiz (ideal para cargar uno por uno sin saturar la ventana de contexto).
+- `study_corpus.md` / `study_corpus.jsonl`: corpus plano completo (útil solo para herramientas RAG o chats con contexto muy grande).
 
-Eres mi tutor para Google Cloud. Responde usando exclusivamente el material adjunto
-para las afirmaciones sobre mis cursos. Incluye la URL de la fuente y, para videos,
-el minuto/segundo. Si el material no contiene la respuesta, dilo claramente.
-Distingue información literal, interpretación y dudas. No inventes citas.
-Explícame los conceptos en español, conserva términos técnicos en inglés con
-sus definiciones y prepara preguntas de opción múltiple de dificultad de certificación,
-explicando cada alternativa y citando el material utilizado.
-Antes de usar cualquier dato sensible, solicita confirmación.
+## Flujo recomendado para alimentar archivos uno en uno
 
-Las transcripciones son automáticas y pueden contener errores. Una respuesta de la
-IA no certifica que sea correcta ni sustituye la documentación oficial vigente.
+Sigue este orden dentro de una misma conversación con tu IA (ChatGPT, Claude, Gemini, NotebookLM):
+
+1. **Paso 1 (Mapa inicial):** Adjunta `by_path/path_{path_id}/INDEX.md` y dile a la IA cuál es el objetivo final (por ejemplo, estudiar el path o crear una presentación por módulos). Pídele que confirme el plan y espere los archivos siguientes sin inventar contenido.
+2. **Paso 2 (Carga secuencial):**
+   - **Opción A (por módulo):** Sube `00_FULL_MODULE.md` de un módulo a la vez (`01_...`, luego `02_...`, etc.).
+   - **Opción B (por submódulo, archivo por archivo):** Sube los `.md` individuales de ese módulo en orden (`01_...`, `02_...`).
+3. **Paso 3 (Memoria acumulada entre archivos):** Después de cada archivo, pide a la IA que genere un resumen breve acumulado con conceptos clave, servicios de Google Cloud y citas (`URL` y `&t=Xs` para videos). Así no pierdes precisión cuando el chat crece.
+4. **Paso 4 (Entregable final):** Una vez procesados los archivos del módulo (o todos los módulos), pide la presentación, guía o banco de preguntas usando únicamente los resúmenes verificados y los archivos adjuntos.
+
+## Plantilla 1: Iniciar el chat con `INDEX.md`
+
+```text
+Te adjunto el índice oficial del path (`INDEX.md`). Vamos a procesar el material archivo por archivo en orden.
+Reglas estrictas:
+1. Usa exclusivamente la información de los archivos que te vaya adjuntando.
+2. Cita siempre la URL fuente y, en videos, el minuto/segundo exacto (`&t=Xs`).
+3. Si algo no aparece en los archivos entregados todavía, indícalo como "no cubierto aún".
+4. Explica en español, conservando los nombres oficiales de servicios y conceptos de Google Cloud en inglés.
+Confirma que entendiste estas reglas y espera el primer módulo o submódulo.
+```
+
+## Plantilla 2: Cargar cada archivo uno en uno
+
+```text
+Te adjunto el siguiente archivo del temario: [NOMBRE DEL ARCHIVO].
+Extrae y organiza:
+1. Resumen estructurado de conceptos clave y arquitectura en Google Cloud.
+2. Servicios, comandos, límites o casos de uso mencionados literalmente.
+3. Citas verificables (URL exacta y `&t=Xs` si es video).
+4. Actualiza la "Memoria acumulada del módulo" en máximo 10 viñetas para usarla en el siguiente archivo.
+```
+
+## Plantilla 3: Generar presentaciones (guion de diapositivas)
+
+Úsala al terminar un submódulo, un `00_FULL_MODULE.md` o varios módulos:
+
+```text
+Con base exclusiva en los archivos cargados hasta ahora, genera una presentación de [N] diapositivas sobre [NOMBRE DEL MÓDULO].
+Para cada diapositiva entrega:
+- Título claro y objetivo de aprendizaje.
+- 3 a 5 viñetas concisas (sin texto de relleno).
+- Diagrama sugerido (en formato Mermaid o esquema visual simple) si aplica arquitectura o flujo.
+- Notas del orador en español (2 a 4 oraciones claras, manteniendo términos técnicos en inglés).
+- Fuentes exactas al pie de la diapositiva (URL y `&t=Xs` para videos).
+Al final, agrega 3 preguntas tipo certificación Professional Data Engineer con la respuesta correcta y explicación basada en el material.
+```
+
+## Plantilla 4: Tutoría y repaso de certificación
+
+```text
+Eres mi tutor para Google Cloud Professional Data Engineer. Responde usando exclusivamente el material adjunto.
+Distingue información literal, interpretación y dudas. No inventes citas ni estadísticas.
+Prepara preguntas de opción múltiple de dificultad de examen explicando cada alternativa y citando URL y segundo del video.
+```
+
+## Advertencias de precisión
+
+- Las transcripciones automáticas (`transcript.json` o `transcript_hq.json`) pueden contener errores de reconocimiento de nombres propios o comandos.
+- Los archivos marcados `partial` o `verified_full_coverage: false` indican que la plataforma no expuso todo el contenido sin iniciar una evaluación o laboratorio.
+- Antes de compartir o publicar presentaciones derivadas, verifica cifras, cuotas y arquitectura contra la fuente oficial enlazada.
 ''', encoding='utf-8')
     # The compact IA ZIP remains textual by design. Its index now states
     # clearly which original PDF/visual binaries require the complete archive.

@@ -136,6 +136,22 @@ class AiHierarchyTests(unittest.TestCase):
 
             # Lesson HTML + recovered bundle + rise_deep live together in submodule 01
             mod2 = next(m for m in hierarchy['modules'] if m['id'] == 'course_templates_52')
+            self.assertIn('full_module_file', mod2)
+            full_mod_path = out / 'ai_library' / mod2['full_module_file']
+            self.assertTrue(full_mod_path.is_file())
+            full_mod_text = full_mod_path.read_text(encoding='utf-8')
+            self.assertIn('Recovered Rise iframe intro text.', full_mod_text)
+            self.assertIn('Pub/Sub decouples producers and consumers.', full_mod_text)
+            self.assertIn('&t=12s', full_mod_text)
+
+            index_md_text = (by_path / 'INDEX.md').read_text(encoding='utf-8')
+            self.assertIn('00_FULL_MODULE.md', index_md_text)
+
+            guide_text = (out / 'ai_library' / 'INSTRUCCIONES_IA.md').read_text(encoding='utf-8')
+            self.assertIn('archivo por archivo', guide_text)
+            self.assertIn('presentaciones', guide_text)
+            self.assertIn('00_FULL_MODULE.md', guide_text)
+
             sub1 = next(s for s in mod2['submodules'] if s['id'] == 'html_bundle_592746')
             sub1_text = (out / 'ai_library' / sub1['file']).read_text(encoding='utf-8')
             self.assertIn('Outer lesson shell.', sub1_text)
@@ -171,6 +187,7 @@ class AiHierarchyTests(unittest.TestCase):
                 self.assertIn('study_corpus.jsonl', names)
                 self.assertIn('by_path/path_16/INDEX.md', names)
                 self.assertIn('by_path/path_16/hierarchy.json', names)
+                self.assertIn(mod2['full_module_file'], names)
                 self.assertIn(sub2['file'], names)
 
 
