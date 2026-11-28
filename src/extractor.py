@@ -300,6 +300,22 @@ def seed_from_html(html: str) -> dict:
             'activities':filtered}
 
 
+def catalog_from_path_page(page: dict) -> dict:
+    """Build an initial catalog from the crawled path page when no seed catalog matches the path."""
+    acts=[];seen=set()
+    for a in page.get('activities',[]):
+        u=a.get('url')
+        if not u:continue
+        k=canonical(u)
+        if k in seen:continue
+        seen.add(k)
+        acts.append(a)
+    if not acts:return {}
+    return {'source_url':START,'source':'Página de la ruta visitada durante el recorrido; inventario de actividades descubierto',
+            'extracted_at':now(), 'title':page.get('title') or '', 'activity_count':len(acts),
+            'activities':acts}
+
+
 def save_csv(path: Path, rows: list[dict], fields: list[str]):
     path.parent.mkdir(parents=True,exist_ok=True)
     with path.open('w',newline='',encoding='utf-8-sig') as fh:
@@ -810,6 +826,11 @@ def main_cli():
     video_results=[] if args.skip_video else process_videos(pages,out,frames=args.frames,whisper=args.whisper,
                                  model=args.whisper_model,keep_videos=args.keep_videos,
                                  frame_seconds=args.frame_seconds,frame_method=args.frame_method)
+    if not seed:
+        discovered=catalog_from_path_page(pages.get(canonical(START),{}))
+        if discovered:
+            save_csv(out/'initial_catalog.csv',discovered['activities'],['id','title','url','description','is_locked'])
+            json_write(out/'initial_catalog.json',discovered)
     course_rows=[];external=[];image_refs=[]
     for p in pages.values():
         for a in p.get('activities',[]):course_rows.append({'source_page':p['url'],**a})

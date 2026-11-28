@@ -35,6 +35,27 @@ class ExtractorTests(unittest.TestCase):
         self.assertTrue(seed['activities'][0]['url'].startswith('https://www.skills.google/focuses/2794'))
         self.assertEqual(seed['activities'][1]['title'], 'Course One')
 
+    def test_catalog_from_path_page(self):
+        original = extractor.START
+        try:
+            extractor.START = 'https://partner.skills.google/paths/82'
+            page = {'url': extractor.START, 'title': 'PCD', 'activities': [
+                {'url': 'https://partner.skills.google/paths/82/course_templates/874', 'title': 'A'},
+                {'url': 'https://partner.skills.google/paths/82/course_templates/874', 'title': 'dup'},
+                {'title': 'no url'},
+                {'url': 'https://partner.skills.google/paths/82/course_templates/465', 'title': 'B'},
+            ]}
+            catalog = extractor.catalog_from_path_page(page)
+            self.assertEqual(catalog['activity_count'], 2)
+            self.assertEqual([x['title'] for x in catalog['activities']], ['A', 'B'])
+            self.assertEqual(catalog['source_url'], extractor.START)
+            self.assertEqual(catalog['title'], 'PCD')
+        finally:
+            extractor.START = original
+
+    def test_catalog_from_empty_path_page(self):
+        self.assertEqual(extractor.catalog_from_path_page({'url': BASE, 'title': 'Vacía', 'activities': []}), {})
+
     def test_metadata_and_videos(self):
         page = '''<html><title>Lección</title><main><h1>Pipeline streaming</h1>
         <p>El procedimiento usa Dataflow y Apache Beam.</p>
