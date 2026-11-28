@@ -10,13 +10,427 @@ import hashlib
 import json
 import os
 import re
+import shutil
 import tempfile
+import unicodedata
 import zipfile
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import urlparse, urlunparse
 
 from package_security import redact_signed_urls
+
+
+KIND_PRIORITY = {
+    'page': 0,
+    'recovered_document': 1,
+    'recovered_html_bundle': 2,
+    'recovered_quiz': 3,
+    'rise_deep_observation': 4,
+    'quiz_visible_preview': 5,
+    'video_transcript': 6,
+}
+
+SUB_KIND_MAP = {
+    'video': 'video',
+    'html_bundles': 'html_bundle',
+    'documents': 'document',
+    'labs': 'lab',
+    'quizzes': 'quiz',
+    'course_surveys': 'survey',
+}
+
+
+def slugify(text: str, max_len: int = 56) -> str:
+    """Convert a title or identifier into a safe, ASCII filesystem slug."""
+    normalized = unicodedata.normalize('NFKD', str(text or ''))
+    ascii_text = normalized.encode('ascii', 'ignore').decode('ascii').lower()
+    slug = re.sub(r'[^a-z0-9]+', '-', ascii_text).strip('-')
+    if len(slug) > max_len:
+        slug = slug[:max_len].rstrip('-')
+    return slug or 'item'
+
+
+def _canonical_skills_url(url: str) -> str:
+    parsed = urlparse(str(url or ''))
+    if parsed.hostname != 'www.skills.google':
+        return str(url or '')
+    clean_path = parsed.path.rstrip('/') or '/'
+    return urlunparse(('https', 'www.skills.google', clean_path, '', '', ''))
+
+
+def _parse_skills_route(url: str) -> dict | None:
+    parsed = urlparse(str(url or ''))
+    if parsed.hostname != 'www.skills.google':
+        return None
+    path = parsed.path.rstrip('/')
+    if m := re.fullmatch(r'/paths/(\d+)', path):
+        return {'kind': 'path_overview', 'path_id': m.group(1)}
+    if m := re.fullmatch(r'(?:/paths/\d+)?/course_templates/(\d+)', path):
+        return {'kind': 'course_overview', 'course_id': m.group(1)}
+    if m := re.fullmatch(
+        r'(?:/paths/\d+)?/course_templates/(\d+)/(video|html_bundles|documents|labs|quizzes|course_surveys)/([^/]+)',
+        path,
+    ):
+        return {
+            'kind': 'submodule',
+            'course_id': m.group(1),
+            'sub_kind': SUB_KIND_MAP[m.group(2)],
+            'item_id': m.group(3),
+        }
+    if m := re.fullmatch(r'(?:/paths/\d+)?/course_templates/(\d+)/badge', path):
+        return {'kind': 'submodule', 'course_id': m.group(1), 'sub_kind': 'badge', 'item_id': 'badge'}
+    if m := re.fullmatch(r'/focuses/(\d+)', path):
+        return {'kind': 'focus', 'focus_id': m.group(1)}
+    if m := re.fullmatch(r'(?:/paths/\d+)?/course_sessions/(\d+)/labs/([^/]+)', path):
+        return {'kind': 'session_lab', 'session_id': m.group(1), 'item_id': m.group(2)}
+    return {'kind': 'other_skills', 'path': path}
+
+
+def build_curriculum(out: Path, path_id: str) -> dict:
+    """Build ordered module and submodule lookup tables from local export metadata."""
+    catalog = read_json(out / 'initial_catalog.json', {})
+    path_meta = read_json(out / 'pages' / f'paths__{path_id}' / 'metadata.json', {})
+    path_title = (
+        (catalog.get('title') if isinstance(catalog, dict) else None)
+        or (path_meta.get('title') if isinstance(path_meta, dict) else None)
+        or f'Path {path_id}'
+    )
+
+    page_meta_by_course: dict[str, dict] = {}
+    if (out / 'pages').is_dir():
+        for meta_path in sorted((out / 'pages').glob('*/metadata.json')):
+            meta = read_json(meta_path, {})
+            if not isinstance(meta, dict) or not meta.get('url'):
+                continue
+            route = _parse_skills_route(meta['url'])
+            if route and route['kind'] == 'course_overview':
+                cid = route['course_id']
+                # Prefer path-scoped metadata over un-scoped duplicate if both exist.
+                if cid not in page_meta_by_course or f'/paths/{path_id}/' in meta['url']:
+                    page_meta_by_course[cid] = meta
+
+    top_activities: list[dict] = []
+    seen_top: set[tuple[str, str]] = set()
+    for source in (catalog, path_meta):
+        if not isinstance(source, dict):
+            continue
+        for act in source.get('activities', []) or []:
+            if not isinstance(act, dict) or not act.get('url'):
+                continue
+            route = _parse_skills_route(act['url'])
+            if not route:
+                continue
+            if route['kind'] == 'course_overview':
+                key = ('course', route['course_id'])
+            elif route['kind'] == 'focus':
+                key = ('focus', route['focus_id'])
+            else:
+                continue
+            if key in seen_top:
+                continue
+            seen_top.add(key)
+            top_activities.append({'key': key, 'title': act.get('title') or '', 'url': act['url']})
+
+    for cid, meta in sorted(page_meta_by_course.items(), key=lambda kv: int(kv[0])):
+        key = ('course', cid)
+        if key not in seen_top:
+            seen_top.add(key)
+            top_activities.append({'key': key, 'title': meta.get('title') or f'Course {cid}', 'url': meta['url']})
+
+    courses: dict[str, dict] = {}
+    focuses: dict[str, dict] = {}
+    submodules_by_url: dict[str, dict] = {}
+    submodules_by_key: dict[tuple[str, str, str], dict] = {}
+
+    for order, item in enumerate(top_activities, 1):
+        kind_key, ident = item['key']
+        title = item['title'].strip()
+        if kind_key == 'course':
+            course_meta = page_meta_by_course.get(ident, {})
+            if not title:
+                title = (course_meta.get('title') or f'Course {ident}').strip()
+            mod_id = f'course_templates_{ident}'
+            mod_dir = f'{order:02d}_{slugify(title)}'
+            course_entry = {
+                'module_order': order,
+                'module_id': mod_id,
+                'module_title': title,
+                'module_dir': mod_dir,
+                'course_id': ident,
+            }
+            courses[ident] = course_entry
+            seen_subs: set[tuple[str, str]] = set()
+            sub_order = 0
+            for act in course_meta.get('activities', []) or []:
+                if not isinstance(act, dict) or not act.get('url'):
+                    continue
+                sub_route = _parse_skills_route(act['url'])
+                if not sub_route or sub_route['kind'] != 'submodule' or sub_route['course_id'] != ident:
+                    continue
+                sub_key = (sub_route['sub_kind'], sub_route['item_id'])
+                if sub_key in seen_subs:
+                    continue
+                seen_subs.add(sub_key)
+                sub_order += 1
+                sub_title = (act.get('title') or f"{sub_route['sub_kind']} {sub_route['item_id']}").strip()
+                if sub_route['sub_kind'] == 'badge':
+                    sub_file = f'{sub_order:02d}_badge.md'
+                else:
+                    sub_file = (
+                        f"{sub_order:02d}_{sub_route['sub_kind']}_"
+                        f"{slugify(sub_route['item_id'], 20)}_{slugify(sub_title, 44)}.md"
+                    )
+                sub_info = {
+                    'module_order': order,
+                    'module_id': mod_id,
+                    'module_title': title,
+                    'module_dir': mod_dir,
+                    'submodule_order': sub_order,
+                    'submodule_id': f"{sub_route['sub_kind']}_{sub_route['item_id']}",
+                    'submodule_kind': sub_route['sub_kind'],
+                    'submodule_title': sub_title,
+                    'submodule_file': sub_file,
+                }
+                submodules_by_url[_canonical_skills_url(act['url'])] = sub_info
+                submodules_by_key[(ident, sub_route['sub_kind'], sub_route['item_id'])] = sub_info
+        else:
+            title = title or f'Focus {ident}'
+            focuses[ident] = {
+                'module_order': order,
+                'module_id': f'focuses_{ident}',
+                'module_title': title,
+                'module_dir': f'{order:02d}_{slugify(title)}',
+            }
+
+    return {
+        'path_title': path_title,
+        'courses': courses,
+        'focuses': focuses,
+        'submodules_by_url': submodules_by_url,
+        'submodules_by_key': submodules_by_key,
+    }
+
+
+def classify_chunk(chunk: dict, curriculum: dict, path_id: str) -> dict:
+    """Map a corpus chunk to its hierarchical path -> module -> submodule coordinates."""
+    ref_url = chunk.get('source_url', '')
+    if chunk.get('kind') == 'video_transcript':
+        skills_sources = [
+            u for u in (chunk.get('source_pages') or [])
+            if urlparse(str(u)).hostname == 'www.skills.google'
+        ]
+        if skills_sources:
+            ref_url = skills_sources[0]
+
+    parsed = urlparse(str(ref_url))
+    if chunk.get('source_scope') == 'reference_external' or parsed.hostname != 'www.skills.google':
+        parts = [seg for seg in parsed.path.split('/') if seg]
+        section = slugify(parts[0], 32) if parts else 'general'
+        info = {
+            'module_order': 99,
+            'module_id': 'external_references',
+            'module_title': 'External Documentation References',
+            'module_dir': '99_external_references',
+            'submodule_order': 1,
+            'submodule_id': f'ext_{section}',
+            'submodule_kind': 'external_doc',
+            'submodule_title': section,
+            'submodule_file': f'{section}.md',
+        }
+    else:
+        canon = _canonical_skills_url(ref_url)
+        route = _parse_skills_route(ref_url)
+        if canon in curriculum['submodules_by_url']:
+            info = dict(curriculum['submodules_by_url'][canon])
+        elif route and route['kind'] == 'submodule' and (
+            route['course_id'], route['sub_kind'], route['item_id']
+        ) in curriculum['submodules_by_key']:
+            info = dict(curriculum['submodules_by_key'][(route['course_id'], route['sub_kind'], route['item_id'])])
+        elif route and route['kind'] == 'path_overview':
+            info = {
+                'module_order': 0,
+                'module_id': 'path_overview',
+                'module_title': curriculum['path_title'],
+                'module_dir': '00_path_overview',
+                'submodule_order': 0,
+                'submodule_id': 'overview',
+                'submodule_kind': 'overview',
+                'submodule_title': curriculum['path_title'],
+                'submodule_file': '00_overview.md',
+            }
+        elif route and route['kind'] == 'course_overview' and route['course_id'] in curriculum['courses']:
+            course = curriculum['courses'][route['course_id']]
+            info = {
+                'module_order': course['module_order'],
+                'module_id': course['module_id'],
+                'module_title': course['module_title'],
+                'module_dir': course['module_dir'],
+                'submodule_order': 0,
+                'submodule_id': f"course_{route['course_id']}_overview",
+                'submodule_kind': 'overview',
+                'submodule_title': course['module_title'],
+                'submodule_file': '00_module_overview.md',
+            }
+        elif route and route['kind'] == 'submodule' and route['course_id'] in curriculum['courses']:
+            course = curriculum['courses'][route['course_id']]
+            title = chunk.get('title') or f"{route['sub_kind']} {route['item_id']}"
+            info = {
+                'module_order': course['module_order'],
+                'module_id': course['module_id'],
+                'module_title': course['module_title'],
+                'module_dir': course['module_dir'],
+                'submodule_order': 99,
+                'submodule_id': f"{route['sub_kind']}_{route['item_id']}",
+                'submodule_kind': route['sub_kind'],
+                'submodule_title': title,
+                'submodule_file': f"99_{route['sub_kind']}_{slugify(route['item_id'], 20)}_{slugify(title, 40)}.md",
+            }
+        elif route and route['kind'] == 'focus' and route['focus_id'] in curriculum['focuses']:
+            focus = curriculum['focuses'][route['focus_id']]
+            info = {
+                'module_order': focus['module_order'],
+                'module_id': focus['module_id'],
+                'module_title': focus['module_title'],
+                'module_dir': focus['module_dir'],
+                'submodule_order': 0,
+                'submodule_id': focus['module_id'],
+                'submodule_kind': 'lab',
+                'submodule_title': focus['module_title'],
+                'submodule_file': '00_activity.md',
+            }
+        else:
+            fallback_name = chunk.get('video_id') or chunk.get('title') or parsed.path.rsplit('/', 1)[-1] or 'item'
+            slug = slugify(fallback_name, 48)
+            info = {
+                'module_order': 98,
+                'module_id': 'unmapped_path_items',
+                'module_title': 'Unmapped Path Items',
+                'module_dir': '98_unmapped_path_items',
+                'submodule_order': 99,
+                'submodule_id': slug,
+                'submodule_kind': chunk.get('kind', 'page'),
+                'submodule_title': chunk.get('title') or ref_url,
+                'submodule_file': f'{slug}.md',
+            }
+
+    info['hierarchy_file'] = f"by_path/path_{path_id}/{info['module_dir']}/{info['submodule_file']}"
+    return info
+
+
+def write_hierarchical_library(ai: Path, path_id: str, curriculum: dict, corpus: list[dict]) -> dict:
+    """Write path -> module -> submodule Markdown files, INDEX.md, and hierarchy.json."""
+    by_path_dir = ai / 'by_path' / f'path_{path_id}'
+    shutil.rmtree(by_path_dir, ignore_errors=True)
+    by_path_dir.mkdir(parents=True, exist_ok=True)
+
+    grouped: dict[tuple[int, str, str, str], dict[tuple[int, str, str, str, str], list[dict]]] = {}
+    for item in corpus:
+        mod_key = (
+            item['module_order'],
+            item['_module_dir'],
+            item['module_id'],
+            item['module_title'],
+        )
+        sub_key = (
+            item['submodule_order'],
+            item['_submodule_file'],
+            item['submodule_id'],
+            item['submodule_kind'],
+            item['submodule_title'],
+        )
+        grouped.setdefault(mod_key, {}).setdefault(sub_key, []).append(item)
+
+    generated_rel_paths: list[str] = []
+    hierarchy_modules: list[dict] = []
+    index_lines = [
+        f"# {curriculum['path_title']} (Path {path_id})",
+        '',
+        'Hierarchical index ordered by curriculum module and submodule.',
+        '',
+    ]
+
+    for mod_key in sorted(grouped):
+        mod_order, mod_dir, mod_id, mod_title = mod_key
+        mod_path = by_path_dir / mod_dir
+        mod_path.mkdir(parents=True, exist_ok=True)
+        index_lines.append(f'## {mod_order:02d}. {mod_title} (`{mod_id}`)')
+        index_lines.append('')
+        sub_entries: list[dict] = []
+
+        for sub_key in sorted(grouped[mod_key]):
+            sub_order, sub_file, sub_id, sub_kind, sub_title = sub_key
+            items = grouped[mod_key][sub_key]
+            target = mod_path / sub_file
+            rel_from_by_path = f'{mod_dir}/{sub_file}'
+            rel_from_ai = f'by_path/path_{path_id}/{rel_from_by_path}'
+            source_urls = sorted({it['source_url'] for it in items if it.get('source_url')})
+            kinds = sorted({it['kind'] for it in items})
+
+            lines = [
+                f'# {sub_title}',
+                '',
+                f'- Module: {mod_title} (`{mod_id}`)',
+                f'- Submodule: `{sub_id}` (kind: `{sub_kind}`, order: {sub_order})',
+                f'- Chunks: {len(items)} | Kinds: {", ".join(kinds)}',
+            ]
+            if source_urls:
+                lines.append(f'- Sources: {", ".join(source_urls[:5])}')
+            lines.append('')
+
+            for it in items:
+                header = f"## [{it['kind']}] {it['title']}"
+                lines.append(header)
+                lines.append(f"Source: {it['source_url']}")
+                if 'timestamp_url' in it:
+                    lines.append(f"Time: {it['start_seconds']}-{it['end_seconds']}s | {it['timestamp_url']}")
+                lines.append(f"ID: `{it['id']}` | Provenance: `{it['provenance']}`")
+                lines.extend(['', it['text'], ''])
+
+            target.write_text('\n'.join(lines) + '\n', encoding='utf-8')
+            generated_rel_paths.append(rel_from_ai)
+            index_lines.append(
+                f"- [{sub_title}]({rel_from_by_path}) (`{sub_kind}`, {len(items)} chunks)"
+            )
+            sub_entries.append({
+                'order': sub_order,
+                'id': sub_id,
+                'kind': sub_kind,
+                'title': sub_title,
+                'file': rel_from_ai,
+                'chunks': len(items),
+                'kinds': kinds,
+            })
+
+        index_lines.append('')
+        hierarchy_modules.append({
+            'order': mod_order,
+            'id': mod_id,
+            'title': mod_title,
+            'dir': f'by_path/path_{path_id}/{mod_dir}',
+            'submodules': sub_entries,
+        })
+
+    index_md = by_path_dir / 'INDEX.md'
+    index_md.write_text('\n'.join(index_lines) + '\n', encoding='utf-8')
+    generated_rel_paths.append(f'by_path/path_{path_id}/INDEX.md')
+
+    hierarchy_json = by_path_dir / 'hierarchy.json'
+    hierarchy_data = {
+        'path_id': path_id,
+        'path_title': curriculum['path_title'],
+        'modules': hierarchy_modules,
+    }
+    hierarchy_json.write_text(json.dumps(hierarchy_data, ensure_ascii=False, indent=2), encoding='utf-8')
+    generated_rel_paths.append(f'by_path/path_{path_id}/hierarchy.json')
+
+    return {
+        'hierarchy_index': f'by_path/path_{path_id}/INDEX.md',
+        'hierarchy_json': f'by_path/path_{path_id}/hierarchy.json',
+        'modules_count': len(hierarchy_modules),
+        'submodule_files_count': len(generated_rel_paths) - 2,
+        'archive_files': generated_rel_paths,
+    }
 
 
 def read_json(path, fallback):
@@ -270,8 +684,38 @@ def build(out: Path) -> dict:
         else:
             duplicate_first[fingerprint] = chunk['id']
 
+    curriculum = build_curriculum(out, path_id)
+    for item in corpus:
+        info = classify_chunk(item, curriculum, path_id)
+        item.update({
+            'module_order': info['module_order'],
+            'module_id': info['module_id'],
+            'module_title': info['module_title'],
+            'submodule_order': info['submodule_order'],
+            'submodule_id': info['submodule_id'],
+            'submodule_kind': info['submodule_kind'],
+            'submodule_title': info['submodule_title'],
+            'hierarchy_file': info['hierarchy_file'],
+            '_module_dir': info['module_dir'],
+            '_submodule_file': info['submodule_file'],
+        })
+
+    corpus.sort(key=lambda c: (
+        c['module_order'],
+        c['submodule_order'],
+        c.get('source_url', ''),
+        KIND_PRIORITY.get(c.get('kind', ''), 99),
+        int(c.get('chunk_number') or 0),
+    ))
+
     ai = out / 'ai_library'
     ai.mkdir(parents=True, exist_ok=True)
+    hierarchy_stats = write_hierarchical_library(ai, path_id, curriculum, corpus)
+
+    for item in corpus:
+        item.pop('_module_dir', None)
+        item.pop('_submodule_file', None)
+
     index_jsonl = ai / 'study_corpus.jsonl'
     index_jsonl.write_text(''.join(json.dumps(item, ensure_ascii=False) + '\n' for item in corpus),
                            encoding='utf-8')
@@ -281,6 +725,7 @@ def build(out: Path) -> dict:
                 'Usa los enlaces y segundos indicados para comprobar cada afirmación.', '']
     for item in corpus:
         md_lines.append(f"## {item['kind']} | {item['title']}")
+        md_lines.append(f"Módulo: {item['module_title']} | Submódulo: {item['submodule_title']}")
         md_lines.append(f"Fuente: {item['source_url']}")
         if 'timestamp_url' in item:
             md_lines.append(f"Tiempo: {item['start_seconds']}–{item['end_seconds']} s | {item['timestamp_url']}")
@@ -299,11 +744,16 @@ def build(out: Path) -> dict:
              'rise_deep_coverage': read_json(out / 'rise_deep_coverage_report.json', {}),
              'resource_coverage': read_json(out / 'resource_coverage_report.json', {}).get('resource_totals', {}),
              'hq_video_chunks': sum(c['provenance']=='whisper_hq' for c in corpus),
+             'hierarchy_index': hierarchy_stats['hierarchy_index'],
+             'hierarchy_json': hierarchy_stats['hierarchy_json'],
+             'modules_count': hierarchy_stats['modules_count'],
+             'submodule_files_count': hierarchy_stats['submodule_files_count'],
              'note': 'La calidad de ASR no se valida automáticamente. Conservar referencias al material original.'}
     (ai / 'index.json').write_text(json.dumps(stats, ensure_ascii=False, indent=2), encoding='utf-8')
-    (ai / 'INSTRUCCIONES_IA.md').write_text('''# Cómo estudiar con esta biblioteca
+    (ai / 'INSTRUCCIONES_IA.md').write_text(f'''# Cómo estudiar con esta biblioteca
 
-Adjunta `study_corpus.md` (o `study_corpus.jsonl`) a una IA que admita archivos.
+Empieza navegando por `by_path/path_{path_id}/INDEX.md` o `by_path/path_{path_id}/hierarchy.json` para ubicar cada módulo y submódulo en orden del temario.
+También puedes adjuntar `study_corpus.md` o `study_corpus.jsonl` completo a una IA que admita archivos.
 
 ## Instrucción recomendada
 
@@ -334,8 +784,14 @@ IA no certifica que sea correcta ni sustituye la documentación oficial vigente.
                                'reason': resource.get('reason')})
     (ai / 'resource_index.json').write_text(json.dumps(resource_index, ensure_ascii=False, indent=2), encoding='utf-8')
     package = ai / f'study_pack_path_{path_id}.zip'
-    contents = ('study_corpus.jsonl', 'study_corpus.md', 'index.json',
-                'INSTRUCCIONES_IA.md', 'resource_index.json')
+    contents = (
+        'study_corpus.jsonl',
+        'study_corpus.md',
+        'index.json',
+        'INSTRUCCIONES_IA.md',
+        'resource_index.json',
+        *hierarchy_stats['archive_files'],
+    )
     # On Windows, Explorer, antivirus and cloud-sync tools can temporarily lock
     # an existing ZIP. Never open that ZIP with mode="w" or destroy a good pack.
     temp_name = None

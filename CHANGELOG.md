@@ -5,6 +5,7 @@ All notable changes to this project are documented here. The format follows [Kee
 ## [Unreleased]
 
 ### Added
+- Hierarchical `by_path/path_<ID>/<module>/<submodule>.md` export layout, `INDEX.md`, `hierarchy.json`, and module/submodule chunk metadata in `src/build_ai_corpus.py` (tested in `tests/test_ai_hierarchy.py`).
 - Unified CLI entry point (`src/cli.py`) covering `setup`, `crawl`, `recover`, `deep-rise`, `transcribe`, `audit`, `build-ai`, `package`, `multi-path`, and end-to-end `all`.
 - Single Windows bootstrapper (`scripts/run_windows.bat`) replacing 24 fragmented `.bat` launchers.
 - Standard `SVN11X/standards` `software` profile scaffolding (`.standard.yml`, `AGENTS.md`, `docs/how-it-works.md`, `docs/goals.md`, `docs/glossary.md`).

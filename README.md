@@ -58,10 +58,11 @@ python src/cli.py multi-path --paths-file config/paths.txt
 
 ## Output Layout for AI Consumption
 
-Each extracted path writes to `export_pde/` (for Path 16) or `export_paths/path_<ID>/`. Stage 5 produces `ai_library/study_corpus.jsonl` and `ai_library/study_pack_path_<ID>.zip` with:
+Each extracted path writes to `export_pde/` (for Path 16) or `export_paths/path_<ID>/`. Stage 5 produces `ai_library/` and `ai_library/study_pack_path_<ID>.zip` with:
 
-- Page markdown (`pages/**/content.md`) and deep Articulate Rise evidence (`pages/**/rise_deep/lesson_content.md`).
-- Video transcripts preferring Whisper `large-v3` (`transcript_hq.json`) over base transcripts (`transcript.json`), with YouTube `&t=Xs` timestamp citations.
+- Hierarchical curriculum tree under `ai_library/by_path/path_<ID>/<NN_module>/<NN_submodule>.md`, indexed by `INDEX.md` and `hierarchy.json` in curriculum order.
+- Flat enriched `study_corpus.jsonl` and `study_corpus.md` sorted by `module_order` and `submodule_order`, with `module_id`, `submodule_id`, `submodule_kind`, and `hierarchy_file` on every chunk.
+- Page markdown, deep Articulate Rise evidence, and video transcripts preferring Whisper `large-v3` (`transcript_hq.json`) over base transcripts (`transcript.json`), with YouTube `&t=Xs` timestamp citations.
 - Explicit coverage and provenance flags (`resource_status`, `verified_full_coverage`) so AI consumers never assume missing content was captured.
 
 ## Security and Data Preservation
