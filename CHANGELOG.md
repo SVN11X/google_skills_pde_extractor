@@ -13,8 +13,12 @@ All notable changes to this project are documented here. The format follows [Kee
 - Certification registry (`config/certifications.json`, `src/skills_paths.py`) with `--cert`, `list-certs` and `add-cert` in `src/cli.py`. Each certification exports to its own folder.
 - Professional Cloud Developer Certification (`pcd`, `https://partner.skills.google/paths/82`) registered next to Professional Data Engineer (`pde`).
 - Support for `partner.skills.google` learning paths in the crawler, recovery, Rise capture, watchdog and AI corpus builder.
+- `ai_library/README.md`, a study guide that introduces each module in order, included in the study pack and at the root of the complete archive.
+- Every certification crawl saves the cloud.google.com documentation that its courses link to (`--follow-public-articles` on by default, and any cloud.google.com path with `/docs/` is accepted).
+- The complete archive now carries the organized `ai_library/` next to pages, images and documents.
 
 ### Fixed
+- Resumed crawls no longer re-queue links found on documentation pages, so the crawl stays one hop away from the course pages.
 - `python src/cli.py all` keeps running after a stage with partial coverage (exit code 3, for example videos without HQ) and returns 3 at the end.
 - Paths without a seed catalog get `initial_catalog.json` from their crawled path page, so `audit` can check each activity.
 - Video transcripts embedded in a lab land in their course module instead of `98_unmapped_path_items`.
