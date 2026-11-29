@@ -20,6 +20,7 @@ All notable changes to this project are documented here. The format follows [Kee
 - Video transcripts embedded in a lab land in their course module instead of `98_unmapped_path_items`.
 
 ### Changed
+- Every export now lives under `certifications/` (`certifications/pde_path_16`, `certifications/pcd_path_82`, `certifications/<slug>_path_<N>`) instead of `export_pde/` and `export_paths/`. Only `certifications/README.md` is tracked. See `docs/decisions/0001-certification-exports-folder.md`.
 - Reorganized all 18 core pipeline Python modules into `src/` while preserving `export_pde/` and `.google_skills_browser/` untouched.
 - Moved `paths.txt` and `seed_catalog.json` into `config/` and updated module defaults accordingly.
 - Untracked `.tools/deno/deno.exe` from Git (downloaded locally at runtime by `src/bootstrap_deno.py`).
