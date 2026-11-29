@@ -11,7 +11,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from skills_paths import LEGACY_PDE_URL, find_certification_by_url, parse_path_url
+from skills_paths import DEFAULT_OUT_DIR, EXPORTS_DIR, LEGACY_PDE_URL, find_certification_by_url, parse_path_url
 
 SRC_DIR = Path(__file__).resolve().parent
 
@@ -41,7 +41,7 @@ def load_paths(source: Path) -> list[tuple[str, str]]:
 def output_for(root: Path, path_id: str, url: str) -> Path:
     """Use the registered certification folder when there is one."""
     cert = find_certification_by_url(url)
-    if cert and cert.get('out_dir') and cert['out_dir'] != 'export_pde':
+    if cert and cert.get('out_dir'):
         return Path(cert['out_dir']).resolve()
     return root / ('path_' + path_id)
 
@@ -49,10 +49,10 @@ def output_for(root: Path, path_id: str, url: str) -> Path:
 def main() -> int:
     parser = argparse.ArgumentParser(description='Administrar varias rutas Google Skills sin mezclar exportaciones')
     parser.add_argument('--paths-file', type=Path, default=Path('config/paths.txt'))
-    parser.add_argument('--root', type=Path, default=Path('export_paths'))
+    parser.add_argument('--root', type=Path, default=EXPORTS_DIR)
     parser.add_argument('--profile-dir', default='.google_skills_browser')
     parser.add_argument('--mode', choices=['crawl', 'ai-only'], default='crawl')
-    parser.add_argument('--legacy-dir', type=Path, default=Path('export_pde'),
+    parser.add_argument('--legacy-dir', type=Path, default=DEFAULT_OUT_DIR,
                         help='Si www.skills.google/paths/16 ya existe aquí, reutilizarlo en vez de extraer nuevamente')
     parser.add_argument('--whisper-model', default='large-v3')
     args = parser.parse_args()
@@ -67,7 +67,7 @@ def main() -> int:
         out = output_for(root, path_id, url)
         legacy = args.legacy_dir.resolve()
         if url == LEGACY_PDE_URL and (legacy / 'videos_manifest.json').is_file():
-            print('[REUTILIZAR] Path 16: usando export_pde existente sin volver a navegar.', flush=True)
+            print(f'[REUTILIZAR] Path 16: usando {legacy} existente sin volver a navegar.', flush=True)
             res = subprocess.run([sys.executable, str(SRC_DIR / 'build_ai_corpus.py'), '--out', str(legacy)], check=False)
             if res.returncode:
                 return res.returncode
@@ -93,7 +93,7 @@ def main() -> int:
     if not outputs and not legacy_used:
         return 0
     combine_cmd = [sys.executable, str(SRC_DIR / 'build_ai_corpus.py'), '--combine', str(root)]
-    if legacy_used:
+    if legacy_used and legacy.parent != root:
         combine_cmd.extend(['--legacy-out', str(legacy)])
     subprocess.run(combine_cmd, check=True)
     return 0
