@@ -31,14 +31,15 @@ class ParsePathUrlTests(unittest.TestCase):
                 sp.parse_path_url(url)
 
     def test_default_out_dir_keeps_paths_apart(self):
-        self.assertEqual(sp.default_out_dir(sp.LEGACY_PDE_URL), Path('export_pde'))
+        self.assertEqual(sp.default_out_dir(sp.LEGACY_PDE_URL), sp.DEFAULT_OUT_DIR)
+        self.assertEqual(sp.DEFAULT_OUT_DIR, Path('certifications') / 'pde_path_16')
         self.assertEqual(
             sp.default_out_dir('https://partner.skills.google/paths/82', 'pcd'),
-            Path('export_paths') / 'pcd_path_82',
+            Path('certifications') / 'pcd_path_82',
         )
         self.assertEqual(
             sp.default_out_dir('https://partner.skills.google/paths/16'),
-            Path('export_paths') / 'path_16',
+            Path('certifications') / 'path_16',
         )
 
 
@@ -52,7 +53,7 @@ class RegistryTests(unittest.TestCase):
             entry = sp.add_certification('PCD', 'Cloud Developer', 'https://partner.skills.google/paths/82/',
                                          registry_path=registry, paths_txt=paths_txt)
             self.assertEqual(entry['slug'], 'pcd')
-            self.assertEqual(entry['out_dir'], 'export_paths/pcd_path_82')
+            self.assertEqual(entry['out_dir'], 'certifications/pcd_path_82')
             sp.add_certification('pcd', 'Professional Cloud Developer', 'https://partner.skills.google/paths/82',
                                  registry_path=registry, paths_txt=paths_txt)
 
@@ -83,7 +84,8 @@ class RegistryTests(unittest.TestCase):
 
     def test_shipped_registry_lists_pde_and_pcd(self):
         certs = {c['slug']: c for c in sp.load_certifications()}
-        self.assertEqual(certs['pde']['out_dir'], 'export_pde')
+        self.assertEqual(certs['pde']['out_dir'], 'certifications/pde_path_16')
+        self.assertEqual(certs['pcd']['out_dir'], 'certifications/pcd_path_82')
         self.assertEqual(certs['pcd']['path_url'], 'https://partner.skills.google/paths/82')
         self.assertNotEqual(certs['pde']['out_dir'], certs['pcd']['out_dir'])
 

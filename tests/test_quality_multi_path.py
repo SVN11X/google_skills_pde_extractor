@@ -141,7 +141,7 @@ class QualityMultiPathTests(unittest.TestCase):
                          ('82', 'https://partner.skills.google/paths/82'))
         root = Path('export_paths').resolve()
         self.assertEqual(multi_path.output_for(root, '82', 'https://partner.skills.google/paths/82'),
-                         (Path('export_paths') / 'pcd_path_82').resolve())
+                         (Path('certifications') / 'pcd_path_82').resolve())
         self.assertEqual(multi_path.output_for(root, '7', 'https://www.skills.google/paths/7'), root / 'path_7')
 
     def test_combine_includes_named_cert_folders(self):

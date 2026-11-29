@@ -192,7 +192,7 @@ class CliTests(unittest.TestCase):
             out = io.StringIO()
             with redirect_stdout(out):
                 self.assertEqual(cli.main(['list-certs', '--registry', str(registry)]), 0)
-            self.assertIn('pca\tCloud Architect\thttps://partner.skills.google/paths/12\texport_paths/pca_path_12',
+            self.assertIn('pca\tCloud Architect\thttps://partner.skills.google/paths/12\tcertifications/pca_path_12',
                           out.getvalue())
             self.assertEqual(paths_txt.read_text(encoding='utf-8'), 'https://partner.skills.google/paths/12\n')
 
