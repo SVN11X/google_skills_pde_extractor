@@ -1,8 +1,8 @@
 .venv/
 .google_skills_browser/
 .tools/
-export_pde/
-export_paths/
+certifications/*
+!certifications/README.md
 **/__pycache__/
 *.py[cod]
 *.zip

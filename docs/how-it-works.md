@@ -10,15 +10,15 @@ Status: draft.
 flowchart TD
     CFG["config/certifications.json + config/paths.txt + config/seed_catalog.json"] --> ST0["Stage 0: Deno setup<br/>src/bootstrap_deno.py"]
     ST0 --> ST1["Stage 1: Crawl pages & media<br/>src/extractor.py + src/watchdog_runner.py + src/yt_dlp_runner.py"]
-    ST1 --> OUT1["export_pde/pages/, videos/, crawl_state.json, coverage_report.json"]
+    ST1 --> OUT1["certifications/*/pages/, videos/, crawl_state.json, coverage_report.json"]
     OUT1 --> ST2["Stage 2: Recover docs, HTML5 bundles, Rise & quizzes<br/>src/recover_path_resources.py + src/deep_capture_path16.py"]
-    ST2 --> OUT2["export_pde/resource_coverage_report.json + rise_deep/"]
+    ST2 --> OUT2["certifications/*/resource_coverage_report.json + rise_deep/"]
     OUT2 --> ST3["Stage 3: Local Whisper HQ transcripts<br/>src/complete_hq.py + src/upgrade_transcripts.py + src/whisper_batch_worker.py"]
-    ST3 --> OUT3["export_pde/videos/*/transcript_hq.json + hq_upgrade_report.json"]
+    ST3 --> OUT3["certifications/*/videos/*/transcript_hq.json + hq_upgrade_report.json"]
     OUT3 --> ST4["Stage 4: Offline integrity & Rise gap audits<br/>src/audit_complete_path.py + src/auditar_rise_deep.py"]
-    ST4 --> OUT4["export_pde/extraction_integrity_report.json + rise_deep_gap_audit.json"]
+    ST4 --> OUT4["certifications/*/extraction_integrity_report.json + rise_deep_gap_audit.json"]
     OUT4 --> ST5["Stage 5: Sanitized AI corpus & full ZIP<br/>src/build_ai_corpus.py + src/package_full_export.py + src/package_security.py"]
-    OUT5["export_pde/ai_library/study_corpus.jsonl + study_pack_path_*.zip"]
+    OUT5["certifications/*/ai_library/study_corpus.jsonl + study_pack_path_*.zip"]
     OUT4 --> OUT5
     ST5 --> OUT5
 ```
@@ -52,7 +52,7 @@ Start with `src/cli.py` to see the complete 5-stage orchestration order and exit
 Run the full pipeline:
 
 ```powershell
-python src/cli.py all --out export_pde
+python src/cli.py all --cert pde
 ```
 
 Run offline verification tests:

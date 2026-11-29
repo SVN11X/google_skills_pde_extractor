@@ -14,7 +14,7 @@ Extract, verify, and package authorized Google Skills learning-path materials in
 ## Objectives
 
 1. Provide one coherent, resumable 5-stage pipeline from web extraction to verified AI corpus (`src/cli.py`).
-2. Preserve all previously extracted local artifacts (`export_pde/`, `.google_skills_browser/`) without accidental overwrites or loss.
+2. Preserve all previously extracted local artifacts (`certifications/`, `.google_skills_browser/`) without accidental overwrites or loss.
 3. Produce truthful coverage reports and provenance metadata so AI outputs can cite exact pages and video timestamps (`&t=Xs`).
 
 ## Non-goals

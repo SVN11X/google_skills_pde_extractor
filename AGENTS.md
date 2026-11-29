@@ -51,7 +51,8 @@ If the task contradicts the goals or a decision, treat it as red and say so.
 - `scripts/`: Developer scripts.
 - `docs/`: goals, glossary, assumptions, decisions and specs.
 - `config/`: extra folder declared in .standard.yml. Default pipeline inputs, including the learning-path list (paths.txt) and Path 16 seed catalog (seed_catalog.json).
-- `output_example/`: extra folder declared in .standard.yml. Sanitized sample export artifacts showing the export_pde output layout for human and AI readers.
+- `output_example/`: extra folder declared in .standard.yml. Sanitized sample export artifacts showing the layout of one certification folder for human and AI readers.
+- `certifications/`: extra folder declared in .standard.yml. Local exports, one subfolder per certification (pde_path_16, pcd_path_82). Contents are ignored by Git, only README.md is tracked.
 - Files created by the official tool of a language or framework are allowed where the tool puts them. Declare any other top-level folder in .standard.yml under extra_folders, with a reason.
 
 ## Fixed rules
