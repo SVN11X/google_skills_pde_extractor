@@ -246,6 +246,16 @@ class AiHierarchyTests(unittest.TestCase):
                     ],
                 },
                 {
+                    'order': 3,
+                    'id': 'course_templates_300',
+                    'title': 'Curso vacío',
+                    'dir': 'by_path/path_16/03_curso-vacio',
+                    'full_module_file': 'by_path/path_16/03_curso-vacio/00_FULL_MODULE.md',
+                    'submodules': [
+                        sub(0, 'overview', 'Curso vacío', 'by_path/path_16/03_curso-vacio/00_module_overview.md'),
+                    ],
+                },
+                {
                     'order': 98,
                     'id': 'unmapped_path_items',
                     'title': 'Elementos sin mapear',
@@ -265,16 +275,26 @@ class AiHierarchyTests(unittest.TestCase):
         self.assertIn('## Ruta de módulos', text)
         self.assertIn('| 01 | Curso de videos | 3 | 1 | 1 | 1 | 0 |', text)
         self.assertIn('| 02 | Curso de documentos | 2 | 0 | 0 | 1 | 1 |', text)
+        self.assertIn('| 03 | Curso vacío | 0 | 0 | 0 | 0 | 0 |', text)
         table_rows = [
             line for line in text.splitlines()
             if line.startswith('| ') and not line.startswith('| #') and not line.startswith('| ---')
         ]
-        self.assertEqual(len(table_rows), 2)
+        self.assertEqual(len(table_rows), 3)
 
         self.assertIn('Descripción del curso de videos.', text)
-        self.assertIn('Contenido: 1 videos, 1 labs, 1 quizzes', text)
+        self.assertIn('Contenido: 1 video, 1 lab, 1 quiz', text)
+        self.assertIn('Contenido: 1 documento, 1 quiz', text)
         self.assertIn('1. Primera lección (video): `by_path/path_16/01_curso-de-videos/01_video.md`', text)
         self.assertNotIn('00_module_overview.md', text)
+
+        empty_section = text.split('## Módulo 03: Curso vacío', 1)[1].split('\n## ', 1)[0]
+        self.assertIn(
+            'Este módulo todavía no tiene lecciones capturadas. '
+            'Vuelve a correr el crawl de esta certificación para completarlo.',
+            empty_section,
+        )
+        self.assertNotIn('Lecciones en orden:', empty_section)
 
         self.assertIn('## Material complementario', text)
         self.assertIn('Vista general: `by_path/path_16/00_path_overview/00_FULL_MODULE.md`', text)

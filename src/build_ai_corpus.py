@@ -586,6 +586,16 @@ STUDY_KIND_LABELS = {
     'badge': 'insignias',
 }
 
+STUDY_KIND_SINGULAR = {
+    'video': 'video',
+    'lab': 'lab',
+    'quiz': 'quiz',
+    'document': 'documento',
+    'html_bundle': 'lección interactiva',
+    'survey': 'encuesta',
+    'badge': 'insignia',
+}
+
 
 def write_study_readme(ai: Path, hierarchy: dict, descriptions: dict) -> str:
     """Write ai_library/README.md, a study guide that walks the learner through each module in order."""
@@ -649,15 +659,23 @@ def write_study_readme(ai: Path, hierarchy: dict, descriptions: dict) -> str:
         lines.append(f"Archivo completo: `{module.get('full_module_file') or ''}`")
         counts = kind_counts(submodules)
         content = ', '.join(
-            f'{count} {STUDY_KIND_LABELS.get(kind, kind)}' for kind, count in counts.items() if count
+            f'{count} {(STUDY_KIND_SINGULAR if count == 1 else STUDY_KIND_LABELS).get(kind, kind)}'
+            for kind, count in counts.items() if count
         )
         if content:
             lines.append(f'Contenido: {content}')
-        lines.extend(['', 'Lecciones en orden:', ''])
-        for index, sub in enumerate(lessons, 1):
-            lines.append(
-                f"{index}. {sub.get('title') or ''} ({sub.get('kind') or ''}): `{sub.get('file') or ''}`"
-            )
+        if lessons:
+            lines.extend(['', 'Lecciones en orden:', ''])
+            for index, sub in enumerate(lessons, 1):
+                lines.append(
+                    f"{index}. {sub.get('title') or ''} ({sub.get('kind') or ''}): `{sub.get('file') or ''}`"
+                )
+        else:
+            lines.extend([
+                '',
+                'Este módulo todavía no tiene lecciones capturadas. '
+                'Vuelve a correr el crawl de esta certificación para completarlo.',
+            ])
 
     extra_modules = [m for m in modules if m.get('id') in STUDY_MODULE_EXCLUDE]
     if extra_modules:
