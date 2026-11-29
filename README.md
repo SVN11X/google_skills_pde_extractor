@@ -72,10 +72,14 @@ python src/cli.py multi-path --paths-file config/paths.txt
 
 Every export lives under `certifications/`: `certifications/pde_path_16/`, `certifications/pcd_path_82/`, and `certifications/path_<ID>/` for paths that are not registered. Stage 5 produces `ai_library/` and `ai_library/study_pack_path_<ID>.zip` with:
 
+- `README.md`: study guide in Spanish that walks through the modules one at a time, in curriculum order, with the lessons of each module and how to study them alone or with an AI.
+
 - Hierarchical curriculum tree under `ai_library/by_path/path_<ID>/<NN_module>/<NN_submodule>.md`, indexed by `INDEX.md` and `hierarchy.json` in curriculum order.
 - Flat enriched `study_corpus.jsonl` and `study_corpus.md` sorted by `module_order` and `submodule_order`, with `module_id`, `submodule_id`, `submodule_kind`, and `hierarchy_file` on every chunk.
 - Page markdown, deep Articulate Rise evidence, and video transcripts preferring Whisper `large-v3` (`transcript_hq.json`) over base transcripts (`transcript.json`), with YouTube `&t=Xs` timestamp citations.
 - Explicit coverage and provenance flags (`resource_status`, `verified_full_coverage`) so AI consumers never assume missing content was captured.
+
+`python src/cli.py package --cert <slug>` writes `complete_archive/path_<ID>_recursos_completos.zip`: the same study guide at the root, `ai_library/`, pages, images, documents and video frames. Source video and audio are left out by default.
 
 ## Security and Data Preservation
 
