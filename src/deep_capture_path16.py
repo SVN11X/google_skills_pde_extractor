@@ -19,7 +19,7 @@ from pathlib import Path
 from urllib.parse import urljoin, urlparse
 
 from rise_svg_asset import is_safe_svg_document
-from skills_paths import is_skills_host, is_skills_netloc
+from skills_paths import DEFAULT_OUT_DIR, is_skills_host, is_skills_netloc
 
 from recover_path_resources import (
     json_write, live_bundle_urls, page_resources,
@@ -602,7 +602,7 @@ def run(out: Path, profile_dir: str, *, only_url=None, kind='rise',
         repair_screenshots=False):
     out = out.resolve()
     if not (out / 'pages').is_dir():
-        raise RuntimeError('No existe export_pde/pages; ejecutar la extracción base antes.')
+        raise RuntimeError('No existe la carpeta pages de la exportación; ejecutar la extracción base antes.')
     all_resources = _load_json(out / 'resources_manifest.json')
     manifest_path = out / 'rise_deep_manifest.json'
     entries = _load_json(manifest_path)
@@ -626,7 +626,7 @@ def run(out: Path, profile_dir: str, *, only_url=None, kind='rise',
                   'válido; quedan pendientes y no se sobrescriben.', flush=True)
         if pending and not targets:
             raise RuntimeError('Hay lecciones pendientes, pero no se encontraron sus '
-                               'lesson_blocks.json válidos. Revisa export_pde/pages.')
+                               'lesson_blocks.json válidos. Revisa la carpeta pages de la exportación.')
         if not targets:
             summary = summarize(entries)
             json_write(out / 'rise_deep_coverage_report.json', summary)
@@ -758,7 +758,7 @@ def run(out: Path, profile_dir: str, *, only_url=None, kind='rise',
 
 def main():
     ap = argparse.ArgumentParser(description='Evidencia profunda y segura de Rise: Path 16')
-    ap.add_argument('--out', type=Path, default=Path('export_pde'))
+    ap.add_argument('--out', type=Path, default=DEFAULT_OUT_DIR)
     ap.add_argument('--profile-dir', default='.google_skills_browser')
     ap.add_argument('--kind', choices=['rise', 'quiz'], default='rise')
     ap.add_argument('--only-url')

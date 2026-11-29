@@ -25,7 +25,7 @@ from bs4 import BeautifulSoup
 from markdownify import markdownify
 
 from extractor import extract_page, json_write, page_key, slug
-from skills_paths import ALLOWED_SKILLS_HOSTS, is_skills_host
+from skills_paths import ALLOWED_SKILLS_HOSTS, DEFAULT_OUT_DIR, is_skills_host
 
 RESOURCE_KINDS = {'quizzes': 'quiz', 'documents': 'document', 'html_bundles': 'html_bundle'}
 SAFE_ASSET_HOSTS = {
@@ -954,7 +954,7 @@ def run(out: Path, profile_dir: str, *, headless=False, include_quiz_start=False
             raise ValueError('--only-url requiere una URL HTTPS de www.skills.google o partner.skills.google')
         targets = [target for target in targets if sanitized_origin(target['url']) == normalized]
         if not targets:
-            raise ValueError('La URL solicitada no figura entre los recursos guardados en export_pde/pages')
+            raise ValueError('La URL solicitada no figura entre los recursos guardados en la carpeta pages de la exportación')
     if audit_only:
         return write_inventory(out, manifest)
     try:
@@ -1084,7 +1084,7 @@ def run(out: Path, profile_dir: str, *, headless=False, include_quiz_start=False
 
 def main():
     ap = argparse.ArgumentParser(description='Recuperación selectiva y verificable de documentos, iframes y cuestionarios')
-    ap.add_argument('--out', type=Path, default=Path('export_pde'))
+    ap.add_argument('--out', type=Path, default=DEFAULT_OUT_DIR)
     ap.add_argument('--profile-dir', default='.google_skills_browser')
     ap.add_argument('--audit-only', action='store_true', help='Solo verificar archivos locales, sin navegador')
     ap.add_argument('--headless', action='store_true')

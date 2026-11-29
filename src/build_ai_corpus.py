@@ -19,7 +19,7 @@ from pathlib import Path
 from urllib.parse import urlparse, urlunparse
 
 from package_security import redact_signed_urls
-from skills_paths import find_certification_by_url, is_skills_host
+from skills_paths import DEFAULT_OUT_DIR, find_certification_by_url, is_skills_host
 
 
 KIND_PRIORITY = {
@@ -955,9 +955,9 @@ def combine(root: Path, legacy: Path | None = None) -> dict:
 
 def main():
     parser = argparse.ArgumentParser(description='Convertir exportaciones locales a biblioteca para IA')
-    parser.add_argument('--out', type=Path, default=Path('export_pde'))
+    parser.add_argument('--out', type=Path, default=DEFAULT_OUT_DIR)
     parser.add_argument('--combine', type=Path)
-    parser.add_argument('--legacy-out', type=Path, help='Opcional: incluir export_pde original en la colección combinada')
+    parser.add_argument('--legacy-out', type=Path, help='Opcional: incluir una exportación que está fuera de la carpeta combinada')
     args = parser.parse_args()
     try:
         stats = combine(args.combine, args.legacy_out) if args.combine else build(args.out)
