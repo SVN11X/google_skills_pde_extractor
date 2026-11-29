@@ -9,7 +9,7 @@ import zipfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
-from build_ai_corpus import build, classify_chunk
+from build_ai_corpus import build, classify_chunk, write_study_readme
 
 
 def _write_json(path: Path, data) -> None:
@@ -152,6 +152,17 @@ class AiHierarchyTests(unittest.TestCase):
             self.assertIn('presentaciones', guide_text)
             self.assertIn('00_FULL_MODULE.md', guide_text)
 
+            readme_path = out / 'ai_library' / 'README.md'
+            self.assertTrue(readme_path.is_file())
+            readme_text = readme_path.read_text(encoding='utf-8')
+            self.assertIn('## Ruta de módulos', readme_text)
+            study_titles = [
+                m['title'] for m in hierarchy['modules']
+                if m['id'] not in ('path_overview', 'unmapped_path_items', 'external_references')
+            ]
+            positions = [readme_text.index(title) for title in study_titles]
+            self.assertEqual(positions, sorted(positions))
+
             sub1 = next(s for s in mod2['submodules'] if s['id'] == 'html_bundle_592746')
             sub1_text = (out / 'ai_library' / sub1['file']).read_text(encoding='utf-8')
             self.assertIn('Outer lesson shell.', sub1_text)
@@ -189,6 +200,85 @@ class AiHierarchyTests(unittest.TestCase):
                 self.assertIn('by_path/path_16/hierarchy.json', names)
                 self.assertIn(mod2['full_module_file'], names)
                 self.assertIn(sub2['file'], names)
+                self.assertIn('README.md', names)
+
+    def test_write_study_readme_uses_hierarchy_and_descriptions(self):
+        def sub(order, kind, title, file):
+            return {'order': order, 'id': f'{kind}_{order}', 'kind': kind, 'title': title,
+                    'file': file, 'chunks': 1, 'kinds': ['page']}
+
+        hierarchy = {
+            'path_id': '16',
+            'path_title': 'Ruta de prueba',
+            'modules': [
+                {
+                    'order': 0,
+                    'id': 'path_overview',
+                    'title': 'Vista general',
+                    'dir': 'by_path/path_16/00_path_overview',
+                    'full_module_file': 'by_path/path_16/00_path_overview/00_FULL_MODULE.md',
+                    'submodules': [sub(0, 'overview', 'Vista general', 'by_path/path_16/00_path_overview/00_overview.md')],
+                },
+                {
+                    'order': 1,
+                    'id': 'course_templates_100',
+                    'title': 'Curso de videos',
+                    'dir': 'by_path/path_16/01_curso-de-videos',
+                    'full_module_file': 'by_path/path_16/01_curso-de-videos/00_FULL_MODULE.md',
+                    'submodules': [
+                        sub(0, 'overview', 'Curso de videos', 'by_path/path_16/01_curso-de-videos/00_module_overview.md'),
+                        sub(1, 'video', 'Primera lección', 'by_path/path_16/01_curso-de-videos/01_video.md'),
+                        sub(2, 'lab', 'Primer lab', 'by_path/path_16/01_curso-de-videos/02_lab.md'),
+                        sub(3, 'quiz', 'Primer quiz', 'by_path/path_16/01_curso-de-videos/03_quiz.md'),
+                    ],
+                },
+                {
+                    'order': 2,
+                    'id': 'course_templates_200',
+                    'title': 'Curso de documentos',
+                    'dir': 'by_path/path_16/02_curso-de-documentos',
+                    'full_module_file': 'by_path/path_16/02_curso-de-documentos/00_FULL_MODULE.md',
+                    'submodules': [
+                        sub(0, 'overview', 'Curso de documentos',
+                            'by_path/path_16/02_curso-de-documentos/00_module_overview.md'),
+                        sub(1, 'document', 'Primer documento', 'by_path/path_16/02_curso-de-documentos/01_document.md'),
+                        sub(2, 'quiz', 'Segundo quiz', 'by_path/path_16/02_curso-de-documentos/02_quiz.md'),
+                    ],
+                },
+                {
+                    'order': 98,
+                    'id': 'unmapped_path_items',
+                    'title': 'Elementos sin mapear',
+                    'dir': 'by_path/path_16/98_unmapped_path_items',
+                    'full_module_file': 'by_path/path_16/98_unmapped_path_items/00_FULL_MODULE.md',
+                    'submodules': [],
+                },
+            ],
+        }
+        descriptions = {'course_templates_100': 'Descripción del curso de videos.'}
+        with tempfile.TemporaryDirectory() as td:
+            ai = Path(td)
+            name = write_study_readme(ai, hierarchy, descriptions)
+            self.assertEqual(name, 'README.md')
+            text = (ai / 'README.md').read_text(encoding='utf-8')
+
+        self.assertIn('## Ruta de módulos', text)
+        self.assertIn('| 01 | Curso de videos | 3 | 1 | 1 | 1 | 0 |', text)
+        self.assertIn('| 02 | Curso de documentos | 2 | 0 | 0 | 1 | 1 |', text)
+        table_rows = [
+            line for line in text.splitlines()
+            if line.startswith('| ') and not line.startswith('| #') and not line.startswith('| ---')
+        ]
+        self.assertEqual(len(table_rows), 2)
+
+        self.assertIn('Descripción del curso de videos.', text)
+        self.assertIn('Contenido: 1 videos, 1 labs, 1 quizzes', text)
+        self.assertIn('1. Primera lección (video): `by_path/path_16/01_curso-de-videos/01_video.md`', text)
+        self.assertNotIn('00_module_overview.md', text)
+
+        self.assertIn('## Material complementario', text)
+        self.assertIn('Vista general: `by_path/path_16/00_path_overview/00_FULL_MODULE.md`', text)
+        self.assertIn('Elementos sin mapear: `by_path/path_16/98_unmapped_path_items/00_FULL_MODULE.md`', text)
 
     def test_video_transcript_prefers_course_template_source_page(self):
         curriculum = {

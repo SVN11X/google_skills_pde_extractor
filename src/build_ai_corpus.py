@@ -574,6 +574,101 @@ def frames_for(folder: Path, out: Path, max_items=8):
     return frames
 
 
+STUDY_MODULE_EXCLUDE = ('path_overview', 'unmapped_path_items', 'external_references')
+
+STUDY_KIND_LABELS = {
+    'video': 'videos',
+    'lab': 'labs',
+    'quiz': 'quizzes',
+    'document': 'documentos',
+    'html_bundle': 'lecciones interactivas',
+    'survey': 'encuestas',
+    'badge': 'insignias',
+}
+
+
+def write_study_readme(ai: Path, hierarchy: dict, descriptions: dict) -> str:
+    """Write ai_library/README.md, a study guide that walks the learner through each module in order."""
+    path_id = str(hierarchy.get('path_id') or '')
+    path_title = str(hierarchy.get('path_title') or f'Path {path_id}')
+    modules = [m for m in hierarchy.get('modules', []) or [] if isinstance(m, dict)]
+    study_modules = [m for m in modules if m.get('id') not in STUDY_MODULE_EXCLUDE]
+
+    def submodules_of(module: dict) -> list[dict]:
+        return [s for s in module.get('submodules', []) or [] if isinstance(s, dict)]
+
+    def kind_counts(submodules: list[dict]) -> dict:
+        counts: dict[str, int] = {}
+        for sub in submodules:
+            kind = sub.get('kind')
+            if kind == 'overview':
+                continue
+            counts[kind] = counts.get(kind, 0) + 1
+        return counts
+
+    def module_order(module: dict) -> int:
+        return int(module.get('order') or 0)
+
+    lines = [
+        f'# {path_title}: guía de estudio por módulos',
+        '',
+        f'Este paquete reúne el material de la ruta {path_title} (Path {path_id}) en el orden del temario oficial. '
+        'Avanza un módulo a la vez. Cada módulo tiene un archivo completo (`00_FULL_MODULE.md`) y un archivo por lección.',
+        '',
+        '## Cómo estudiar con esta guía',
+        '',
+        '1. Lee la descripción del módulo y la lista de lecciones antes de empezar.',
+        '2. Estudia las lecciones en el orden indicado. Las transcripciones de video tienen marcas de tiempo '
+        'para volver al minuto exacto.',
+        f'3. Si estudias con una IA, sigue `INSTRUCCIONES_IA.md`: primero `by_path/path_{path_id}/INDEX.md`, '
+        'después un módulo o una lección por vez.',
+        '4. Al terminar cada módulo, responde sus quizzes sin mirar el material y repasa lo que fallaste.',
+        '',
+        '## Ruta de módulos',
+        '',
+        '| # | Módulo | Lecciones | Videos | Labs | Quizzes | Documentos |',
+        '| --- | --- | --- | --- | --- | --- | --- |',
+    ]
+    for module in study_modules:
+        submodules = submodules_of(module)
+        lessons = [s for s in submodules if s.get('kind') != 'overview']
+        counts = kind_counts(submodules)
+        lines.append(
+            f"| {module_order(module):02d} | {module.get('title') or ''} | {len(lessons)} | "
+            f"{counts.get('video', 0)} | {counts.get('lab', 0)} | {counts.get('quiz', 0)} | "
+            f"{counts.get('document', 0)} |"
+        )
+
+    for module in study_modules:
+        submodules = submodules_of(module)
+        lessons = [s for s in submodules if s.get('kind') != 'overview']
+        lines.extend(['', f"## Módulo {module_order(module):02d}: {module.get('title') or ''}", ''])
+        description = str(descriptions.get(module.get('id')) or '').strip()
+        if description:
+            lines.extend([description, ''])
+        lines.append(f"Archivo completo: `{module.get('full_module_file') or ''}`")
+        counts = kind_counts(submodules)
+        content = ', '.join(
+            f'{count} {STUDY_KIND_LABELS.get(kind, kind)}' for kind, count in counts.items() if count
+        )
+        if content:
+            lines.append(f'Contenido: {content}')
+        lines.extend(['', 'Lecciones en orden:', ''])
+        for index, sub in enumerate(lessons, 1):
+            lines.append(
+                f"{index}. {sub.get('title') or ''} ({sub.get('kind') or ''}): `{sub.get('file') or ''}`"
+            )
+
+    extra_modules = [m for m in modules if m.get('id') in STUDY_MODULE_EXCLUDE]
+    if extra_modules:
+        lines.extend(['', '## Material complementario', ''])
+        for module in extra_modules:
+            lines.append(f"- {module.get('title') or ''}: `{module.get('full_module_file') or ''}`")
+
+    (ai / 'README.md').write_text('\n'.join(lines).rstrip('\n') + '\n', encoding='utf-8')
+    return 'README.md'
+
+
 def build(out: Path) -> dict:
     out = out.resolve()
     if not (out / 'pages').is_dir() and not (out / 'videos_manifest.json').is_file():
@@ -755,6 +850,26 @@ def build(out: Path) -> dict:
     ai.mkdir(parents=True, exist_ok=True)
     hierarchy_stats = write_hierarchical_library(ai, path_id, curriculum, corpus)
 
+    descriptions: dict[str, str] = {}
+    for source in (
+        read_json(out / 'initial_catalog.json', {}),
+        read_json(out / 'pages' / f'paths__{path_id}' / 'metadata.json', {}),
+    ):
+        if not isinstance(source, dict):
+            continue
+        for act in source.get('activities', []) or []:
+            if not isinstance(act, dict) or not act.get('url'):
+                continue
+            route = _parse_skills_route(act['url'])
+            if not route or route['kind'] != 'course_overview':
+                continue
+            key = f"course_templates_{route['course_id']}"
+            if descriptions.get(key):
+                continue
+            descriptions[key] = act.get('description') or ''
+    hierarchy_data = read_json(ai / 'by_path' / f'path_{path_id}' / 'hierarchy.json', {})
+    write_study_readme(ai, hierarchy_data, descriptions)
+
     for item in corpus:
         item.pop('_module_dir', None)
         item.pop('_submodule_file', None)
@@ -885,6 +1000,7 @@ Prepara preguntas de opción múltiple de dificultad de examen explicando cada a
         'study_corpus.md',
         'index.json',
         'INSTRUCCIONES_IA.md',
+        'README.md',
         'resource_index.json',
         *hierarchy_stats['archive_files'],
     )
