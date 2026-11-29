@@ -1,0 +1,33 @@
+# Identity of this repository for the standard.
+# After editing, run: python .standards/scripts/standard.py agents .
+standard: SVN11X/standards@v1
+owner: SVN11X
+name: google_skills_pde_extractor
+profile: software
+setup: done
+license: MIT
+content_language: es
+github:
+  description: Local extractor, integrity verifier, and AI-corpus builder for authorized Google Skills learning paths.
+  homepage: ''
+  topics:
+  - software
+  - python
+  - google-skills
+  - whisper
+  - ai-corpus
+options:
+  kind: cli
+  architecture: simple
+  layout: single
+  language: python
+parts: {}
+part_options: {}
+extra_folders:
+  config: Default pipeline inputs, including the learning-path list (paths.txt) and Path 16 seed catalog (seed_catalog.json).
+  output_example: Sanitized sample export artifacts showing the export_pde output layout for human and AI readers.
+skills:
+- repo-improve
+- code-review
+- tool-radar
+- antislop-code

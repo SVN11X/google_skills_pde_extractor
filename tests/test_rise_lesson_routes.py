@@ -1,9 +1,11 @@
 """Synthetic, credential-free fixtures for Rise HTML5 chapter navigation."""
 import json
+import sys
 import tempfile
 import unittest
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
 from recover_path_resources import (
     safe_lesson_url, rise_lesson_id, routed_training_urls,
     rise_frame_metadata, capture_current_training_frame, merge_embed_evidence,
