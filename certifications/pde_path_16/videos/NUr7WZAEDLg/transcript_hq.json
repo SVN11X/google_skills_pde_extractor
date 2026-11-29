@@ -1,0 +1,42 @@
+{
+  "language": "en",
+  "language_probability": 0.9991670846939087,
+  "segments": [
+    {
+      "text": "In this lab, you create a Cloud Run function to load BigQuery.",
+      "start": 1.05,
+      "duration": 4.64,
+      "avg_logprob": -0.1749,
+      "no_speech_prob": 0.0203
+    },
+    {
+      "text": "You create a Cloud Run function using the Google Cloud SDK.",
+      "start": 5.69,
+      "duration": 4.14,
+      "avg_logprob": -0.1749,
+      "no_speech_prob": 0.0203
+    },
+    {
+      "text": "You then deploy and test the Cloud Run function.",
+      "start": 9.83,
+      "duration": 3.02,
+      "avg_logprob": -0.1749,
+      "no_speech_prob": 0.0203
+    },
+    {
+      "text": "Finally, you view data in BigQuery and review Cloud Run function logs.",
+      "start": 12.85,
+      "duration": 4.44,
+      "avg_logprob": -0.1749,
+      "no_speech_prob": 0.0203
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

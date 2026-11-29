@@ -1,0 +1,423 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/external-data-drive",
+  "title": "Create Google Drive external tables Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Describes how to use BigQuery to query data stored in Google Drive",
+  "extracted_at": "2026-11-04T12:41:59+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/docs/authentication/application-default-credentials",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/access-control",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/tables/insert",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/schemas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/schema-detect",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/external-data-sources",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/bigquery-web-ui",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/external-table-definition",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/query-drive-data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://support.google.com/a/users/answer/9282958",
+      "kind": "link",
+      "label": "Drive training and help",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/?cloudshell=true",
+      "kind": "link",
+      "label": "Activate Cloud Shell",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/shell/docs/how-cloud-shell-works",
+      "kind": "link",
+      "label": "Cloud Shell",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/identity/protocols/googlescopes",
+      "kind": "link",
+      "label": "OAuth scope for Drive",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/auth/login",
+      "kind": "link",
+      "label": "gcloud auth login --enable-gdrive-access command",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/auth/print-access-token",
+      "kind": "link",
+      "label": "gcloud auth print-access-token command",
+      "tag": "a"
+    },
+    {
+      "url": "https://support.google.com/cloud/answer/6158849",
+      "kind": "link",
+      "label": "Create an OAuth Client ID",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/docs/authentication/application-default-credentials",
+      "kind": "link",
+      "label": "User credentials provided by using the gcloud CLI",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/docs/install",
+      "kind": "link",
+      "label": "Install",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/docs/initialize",
+      "kind": "link",
+      "label": "initialize",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/access-control",
+      "kind": "link",
+      "label": "Predefined roles and\npermissions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/tables",
+      "kind": "link",
+      "label": "ExternalDataConfiguration",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/tables/insert",
+      "kind": "link",
+      "label": "tables.insert",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery",
+      "kind": "link",
+      "label": "Go to BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/explorer-tab.png",
+      "kind": "image",
+      "label": "Highlighted button for the Explorer pane.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/create-table-select-dataset.png",
+      "kind": "image",
+      "label": "Select dataset",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/schemas",
+      "kind": "link",
+      "label": "schema",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/schema-detect",
+      "kind": "link",
+      "label": "auto-detect",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/external-data-sources",
+      "kind": "link",
+      "label": "limitations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/bigquery-web-ui",
+      "kind": "link",
+      "label": "Download, save, and export data",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/external-table-definition",
+      "kind": "link",
+      "label": "table definition file",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquery/latest",
+      "kind": "link",
+      "label": "bigquery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquery/latest/google.cloud.bigquery.client.Client.html",
+      "kind": "link",
+      "label": "query_and_wait",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquery/latest/google.cloud.bigquery.schema.SchemaField.html",
+      "kind": "link",
+      "label": "SchemaField",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquery/latest/google.cloud.bigquery.table.Table.html",
+      "kind": "link",
+      "label": "external_data_configuration",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquery/latest/google.cloud.bigquery.external_config.ExternalConfig.html",
+      "kind": "link",
+      "label": "options",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquery/latest/google.cloud.bigquery.external_config.html",
+      "kind": "link",
+      "label": "external_config",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquery/latest/google.cloud.bigquery.external_config.GoogleSheetsOptions.html",
+      "kind": "link",
+      "label": "range",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-auth-library/latest/com.google.auth.oauth2.GoogleCredentials.html",
+      "kind": "link",
+      "label": "getApplicationDefault",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-auth-library/latest/com.google.auth.oauth2.ServiceAccountCredentials.html",
+      "kind": "link",
+      "label": "ServiceAccountCredentials",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.BigQuery.html",
+      "kind": "link",
+      "label": "query",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.BigQueryException.html",
+      "kind": "link",
+      "label": "BigQueryException",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.BigQueryOptions.html",
+      "kind": "link",
+      "label": "BigQueryOptions",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.ExternalTableDefinition.html",
+      "kind": "link",
+      "label": "ExternalTableDefinition",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.Field.html",
+      "kind": "link",
+      "label": "Field",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.GoogleSheetsOptions.html",
+      "kind": "link",
+      "label": "GoogleSheetsOptions",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.QueryJobConfiguration.html",
+      "kind": "link",
+      "label": "QueryJobConfiguration",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.Schema.html",
+      "kind": "link",
+      "label": "Schema",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.StandardSQLTypeName.html",
+      "kind": "link",
+      "label": "StandardSQLTypeName",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.TableId.html",
+      "kind": "link",
+      "label": "TableId",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.TableInfo.html",
+      "kind": "link",
+      "label": "TableInfo",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.TableResult.html",
+      "kind": "link",
+      "label": "iterateAll",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/query-drive-data",
+      "kind": "link",
+      "label": "Query Drive data",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/explorer-tab.png",
+      "kind": "image",
+      "label": "Highlighted button for the Explorer pane.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/create-table-select-dataset.png",
+      "kind": "image",
+      "label": "Select dataset",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 16598
+}

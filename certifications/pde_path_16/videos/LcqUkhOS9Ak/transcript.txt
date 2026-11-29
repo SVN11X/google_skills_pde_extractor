@@ -1,0 +1,166 @@
+[2.6s] There are several
+key products on
+[4.1s] Google Cloud that are
+used by data engineers.
+[7.1s] One main product
+is Cloud storage.
+[9.7s] Unstructured data is usually
+[11.8s] well suited to be stored
+in Cloud Storage.
+[14.5s] Within Cloud Storage, objects
+are accessed by using
+[18.3s] HTTP requests, including ranged
+[21.2s] GETS to retrieve
+portions of the data.
+[23.4s] The only key is the object name.
+[26.1s] There is object metadata,
+[28.2s] but the object itself is
+treated as unstructured bytes.
+[31.8s] The scale of the system allows
+[33.8s] for serving large
+static content and
+[36.0s] accepting user-uploaded content
+[38.0s] including videos,
+photos, and files.
+[40.8s] Objects can be up to
+five terabytes each.
+[43.8s] Cloud Storage is built
+for availability,
+[46.2s] durability, scalability,
+and consistency.
+[49.8s] It's an ideal
+solution for hosting
+[52.1s] static websites and
+storing images,
+[54.7s] videos, objects, and blobs,
+[56.9s] and any unstructured data.
+[59.1s] Cloud Storage has four
+primary storage classes;
+[62.6s] standard storage,
+nearline storage,
+[65.7s] coldline storage,
+and archive storage.
+[68.8s] The classes are
+differentiated by
+[71.1s] the expected period
+of object access.
+[74.9s] You have a full range of
+[77.0s] cost effective
+storage services for
+[78.9s] structured data to choose
+[80.7s] from when developing
+with Google Cloud.
+[82.9s] No one size fits all,
+[84.6s] and your choice of storage
+and database solutions
+[87.6s] will depend on your
+application and workload.
+[90.3s] Cloud SQL is
+[91.7s] Google Cloud's managed
+relational database service.
+[95.1s] AlloyDB is
+[96.7s] a fully managed, high-
+[98.0s] performance PostgreSQL
+database service
+[100.6s] from Google Cloud.
+[102.1s] Spanner is Google Cloud's
+[104.1s] fully managed relational
+database service
+[106.5s] that offers both
+strong consistency
+[108.6s] and horizontal scalability.
+[110.6s] Firestore is a fast, fully
+managed, serverless,
+[114.6s] NoSQL document database
+built for automatic scaling,
+[118.5s] high performance, and ease
+of application development.
+[122.0s] BigQuery is a fully managed,
+[124.3s] serverless enterprise data
+warehouse for analytics.
+[127.6s] Bigtable is a high-performance
+NoSQL database service.
+[131.5s] Bigtable is built for
+fast key-value lookup
+[134.6s] and supports consistent
+sub-10 millisecond latency.
+[139.2s] The two key concepts
+in data engineering
+[142.5s] are that of the data lake
+and the data warehouse.
+[145.4s] A data lake is a vast
+repository for storing
+[148.7s] raw unprocessed data in
+[150.6s] various formats,
+including unstructured,
+[153.3s] semi-structured, and structured.
+[155.4s] It serves as a centralized
+storage solution
+[158.1s] for diverse data types,
+[159.8s] enabling flexible use
+cases like data science,
+[162.9s] applications, and
+business decision making.
+[165.8s] A data warehouse is a structured
+repository designed for
+[169.7s] storing pre-processed
+and aggregated
+[172.1s] data from multiple sources.
+[173.9s] Primarily used for long
+term business analysis,
+[177.2s] it enables efficient querying
+[179.1s] and reporting for
+informed decision making.
+[181.7s] Data warehouses often operate as
+[184.3s] standalone systems,
+independent of
+[186.8s] other data storage solutions.
+[189.9s] BigQuery is a fully managed,
+[193.1s] serverless enterprise data
+warehouse for analytics.
+[196.6s] BigQuery has built-in features
+like machine learning,
+[200.0s] geospatial analysis, and
+business intelligence.
+[203.5s] BigQuery can scan terabytes
+[205.7s] in seconds and
+petabytes in minutes.
+[208.3s] BigQuery is a great solution for
+[210.5s] online analytical processing,
+or OLAP, workloads
+[214.1s] for big data exploration
+and processing.
+[216.8s] BigQuery is also well-suited
+[219.4s] for reporting with business
+intelligence tools.
+[223.2s] BigQuery has several easy
+[226.0s] to use options for
+accessing data.
+[228.6s] The first is via the Google
+Cloud console's SQL editor.
+[232.8s] The second is via the
+bq command line tool
+[235.9s] which is part of the 
+Google Cloud SDK.
+[238.9s] The last is via
+[240.0s] a robust REST API which
+[242.3s] supports calls in seven
+programming languages.
+[246.0s] BigQuery organizes data tables
+[249.2s] into units called datasets.
+[251.1s] These datasets are scoped to
+your Google Cloud project.
+[254.7s] When you reference a table from
+[256.5s] the command line in
+SQL queries or code,
+[259.5s] you refer to it by using
+[261.3s] the construct, 
+project.dataset.table.
+[264.9s] Access control is
+through IAM and is
+[268.5s] at the dataset, table,
+view, or column level.
+[271.9s] In order to query data
+in a table or view,
+[274.8s] you need at least read permissions
+on the table or view.

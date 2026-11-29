@@ -1,0 +1,24 @@
+[2.9s] The ingest stage of a data pipeline is the point where data becomes a data source and
+[8.1s] is available for usage downstream.
+[11.2s] Think of a data source as the starting point of your data journey.
+[14.8s] It is raw, unprocessed data waiting to be transformed into valuable insights.
+[20.3s] Any system, application, or platform that creates, stores, or shares data can be considered
+[26.7s] a data source.
+[28.4s] Two examples of Google Cloud products used in the InGIS phase are Cloud Storage, a data
+[33.7s] lake holding various types of data sources and PubSub, an asynchronous messaging system
+[39.5s] delivering data from external systems.
+[42.5s] The transform stage of a data pipeline represents action taken on a data source to adjust, modify,
+[49.0s] join, or customize a data source so that it matches a specific downstream data or reporting
+[55.3s] requirement.
+[56.8s] There are three main transformation patterns, extract and load, extract, load, and transform,
+[64.4s] and extract, transform, and load.
+[67.6s] You explore each of these patterns in their own modules later in the course.
+[72.8s] The store stage of a data pipeline represents the last step, when we deposit data in its
+[78.0s] final form.
+[79.4s] A data sink is the final stop in the data journey.
+[82.9s] That's where processed and transformed data is stored for future use, analysis, and decision
+[88.2s] making.
+[89.2s] Think of it as the reservoir at the end of the river where valuable information is collected
+[94.2s] and readily available.
+[96.3s] Two examples of Google Cloud products used in the store phase are BigQuery, a serverless
+[101.5s] Data Warehouse, and Bigtable, a highly scalable NoSQL database.

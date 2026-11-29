@@ -1,0 +1,525 @@
+{
+  "language": "en",
+  "language_probability": 0.9998610019683838,
+  "segments": [
+    {
+      "text": "Next, we discuss authentication in Google Cloud.",
+      "start": 0.0,
+      "duration": 4.4,
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "IAM enables authorization for Google Cloud services,",
+      "start": 4.4,
+      "duration": 3.5,
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "specifying what you're permitted to do.",
+      "start": 7.9,
+      "duration": 2.8,
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "Authentication proves that you are who you say you are.",
+      "start": 10.7,
+      "duration": 3.0,
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "You prove your identity by presenting some kind of credential.",
+      "start": 13.7,
+      "duration": 3.94,
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "If you're an application developer on Google Cloud,",
+      "start": 17.64,
+      "duration": 2.7,
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "you might need to use or create different types of authentication.",
+      "start": 20.34,
+      "duration": 4.02,
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "Your application might need to authenticate to Google",
+      "start": 24.36,
+      "duration": 2.6,
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "and allow access to Google services and resources.",
+      "start": 26.96,
+      "duration": 3.74,
+      "avg_logprob": -0.1425,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "You might need to call apps hosted on Google Cloud Services,",
+      "start": 30.7,
+      "duration": 2.66,
+      "avg_logprob": -0.1425,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "like Cloud Run.",
+      "start": 33.36,
+      "duration": 1.9,
+      "avg_logprob": -0.1425,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "Usually, you want only authenticated callers",
+      "start": 35.26,
+      "duration": 2.56,
+      "avg_logprob": -0.1425,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "to access your apps.",
+      "start": 37.82,
+      "duration": 2.44,
+      "avg_logprob": -0.1425,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "You might also need to authenticate end users",
+      "start": 40.26,
+      "duration": 2.46,
+      "avg_logprob": -0.1425,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "for your application.",
+      "start": 42.72,
+      "duration": 2.78,
+      "avg_logprob": -0.1425,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "When you call a Google Cloud service,",
+      "start": 45.5,
+      "duration": 1.62,
+      "avg_logprob": -0.1425,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "you're typically making an API call.",
+      "start": 47.12,
+      "duration": 2.38,
+      "avg_logprob": -0.1425,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "There are three ways to authorize API calls",
+      "start": 49.5,
+      "duration": 2.16,
+      "avg_logprob": -0.1425,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "to Google services.",
+      "start": 51.66,
+      "duration": 1.6,
+      "avg_logprob": -0.1425,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "An API key is a string of characters",
+      "start": 53.26,
+      "duration": 1.96,
+      "avg_logprob": -0.1425,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "that identifies the application.",
+      "start": 55.22,
+      "duration": 2.38,
+      "avg_logprob": -0.1042,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "Using an API key associates a request with a Google Cloud",
+      "start": 57.6,
+      "duration": 3.38,
+      "avg_logprob": -0.1042,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "project for billing and quota purposes.",
+      "start": 60.98,
+      "duration": 3.3,
+      "avg_logprob": -0.1042,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "A compromised API key will allow full and long-lasting access",
+      "start": 64.28,
+      "duration": 3.96,
+      "avg_logprob": -0.1042,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "to the API.",
+      "start": 68.24,
+      "duration": 1.32,
+      "avg_logprob": -0.1042,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "So API keys are typically appropriate only",
+      "start": 69.56,
+      "duration": 2.26,
+      "avg_logprob": -0.1042,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "for low-security, read-only APIs.",
+      "start": 71.82,
+      "duration": 3.38,
+      "avg_logprob": -0.1042,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "Most Google APIs do not accept API keys.",
+      "start": 75.2,
+      "duration": 3.54,
+      "avg_logprob": -0.1042,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "A user account represents a person.",
+      "start": 78.74,
+      "duration": 2.72,
+      "avg_logprob": -0.1042,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "The account is identified by the email address of the person.",
+      "start": 81.46,
+      "duration": 3.28,
+      "avg_logprob": -0.1042,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "The act of logging in uses the email address and a separate credential,",
+      "start": 84.74,
+      "duration": 3.54,
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "usually a password, to create an OAuth token.",
+      "start": 88.42,
+      "duration": 3.06,
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "The token allows limited access to the API based on the user's permissions",
+      "start": 92.54,
+      "duration": 4.08,
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "and expires after a period of time.",
+      "start": 96.98,
+      "duration": 2.98,
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "OAuth tokens are typically more secure than API keys.",
+      "start": 99.96,
+      "duration": 3.04,
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "A service account represents a workload or application",
+      "start": 103.46,
+      "duration": 3.26,
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "and is identified by its unique email address.",
+      "start": 107.2,
+      "duration": 2.84,
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "An OAuth token for a service account provides access to the API",
+      "start": 110.56,
+      "duration": 3.44,
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "based on the roles attached to the service account.",
+      "start": 114.0,
+      "duration": 3.0,
+      "avg_logprob": -0.0726,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "We focus first on service account authentication.",
+      "start": 117.0,
+      "duration": 3.0,
+      "avg_logprob": -0.0726,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "A service account acts as the identity",
+      "start": 120.0,
+      "duration": 3.34,
+      "avg_logprob": -0.0726,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "for an application or a compute workload.",
+      "start": 123.34,
+      "duration": 3.0,
+      "avg_logprob": -0.0726,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "The service account is used by your application",
+      "start": 126.34,
+      "duration": 2.0,
+      "avg_logprob": -0.0726,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "to call a Google API or service",
+      "start": 128.34,
+      "duration": 3.0,
+      "avg_logprob": -0.0726,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "so that users aren't directly involved",
+      "start": 131.34,
+      "duration": 2.0,
+      "avg_logprob": -0.0726,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "in the authentication process.",
+      "start": 133.34,
+      "duration": 2.0,
+      "avg_logprob": -0.0726,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "Each service account is identified",
+      "start": 135.34,
+      "duration": 2.0,
+      "avg_logprob": -0.0726,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "by its unique email address.",
+      "start": 137.34,
+      "duration": 3.0,
+      "avg_logprob": -0.0726,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "Service accounts enable authorization",
+      "start": 140.34,
+      "duration": 3.0,
+      "avg_logprob": -0.0726,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "because you can assign specific IAM roles to a service account.",
+      "start": 143.34,
+      "duration": 4.0,
+      "avg_logprob": -0.1093,
+      "no_speech_prob": 0.0032
+    },
+    {
+      "text": "Service accounts are authenticated by using an RSA private-public key pair.",
+      "start": 148.34,
+      "duration": 5.0,
+      "avg_logprob": -0.1093,
+      "no_speech_prob": 0.0032
+    },
+    {
+      "text": "There is no password associated with a service account,",
+      "start": 154.34,
+      "duration": 3.0,
+      "avg_logprob": -0.1093,
+      "no_speech_prob": 0.0032
+    },
+    {
+      "text": "so you can't use a service account to log in with the browser.",
+      "start": 157.34,
+      "duration": 3.0,
+      "avg_logprob": -0.1093,
+      "no_speech_prob": 0.0032
+    },
+    {
+      "text": "You can assign specific IAM roles to a service account",
+      "start": 161.34,
+      "duration": 3.0,
+      "avg_logprob": -0.1093,
+      "no_speech_prob": 0.0032
+    },
+    {
+      "text": "to provide the level of access required by the application.",
+      "start": 164.34,
+      "duration": 3.0,
+      "avg_logprob": -0.1093,
+      "no_speech_prob": 0.0032
+    },
+    {
+      "text": "Unlike user accounts, service accounts do not have passwords.",
+      "start": 168.34,
+      "duration": 3.0,
+      "avg_logprob": -0.1093,
+      "no_speech_prob": 0.0032
+    },
+    {
+      "text": "Instead, service accounts use RSA key pairs for authentication.",
+      "start": 171.34,
+      "duration": 5.0,
+      "avg_logprob": -0.0785,
+      "no_speech_prob": 0.0329
+    },
+    {
+      "text": "The private key for a service account can be downloaded as a service account JSON file.",
+      "start": 176.34,
+      "duration": 6.0,
+      "avg_logprob": -0.0785,
+      "no_speech_prob": 0.0329
+    },
+    {
+      "text": "In the early days of service accounts, downloaded service account keys were typically used whenever you needed to authenticate as an application.",
+      "start": 182.34,
+      "duration": 7.0,
+      "avg_logprob": -0.0785,
+      "no_speech_prob": 0.0329
+    },
+    {
+      "text": "If you know the private key of a service account's key pair, you can use the private key to request an access token.",
+      "start": 189.34,
+      "duration": 7.0,
+      "avg_logprob": -0.0785,
+      "no_speech_prob": 0.0329
+    },
+    {
+      "text": "The resulting access token can be used to interact with Google Cloud APIs on the service account's behalf.",
+      "start": 196.34,
+      "duration": 5.74,
+      "avg_logprob": -0.1279,
+      "no_speech_prob": 0.0032
+    },
+    {
+      "text": "For this reason, having access to the private key is similar to knowing a user's password.",
+      "start": 203.18,
+      "duration": 4.64,
+      "avg_logprob": -0.1279,
+      "no_speech_prob": 0.0032
+    },
+    {
+      "text": "Service account keys can become a security risk if not managed carefully.",
+      "start": 208.98,
+      "duration": 3.42,
+      "avg_logprob": -0.1279,
+      "no_speech_prob": 0.0032
+    },
+    {
+      "text": "There are risks associated with using service account keys.",
+      "start": 213.5,
+      "duration": 2.68,
+      "avg_logprob": -0.1279,
+      "no_speech_prob": 0.0032
+    },
+    {
+      "text": "The first risk is credential leakage.",
+      "start": 216.78,
+      "duration": 1.86,
+      "avg_logprob": -0.1279,
+      "no_speech_prob": 0.0032
+    },
+    {
+      "text": "Consider what would happen if a developer committed a private key to a public code repository.",
+      "start": 219.82,
+      "duration": 4.48,
+      "avg_logprob": -0.1279,
+      "no_speech_prob": 0.0032
+    },
+    {
+      "text": "A bad actor could use this key to gain access to resources in your environment.",
+      "start": 224.3,
+      "duration": 5.0,
+      "avg_logprob": -0.0653,
+      "no_speech_prob": 0.0049
+    },
+    {
+      "text": "Another risk is privilege escalation.",
+      "start": 229.3,
+      "duration": 3.0,
+      "avg_logprob": -0.0653,
+      "no_speech_prob": 0.0049
+    },
+    {
+      "text": "If a bad actor gets access to a service account key, they could use the key to escalate their own privileges.",
+      "start": 232.3,
+      "duration": 6.0,
+      "avg_logprob": -0.0653,
+      "no_speech_prob": 0.0049
+    },
+    {
+      "text": "For example, the bad actor could use a service account with permission on a database to give themselves access to the database.",
+      "start": 238.3,
+      "duration": 7.0,
+      "avg_logprob": -0.0653,
+      "no_speech_prob": 0.0049
+    },
+    {
+      "text": "Even after you managed to detect the danger and change the service account key, escalated privileges would remain.",
+      "start": 245.3,
+      "duration": 7.0,
+      "avg_logprob": -0.0653,
+      "no_speech_prob": 0.0049
+    },
+    {
+      "text": "A third risk is identity masking. By authenticating as a service account, a bad actor might conceal their identity and actions.",
+      "start": 252.3,
+      "duration": 9.0,
+      "avg_logprob": -0.1195,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "The best way to mitigate these risks is to avoid using downloaded service account keys and use other methods to authenticate service accounts whenever possible.",
+      "start": 261.3,
+      "duration": 9.0,
+      "avg_logprob": -0.1195,
+      "no_speech_prob": 0.0015
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": false,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

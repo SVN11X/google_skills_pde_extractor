@@ -1,0 +1,434 @@
+{
+  "language": "en",
+  "language_probability": 0.9993029832839966,
+  "segments": [
+    {
+      "text": "Dataform is a serverless framework that simplifies the development and management of ELT pipelines using SQL.",
+      "start": 0.0,
+      "duration": 8.0,
+      "avg_logprob": -0.1122,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "Dataform enables data transformation within BigQuery, ensuring data quality and providing documentation.",
+      "start": 8.0,
+      "duration": 8.38,
+      "avg_logprob": -0.1122,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "This approach streamlines the process of moving data from source systems to production tables in BigQuery, making operations more efficient and manageable.",
+      "start": 16.38,
+      "duration": 11.0,
+      "avg_logprob": -0.1122,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "Dataform streamlines data operations in BigQuery by unifying transformation,",
+      "start": 28.1,
+      "duration": 5.44,
+      "avg_logprob": -0.0769,
+      "no_speech_prob": 0.0185
+    },
+    {
+      "text": "assertion, and automation. Without Dataform, tasks like defining tables, managing code,",
+      "start": 33.54,
+      "duration": 6.56,
+      "avg_logprob": -0.0769,
+      "no_speech_prob": 0.0185
+    },
+    {
+      "text": "testing data quality, and scheduling pipelines would be time-consuming and prone to errors.",
+      "start": 40.1,
+      "duration": 4.96,
+      "avg_logprob": -0.0769,
+      "no_speech_prob": 0.0185
+    },
+    {
+      "text": "They could also involve multiple tools and manual processes.",
+      "start": 45.62,
+      "duration": 3.28,
+      "avg_logprob": -0.0769,
+      "no_speech_prob": 0.0185
+    },
+    {
+      "text": "Dataform simplifies these tasks within BigQuery, improving efficiency and data reliability.",
+      "start": 49.7,
+      "duration": 5.68,
+      "avg_logprob": -0.0769,
+      "no_speech_prob": 0.0185
+    },
+    {
+      "text": "Dataform and BigQuery work together to manage SQL workflows.",
+      "start": 57.42,
+      "duration": 4.56,
+      "avg_logprob": -0.0983,
+      "no_speech_prob": 0.0456
+    },
+    {
+      "text": "With Dataform, developers create and compile SQL workflows using SQL and JavaScript.",
+      "start": 61.98,
+      "duration": 5.52,
+      "avg_logprob": -0.0983,
+      "no_speech_prob": 0.0456
+    },
+    {
+      "text": "Dataform then performs real-time compilation, including dependency checks and error handling.",
+      "start": 68.14,
+      "duration": 5.36,
+      "avg_logprob": -0.0983,
+      "no_speech_prob": 0.0456
+    },
+    {
+      "text": "Finally, the compiled SQL workflows are executed within BigQuery,",
+      "start": 74.14,
+      "duration": 4.24,
+      "avg_logprob": -0.0983,
+      "no_speech_prob": 0.0456
+    },
+    {
+      "text": "enabling SQL transformations and materialization either on-demand or through scheduled runs.",
+      "start": 78.38,
+      "duration": 5.44,
+      "avg_logprob": -0.0983,
+      "no_speech_prob": 0.0456
+    },
+    {
+      "text": "Development using Dataform utilizes workspaces containing default files and folders.",
+      "start": 85.97,
+      "duration": 5.36,
+      "avg_logprob": -0.1467,
+      "no_speech_prob": 0.0953
+    },
+    {
+      "text": "Key folders include Definitions for SQLX files and Includes for JavaScript files.",
+      "start": 91.89,
+      "duration": 5.92,
+      "avg_logprob": -0.1467,
+      "no_speech_prob": 0.0953
+    },
+    {
+      "text": "The .gitignore file is used for managing Git commits. Developers may also use",
+      "start": 98.45,
+      "duration": 6.0,
+      "avg_logprob": -0.1467,
+      "no_speech_prob": 0.0953
+    },
+    {
+      "text": "package.json and package-lock.json for handling JavaScript dependencies.",
+      "start": 104.45,
+      "duration": 5.04,
+      "avg_logprob": -0.1467,
+      "no_speech_prob": 0.0953
+    },
+    {
+      "text": "The workflow-settings.yaml file stores project compilation settings",
+      "start": 110.29,
+      "duration": 4.8,
+      "avg_logprob": -0.1467,
+      "no_speech_prob": 0.0953
+    },
+    {
+      "text": "and custom files like readme.md can also be added.",
+      "start": 115.09,
+      "duration": 3.6,
+      "avg_logprob": -0.0988,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "The SQLX file structure provides a clear framework for organizing SQL code and associated tasks.",
+      "start": 121.01,
+      "duration": 6.88,
+      "avg_logprob": -0.0988,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "It begins with a config block for metadata and data quality tests,",
+      "start": 127.89,
+      "duration": 4.4,
+      "avg_logprob": -0.0988,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "followed by a JS block to define reusable JavaScript functions.",
+      "start": 132.29,
+      "duration": 3.92,
+      "avg_logprob": -0.0988,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "The pre-operations block handles SQL statements executed before the main SQL body,",
+      "start": 136.93,
+      "duration": 5.52,
+      "avg_logprob": -0.0988,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "which defines the core SQL logic.",
+      "start": 142.45,
+      "duration": 1.92,
+      "avg_logprob": -0.0988,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "Finally, the Post Operations block contains SQL statements to be run",
+      "start": 145.17,
+      "duration": 4.08,
+      "avg_logprob": -0.1074,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "after the main execution, ensuring a structured and efficient workflow.",
+      "start": 149.25,
+      "duration": 4.08,
+      "avg_logprob": -0.1074,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "SQLX development streamlines SQL code by replacing repetitive patterns with concise definitions.",
+      "start": 155.42,
+      "duration": 6.72,
+      "avg_logprob": -0.1074,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "The code example demonstrates how a complex case statement for categorizing countries",
+      "start": 162.7,
+      "duration": 5.12,
+      "avg_logprob": -0.1074,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "can be replaced with a simple function call $mapping.region .",
+      "start": 167.82,
+      "duration": 5.44,
+      "avg_logprob": -0.1074,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "This approach improves code readability and maintainability by reducing boilerplate code and promoting reusability.",
+      "start": 173.26,
+      "duration": 8.0,
+      "avg_logprob": -0.1143,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "With dataform, table and view definitions should be created in a specific manner so that they can be compiled into SQL statements.",
+      "start": 181.26,
+      "duration": 9.25,
+      "avg_logprob": -0.1143,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "Key configuration types are declaration for referencing existing BigQuery tables,",
+      "start": 190.51,
+      "duration": 6.0,
+      "avg_logprob": -0.1143,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "table for creating or replacing tables with a SELECT statement,",
+      "start": 196.51,
+      "duration": 4.0,
+      "avg_logprob": -0.1143,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "incremental for creating tables and updating them with new data,",
+      "start": 201.47,
+      "duration": 3.36,
+      "avg_logprob": -0.1034,
+      "no_speech_prob": 0.0086
+    },
+    {
+      "text": "and view for creating or replacing views, which can optionally be materialized.",
+      "start": 205.47,
+      "duration": 5.12,
+      "avg_logprob": -0.1034,
+      "no_speech_prob": 0.0086
+    },
+    {
+      "text": "Dataform offers assertions to define data quality tests, ensuring data consistency and accuracy.",
+      "start": 212.88,
+      "duration": 6.48,
+      "avg_logprob": -0.1034,
+      "no_speech_prob": 0.0086
+    },
+    {
+      "text": "Assertions can be written in SQL or JavaScript, providing flexibility for complex checks.",
+      "start": 219.92,
+      "duration": 5.2,
+      "avg_logprob": -0.1034,
+      "no_speech_prob": 0.0086
+    },
+    {
+      "text": "Operations allow you to run custom SQL statements before, after, or during pipeline execution.",
+      "start": 225.92,
+      "duration": 5.92,
+      "avg_logprob": -0.1034,
+      "no_speech_prob": 0.0086
+    },
+    {
+      "text": "These two options enable custom data transformations, data quality checks, and other tasks within your workflows.",
+      "start": 232.08,
+      "duration": 6.52,
+      "avg_logprob": -0.1528,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "By combining assertions and operations, Dataform empowers you to create robust and reliable data pipelines in BigQuery.",
+      "start": 239.2,
+      "duration": 7.4,
+      "avg_logprob": -0.1528,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "Dataform provides two methods to manage dependencies, implicit declaration and explicit declaration.",
+      "start": 248.76,
+      "duration": 6.42,
+      "avg_logprob": -0.1528,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "Implicit declaration is when you reference tables or views directly within your SQL using the ref function.",
+      "start": 256.12,
+      "duration": 6.1,
+      "avg_logprob": -0.1528,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "Explicit declaration is when you list dependencies within a config block using the dependencies",
+      "start": 263.02,
+      "duration": 5.28,
+      "avg_logprob": -0.0844,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "array. It is also possible to use the resolve function to reference without creating a",
+      "start": 268.3,
+      "duration": 5.12,
+      "avg_logprob": -0.0844,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "dependency. Dataform allows you to compile user-defined table definitions into executable",
+      "start": 273.42,
+      "duration": 8.02,
+      "avg_logprob": -0.0844,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "SQL scripts. The sample code shows a customer details table being created or replaced based",
+      "start": 281.44,
+      "duration": 6.72,
+      "avg_logprob": -0.0844,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "on a customer source table using a select statement. Dataform manages the dependencies",
+      "start": 288.16,
+      "duration": 5.88,
+      "avg_logprob": -0.0974,
+      "no_speech_prob": 0.0075
+    },
+    {
+      "text": "between these tables and orchestrates their execution within a workflow. This process",
+      "start": 294.04,
+      "duration": 5.5,
+      "avg_logprob": -0.0974,
+      "no_speech_prob": 0.0075
+    },
+    {
+      "text": "streamlines data transformation and ensures efficient data pipeline management.",
+      "start": 299.54,
+      "duration": 4.54,
+      "avg_logprob": -0.0974,
+      "no_speech_prob": 0.0075
+    },
+    {
+      "text": "Dataform SQL workflows are best visualized in graph format. The sample workflow starts with",
+      "start": 306.2,
+      "duration": 6.22,
+      "avg_logprob": -0.0974,
+      "no_speech_prob": 0.0075
+    },
+    {
+      "text": "a declaration of customer source, followed by a customer intermediate table, likely derived from",
+      "start": 312.42,
+      "duration": 5.98,
+      "avg_logprob": -0.0974,
+      "no_speech_prob": 0.0075
+    },
+    {
+      "text": "a source system as a pre-processed data source. Next, customer row consistency applies assertions",
+      "start": 318.4,
+      "duration": 6.88,
+      "avg_logprob": -0.0503,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "for data quality checks. The graph then splits into two paths. In one path, an operation named",
+      "start": 325.28,
+      "duration": 6.5,
+      "avg_logprob": -0.0503,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "customer ML training is invoked. It performs operations on the validated data. In the other",
+      "start": 331.78,
+      "duration": 6.22,
+      "avg_logprob": -0.0503,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "path, a view named customer prod view is created. There are several scheduling and execution",
+      "start": 338.0,
+      "duration": 7.81,
+      "avg_logprob": -0.0503,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "mechanisms for Dataform SQL workflows. One path is through internal triggers. These include",
+      "start": 345.81,
+      "duration": 6.32,
+      "avg_logprob": -0.0789,
+      "no_speech_prob": 0.0229
+    },
+    {
+      "text": "manual execution in the Dataform UI or scheduled configurations within Dataform itself.",
+      "start": 352.13,
+      "duration": 5.36,
+      "avg_logprob": -0.0789,
+      "no_speech_prob": 0.0229
+    },
+    {
+      "text": "The other path is through external triggers. These include tools like Cloud Scheduler and Managed",
+      "start": 358.21,
+      "duration": 5.52,
+      "avg_logprob": -0.0789,
+      "no_speech_prob": 0.0229
+    },
+    {
+      "text": "Service for Apache Airflow, commonly referred to as Managed Airflow. Ultimately, all workflows",
+      "start": 363.73,
+      "duration": 6.32,
+      "avg_logprob": -0.0789,
+      "no_speech_prob": 0.0229
+    },
+    {
+      "text": "are executed within BigQuery, showcasing its central role in this process.",
+      "start": 370.05,
+      "duration": 4.16,
+      "avg_logprob": -0.0789,
+      "no_speech_prob": 0.0229
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

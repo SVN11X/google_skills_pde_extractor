@@ -1,0 +1,369 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/postgresql-transfer",
+  "title": "Load PostgreSQL data into BigQuery Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Schedule recurring data transfers from PostgreSQL into BigQuery by using the BigQuery Data Transfer Service.",
+  "extracted_at": "2026-11-04T13:55:40+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/quotas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/dts-introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/postgresql-transfer-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/clustered-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/enable-transfer-service",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/datasets",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/transfer-run-notifications",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/cloud-sql-instance-access",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/aws-vpn-network-attachment",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/azure-vpn-network-attachment",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/transfer-changes",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/working-with-transfers",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/admin",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/bq-cli-reference",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/datatransfer/rest/v1/projects.locations.transferConfigs/create",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/datatransfer/rest/v1/projects.locations.transferConfigs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/transfer-troubleshooting",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/load-data-using-cross-cloud-transfer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/quotas",
+      "kind": "link",
+      "label": "Reference",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/dts-introduction",
+      "kind": "link",
+      "label": "an overview about the BigQuery Data Transfer Service",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/postgresql-transfer-intro",
+      "kind": "link",
+      "label": "legacy\ndata type mapping",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/current/runtime-config-connection.html",
+      "kind": "link",
+      "label": "the maximum number of concurrent connections supported\nby the PostgreSQL database",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/clustered-tables",
+      "kind": "link",
+      "label": "clustered table limitations",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/16/app-createuser.html",
+      "kind": "link",
+      "label": "Create a user",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/enable-transfer-service",
+      "kind": "link",
+      "label": "Grant bigquery.admin access",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/datasets",
+      "kind": "link",
+      "label": "Create a BigQuery dataset",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/transfer-run-notifications",
+      "kind": "link",
+      "label": "notifications",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/bigquery",
+      "kind": "link",
+      "label": "BigQuery Admin",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/granting-changing-revoking-access",
+      "kind": "link",
+      "label": "Manage access to projects, folders, and organizations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/creating-custom-roles",
+      "kind": "link",
+      "label": "custom roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-overview",
+      "kind": "link",
+      "label": "predefined roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vpc/docs/create-manage-network-attachments",
+      "kind": "link",
+      "label": "set up a network attachment",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/cloud-sql-instance-access",
+      "kind": "link",
+      "label": "Configure Cloud SQL instance access",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/aws-vpn-network-attachment",
+      "kind": "link",
+      "label": "Set up the AWS-Google Cloud VPN and network attachment",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/azure-vpn-network-attachment",
+      "kind": "link",
+      "label": "Set up the Azure-Google Cloud VPN and network attachment",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery/transfers",
+      "kind": "link",
+      "label": "Go to Data transfers",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/transfer-changes",
+      "kind": "link",
+      "label": "March 16,\n2027",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/working-with-transfers",
+      "kind": "link",
+      "label": "managing transfers",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/admin",
+      "kind": "link",
+      "label": "topic",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/bq-cli-reference",
+      "kind": "link",
+      "label": "bq mk command",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/products",
+      "kind": "link",
+      "label": "Preview",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/datatransfer/rest/v1/projects.locations.transferConfigs/create",
+      "kind": "link",
+      "label": "projects.locations.transferConfigs.create method",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/datatransfer/rest/v1/projects.locations.transferConfigs",
+      "kind": "link",
+      "label": "TransferConfig resource",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/transfer-troubleshooting",
+      "kind": "link",
+      "label": "PostgreSQL transfer issues",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/knowledge-catalog/docs/connectors",
+      "kind": "link",
+      "label": "transfer metadata to\nKnowledge Catalog",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/knowledge-catalog/docs/postgresql-transfer",
+      "kind": "link",
+      "label": "Load PostgreSQL metadata into\nKnowledge Catalog",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/load-data-using-cross-cloud-transfer",
+      "kind": "link",
+      "label": "load data with BigQuery Omni operations",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "text_length": 15195
+}

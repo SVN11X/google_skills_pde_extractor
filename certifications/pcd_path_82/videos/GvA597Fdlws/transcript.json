@@ -1,0 +1,476 @@
+{
+  "language": "en",
+  "language_probability": 0.9998396635055542,
+  "segments": [
+    {
+      "text": "Today, many new enterprise applications are being designed using a microservices architecture.",
+      "start": 0.0,
+      "duration": 6.0,
+      "avg_logprob": -0.0908,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "What are microservices?",
+      "start": 6.0,
+      "duration": 2.0,
+      "avg_logprob": -0.0908,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "First, we should understand how applications were traditionally designed.",
+      "start": 8.0,
+      "duration": 5.0,
+      "avg_logprob": -0.0908,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "Early enterprise applications were developed as large, self-contained applications.",
+      "start": 13.0,
+      "duration": 6.0,
+      "avg_logprob": -0.0908,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "These applications included the user interface, business logic, and data access code,",
+      "start": 19.0,
+      "duration": 6.0,
+      "avg_logprob": -0.0908,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "with data persisted in a large relational database.",
+      "start": 25.0,
+      "duration": 4.0,
+      "avg_logprob": -0.0908,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "These applications were designed to handle many tasks, and the codebase was necessarily complex.",
+      "start": 29.0,
+      "duration": 7.0,
+      "avg_logprob": -0.0718,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "Each major change to the application tended to make the codebase even more complex.",
+      "start": 36.0,
+      "duration": 6.0,
+      "avg_logprob": -0.0718,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "And because the code was all in a single application, the application code was often tightly coupled.",
+      "start": 42.0,
+      "duration": 7.0,
+      "avg_logprob": -0.0718,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "This interdependent code was hard to maintain, making it difficult to fix bugs without introducing new ones.",
+      "start": 49.0,
+      "duration": 7.0,
+      "avg_logprob": -0.0718,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "We now call these monolithic applications, or monoliths.",
+      "start": 56.0,
+      "duration": 5.0,
+      "avg_logprob": -0.1317,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "Service-oriented architecture, or SOA, was an attempt to solve the challenges of monolithic applications.",
+      "start": 61.0,
+      "duration": 8.0,
+      "avg_logprob": -0.1317,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "SOA is an architectural style that focuses on building reusable software components called services.",
+      "start": 69.0,
+      "duration": 7.0,
+      "avg_logprob": -0.1317,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "Each service in a service-oriented architecture should execute a discrete business function,",
+      "start": 76.0,
+      "duration": 6.0,
+      "avg_logprob": -0.1317,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "and communication between the services was implemented using messaging over defined service interfaces.",
+      "start": 82.0,
+      "duration": 6.82,
+      "avg_logprob": -0.1897,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "SOA was typically implemented at an enterprise level.",
+      "start": 90.7,
+      "duration": 2.78,
+      "avg_logprob": -0.1897,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "Organizations would map business activities into services",
+      "start": 94.7,
+      "duration": 2.84,
+      "avg_logprob": -0.1897,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "and mandate interoperability and discoverability standards for their services.",
+      "start": 97.54,
+      "duration": 5.6,
+      "avg_logprob": -0.1897,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "SOA did provide tangible benefits, but it typically produced mixed results.",
+      "start": 104.3,
+      "duration": 5.16,
+      "avg_logprob": -0.1897,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "One clear benefit was that services were smaller and more loosely coupled than in large monolithic applications.",
+      "start": 109.46,
+      "duration": 8.0,
+      "avg_logprob": -0.0958,
+      "no_speech_prob": 0.0172
+    },
+    {
+      "text": "Smaller services often led to smaller development teams focused on a single service and a smaller problem domain, which could improve efficiency.",
+      "start": 117.46,
+      "duration": 11.0,
+      "avg_logprob": -0.0958,
+      "no_speech_prob": 0.0172
+    },
+    {
+      "text": "Service reuse was also a large focus of SOA.",
+      "start": 128.46,
+      "duration": 4.0,
+      "avg_logprob": -0.0958,
+      "no_speech_prob": 0.0172
+    },
+    {
+      "text": "Applications were created by combining services.",
+      "start": 132.46,
+      "duration": 4.0,
+      "avg_logprob": -0.0958,
+      "no_speech_prob": 0.0172
+    },
+    {
+      "text": "The messages between services were handled by a messaging middleware component called the Enterprise Service Bus, or ESB.",
+      "start": 136.46,
+      "duration": 9.0,
+      "avg_logprob": -0.1299,
+      "no_speech_prob": 0.0083
+    },
+    {
+      "text": "By managing connectivity, security, and message routing and transformation, the ESB enabled applications to be integrated, even for applications outside the organization.",
+      "start": 145.46,
+      "duration": 12.0,
+      "avg_logprob": -0.1299,
+      "no_speech_prob": 0.0083
+    },
+    {
+      "text": "organization.",
+      "start": 157.46,
+      "duration": 2.76,
+      "avg_logprob": -0.1554,
+      "no_speech_prob": 0.0201
+    },
+    {
+      "text": "Applications would connect to the ESB, and the ESB would transform protocols, route messages",
+      "start": 160.22,
+      "duration": 5.74,
+      "avg_logprob": -0.1554,
+      "no_speech_prob": 0.0201
+    },
+    {
+      "text": "between services, and transform data.",
+      "start": 165.96,
+      "duration": 4.04,
+      "avg_logprob": -0.1554,
+      "no_speech_prob": 0.0201
+    },
+    {
+      "text": "Though SOA reduced complexity in the service code, the complexity was typically shifted",
+      "start": 170.0,
+      "duration": 4.88,
+      "avg_logprob": -0.1554,
+      "no_speech_prob": 0.0201
+    },
+    {
+      "text": "to ESB integrations.",
+      "start": 174.88,
+      "duration": 2.34,
+      "avg_logprob": -0.1554,
+      "no_speech_prob": 0.0201
+    },
+    {
+      "text": "ESB integrations became the bottleneck in successfully launching and updating applications.",
+      "start": 177.22,
+      "duration": 6.88,
+      "avg_logprob": -0.1554,
+      "no_speech_prob": 0.0201
+    },
+    {
+      "text": "The ESB was typically managed by a central team, and ESB integration work could face",
+      "start": 184.1,
+      "duration": 5.3,
+      "avg_logprob": -0.0885,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "significant delays because all application and service teams needed ESB work.",
+      "start": 189.4,
+      "duration": 6.98,
+      "avg_logprob": -0.0885,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "Changing an integration for one application might destabilize other applications using",
+      "start": 196.38,
+      "duration": 4.78,
+      "avg_logprob": -0.0885,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "the integration.",
+      "start": 201.16,
+      "duration": 2.22,
+      "avg_logprob": -0.0885,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "Even updates to the ESB software itself could break existing integrations, so ESB updates",
+      "start": 203.38,
+      "duration": 6.4,
+      "avg_logprob": -0.0885,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "required significant testing.",
+      "start": 209.78,
+      "duration": 4.53,
+      "avg_logprob": -0.0885,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "Microservices are an alternative, decentralized approach to decomposing applications into",
+      "start": 214.31,
+      "duration": 5.5,
+      "avg_logprob": -0.1072,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "services.",
+      "start": 219.81,
+      "duration": 2.4,
+      "avg_logprob": -0.1072,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "Microservices are separate services limited in scope.",
+      "start": 222.21,
+      "duration": 3.28,
+      "avg_logprob": -0.1072,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "In this example, each of the business domains is in its",
+      "start": 225.49,
+      "duration": 6.66,
+      "avg_logprob": -0.1072,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "own microservice with its own database.",
+      "start": 232.15,
+      "duration": 3.64,
+      "avg_logprob": -0.1072,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "A microservice specifies an interface, typically an API, that is used by other services when",
+      "start": 235.79,
+      "duration": 6.22,
+      "avg_logprob": -0.1072,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "calling the operations of the microservice.",
+      "start": 242.01,
+      "duration": 2.98,
+      "avg_logprob": -0.0982,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "The separation of microservices tends to lead to loose coupling between the microservices.",
+      "start": 244.99,
+      "duration": 6.18,
+      "avg_logprob": -0.0982,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "Loosely coupled services are easier to maintain, update, and deploy.",
+      "start": 251.17,
+      "duration": 5.72,
+      "avg_logprob": -0.0982,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "When you're starting to design a new application, you may decide to start with microservices",
+      "start": 256.89,
+      "duration": 4.76,
+      "avg_logprob": -0.0982,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "instead of a monolith.",
+      "start": 261.65,
+      "duration": 2.74,
+      "avg_logprob": -0.0982,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "One of the most difficult parts of architecting a new microservices application is designing",
+      "start": 264.39,
+      "duration": 5.06,
+      "avg_logprob": -0.0982,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "the service boundaries.",
+      "start": 269.45,
+      "duration": 2.2,
+      "avg_logprob": -0.0982,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "If you're designing an application and you do not have expertise in the problem domain,",
+      "start": 271.65,
+      "duration": 4.92,
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "choosing the separate services to create might be difficult.",
+      "start": 276.57,
+      "duration": 4.24,
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "If you start with a monolithic application, you can build your application before you",
+      "start": 280.81,
+      "duration": 4.88,
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "fully understand how to separate the services.",
+      "start": 285.69,
+      "duration": 3.4,
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "You can migrate to a microservices architecture later as you gain more experience with the",
+      "start": 289.09,
+      "duration": 4.48,
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "problem domain.",
+      "start": 293.57,
+      "duration": 2.88,
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "It's easier to deliver microservices in an agile fashion than it is to deliver monoliths.",
+      "start": 296.45,
+      "duration": 6.1,
+      "avg_logprob": -0.073,
+      "no_speech_prob": 0.0059
+    },
+    {
+      "text": "If you require the ability to quickly release changes to your services, it probably makes",
+      "start": 302.55,
+      "duration": 5.32,
+      "avg_logprob": -0.073,
+      "no_speech_prob": 0.0059
+    },
+    {
+      "text": "sense to start with microservices.",
+      "start": 307.87,
+      "duration": 3.72,
+      "avg_logprob": -0.073,
+      "no_speech_prob": 0.0059
+    },
+    {
+      "text": "If you plan to grow the size of your team, microservices allow new team members to focus",
+      "start": 311.59,
+      "duration": 5.48,
+      "avg_logprob": -0.073,
+      "no_speech_prob": 0.0059
+    },
+    {
+      "text": "on smaller parts of the overall application.",
+      "start": 317.07,
+      "duration": 3.82,
+      "avg_logprob": -0.073,
+      "no_speech_prob": 0.0059
+    },
+    {
+      "text": "Team members aren't required to learn a large monolithic codebase.",
+      "start": 320.89,
+      "duration": 4.44,
+      "avg_logprob": -0.073,
+      "no_speech_prob": 0.0059
+    },
+    {
+      "text": "A microservices application provides natural service boundaries that allow for smaller",
+      "start": 325.33,
+      "duration": 4.64,
+      "avg_logprob": -0.1411,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "teams with each team having reduced scope.",
+      "start": 329.97,
+      "duration": 5.2,
+      "avg_logprob": -0.1411,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "When starting with a monolith, design your application to be modular so it's easier to",
+      "start": 335.17,
+      "duration": 4.64,
+      "avg_logprob": -0.1411,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "to migrate to microservices in the future.",
+      "start": 339.81,
+      "duration": 2.5,
+      "avg_logprob": -0.3429,
+      "no_speech_prob": 0.0105
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": false,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

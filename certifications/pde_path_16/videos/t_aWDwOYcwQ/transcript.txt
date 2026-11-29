@@ -1,0 +1,27 @@
+[0.0s] In this video, we look at the Dataflow Streaming Engine.
+[3.4s] Just like the shuffle component in batch,
+[5.6s] the Streaming Engine offloads the window stage storage
+[8.5s] from the persistent disks attached to Worker VMs
+[11.4s] to a backend service.
+[13.2s] It also implements an efficient shuffle for streaming cases.
+[17.6s] Luckily, no code changes are required.
+[20.2s] Worker nodes continue running your user code
+[22.7s] and implements data transforms
+[24.2s] and transparently communicate
+[25.5s] with the Streaming Engine to source state.
+[28.2s] With the Dataflow Streaming Engine,
+[29.8s] you will have a reduction in consumed CPU,
+[32.5s] memory, and persistent disk storage resources on the Worker VMs.
+[36.6s] Streaming Engine works best with smaller Worker machine types
+[39.7s] like N1 standard 2
+[41.2s] and does not require persistent disks
+[43.1s] beyond a smaller Worker boot disk.
+[46.2s] This leads to a lower resource and quota consumption.
+[49.9s] With Streaming Engine,
+[51.1s] your pipeline will be more responsive
+[53.0s] to variations in incoming data volume.
+[55.9s] Finally, you will have improved supportability
+[58.8s] since you don't need to redeploy your pipelines
+[61.0s] to apply service updates.
+[63.0s] To activate Dataflow Streaming Engine,
+[65.4s] see Dataflow official documentation.

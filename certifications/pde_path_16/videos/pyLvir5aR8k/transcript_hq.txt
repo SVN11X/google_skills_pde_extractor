@@ -1,0 +1,58 @@
+[1.8s] With support for procedural language, BigQuery allows the execution of multiple SQL statements in sequence with shared state.
+[8.8s] This enables the automation of tasks like table creation, implementation of complex logic using constructs like if and while,
+[16.8s] and the use of transactions for data integrity.
+[19.8s] You can also declare variables and reference system variables within your procedural code.
+[24.8s] BigQuery supports user-defined functions, or UDS, for custom data transformations using SQL or JavaScript.
+[31.8s] These UDS can be persistent or temporary, and it is recommended to use SQL UDS when possible.
+[38.8s] JavaScript UDS offer the flexibility to use external libraries, and community-contributed UDS are available for reuse.
+[46.8s] Stored procedures are precompiled SQL statement collections,
+[50.8s] streamlining database operations by encapsulating complex logic for enhanced performance and maintainability.
+[57.3s] Benefits include reusability, parameterization for flexible input, and transaction handling.
+[63.7s] Stored procedures are called from applications or within SQL scripts, promoting modular design.
+[69.8s] BigQuery supports running stored procedures for Apache Spark.
+[73.4s] Apache Spark stored procedures on BigQuery can be defined in the BigQuery PySpark editor
+[78.8s] or using the create procedure statement with Python, Java,
+[82.2s] or Scala code.
+[84.1s] The code can be stored in a cloud storage file
+[86.4s] or defined inline within the BigQuery SQL editor.
+[90.9s] Remote functions extend BigQuery's capabilities
+[93.7s] by integrating with Cloud Run functions.
+[96.0s] This enables complex data transformations
+[98.3s] using Python code.
+[100.1s] You define a remote function in BigQuery,
+[102.5s] specifying the connection and endpoint to your Cloud Run
+[105.2s] function.
+[106.3s] This function can then be called directly
+[108.2s] within your SQL queries, similar to a UDF,
+[111.4s] allowing for seamless integration of custom logic.
+[114.7s] The example here shows a Python function
+[116.7s] that gets a list of signed URLs pointing to cloud storage
+[119.6s] objects and returns the length for these objects.
+[123.0s] In BigQuery, we just need to register the function.
+[126.0s] We call it object length.
+[127.5s] Then we can use it as is in SQL.
+[131.1s] Jupyter notebooks coupled with BigQuery data frames
+[134.0s] facilitate efficient data exploration and transformation.
+[138.0s] This integration emphasizes the ability to handle large data
+[141.1s] sets that exceed runtime memory, perform complex data
+[144.5s] manipulations using SQL or Python,
+[147.3s] and schedule notebook executions.
+[149.6s] The seamless integration of BigQuery data frames
+[152.2s] and popular visualization libraries
+[154.1s] further stringlines the entire process.
+[157.7s] BigQuery offers the option to save and schedule
+[160.1s] queries for repeated use.
+[161.9s] You can save queries, manage versions,
+[163.8s] and share them with others.
+[165.3s] Scheduling allows you to automate query execution
+[167.7s] by setting frequency, start and end times, and result
+[171.0s] destinations.
+[172.2s] Dataform is recommended for more complex SQL workflows.
+[177.7s] Often there are needs to perform additional tasks
+[180.0s] after a scheduled query is executed in BigQuery.
+[183.2s] These include tasks such as triggering subsequent SQL
+[186.0s] scripts, running data quality tests on the output,
+[189.1s] or configuring security measures.
+[191.3s] In an ideal situation, these actions
+[193.4s] can be automated, ensuring data pipelines remain
+[196.2s] efficient and reliable.

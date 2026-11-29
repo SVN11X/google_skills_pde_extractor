@@ -1,0 +1,218 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Classic templates have a couple of challenges.",
+      "start": 0.11,
+      "duration": 3.0
+    },
+    {
+      "text": "Value Provider support for Beam Hi-Word Transforms and",
+      "start": 3.11,
+      "duration": 4.0
+    },
+    {
+      "text": "Lack of support for Dynamic DAC.",
+      "start": 7.11,
+      "duration": 2.999999999999999
+    },
+    {
+      "text": "Let us check each of them in detail.",
+      "start": 10.11,
+      "duration": 2.0
+    },
+    {
+      "text": "Pipeline Options or Compile Time Parameters",
+      "start": 12.11,
+      "duration": 3.0
+    },
+    {
+      "text": "To make these options available to users,",
+      "start": 15.11,
+      "duration": 3.0
+    },
+    {
+      "text": "while launching templates, pipeline options have to be converted to runtime parameters.",
+      "start": 18.11,
+      "duration": 5.0
+    },
+    {
+      "text": "The Value Provider interface allows the templates to accept runtime parameter values",
+      "start": 23.11,
+      "duration": 6.0
+    },
+    {
+      "text": "provided by end-users.",
+      "start": 29.11,
+      "duration": 2.0
+    },
+    {
+      "text": "Value Provider interface support has been added for several",
+      "start": 31.11,
+      "duration": 4.0
+    },
+    {
+      "text": "Google and non-Google IOs.",
+      "start": 35.11,
+      "duration": 3.0
+    },
+    {
+      "text": "But there are few open source IOs that lack Value Provider support,",
+      "start": 38.11,
+      "duration": 5.0
+    },
+    {
+      "text": "which means that pipelines developed using these IOs cannot be converted to",
+      "start": 43.11,
+      "duration": 6.0
+    },
+    {
+      "text": "classic templates.",
+      "start": 49.11,
+      "duration": 2.0
+    },
+    {
+      "text": "In classic templates, the pipeline graph gets built when the developer",
+      "start": 51.11,
+      "duration": 4.0
+    },
+    {
+      "text": "converts the pipeline into a template.",
+      "start": 55.11,
+      "duration": 3.0
+    },
+    {
+      "text": "With this, the shape of the graph cannot be changed based on user-provided options.",
+      "start": 58.11,
+      "duration": 5.0
+    },
+    {
+      "text": "An example would be, if you develop a pipeline that consumes",
+      "start": 63.11,
+      "duration": 4.0
+    },
+    {
+      "text": "events from PubServ and would like to load these events either to BigQuery",
+      "start": 67.11,
+      "duration": 4.0
+    },
+    {
+      "text": "or cloud storage depending on the user's choice at runtime.",
+      "start": 71.11,
+      "duration": 4.0
+    },
+    {
+      "text": "With classic templates, since the dynamic selection of sync node",
+      "start": 75.11,
+      "duration": 4.0
+    },
+    {
+      "text": "at template launch time is not possible,",
+      "start": 79.11,
+      "duration": 3.0
+    },
+    {
+      "text": "you need to create two separate variations of this template,",
+      "start": 82.11,
+      "duration": 4.0
+    },
+    {
+      "text": "one for writing to BigQuery and the other for cloud storage.",
+      "start": 86.11,
+      "duration": 4.0
+    },
+    {
+      "text": "To address these challenges, Google has built the next generation",
+      "start": 90.11,
+      "duration": 4.0
+    },
+    {
+      "text": "of templates referred to as flex templates.",
+      "start": 94.11,
+      "duration": 3.0
+    },
+    {
+      "text": "With flex templates, the pipeline developer packages the pipeline",
+      "start": 97.11,
+      "duration": 4.0
+    },
+    {
+      "text": "artifacts into Docker image and stages the image on Google",
+      "start": 101.11,
+      "duration": 4.0
+    },
+    {
+      "text": "container registry.",
+      "start": 105.11,
+      "duration": 2.0
+    },
+    {
+      "text": "In addition, the developer creates a metadata specification file",
+      "start": 107.11,
+      "duration": 4.0
+    },
+    {
+      "text": "on cloud storage.",
+      "start": 111.11,
+      "duration": 2.0
+    },
+    {
+      "text": "Users can launch a template referring to a metadata spec file",
+      "start": 113.11,
+      "duration": 4.0
+    },
+    {
+      "text": "stored on cloud storage by passing appropriate parameter values.",
+      "start": 117.11,
+      "duration": 4.0
+    },
+    {
+      "text": "Behind the scenes, the template launcher service",
+      "start": 121.11,
+      "duration": 3.0
+    },
+    {
+      "text": "reads the metadata spec file, downloads the Docker image",
+      "start": 124.11,
+      "duration": 3.0
+    },
+    {
+      "text": "and invokes the pipeline using user-supplied values.",
+      "start": 127.11,
+      "duration": 4.000000000000014
+    },
+    {
+      "text": "It's important to note that with flex templates, the job graph",
+      "start": 131.11,
+      "duration": 3.0
+    },
+    {
+      "text": "is generated when the end user launches the templates,",
+      "start": 134.11,
+      "duration": 4.0
+    },
+    {
+      "text": "whereas with classic templates, the graph is generated",
+      "start": 138.11,
+      "duration": 3.0
+    },
+    {
+      "text": "when the templates are created.",
+      "start": 141.11,
+      "duration": 2.0
+    },
+    {
+      "text": "This distinction makes flex templates more flexible",
+      "start": 143.11,
+      "duration": 3.0
+    },
+    {
+      "text": "than classic templates.",
+      "start": 146.11,
+      "duration": 2.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

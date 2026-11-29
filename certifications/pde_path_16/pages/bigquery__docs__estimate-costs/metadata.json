@@ -1,0 +1,884 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/estimate-costs",
+  "title": "Estimate and control costs Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Learn best practices for estimating and controlling costs in BigQuery for compute, query processing, and storage. Learn best workload management practices to optimize capacity utilization, including estimating slots and managing slot reservations.",
+  "extracted_at": "2026-11-04T13:52:37+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/datasets-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/slots",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reservations-workload-management",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/quotas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/editions-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reservations-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/best-practices-costs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/best-practices-performance-compute",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/best-practices-storage",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/custom-quotas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/Job",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/quickstarts/quickstart-client-libraries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/authentication",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/information-schema-jobs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reservations-monitoring",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/dml-syntax",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-definition-language",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/clustered-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/external-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/loading-data-cloud-storage-orc",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/loading-data-cloud-storage-parquet",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/managing-table-data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/tabledata/list",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/jobs/query",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/writing-results",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/slot-estimator",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/managing-jobs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/information-schema-table-storage",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/batch-loading-data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/write-api-grpc",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/time-travel",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/default-configuration",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/updating-datasets",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/exporting-data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/information-schema-reservations",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/information-schema-capacity-commitments",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/information-schema-capacity-commitment-changes",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/information-schema-reservation-changes",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/information-schema-reservation-timeline",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/best-practices-row-level-security",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/pricing?e=48754805",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/troubleshoot-workload-management",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/programmatic-analysis",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/spark-procedures",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/information-schema-table-storage-usage",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "kind": "link",
+      "label": "BigQuery pricing",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/datasets-intro",
+      "kind": "link",
+      "label": "dataset billing models",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/slots",
+      "kind": "link",
+      "label": "autoscaling best practices",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reservations-workload-management",
+      "kind": "link",
+      "label": "Workload management using reservations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/quotas",
+      "kind": "link",
+      "label": "Quotas and limits",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/editions-intro",
+      "kind": "link",
+      "label": "BigQuery Enterprise edition",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reservations-intro",
+      "kind": "link",
+      "label": "capacity-based pricing",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/best-practices-costs",
+      "kind": "link",
+      "label": "Use long-term storage",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/best-practices-performance-compute",
+      "kind": "link",
+      "label": "optimize queries",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/best-practices-storage",
+      "kind": "link",
+      "label": "optimize storage",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/custom-quotas",
+      "kind": "link",
+      "label": "specific roles or permissions",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery",
+      "kind": "link",
+      "label": "Go to BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/Job",
+      "kind": "link",
+      "label": "JobConfigurationQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/quickstarts/quickstart-client-libraries",
+      "kind": "link",
+      "label": "BigQuery quickstart using\n            client libraries",
+      "tag": "a"
+    },
+    {
+      "url": "https://godoc.org/cloud.google.com/go/bigquery",
+      "kind": "link",
+      "label": "BigQuery Go API\n    reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/authentication",
+      "kind": "link",
+      "label": "Set up authentication for client libraries",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/go/docs/reference/cloud.google.com/go/bigquery/latest/index.html",
+      "kind": "link",
+      "label": "Statistics",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/overview",
+      "kind": "link",
+      "label": "BigQuery Java API\n    reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.BigQuery.html",
+      "kind": "link",
+      "label": "create",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.BigQueryException.html",
+      "kind": "link",
+      "label": "BigQueryException",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.BigQueryOptions.html",
+      "kind": "link",
+      "label": "BigQueryOptions",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.Job.html",
+      "kind": "link",
+      "label": "Job",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.JobInfo.html",
+      "kind": "link",
+      "label": "JobInfo",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.JobStatistics.html",
+      "kind": "link",
+      "label": "JobStatistics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.QueryJobConfiguration.html",
+      "kind": "link",
+      "label": "QueryJobConfiguration",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.QueryJobConfiguration.Builder.html",
+      "kind": "link",
+      "label": "setDryRun",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.JobStatistics.QueryStatistics.html",
+      "kind": "link",
+      "label": "QueryStatistics",
+      "tag": "a"
+    },
+    {
+      "url": "https://googleapis.dev/nodejs/bigquery/latest/index.html",
+      "kind": "link",
+      "label": "BigQuery Node.js API\n    reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/nodejs/docs/reference/bigquery/latest/overview.html",
+      "kind": "link",
+      "label": "@google-cloud/bigquery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/nodejs/docs/reference/bigquery/latest/bigquery/bigquery.html",
+      "kind": "link",
+      "label": "job",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/php/docs/reference/cloud-bigquery/latest/BigQueryClient",
+      "kind": "link",
+      "label": "BigQuery PHP API\n    reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/python/docs/reference/bigquery/latest/google.cloud.bigquery.job.QueryJob",
+      "kind": "link",
+      "label": "QueryJob",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/python/docs/reference/bigquery/latest/google.cloud.bigquery.client.Client",
+      "kind": "link",
+      "label": "Client.query()",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/python/docs/reference/bigquery/latest",
+      "kind": "link",
+      "label": "BigQuery Python API\n    reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquery/latest",
+      "kind": "link",
+      "label": "bigquery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquery/latest/google.cloud.bigquery.client.Client.html",
+      "kind": "link",
+      "label": "query",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquery/latest/google.cloud.bigquery.job.QueryJobConfig.html",
+      "kind": "link",
+      "label": "QueryJobConfig",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquery/latest/google.cloud.bigquery.dbapi.Cursor.html",
+      "kind": "link",
+      "label": "query_job",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/information-schema-jobs",
+      "kind": "link",
+      "label": "public documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reservations-monitoring",
+      "kind": "link",
+      "label": "Reservation cost attribution",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/dml-syntax",
+      "kind": "link",
+      "label": "TRUNCATE TABLE",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-definition-language",
+      "kind": "link",
+      "label": "DDL statements",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/clustered-tables",
+      "kind": "link",
+      "label": "Clustered tables",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/external-tables",
+      "kind": "link",
+      "label": "Optimize Cloud Storage external table queries",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/loading-data-cloud-storage-orc",
+      "kind": "link",
+      "label": "ORC",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/loading-data-cloud-storage-parquet",
+      "kind": "link",
+      "label": "Parquet",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/managing-table-data",
+      "kind": "link",
+      "label": "bq head",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/tabledata/list",
+      "kind": "link",
+      "label": "tabledata.list",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/jobs/query",
+      "kind": "link",
+      "label": "QueryRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/writing-results",
+      "kind": "link",
+      "label": "destination table",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/products/calculator",
+      "kind": "link",
+      "label": "Google Cloud pricing calculator",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/slot-estimator",
+      "kind": "link",
+      "label": "BigQuery slot estimator",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/managing-jobs",
+      "kind": "link",
+      "label": "cancel",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/billing/docs/how-to/export-data-bigquery",
+      "kind": "link",
+      "label": "Export Cloud Billing data to BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://medium.com/google-cloud/visualize-gcp-billing-using-bigquery-and-data-studio-d3e695f90c08",
+      "kind": "link",
+      "label": "Visualize Google Cloud billing using\nBigQuery and\nData Studio",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/billing/docs/how-to/budgets",
+      "kind": "link",
+      "label": "Create, edit, or delete budgets and budget alerts",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/information-schema-table-storage",
+      "kind": "link",
+      "label": "INFORMATION_SCHEMA.TABLE_STORAGE view examples",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/batch-loading-data",
+      "kind": "link",
+      "label": "batch load jobs",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/write-api-grpc",
+      "kind": "link",
+      "label": "storage write API",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/time-travel",
+      "kind": "link",
+      "label": "BigQuery time travel feature",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/default-configuration",
+      "kind": "link",
+      "label": "configuration settings",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/updating-datasets",
+      "kind": "link",
+      "label": "default table expiration",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/exporting-data",
+      "kind": "link",
+      "label": "exporting data out of BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/skus",
+      "kind": "link",
+      "label": "SKU documentation page",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/information-schema-reservations",
+      "kind": "link",
+      "label": "INFORMATION_SCHEMA.RESERVATIONS",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/information-schema-capacity-commitments",
+      "kind": "link",
+      "label": "INFORMATION_SCHEMA.CAPACITY_COMMITMENTS",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/free/docs/gcp-free-tier",
+      "kind": "link",
+      "label": "upgrade the account to a\npaid Cloud Billing account",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/information-schema-capacity-commitment-changes",
+      "kind": "link",
+      "label": "INFORMATION_SCHEMA.CAPACITY_COMMITMENT_CHANGES",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/information-schema-reservation-changes",
+      "kind": "link",
+      "label": "INFORMATION_SCHEMA.RESERVATION_CHANGES",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/information-schema-reservation-timeline",
+      "kind": "link",
+      "label": "RESERVATIONS_TIMELINE view",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/billing/docs/how-to/cost-breakdown",
+      "kind": "link",
+      "label": "Cloud Billing report",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/best-practices-row-level-security",
+      "kind": "link",
+      "label": "Row Level Security best practices",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/pricing?e=48754805",
+      "kind": "link",
+      "label": "storage pricing",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataplex/pricing?e=48754805",
+      "kind": "link",
+      "label": "Knowledge Catalog Pricing",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/troubleshoot-workload-management",
+      "kind": "link",
+      "label": "Troubleshooting issues with reservations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/programmatic-analysis",
+      "kind": "link",
+      "label": "BigQuery Studio notebook",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/spark-procedures",
+      "kind": "link",
+      "label": "BigQuery Apache Spark procedures",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/information-schema-table-storage-usage",
+      "kind": "link",
+      "label": "INFORMATION_SCHEMA.TABLE_STORAGE_USAGE_TIMELINE view",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/billing/docs/how-to/reports",
+      "kind": "link",
+      "label": "on this page",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/billing/docs/how-to/visualize-data",
+      "kind": "link",
+      "label": "Visualize your costs with Data Studio",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "text_length": 41264
+}

@@ -1,0 +1,91 @@
+{
+  "language": "en",
+  "language_probability": 0.9972049593925476,
+  "segments": [
+    {
+      "text": "In this section, we'll explore best practices involved in handling JSON data.",
+      "start": 0.08,
+      "duration": 5.2,
+      "avg_logprob": -0.1408,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "Processing JSON strings in Dataflow is a common need.",
+      "start": 5.84,
+      "duration": 3.84,
+      "avg_logprob": -0.1408,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "For example, when processing clickstream information captured from web applications.",
+      "start": 9.68,
+      "duration": 5.12,
+      "avg_logprob": -0.1408,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "To process JSON strings, you often need to convert them into either rows or plain old Java objects,",
+      "start": 15.84,
+      "duration": 6.8,
+      "avg_logprob": -0.1408,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "also known as POJOs, for the duration of the pipeline processing.",
+      "start": 23.2,
+      "duration": 3.44,
+      "avg_logprob": -0.1408,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "The Apache Beam built-in transform JSON to row is a good solution for converting JSON strings to rows.",
+      "start": 26.64,
+      "duration": 9.0,
+      "avg_logprob": -0.1684,
+      "no_speech_prob": 0.0092
+    },
+    {
+      "text": "If you need to convert JSON strings to a POJO using AutoValue, register a schema for the type by using the default schema annotation.",
+      "start": 35.64,
+      "duration": 11.0,
+      "avg_logprob": -0.1684,
+      "no_speech_prob": 0.0092
+    },
+    {
+      "text": "Then use the convert utility class so you end up with code similar to the following code snippet.",
+      "start": 46.64,
+      "duration": 9.0,
+      "avg_logprob": -0.1684,
+      "no_speech_prob": 0.0092
+    },
+    {
+      "text": "it. The structure of JSON data may change frequently. Use dead letter pattern to",
+      "start": 55.64,
+      "duration": 6.4,
+      "avg_logprob": -0.1872,
+      "no_speech_prob": 0.065
+    },
+    {
+      "text": "handle unsuccessful messages resulting from unexpected structures or schemas.",
+      "start": 62.04,
+      "duration": 5.24,
+      "avg_logprob": -0.1872,
+      "no_speech_prob": 0.065
+    },
+    {
+      "text": "For more details, refer to queuing unprocessable data for further analysis.",
+      "start": 67.28,
+      "duration": 7.82,
+      "avg_logprob": -0.1872,
+      "no_speech_prob": 0.065
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

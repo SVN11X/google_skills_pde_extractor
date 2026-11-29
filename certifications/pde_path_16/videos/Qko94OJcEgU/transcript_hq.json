@@ -1,0 +1,231 @@
+{
+  "language": "en",
+  "language_probability": 0.9998739957809448,
+  "segments": [
+    {
+      "text": "Now, let us check out how to create a FlexTemplate and run the Dataflow job from a FlexTemplate.",
+      "start": 0.5,
+      "duration": 5.62,
+      "avg_logprob": -0.1722,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "Turning a Dataflow pipeline into a FlexTemplate is easy and straightforward.",
+      "start": 6.72,
+      "duration": 4.66,
+      "avg_logprob": -0.1722,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "First, create a metadata file indicating the pipeline parameters.",
+      "start": 11.96,
+      "duration": 3.64,
+      "avg_logprob": -0.1722,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "Next, run the FlexTemplate build gcloud command.",
+      "start": 16.4,
+      "duration": 3.16,
+      "avg_logprob": -0.1722,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "Let us cover these steps in detail.",
+      "start": 20.06,
+      "duration": 1.68,
+      "avg_logprob": -0.1722,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "Create a metadata.json file with details like the pipeline name, description, and parameter details.",
+      "start": 22.32,
+      "duration": 7.2,
+      "avg_logprob": -0.1722,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "You can also specify regexes for any parameters that need to be validated against user-supplied values before the template is launched.",
+      "start": 29.52,
+      "duration": 9.18,
+      "avg_logprob": -0.1441,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "This fail-fast approach avoids the overhead of launching a job that may potentially fail due to incorrect parameter values.",
+      "start": 39.48,
+      "duration": 7.2,
+      "avg_logprob": -0.1441,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "The gcloud-dataflow-flex-template-build command can be used to build a flex template.",
+      "start": 47.58,
+      "duration": 4.78,
+      "avg_logprob": -0.1441,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "In this command, you will provide the paths to store the Docker image and template specification file.",
+      "start": 53.02,
+      "duration": 5.46,
+      "avg_logprob": -0.1441,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "Refer to the metadata file created in previous step, specify the artifact details such as",
+      "start": 58.48,
+      "duration": 6.7,
+      "avg_logprob": -0.1676,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": ".jar file in this example and entry point for execution.",
+      "start": 65.18,
+      "duration": 4.84,
+      "avg_logprob": -0.1676,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "Executing this command will package the pipeline artifacts into a Docker image, pushes the",
+      "start": 70.02,
+      "duration": 5.14,
+      "avg_logprob": -0.1676,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "image into Google container registry, create a template spec file on cloud storage containing",
+      "start": 75.16,
+      "duration": 5.82,
+      "avg_logprob": -0.1676,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "the image URL and parameter details.",
+      "start": 80.98,
+      "duration": 3.58,
+      "avg_logprob": -0.1676,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "For detailed instructions, check out our public documentation.",
+      "start": 84.56,
+      "duration": 4.38,
+      "avg_logprob": -0.18,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "Flex templates can be launched through several channels like Google Cloud Console, G Cloud,",
+      "start": 88.94,
+      "duration": 5.18,
+      "avg_logprob": -0.18,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "Rust API, or Cloud Scheduler.",
+      "start": 94.12,
+      "duration": 3.32,
+      "avg_logprob": -0.18,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "To launch a flex template from the Google Cloud Console, select the custom template",
+      "start": 97.44,
+      "duration": 4.52,
+      "avg_logprob": -0.18,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "from dataflow template dropdown, enter the cloud storage path referring to a template",
+      "start": 101.96,
+      "duration": 4.84,
+      "avg_logprob": -0.18,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "specification file, provide the pipeline options, and run the job.",
+      "start": 106.8,
+      "duration": 5.28,
+      "avg_logprob": -0.18,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "To launch a Flex Template from gcloud, use the flex-template run command by referring",
+      "start": 112.08,
+      "duration": 4.78,
+      "avg_logprob": -0.1832,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "to the template specification file and passing the template parameters as required by the",
+      "start": 116.86,
+      "duration": 4.98,
+      "avg_logprob": -0.1832,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "pipeline.",
+      "start": 121.84,
+      "duration": 1.48,
+      "avg_logprob": -0.1832,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "Alternatively, you can also run the template with a REST API request.",
+      "start": 123.32,
+      "duration": 4.44,
+      "avg_logprob": -0.1832,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "Remember that classic templates and flex templates use different endpoints.",
+      "start": 127.76,
+      "duration": 5.88,
+      "avg_logprob": -0.1832,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "Flex templates can also be scheduled using the native cloud scheduler.",
+      "start": 133.64,
+      "duration": 4.52,
+      "avg_logprob": -0.1832,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "In this example, the template has been scheduled to run every 30 minutes.",
+      "start": 138.16,
+      "duration": 5.74,
+      "avg_logprob": -0.1381,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "This table provides the detailed comparison of classic and flex templates.",
+      "start": 143.9,
+      "duration": 4.84,
+      "avg_logprob": -0.1381,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "Google recommends using flex templates for any data flow pipeline that you would like",
+      "start": 148.74,
+      "duration": 4.86,
+      "avg_logprob": -0.1381,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "years",
+      "start": 153.6,
+      "duration": 2.54,
+      "avg_logprob": -0.8438,
+      "no_speech_prob": 0.7184
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

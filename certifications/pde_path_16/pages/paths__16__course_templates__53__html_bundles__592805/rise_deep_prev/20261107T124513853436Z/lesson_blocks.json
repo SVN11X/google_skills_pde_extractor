@@ -1,0 +1,546 @@
+{
+  "source_url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592805",
+  "rise_lesson_id": "rMvFE7NGrTu69nY7_c1ps9u0n5usXKtw",
+  "rise_lesson_route": "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-BATCHD-I/3.0.0/T-BATCHD-I/index.html#/lessons/rMvFE7NGrTu69nY7_c1ps9u0n5usXKtw",
+  "lesson_title": "Schema evolution for batch pipelines",
+  "block_count_initial": 36,
+  "blocks_visited": 36,
+  "controls_detected": 22,
+  "controls_safe": 22,
+  "controls_activated": 33,
+  "new_text_states": 25,
+  "screenshots_saved": 12,
+  "visible_image_references": 3,
+  "images_saved": 3,
+  "images_failed": 0,
+  "images_limit_reached": false,
+  "blocks": [
+    {
+      "block_id": "cmdkxeho3045d07jm331qg3wp",
+      "visible_initial_text_characters": 27,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmdkxehlj004w07g04xwh5mau",
+      "visible_initial_text_characters": 224,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmdn3zhx1009807dgd7pc32nc",
+      "visible_initial_text_characters": 372,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-BATCHD-I/3.0.0/T-BATCHD-I/assets/MLandAI_Spot_2022_data_blocks_3%20JPG%20-%20full%20resolution.png"
+      ]
+    },
+    {
+      "block_id": "cmdn6pc1c004x07l28d5kc3v7",
+      "visible_initial_text_characters": 388,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmhp1ubp206ww07i39pd4hwu6",
+      "visible_initial_text_characters": 0,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfwmai5k06zu07klgk453lxr",
+      "visible_initial_text_characters": 10,
+      "quiz_like_block": false,
+      "controls_detected": 1,
+      "controls_safe": 1,
+      "controls_activated": 2,
+      "unique_states": 2,
+      "states": [
+        {
+          "control": "Transcript",
+          "visible_text_characters": 442,
+          "screenshot": "pages/paths__16__course_templates__53__html_bundles__592805/rise_deep/screenshots/cmfwmai5k06zu07klgk453lxr_002.png"
+        }
+      ],
+      "images": []
+    },
+    {
+      "block_id": "cmdn4w5hn00dy07cw5gip8zqu",
+      "visible_initial_text_characters": 830,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmdo1j0zm001u07cc6boj7aj0",
+      "visible_initial_text_characters": 406,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmdo3x04800k2347ehm1i70w8",
+      "visible_initial_text_characters": 206,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmdn4vswr05f207mr9ub36a4f",
+      "visible_initial_text_characters": 61,
+      "quiz_like_block": false,
+      "controls_detected": 2,
+      "controls_safe": 2,
+      "controls_activated": 4,
+      "unique_states": 3,
+      "states": [
+        {
+          "control": "For Simple, Additive Changes",
+          "visible_text_characters": 1044,
+          "screenshot": "pages/paths__16__course_templates__53__html_bundles__592805/rise_deep/screenshots/cmdn4vswr05f207mr9ub36a4f_002.png"
+        },
+        {
+          "control": "For Breaking, Structural Changes",
+          "visible_text_characters": 978,
+          "screenshot": "pages/paths__16__course_templates__53__html_bundles__592805/rise_deep/screenshots/cmdn4vswr05f207mr9ub36a4f_003.png"
+        }
+      ],
+      "images": []
+    },
+    {
+      "block_id": "cmdnnaqpn0192347e1tuqe0lg",
+      "visible_initial_text_characters": 455,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf7gmbqs004i07f8268uagsp",
+      "visible_initial_text_characters": 34,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf7gm5ka020n07i1a6xa6q8f",
+      "visible_initial_text_characters": 280,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf7gm5ka020o07i10b916fla",
+      "visible_initial_text_characters": 35,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf7gm5ka020p07i14i2v7t5a",
+      "visible_initial_text_characters": 447,
+      "quiz_like_block": false,
+      "controls_detected": 4,
+      "controls_safe": 4,
+      "controls_activated": 4,
+      "unique_states": 5,
+      "states": [
+        {
+          "control": "control 0",
+          "visible_text_characters": 447,
+          "screenshot": "pages/paths__16__course_templates__53__html_bundles__592805/rise_deep/screenshots/cmf7gm5ka020p07i14i2v7t5a_002.png"
+        },
+        {
+          "control": "control 1",
+          "visible_text_characters": 447,
+          "screenshot": "pages/paths__16__course_templates__53__html_bundles__592805/rise_deep/screenshots/cmf7gm5ka020p07i14i2v7t5a_003.png"
+        },
+        {
+          "control": "control 2",
+          "visible_text_characters": 447,
+          "screenshot": "pages/paths__16__course_templates__53__html_bundles__592805/rise_deep/screenshots/cmf7gm5ka020p07i14i2v7t5a_004.png"
+        },
+        {
+          "control": "control 3",
+          "visible_text_characters": 447,
+          "screenshot": "pages/paths__16__course_templates__53__html_bundles__592805/rise_deep/screenshots/cmf7gm5ka020p07i14i2v7t5a_005.png"
+        }
+      ],
+      "images": []
+    },
+    {
+      "block_id": "cmf7gm5ka020q07i1f88u25xp",
+      "visible_initial_text_characters": 369,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf7gm5ka020r07i15bvldd9d",
+      "visible_initial_text_characters": 55,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf7gm5ka020s07i1coh5eisq",
+      "visible_initial_text_characters": 83,
+      "quiz_like_block": false,
+      "controls_detected": 2,
+      "controls_safe": 2,
+      "controls_activated": 4,
+      "unique_states": 3,
+      "states": [
+        {
+          "control": "Schema-on-write: the data warehouse approach",
+          "visible_text_characters": 556,
+          "screenshot": "pages/paths__16__course_templates__53__html_bundles__592805/rise_deep/screenshots/cmf7gm5ka020s07i1coh5eisq_002.png"
+        },
+        {
+          "control": "Schema-on-read: the data lake approach",
+          "visible_text_characters": 633,
+          "screenshot": "pages/paths__16__course_templates__53__html_bundles__592805/rise_deep/screenshots/cmf7gm5ka020s07i1coh5eisq_003.png"
+        }
+      ],
+      "images": []
+    },
+    {
+      "block_id": "cmf7gm5ka020t07i19sp79plq",
+      "visible_initial_text_characters": 235,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf7gm5ka020u07i15d4wcntj",
+      "visible_initial_text_characters": 35,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf7gm59b004g07dn5vr1aahd",
+      "visible_initial_text_characters": 806,
+      "quiz_like_block": false,
+      "controls_detected": 4,
+      "controls_safe": 4,
+      "controls_activated": 4,
+      "unique_states": 5,
+      "states": [
+        {
+          "control": "control 0",
+          "visible_text_characters": 806,
+          "screenshot": "pages/paths__16__course_templates__53__html_bundles__592805/rise_deep/screenshots/cmf7gm59b004g07dn5vr1aahd_002.png"
+        },
+        {
+          "control": "control 1",
+          "visible_text_characters": 806,
+          "screenshot": "pages/paths__16__course_templates__53__html_bundles__592805/rise_deep/screenshots/cmf7gm59b004g07dn5vr1aahd_003.png"
+        },
+        {
+          "control": "control 2",
+          "visible_text_characters": 806,
+          "screenshot": "pages/paths__16__course_templates__53__html_bundles__592805/rise_deep/screenshots/cmf7gm59b004g07dn5vr1aahd_004.png"
+        },
+        {
+          "control": "control 3",
+          "visible_text_characters": 806
+        }
+      ],
+      "images": []
+    },
+    {
+      "block_id": "cmf7gojkt004w07b49txjgnoj",
+      "visible_initial_text_characters": 16,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf7go5ek026a07jghz9b224i",
+      "visible_initial_text_characters": 517,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf7go5ek026b07jg161mey1q",
+      "visible_initial_text_characters": 497,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf7go5ek026c07jg56xe9kza",
+      "visible_initial_text_characters": 537,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf7go5ek026d07jg0i774rz3",
+      "visible_initial_text_characters": 156,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf7go5ek026e07jgbr4b2kyn",
+      "visible_initial_text_characters": 0,
+      "quiz_like_block": false,
+      "controls_detected": 6,
+      "controls_safe": 6,
+      "controls_activated": 9,
+      "unique_states": 10,
+      "states": [
+        {
+          "control": "Marker, Initial state, 1, Not viewed",
+          "visible_text_characters": 34
+        },
+        {
+          "control": "Marker, Initial state, 1, Viewed",
+          "visible_text_characters": 0
+        },
+        {
+          "control": "Marker, Initial state, 1, Viewed",
+          "visible_text_characters": 34
+        },
+        {
+          "control": "Marker, Final state, 5, Not viewed",
+          "visible_text_characters": 27
+        },
+        {
+          "control": "Marker, Final state, 5, Viewed",
+          "visible_text_characters": 0
+        },
+        {
+          "control": "Marker, Final state, 5, Viewed",
+          "visible_text_characters": 27
+        },
+        {
+          "control": "Marker, Validation, 6, Not viewed",
+          "visible_text_characters": 32
+        },
+        {
+          "control": "Marker, Validation, 6, Viewed",
+          "visible_text_characters": 0
+        },
+        {
+          "control": "Marker, Validation, 6, Viewed",
+          "visible_text_characters": 32
+        }
+      ],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-BATCHD-I/3.0.0/T-BATCHD-I/assets/Screenshot%202025-08-25%2011.13.11%20AM.jpg"
+      ]
+    },
+    {
+      "block_id": "cmf7go5ek026f07jggqlwhlc4",
+      "visible_initial_text_characters": 1104,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf7go5ek026g07jg7szv0dr5",
+      "visible_initial_text_characters": 155,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmhp1w3r606x607i39xocf671",
+      "visible_initial_text_characters": 0,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf7go5ek026i07jg4jcm2uys",
+      "visible_initial_text_characters": 10,
+      "quiz_like_block": false,
+      "controls_detected": 1,
+      "controls_safe": 1,
+      "controls_activated": 2,
+      "unique_states": 2,
+      "states": [
+        {
+          "control": "Transcript",
+          "visible_text_characters": 2140
+        }
+      ],
+      "images": []
+    },
+    {
+      "block_id": "cmf7go5ek026j07jgcvwi0j0z",
+      "visible_initial_text_characters": 24,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf7go5ek026k07jgdvvm5y17",
+      "visible_initial_text_characters": 74,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf7go52f004a07d9dxbcdi8m",
+      "visible_initial_text_characters": 41,
+      "quiz_like_block": false,
+      "controls_detected": 2,
+      "controls_safe": 2,
+      "controls_activated": 4,
+      "unique_states": 3,
+      "states": [
+        {
+          "control": "Demo: events_temp.py",
+          "visible_text_characters": 2580
+        },
+        {
+          "control": "Demo Execution Steps",
+          "visible_text_characters": 539
+        }
+      ],
+      "images": []
+    },
+    {
+      "block_id": "cmdkxek7500aj07gk8szxdhh1",
+      "visible_initial_text_characters": 0,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-BATCHD-I/3.0.0/T-BATCHD-I/assets/WVRoCa/Divider_3d_shapes.png"
+      ]
+    },
+    {
+      "block_id": "cmfxa0qv5000r07dng0d59dny",
+      "visible_initial_text_characters": 85,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    }
+  ],
+  "limitations": [
+    "safe_control_click_failed"
+  ],
+  "verified_full_coverage": false,
+  "note": "Verificación de ruta Rise y observaciones visibles, no garantía de cobertura exhaustiva."
+}

@@ -1,0 +1,41 @@
+[0.0s] In addition to the state API, you can also use timers in your stateful transformations.
+[5.9s] The combination of both state and timers enables you to create rich and complex
+[10.2s] stateful transformations. Let's see how state and timers work together.
+[16.0s] Timers are used in combination with state variables to ensure that the state is clear
+[21.1s] at regular intervals of time. As with the case of windows and triggers,
+[26.5s] we can define timers either in event time or processing time. Event time timers depend on the
+[34.2s] watermark value. Processing time timers depend on the clock of the workers and not on any timestamp
+[41.4s] included in the messages that are being processed. With a timer we can solve the problem of state
+[47.7s] being kept indefinitely. When the do function is processing the last messages of the last bundle,
+[54.2s] It is likely that the last buffer will not reach the threshold value set in the code.
+[60.0s] Also, if messages are coming slowly, it may take a long time for the buffer to fill up.
+[66.8s] In both situations, you probably will want to produce some results,
+[71.0s] rather than wait for a long time until more messages show up. Timers are useful for that.
+[77.8s] Let's revisit our example, but now let's add a timer to avoid having the state wait indefinitely.
+[86.0s] This example is in Python. The logic for the state is the same as in the previous examples.
+[92.2s] But now the do function has also an event time timer.
+[96.2s] When the watermark trespasses the value of allowed lateness, the timer expires.
+[101.6s] Then the state will be processed and clear even if the buffer has not reached the limit size yet.
+[109.6s] By using a timer, you ensure that your state is not kept indefinitely and that the do function will finish even if no new messages are coming.
+[118.6s] Without the timer, the do function would have to be waiting indefinitely until the size of the buffer reaches the limit.
+[126.6s] Note that you need to add an expiring method and annotate it with onTimer.
+[133.0s] This is the method that is called when the timer expires.
+[136.9s] This is the same example but in Java.
+[140.8s] You need to use the timerId annotation to create the timer
+[145.2s] and the onTimer annotation for the method that is called when the timer expires.
+[149.9s] The logic is the same as in the Python example.
+[153.3s] The timerExpiring method ensures that the bundles are processed even if the count does not reach the minimum count size,
+[161.5s] or if the messages are coming in very slowly.
+[165.8s] In summary, this is the do function implemented in the examples.
+[170.8s] In addition to the two state variables, the do function has now a timer,
+[174.8s] which is called when the watermark goes over a certain value of allowed lateness.
+[180.8s] This is the typical pattern combining state variables and timers.
+[185.4s] Remember that you have two options for timers, event time and processing time.
+[191.3s] You should use event time timers when you want to do the callback based on the watermark and the timestamps of your data,
+[198.5s] that is, when data is stale.
+[201.4s] Event time timers will be influenced by the rate of progress of the input data.
+[207.3s] Processing time timers will expire regardless of the progress of your data.
+[212.3s] The timer will trigger at regular intervals.
+[215.3s] Either event or processing time timers can be used for the example shown in the previous slides.
+[221.3s] You need to decide whether you want to fire always at regular intervals
+[225.3s] or depending on the pace of progress of your data and use the timers accordingly.

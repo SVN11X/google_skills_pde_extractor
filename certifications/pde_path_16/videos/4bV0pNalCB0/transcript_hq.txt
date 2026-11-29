@@ -1,0 +1,42 @@
+[0.8s] Hi, I'm Ajay. I'm a strategic cloud engineer at Google. In this module, we'll discuss
+[9.1s] performance considerations we should be aware of while developing batch and streaming pipelines
+[15.8s] in Dataflow. We will begin with some general pipeline design considerations.
+[22.9s] Then we will discuss effects of data shape on performance of a pipeline.
+[27.6s] Next, we'll see impact of external systems on a Dataflow pipeline.
+[31.3s] In the end, we'll wrap up this section with insights of dataflow-specific performance optimization options.
+[42.0s] Let's begin with Overview of Pipeline Design Decisions Which Impacts Performance of a Pipeline.
+[48.0s] We might sometimes underestimate simple considerations that are critical to a pipeline's performance.
+[54.5s] Filtering data early might be considered one such option.
+[58.3s] it is recommended to place transformations that reduce the volume of data as high up on the graph
+[64.1s] as possible this includes placing them above window operations even though the window
+[71.0s] transformation itself does nothing more than tag element in preparation for the next aggregation
+[77.2s] step in the dag choose coders that provide good performance for example in the java sdk do not use
+[86.8s] serializable coder choose a more efficient coder for example protocoder or schemas
+[94.4s] protip encoding and decoding are a large source of overhead in a pipeline thus if you have large
+[102.3s] block but only need to read part of it you could selectively decode just that part for example
+[109.2s] using protobufs field mask type may be an option to just do that
+[113.6s] So instead of parsing full blob to proto and then extracting a key to groupby, you could just read the key.
+[122.6s] If your pipeline has large window aggregating large volume of data,
+[129.3s] you can create window plus combine before the main sliding window to reduce the volume of elements to be processed by the main window.
+[138.3s] Runners may support fusion as part of graph optimization.
+[144.6s] Such optimizations can include fusing multiple steps or
+[149.7s] transforms in your pipeline's execution graph into a single phase.
+[154.3s] There are few cases in your pipeline where you may want to
+[158.2s] prevent the Dataflow service for performing fusion optimizations.
+[163.1s] Before we discuss graph optimizations further,
+[167.1s] let's first understand what a fan-out transformation is.
+[170.8s] In a fan-out transformation,
+[172.8s] a single element can output hundreds or thousands of times as many elements for example
+[179.9s] in this diagram a single input element given and value 1 outputs multiple output elements
+[187.1s] the primary example where fusion is not desirable is in large fan-out transforms where
+[193.8s] a single element can output hundreds or thousands of times as many elements you can insert
+[200.8s] a reshuffle after your first power do the data for service never fuses power to operation across
+[207.7s] an aggregation alternatively you can pass your intermediate p collection as a side input to
+[215.1s] another power do the data for service always materializes side inputs this will also prevent
+[221.1s] fusion one of the common service ticket resolutions for performance comes from that old favorite too
+[229.8s] much logging in the data flow runner logs are sent from all workers to a central location in stack
+[237.4s] driver thousands of machines all pushing hundreds of logs per second can cause massive back pressure
+[245.3s] log dot info should be almost always be avoided against pre-collection element granularity
+[251.6s] this will rarely be useful in logs log dot error should also be carefully
+[258.7s] considered using a dead letter pattern followed by a count per window of five
+[264.0s] minutes may be better suited for reporting data errors

@@ -1,0 +1,103 @@
+[0.2s] Hello there! My name is Omar Ismail, a solutions developer at Google Cloud.
+[5.2s] In this module, we learn about the logs panel at the bottom of the job graph and job metrics pages,
+[11.2s] as well as the centralized error reporting page.
+[15.2s] Let's get started with logging.
+[18.8s] I've created and canceled a streaming pipeline that I designed not to work so we can see some error logs.
+[24.8s] I set the sync to a bucket I do not have access to.
+[28.8s] How can I get logging info about this job?
+[32.8s] Let's start by expanding the logs panel at the bottom of the page.
+[36.8s] The first tab is the Job Logs tab.
+[39.8s] These are messages that are from the Dataflow service.
+[43.8s] We can filter to show a minimum log level.
+[46.8s] For example, if I want to see logs with a severity of error and above, I would select Error.
+[53.8s] If I am looking for a specific message, I can type it in the Filter text box.
+[58.8s] The next tab I can click is the Worker Logs tab.
+[62.8s] Worker logs are from the VMs running the worker.
+[65.8s] Just like in the Job Logs tab, we can filter by log level and by message.
+[70.8s] If I want to see logs from a specific step or any of its sub steps,
+[75.8s] I click on the Sub Step or Step in the Jobs Graph page.
+[79.8s] Here, I have selected the right sharded bundles to tempfile sub step
+[84.8s] that is part of the text.io.write step.
+[88.8s] If I want to return to looking at the general log view,
+[91.8s] I click on the white space outside of the step.
+[94.8s] This returns us to the Worker Logs tab.
+[97.8s] We now move on to the Diagnostic tab.
+[102.6s] This tab shows the frequency of each error across time in your entire project,
+[107.6s] as well as when it was first seen and last seen.
+[111.6s] Clicking on the error takes you to the error reporting page,
+[114.6s] which provides more detailed information.
+[116.6s] We talk about the error reporting page in the next module.
+[120.6s] Not only does the Diagnostic tab show errors coming from user exceptions,
+[125.6s] it also provides job insights for you.
+[127.6s] During the Pipeline's life,
+[129.6s] Dataflow analyzes the logs that are part of your job
+[132.6s] and highlights important ones in the Diagnostics tab.
+[135.6s] A few of these are listed on this slide.
+[138.6s] If the jar file provided to the worker were missing required classes,
+[142.6s] you will get a worker jar file misconfiguration error message.
+[146.6s] The Diagnostic tab also shows if the worker VM
+[150.6s] had to kill a process or shut down due to the JVM crashing.
+[154.6s] If your code is running a step that is taking a long time to perform operations,
+[159.6s] you might see a lengthy operation message in the Diagnostic tab.
+[163.6s] If the slow processing is due to a hotkey,
+[166.6s] then the Diagnostic tab will show you that a hotkey was detected.
+[171.6s] In streaming scenarios, your Pipeline might fail to process
+[174.6s] if you are grouping a huge amount of data without using a combined transform
+[179.6s] or are producing a large amount of data from a single input element.
+[182.6s] If this happens, the Diagnostic tab will tell you
+[185.6s] that the commit key request exceeds the size limit.
+[189.6s] Finally, if there was a high rate of log messages from the job
+[193.6s] and some of them were not sent to cloud logging,
+[196.6s] throttling logger worker will appear in your Diagnostic tab.
+[200.6s] In this example, I have a batch job that failed.
+[203.6s] Upon checking the Diagnostic tab, I can see that the JVM crashed due to memory pressure.
+[209.6s] Without sifting through the logs, I can find the cause of failure
+[213.6s] just by looking at the Diagnostic tab.
+[216.6s] If your Pipeline reads from or loads data into BigQuery,
+[220.6s] there is one more tab that can be viewed.
+[222.6s] This is the BigQuery jobs tab, and it can be used for troubleshooting
+[226.6s] and monitoring BigQuery jobs that are part of your Pipeline.
+[229.6s] This tab will appear if you are using Beam 2.24 and larger
+[233.6s] and have the BigQuery admin role.
+[236.6s] Your Beam code can either read an entire BigQuery table
+[239.6s] or issue a query to read parts of a table.
+[242.6s] When the former is used, BigQuery exports the table as a JSON file to GCS
+[247.6s] using an extract job.
+[249.6s] When the latter is used, BigQuery exports the selected rows
+[253.6s] as JSON files to GCS using a query job.
+[256.6s] If either of the two read methods are used,
+[259.6s] they will appear in the BigQuery jobs tab.
+[262.6s] The BigQuery IO supports two methods of inserting data into BigQuery.
+[267.6s] Load jobs and streaming inserts.
+[269.6s] By default, the BigQuery IO uses load jobs
+[272.6s] when you sync bounded P collections
+[274.6s] and streaming inserts when you sync unbounded P collections.
+[278.6s] Only load jobs will appear in the BigQuery jobs tab.
+[282.6s] Let's look at a batch job that read and wrote data using BigQuery.
+[286.6s] The Pipeline I ran read from a BigQuery table
+[289.6s] with stats on tornadoes, computed the number of tornadoes
+[292.6s] in each month, and outputted the results to a different BigQuery table.
+[296.6s] The Pipeline read from BigQuery using an extract job
+[300.6s] and wrote to BigQuery using a load job.
+[303.6s] Let's view them in the BigQuery jobs tab.
+[305.6s] First, select the location to pull bq jobs from.
+[309.6s] BigQuery jobs run in the same location as the data set
+[312.6s] they reach from or write to.
+[314.6s] Let's retrieve the jobs.
+[316.6s] Depending on how many BigQuery jobs the Pipeline ran,
+[319.6s] it may take a few minutes to retrieve the job list.
+[322.6s] As my job was quick, the jobs are retrieved almost immediately.
+[326.6s] As we can see, the Pipeline ran two BigQuery jobs.
+[329.6s] The extract job read the BigQuery table
+[332.6s] and exported the results to GCS,
+[334.6s] and the load job wrote to BigQuery via GCS as well.
+[338.6s] If I want more detailed information about each job,
+[341.6s] I can press on the command line button
+[344.6s] and a pop-up window will appear showing a gcloud command to run.
+[348.6s] Let us run it in Cloud Shell and view the results.
+[352.6s] Some of the statistics available are the destination URI,
+[364.4s] the table we are reading from,
+[366.4s] and the length of time the job took to run.
+[369.4s] We can also see how many bytes were read,
+[371.4s] the timeline of the job,
+[373.4s] and if it ran in a BigQuery reservation.

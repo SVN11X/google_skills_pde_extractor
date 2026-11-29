@@ -1,0 +1,9 @@
+[0.0s] Kafka I.O. is an unbounded source and is generally used for streaming.
+[6.0s] You are able to use checkpoints with Kafka to bookmark your read so you can resume where you left off.
+[13.4s] Kafka topics are where streams of records are stored.
+[17.6s] You can choose which topics to subscribe to with Kafka I.O. by submitting the parameter with topics and a list of topics of interest.
+[27.0s] Alternatively, you can use with topic to submit a read for a single topic.
+[33.2s] Kafka I.O. is built in Java, but Beam has a concept of cross-language transforms.
+[40.0s] Python's Kafka I.O. module uses the cross-language transform to enable Kafka I.O. on Python.
+[47.0s] The cross-language transformation enables transforms like sources and syncs across multiple software development kits or SDKs.
+[55.0s] You can see in this example that the call uses a Python function from a library that implements the external calls.

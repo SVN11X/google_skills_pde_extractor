@@ -1,0 +1,609 @@
+{
+  "language": "en",
+  "language_probability": 0.9991613626480103,
+  "segments": [
+    {
+      "text": "Hi, and welcome to the second installment",
+      "start": 0.42,
+      "duration": 3.4,
+      "avg_logprob": -0.1079,
+      "no_speech_prob": 0.0179
+    },
+    {
+      "text": "of the Serverless Data Processing with Dataflow",
+      "start": 3.82,
+      "duration": 2.08,
+      "avg_logprob": -0.1079,
+      "no_speech_prob": 0.0179
+    },
+    {
+      "text": "series, Developing Pipelines on Dataflow.",
+      "start": 5.9,
+      "duration": 4.16,
+      "avg_logprob": -0.1079,
+      "no_speech_prob": 0.0179
+    },
+    {
+      "text": "My name is Mehran Nazeer, and I'm a product manager",
+      "start": 10.06,
+      "duration": 2.56,
+      "avg_logprob": -0.1079,
+      "no_speech_prob": 0.0179
+    },
+    {
+      "text": "with Dataflow.",
+      "start": 12.62,
+      "duration": 2.28,
+      "avg_logprob": -0.1079,
+      "no_speech_prob": 0.0179
+    },
+    {
+      "text": "If you've been following the data engineering progression",
+      "start": 14.9,
+      "duration": 2.36,
+      "avg_logprob": -0.1079,
+      "no_speech_prob": 0.0179
+    },
+    {
+      "text": "thus far, you've learned about different Google Cloud services",
+      "start": 17.26,
+      "duration": 3.76,
+      "avg_logprob": -0.1079,
+      "no_speech_prob": 0.0179
+    },
+    {
+      "text": "that you can use for your data processing needs.",
+      "start": 21.02,
+      "duration": 3.16,
+      "avg_logprob": -0.1079,
+      "no_speech_prob": 0.0179
+    },
+    {
+      "text": "You might have picked to go deeper",
+      "start": 24.18,
+      "duration": 1.48,
+      "avg_logprob": -0.1079,
+      "no_speech_prob": 0.0179
+    },
+    {
+      "text": "on Dataflow, Google Cloud's unified batch and streaming",
+      "start": 25.66,
+      "duration": 3.08,
+      "avg_logprob": -0.1079,
+      "no_speech_prob": 0.0179
+    },
+    {
+      "text": "processing engine that's serverless, fast,",
+      "start": 28.74,
+      "duration": 3.48,
+      "avg_logprob": -0.1055,
+      "no_speech_prob": 0.0117
+    },
+    {
+      "text": "and cost-effective.",
+      "start": 32.22,
+      "duration": 1.9,
+      "avg_logprob": -0.1055,
+      "no_speech_prob": 0.0117
+    },
+    {
+      "text": "If you've taken the Dataflow Foundations course,",
+      "start": 34.12,
+      "duration": 2.24,
+      "avg_logprob": -0.1055,
+      "no_speech_prob": 0.0117
+    },
+    {
+      "text": "the first part of this course series,",
+      "start": 36.36,
+      "duration": 2.22,
+      "avg_logprob": -0.1055,
+      "no_speech_prob": 0.0117
+    },
+    {
+      "text": "you likely understand Dataflow's IAM, quotas, and security",
+      "start": 38.58,
+      "duration": 3.78,
+      "avg_logprob": -0.1055,
+      "no_speech_prob": 0.0117
+    },
+    {
+      "text": "model, as well as hold a conceptual grasp of the Beam",
+      "start": 42.36,
+      "duration": 3.24,
+      "avg_logprob": -0.1055,
+      "no_speech_prob": 0.0117
+    },
+    {
+      "text": "Portability Framework and how Dataflow separates",
+      "start": 45.6,
+      "duration": 3.02,
+      "avg_logprob": -0.1055,
+      "no_speech_prob": 0.0117
+    },
+    {
+      "text": "compute and storage with Shuffle and Streaming Engine.",
+      "start": 48.62,
+      "duration": 3.5,
+      "avg_logprob": -0.1055,
+      "no_speech_prob": 0.0117
+    },
+    {
+      "text": "If you remember, there are three ways",
+      "start": 52.12,
+      "duration": 2.24,
+      "avg_logprob": -0.1055,
+      "no_speech_prob": 0.0117
+    },
+    {
+      "text": "to launch a Dataflow pipeline.",
+      "start": 54.36,
+      "duration": 2.24,
+      "avg_logprob": -0.1055,
+      "no_speech_prob": 0.0117
+    },
+    {
+      "text": "One, launching a template using the Create Job Wizard",
+      "start": 56.6,
+      "duration": 3.66,
+      "avg_logprob": -0.1217,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "in Cloud Console.",
+      "start": 60.26,
+      "duration": 2.2,
+      "avg_logprob": -0.1217,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "You don't have to write code with this option.",
+      "start": 62.46,
+      "duration": 2.08,
+      "avg_logprob": -0.1217,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "All you have to do is select your desired template",
+      "start": 64.54,
+      "duration": 2.06,
+      "avg_logprob": -0.1217,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "from a dropdown menu, fill out a few fields,",
+      "start": 66.6,
+      "duration": 3.16,
+      "avg_logprob": -0.1217,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "and your job can be deployed.",
+      "start": 69.76,
+      "duration": 2.36,
+      "avg_logprob": -0.1217,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "We covered this workflow briefly in the Building Batch Pipelines",
+      "start": 72.12,
+      "duration": 3.26,
+      "avg_logprob": -0.1217,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "course in the Data Engineering curriculum.",
+      "start": 75.38,
+      "duration": 3.12,
+      "avg_logprob": -0.1217,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "Two, authoring a pipeline using the Apache Beam SDK",
+      "start": 78.5,
+      "duration": 3.9,
+      "avg_logprob": -0.1217,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "and launching from your development environment.",
+      "start": 82.4,
+      "duration": 2.56,
+      "avg_logprob": -0.1217,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "This can mean writing a pipeline using the Java SDK",
+      "start": 84.96,
+      "duration": 3.28,
+      "avg_logprob": -0.1445,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "in an interactive development environment like IntelliJ,",
+      "start": 88.24,
+      "duration": 3.36,
+      "avg_logprob": -0.1445,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "or using a read eval print loop workflow with the Python SDK",
+      "start": 91.6,
+      "duration": 4.4,
+      "avg_logprob": -0.1445,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "using a Jupyter Notebook.",
+      "start": 96.0,
+      "duration": 1.9,
+      "avg_logprob": -0.1445,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "We introduced the building blocks of the Apache MSDK",
+      "start": 97.9,
+      "duration": 2.94,
+      "avg_logprob": -0.1445,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "in the data engineering course.",
+      "start": 100.84,
+      "duration": 1.94,
+      "avg_logprob": -0.1445,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "And three, writing a SQL statement",
+      "start": 102.78,
+      "duration": 2.56,
+      "avg_logprob": -0.1445,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "and launching it in the Dataflow SQL UI.",
+      "start": 105.34,
+      "duration": 3.68,
+      "avg_logprob": -0.1445,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "Dataflow SQL lets you launch Dataflow jobs using",
+      "start": 109.02,
+      "duration": 3.0,
+      "avg_logprob": -0.1445,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "the familiar semantics of SQL.",
+      "start": 112.02,
+      "duration": 2.46,
+      "avg_logprob": -0.1445,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "It includes streaming extensions that",
+      "start": 114.48,
+      "duration": 1.76,
+      "avg_logprob": -0.0914,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "allow you to express logic for handling data in real time.",
+      "start": 116.24,
+      "duration": 5.62,
+      "avg_logprob": -0.0914,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "In this second installment of the Dataflow course series,",
+      "start": 121.86,
+      "duration": 3.14,
+      "avg_logprob": -0.0914,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "we're going to be diving deeper on number two,",
+      "start": 125.0,
+      "duration": 3.16,
+      "avg_logprob": -0.0914,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "developing pipelines using the Beam SDK,",
+      "start": 128.16,
+      "duration": 2.8,
+      "avg_logprob": -0.0914,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "and we'll dedicate one module to number three, Dataflow SQL.",
+      "start": 130.96,
+      "duration": 5.76,
+      "avg_logprob": -0.0914,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "Developing your pipelines using the SDK",
+      "start": 136.72,
+      "duration": 2.24,
+      "avg_logprob": -0.0914,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "allows you to tap into the full suite of possibilities afforded",
+      "start": 138.96,
+      "duration": 3.54,
+      "avg_logprob": -0.0914,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "by the Beam model and is often the choice",
+      "start": 142.5,
+      "duration": 2.54,
+      "avg_logprob": -0.0914,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "of our most advanced users.",
+      "start": 145.04,
+      "duration": 4.13,
+      "avg_logprob": -0.1328,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "Let's take a look at what we'll be covering",
+      "start": 149.17,
+      "duration": 1.96,
+      "avg_logprob": -0.1328,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "in the Developing Pipelines with Dataflow course.",
+      "start": 151.13,
+      "duration": 3.06,
+      "avg_logprob": -0.1328,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "We will first spend some time",
+      "start": 154.19,
+      "duration": 1.44,
+      "avg_logprob": -0.1328,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "refreshing the concepts covered in earlier courses.",
+      "start": 155.63,
+      "duration": 3.0,
+      "avg_logprob": -0.1328,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "More specifically, we will be reviewing",
+      "start": 158.63,
+      "duration": 2.2,
+      "avg_logprob": -0.1328,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "the building blocks of the Beam programming model.",
+      "start": 160.83,
+      "duration": 3.12,
+      "avg_logprob": -0.1328,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "We will then review windows, watermarks, and triggers",
+      "start": 163.95,
+      "duration": 3.44,
+      "avg_logprob": -0.1328,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "introduced in our Building Streaming Analytics Systems course",
+      "start": 167.39,
+      "duration": 3.68,
+      "avg_logprob": -0.1328,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "and expanded upon in this course.",
+      "start": 171.07,
+      "duration": 2.72,
+      "avg_logprob": -0.1328,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "Next, we will review sources and sinks,",
+      "start": 173.79,
+      "duration": 2.76,
+      "avg_logprob": -0.1056,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "which represent the extract and the load",
+      "start": 176.55,
+      "duration": 3.24,
+      "avg_logprob": -0.1056,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "of your extract transform load or ETL pattern.",
+      "start": 179.79,
+      "duration": 4.32,
+      "avg_logprob": -0.1056,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "From there, we'll introduce schemas,",
+      "start": 184.11,
+      "duration": 2.62,
+      "avg_logprob": -0.1056,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "which give developers a way to express structured data",
+      "start": 186.73,
+      "duration": 3.4,
+      "avg_logprob": -0.1056,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "in their beam pipelines.",
+      "start": 190.13,
+      "duration": 2.32,
+      "avg_logprob": -0.1056,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "In the next module, we will cover state and timers.",
+      "start": 192.45,
+      "duration": 3.54,
+      "avg_logprob": -0.1056,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "These powerful primitives unlock new use cases",
+      "start": 195.99,
+      "duration": 2.72,
+      "avg_logprob": -0.1056,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "by giving developers fine-grained control",
+      "start": 198.71,
+      "duration": 2.72,
+      "avg_logprob": -0.1056,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "over in-flight data.",
+      "start": 201.43,
+      "duration": 2.06,
+      "avg_logprob": -0.1056,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "After we have laid the foundations of the Beam SDK,",
+      "start": 203.49,
+      "duration": 2.88,
+      "avg_logprob": -0.1121,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "we will discuss best practices and review common patterns",
+      "start": 206.37,
+      "duration": 3.48,
+      "avg_logprob": -0.1121,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "that maximize performance for your Dataflow pipelines.",
+      "start": 209.85,
+      "duration": 3.36,
+      "avg_logprob": -0.1121,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "We will dive into two domain-specific languages,",
+      "start": 213.21,
+      "duration": 3.36,
+      "avg_logprob": -0.1121,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "SQL and DataFrames.",
+      "start": 216.57,
+      "duration": 2.14,
+      "avg_logprob": -0.1121,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "We'll explore how SQL is implemented",
+      "start": 218.71,
+      "duration": 2.0,
+      "avg_logprob": -0.1121,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "with Beam and Dataflow, then examine Beam DataFrames,",
+      "start": 220.71,
+      "duration": 3.72,
+      "avg_logprob": -0.1121,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "an API that gives developers a similar interface",
+      "start": 224.43,
+      "duration": 3.46,
+      "avg_logprob": -0.1121,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "to the popular Pandas open source project.",
+      "start": 227.89,
+      "duration": 3.14,
+      "avg_logprob": -0.1121,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "Our last module will cover Beam Notebooks,",
+      "start": 231.03,
+      "duration": 2.44,
+      "avg_logprob": -0.1163,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "an interface for Python developers",
+      "start": 233.47,
+      "duration": 1.62,
+      "avg_logprob": -0.1163,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "to onboard onto the Beam SDK",
+      "start": 235.09,
+      "duration": 2.5,
+      "avg_logprob": -0.1163,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "and develop their pipelines iteratively",
+      "start": 237.59,
+      "duration": 2.22,
+      "avg_logprob": -0.1163,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "in a Jupyter Notebook environment.",
+      "start": 239.81,
+      "duration": 2.14,
+      "avg_logprob": -0.1163,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "We'll wrap up the course with a summary",
+      "start": 241.95,
+      "duration": 1.82,
+      "avg_logprob": -0.1163,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "of all the concepts covered.",
+      "start": 243.77,
+      "duration": 1.4,
+      "avg_logprob": -0.1163,
+      "no_speech_prob": 0.0005
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

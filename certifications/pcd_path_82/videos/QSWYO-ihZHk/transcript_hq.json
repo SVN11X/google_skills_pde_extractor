@@ -1,0 +1,1148 @@
+{
+  "language": "en",
+  "language_probability": 0.9997960925102234,
+  "segments": [
+    {
+      "text": "There are multiple ways to authenticate to Google Cloud APIs from an application.",
+      "start": 0.0,
+      "duration": 4.0,
+      "avg_logprob": -0.081,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "This diagram will help you choose which method you should use based on your situation.",
+      "start": 5.2,
+      "duration": 4.56,
+      "avg_logprob": -0.081,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "The first question that you need to answer is whether your application is running on Google",
+      "start": 9.76,
+      "duration": 3.84,
+      "avg_logprob": -0.081,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "Cloud. If your app is running on Google Cloud and your app is not running on Google Kubernetes",
+      "start": 13.6,
+      "duration": 5.04,
+      "avg_logprob": -0.081,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "Engine, there are two recommended methods for authentication. For development work in a local",
+      "start": 18.64,
+      "duration": 4.96,
+      "avg_logprob": -0.081,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "environment, you should use the gcloud auth application default login command to let the",
+      "start": 23.6,
+      "duration": 5.52,
+      "avg_logprob": -0.081,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "the application use your user credentials.",
+      "start": 29.12,
+      "duration": 3.04,
+      "avg_logprob": -0.0885,
+      "no_speech_prob": 0.0127
+    },
+    {
+      "text": "For applications that are not running in a local development environment, attach a service",
+      "start": 32.16,
+      "duration": 4.0,
+      "avg_logprob": -0.0885,
+      "no_speech_prob": 0.0127
+    },
+    {
+      "text": "account directly to the compute or serverless instance on Google Cloud.",
+      "start": 36.16,
+      "duration": 4.56,
+      "avg_logprob": -0.0885,
+      "no_speech_prob": 0.0127
+    },
+    {
+      "text": "If your application is running on GKE, workload identity is the best solution.",
+      "start": 40.72,
+      "duration": 5.56,
+      "avg_logprob": -0.0885,
+      "no_speech_prob": 0.0127
+    },
+    {
+      "text": "Workload identity allows workloads in your GKE clusters to impersonate IAM service accounts",
+      "start": 46.28,
+      "duration": 5.18,
+      "avg_logprob": -0.0885,
+      "no_speech_prob": 0.0127
+    },
+    {
+      "text": "to access Google Cloud APIs.",
+      "start": 51.46,
+      "duration": 2.54,
+      "avg_logprob": -0.0885,
+      "no_speech_prob": 0.0127
+    },
+    {
+      "text": "If you're not running your application on Google Cloud, you need to decide whether",
+      "start": 54.0,
+      "duration": 3.38,
+      "avg_logprob": -0.0885,
+      "no_speech_prob": 0.0127
+    },
+    {
+      "text": "Federation is possible.",
+      "start": 57.38,
+      "duration": 2.04,
+      "avg_logprob": -0.1297,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "You're able to set up Workload Identity Federation for",
+      "start": 59.42,
+      "duration": 2.46,
+      "avg_logprob": -0.1297,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "workloads running in other clouds or running on-premises",
+      "start": 61.88,
+      "duration": 2.98,
+      "avg_logprob": -0.1297,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "as long as the cloud provider or on-premises deployment can",
+      "start": 64.86,
+      "duration": 3.52,
+      "avg_logprob": -0.1297,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "generate an ID token.",
+      "start": 68.38,
+      "duration": 2.62,
+      "avg_logprob": -0.1297,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "Workload Identity Federation lets you exchange an external",
+      "start": 71.0,
+      "duration": 2.94,
+      "avg_logprob": -0.1297,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "provider token for a Google Cloud access token.",
+      "start": 73.94,
+      "duration": 3.72,
+      "avg_logprob": -0.1297,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "With that access token, you can impersonate a regular service",
+      "start": 77.66,
+      "duration": 3.06,
+      "avg_logprob": -0.1297,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "account and its permissions without requiring a service",
+      "start": 80.72,
+      "duration": 3.0,
+      "avg_logprob": -0.1297,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "account key.",
+      "start": 83.72,
+      "duration": 1.8,
+      "avg_logprob": -0.1297,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "If federation is not possible, your last resort",
+      "start": 85.52,
+      "duration": 2.82,
+      "avg_logprob": -0.1083,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "is to use service account keys.",
+      "start": 88.34,
+      "duration": 2.26,
+      "avg_logprob": -0.1083,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "Take great care to secure any service account",
+      "start": 90.6,
+      "duration": 2.36,
+      "avg_logprob": -0.1083,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "keys that are used.",
+      "start": 92.96,
+      "duration": 2.7,
+      "avg_logprob": -0.1083,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "Cloud Client Libraries use Application Default Credentials,",
+      "start": 95.66,
+      "duration": 3.6,
+      "avg_logprob": -0.1083,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "or ADC, to find your application's credentials",
+      "start": 99.26,
+      "duration": 3.22,
+      "avg_logprob": -0.1083,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "and let you access Google Cloud APIs.",
+      "start": 102.48,
+      "duration": 2.92,
+      "avg_logprob": -0.1083,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "ADC uses a specific process to search for the application",
+      "start": 105.4,
+      "duration": 3.4,
+      "avg_logprob": -0.1083,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "credentials.",
+      "start": 108.8,
+      "duration": 1.6,
+      "avg_logprob": -0.1083,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "Your code will not need to change",
+      "start": 110.4,
+      "duration": 1.56,
+      "avg_logprob": -0.1083,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "when you move it from your local development environment",
+      "start": 111.96,
+      "duration": 2.6,
+      "avg_logprob": -0.1083,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "to a Google Cloud service like Cloud Run or GKE.",
+      "start": 114.56,
+      "duration": 4.3,
+      "avg_logprob": -0.1174,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "Apps not running in Google Cloud can also use the same code.",
+      "start": 118.86,
+      "duration": 3.58,
+      "avg_logprob": -0.1174,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "ADC checks credential locations in the following order.",
+      "start": 122.44,
+      "duration": 3.68,
+      "avg_logprob": -0.1174,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "The existence of a Google application credentials",
+      "start": 126.12,
+      "duration": 2.82,
+      "avg_logprob": -0.1174,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "environment variable is checked first.",
+      "start": 128.94,
+      "duration": 3.02,
+      "avg_logprob": -0.1174,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "If the environment variable is set,",
+      "start": 131.96,
+      "duration": 2.0,
+      "avg_logprob": -0.1174,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "ADC will use the service account file",
+      "start": 133.96,
+      "duration": 2.16,
+      "avg_logprob": -0.1174,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "at the path specified by the environment variable.",
+      "start": 136.12,
+      "duration": 3.02,
+      "avg_logprob": -0.1174,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "If the environment variable isn't set,",
+      "start": 139.14,
+      "duration": 2.42,
+      "avg_logprob": -0.1174,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "ADC next checks a well-known location",
+      "start": 141.56,
+      "duration": 2.48,
+      "avg_logprob": -0.1174,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "for user credentials that are set using the G Cloud CLI.",
+      "start": 144.04,
+      "duration": 3.9,
+      "avg_logprob": -0.0916,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "Finally, ADC will use an attached service account.",
+      "start": 147.94,
+      "duration": 4.44,
+      "avg_logprob": -0.0916,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "Some services let you attach service accounts",
+      "start": 152.38,
+      "duration": 2.4,
+      "avg_logprob": -0.0916,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "to a specific resource on the service.",
+      "start": 154.78,
+      "duration": 2.7,
+      "avg_logprob": -0.0916,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "For example, Cloud Run allows the attachment",
+      "start": 157.48,
+      "duration": 2.4,
+      "avg_logprob": -0.0916,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "of a service account to a specific service or function.",
+      "start": 159.88,
+      "duration": 4.34,
+      "avg_logprob": -0.0916,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "ADC will use the service account attached to the service",
+      "start": 164.22,
+      "duration": 2.92,
+      "avg_logprob": -0.0916,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "or function.",
+      "start": 167.14,
+      "duration": 1.9,
+      "avg_logprob": -0.0916,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "If there is not a service account attached",
+      "start": 169.04,
+      "duration": 1.74,
+      "avg_logprob": -0.0916,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "to the specific resource, ADC will use the default service",
+      "start": 170.78,
+      "duration": 3.84,
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "account for the service being used,",
+      "start": 174.62,
+      "duration": 2.22,
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "like Compute Engine, GKE, or Cloud Run.",
+      "start": 176.84,
+      "duration": 4.26,
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "If no credentials are found during all these checks,",
+      "start": 181.1,
+      "duration": 2.98,
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "an error will be raised.",
+      "start": 184.08,
+      "duration": 2.38,
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "The example shows a Python function that automatically",
+      "start": 186.46,
+      "duration": 2.94,
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "finds the credentials.",
+      "start": 189.4,
+      "duration": 2.14,
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "The code makes an authenticated API request",
+      "start": 191.54,
+      "duration": 2.52,
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "without specifying credentials, so ADC",
+      "start": 194.06,
+      "duration": 3.02,
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "will search for the credentials.",
+      "start": 197.08,
+      "duration": 4.81,
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "Returning to our diagram, we explore each",
+      "start": 201.89,
+      "duration": 2.52,
+      "avg_logprob": -0.1081,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "of the authentication methods.",
+      "start": 204.41,
+      "duration": 2.1,
+      "avg_logprob": -0.1081,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "When you're using a local development environment,",
+      "start": 206.51,
+      "duration": 2.58,
+      "avg_logprob": -0.1081,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "you can use the gcloud cli command gcloud auth application",
+      "start": 209.09,
+      "duration": 4.26,
+      "avg_logprob": -0.1081,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "default login.",
+      "start": 213.35,
+      "duration": 1.98,
+      "avg_logprob": -0.1081,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "This command generates a JSON file containing user access",
+      "start": 215.33,
+      "duration": 3.3,
+      "avg_logprob": -0.1081,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "credentials and places it in the well-known location",
+      "start": 218.63,
+      "duration": 2.88,
+      "avg_logprob": -0.1081,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "for ADC to find.",
+      "start": 221.51,
+      "duration": 2.08,
+      "avg_logprob": -0.1081,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "These user access credentials allow the application",
+      "start": 223.59,
+      "duration": 2.54,
+      "avg_logprob": -0.1081,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "to make API calls with your user identity.",
+      "start": 226.13,
+      "duration": 2.94,
+      "avg_logprob": -0.1081,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "The JSON file is secure, does not include your password,",
+      "start": 229.07,
+      "duration": 3.3,
+      "avg_logprob": -0.1404,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "and is time bound.",
+      "start": 232.37,
+      "duration": 2.46,
+      "avg_logprob": -0.1404,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "If you have used the G Cloud CLI before,",
+      "start": 234.83,
+      "duration": 2.82,
+      "avg_logprob": -0.1404,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "you might be familiar with a similar command,",
+      "start": 237.65,
+      "duration": 2.58,
+      "avg_logprob": -0.1404,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "gcloud auth login.",
+      "start": 240.23,
+      "duration": 2.46,
+      "avg_logprob": -0.1404,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "G Cloud auth login uses your credentials",
+      "start": 242.69,
+      "duration": 2.36,
+      "avg_logprob": -0.1404,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "when you run G Cloud CLI commands,",
+      "start": 245.05,
+      "duration": 2.36,
+      "avg_logprob": -0.1404,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "but G Cloud auth application default login",
+      "start": 247.41,
+      "duration": 2.72,
+      "avg_logprob": -0.1404,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "uses your credentials when calling from your code.",
+      "start": 250.13,
+      "duration": 3.8,
+      "avg_logprob": -0.1404,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "The preferred way to call Google Cloud APIs from applications",
+      "start": 253.93,
+      "duration": 3.24,
+      "avg_logprob": -0.1404,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "running on Google Cloud Serverless products",
+      "start": 257.17,
+      "duration": 2.36,
+      "avg_logprob": -0.0944,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "or Compute Engine is to use attached service accounts.",
+      "start": 259.53,
+      "duration": 3.4,
+      "avg_logprob": -0.0944,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "When you run on a Compute Engine VM,",
+      "start": 264.27,
+      "duration": 2.52,
+      "avg_logprob": -0.0944,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "replace the default service account for the VM",
+      "start": 266.79,
+      "duration": 2.56,
+      "avg_logprob": -0.0944,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "with the service account created specifically",
+      "start": 269.35,
+      "duration": 2.02,
+      "avg_logprob": -0.0944,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "for the application.",
+      "start": 271.37,
+      "duration": 1.06,
+      "avg_logprob": -0.0944,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "That service account should be given",
+      "start": 273.31,
+      "duration": 1.78,
+      "avg_logprob": -0.0944,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "only the privileges needed by your application.",
+      "start": 275.09,
+      "duration": 4.47,
+      "avg_logprob": -0.0944,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "Similarly, when you deploy a service to Cloud Run",
+      "start": 279.56,
+      "duration": 3.38,
+      "avg_logprob": -0.0944,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "or create a function on Cloud Run Functions,",
+      "start": 282.94,
+      "duration": 2.98,
+      "avg_logprob": -0.0944,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "Attach a service account to the service or function.",
+      "start": 285.92,
+      "duration": 4.02,
+      "avg_logprob": -0.1105,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "Attaching a user-managed service account",
+      "start": 289.94,
+      "duration": 2.4,
+      "avg_logprob": -0.1105,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "is the preferred way to provide credentials",
+      "start": 292.34,
+      "duration": 2.0,
+      "avg_logprob": -0.1105,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "to ADC for production code that runs on Google Cloud.",
+      "start": 294.34,
+      "duration": 4.84,
+      "avg_logprob": -0.1105,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "If you're running your application in GKE,",
+      "start": 299.18,
+      "duration": 2.42,
+      "avg_logprob": -0.1105,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "workload identity is the recommended way",
+      "start": 301.6,
+      "duration": 2.2,
+      "avg_logprob": -0.1105,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "to access Google Cloud APIs in a secure and manageable way.",
+      "start": 303.8,
+      "duration": 4.92,
+      "avg_logprob": -0.1105,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "Workload identity allows a Kubernetes service account",
+      "start": 308.72,
+      "duration": 2.56,
+      "avg_logprob": -0.1105,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "in your GKE cluster to act as the IAM service account",
+      "start": 311.28,
+      "duration": 3.76,
+      "avg_logprob": -0.1105,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "when your application calls Google Cloud APIs.",
+      "start": 315.04,
+      "duration": 2.72,
+      "avg_logprob": -0.1107,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "Using Workload Identity lets you assign distinct,",
+      "start": 318.72,
+      "duration": 2.56,
+      "avg_logprob": -0.1107,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "fine-grained identities and authorization",
+      "start": 321.28,
+      "duration": 2.64,
+      "avg_logprob": -0.1107,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "for each application in your cluster.",
+      "start": 323.92,
+      "duration": 1.96,
+      "avg_logprob": -0.1107,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "Workload Identity will automatically exchange",
+      "start": 326.9,
+      "duration": 2.26,
+      "avg_logprob": -0.1107,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "Kubernetes service account tokens for IAM tokens",
+      "start": 329.16,
+      "duration": 3.64,
+      "avg_logprob": -0.1107,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "when calling Google Cloud APIs.",
+      "start": 332.8,
+      "duration": 1.9,
+      "avg_logprob": -0.1107,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "The first step for using Workload Identity",
+      "start": 336.0,
+      "duration": 2.22,
+      "avg_logprob": -0.1107,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "is to enable Workload Identity on your cluster.",
+      "start": 338.22,
+      "duration": 3.18,
+      "avg_logprob": -0.1107,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "You then allow the Kubernetes service account",
+      "start": 341.4,
+      "duration": 1.88,
+      "avg_logprob": -0.1107,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "to impersonate the IAM service account you have created.",
+      "start": 343.28,
+      "duration": 3.9,
+      "avg_logprob": -0.0925,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "ADC will manage the rest.",
+      "start": 347.18,
+      "duration": 2.22,
+      "avg_logprob": -0.0925,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "Sometimes you need to run applications",
+      "start": 349.4,
+      "duration": 1.6,
+      "avg_logprob": -0.0925,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "outside of Google Cloud, whether you're running",
+      "start": 351.0,
+      "duration": 2.22,
+      "avg_logprob": -0.0925,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "multi-cloud or on-premises.",
+      "start": 353.22,
+      "duration": 2.82,
+      "avg_logprob": -0.0925,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "Identity Federation for your workloads",
+      "start": 356.04,
+      "duration": 1.92,
+      "avg_logprob": -0.0925,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "lets you grant on-premises or multi-cloud workloads access",
+      "start": 357.96,
+      "duration": 3.2,
+      "avg_logprob": -0.0925,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "to Google Cloud APIs without requiring a service account",
+      "start": 361.16,
+      "duration": 3.12,
+      "avg_logprob": -0.0925,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "key.",
+      "start": 364.28,
+      "duration": 1.24,
+      "avg_logprob": -0.0925,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "Traditionally, applications running outside Google Cloud",
+      "start": 365.52,
+      "duration": 3.08,
+      "avg_logprob": -0.0925,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "have used service account keys for access.",
+      "start": 368.6,
+      "duration": 2.82,
+      "avg_logprob": -0.0925,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "Service account keys are powerful credentials",
+      "start": 371.42,
+      "duration": 2.3,
+      "avg_logprob": -0.1253,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "which can present a security risk",
+      "start": 373.72,
+      "duration": 1.84,
+      "avg_logprob": -0.1253,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "when they are not managed correctly.",
+      "start": 375.56,
+      "duration": 2.54,
+      "avg_logprob": -0.1253,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "Workload Identity Federation removes the need",
+      "start": 378.1,
+      "duration": 2.44,
+      "avg_logprob": -0.1253,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "for service account keys for external applications",
+      "start": 380.54,
+      "duration": 3.0,
+      "avg_logprob": -0.1253,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "that use an identity provider that supports OpenID Connect.",
+      "start": 383.54,
+      "duration": 4.56,
+      "avg_logprob": -0.1253,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "An OpenID Connect ID token can be",
+      "start": 388.1,
+      "duration": 2.34,
+      "avg_logprob": -0.1253,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "exchanged for a short-lived Google Cloud Access",
+      "start": 390.44,
+      "duration": 2.28,
+      "avg_logprob": -0.1253,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "token, which allows impersonation of an IAM",
+      "start": 392.72,
+      "duration": 2.76,
+      "avg_logprob": -0.1253,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "service account.",
+      "start": 395.48,
+      "duration": 1.68,
+      "avg_logprob": -0.1253,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "This process allows the external app",
+      "start": 397.16,
+      "duration": 1.68,
+      "avg_logprob": -0.1253,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "to call Google Cloud Services without having",
+      "start": 398.84,
+      "duration": 2.46,
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.005
+    },
+    {
+      "text": "to secure or rotate a service account key.",
+      "start": 401.3,
+      "duration": 3.58,
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.005
+    },
+    {
+      "text": "When you can't use Federation, you",
+      "start": 404.88,
+      "duration": 1.78,
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.005
+    },
+    {
+      "text": "might need to use a service account key",
+      "start": 406.66,
+      "duration": 1.74,
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.005
+    },
+    {
+      "text": "to provide external applications with access to Google Cloud",
+      "start": 408.4,
+      "duration": 2.96,
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.005
+    },
+    {
+      "text": "APIs.",
+      "start": 411.36,
+      "duration": 1.68,
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.005
+    },
+    {
+      "text": "Using service account keys really is a last resort.",
+      "start": 413.04,
+      "duration": 3.78,
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.005
+    },
+    {
+      "text": "If you must use service account keys,",
+      "start": 416.82,
+      "duration": 2.36,
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.005
+    },
+    {
+      "text": "make sure you're using the best security practices.",
+      "start": 419.18,
+      "duration": 4.24,
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.005
+    },
+    {
+      "text": "You should upload a public key for your service account",
+      "start": 423.42,
+      "duration": 2.54,
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.005
+    },
+    {
+      "text": "instead of downloading a private key created by Google.",
+      "start": 425.96,
+      "duration": 3.34,
+      "avg_logprob": -0.0947,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "You can use your own infrastructure",
+      "start": 429.3,
+      "duration": 1.94,
+      "avg_logprob": -0.0947,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "to generate a public and private key pair,",
+      "start": 431.24,
+      "duration": 2.52,
+      "avg_logprob": -0.0947,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "and then upload the public key to Google",
+      "start": 433.76,
+      "duration": 2.24,
+      "avg_logprob": -0.0947,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "and securely deliver the private key to your runtime",
+      "start": 436.0,
+      "duration": 2.44,
+      "avg_logprob": -0.0947,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "environment.",
+      "start": 438.44,
+      "duration": 1.28,
+      "avg_logprob": -0.0947,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "This leaves less chance of error when handling your private key.",
+      "start": 439.72,
+      "duration": 4.38,
+      "avg_logprob": -0.0947,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "Another best practice for service account keys",
+      "start": 444.1,
+      "duration": 2.36,
+      "avg_logprob": -0.0947,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "is to never embed them in program source code or binaries.",
+      "start": 446.46,
+      "duration": 4.32,
+      "avg_logprob": -0.0947,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "Keys can be extracted from binaries,",
+      "start": 450.78,
+      "duration": 2.3,
+      "avg_logprob": -0.0947,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "and source code might be hosted in repositories,",
+      "start": 453.08,
+      "duration": 2.94,
+      "avg_logprob": -0.0931,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "which makes keys more likely to be compromised.",
+      "start": 456.02,
+      "duration": 2.62,
+      "avg_logprob": -0.0931,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "Finally, ensure that your service accounts",
+      "start": 459.66,
+      "duration": 2.38,
+      "avg_logprob": -0.0931,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "follow the principle of least privilege.",
+      "start": 462.04,
+      "duration": 2.48,
+      "avg_logprob": -0.0931,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "Grant only the minimum set of permissions necessary",
+      "start": 464.52,
+      "duration": 2.88,
+      "avg_logprob": -0.0931,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "for the associated application.",
+      "start": 467.4,
+      "duration": 2.3,
+      "avg_logprob": -0.0931,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "If the service account key is somehow compromised,",
+      "start": 469.7,
+      "duration": 2.84,
+      "avg_logprob": -0.0931,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "you will limit the access for the bad actor.",
+      "start": 472.54,
+      "duration": 2.3,
+      "avg_logprob": -0.0931,
+      "no_speech_prob": 0.0007
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

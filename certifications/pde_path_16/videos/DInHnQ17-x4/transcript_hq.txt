@@ -1,0 +1,43 @@
+[0.1s] Classic templates have couple of challenges, value provider support for Beam IOTransforms
+[6.5s] and lack of support for dynamic DAC.
+[10.1s] Let us check each of them in detail.
+[12.8s] Pipeline options or compile time parameters.
+[15.5s] To make these options available to users while launching templates, pipeline options have
+[20.7s] to be converted to runtime parameters.
+[23.7s] The value provider interface allows the templates to accept runtime parameter values provided
+[29.3s] by end users.
+[31.6s] Value provided interface support has been added for several Google and non-Google IOs.
+[38.2s] But there are few open source IOs that lack value provided support, which means that pipelines
+[45.1s] developed using these IOs cannot be converted to classic templates.
+[50.8s] In classic templates, the pipeline graph gets built when the developer converts the pipeline
+[56.5s] into a template.
+[57.9s] Due to this, the shape of the graph
+[59.9s] cannot be changed based on user-provided options.
+[63.5s] An example would be if you developed a pipeline that
+[66.5s] consumes events from PubServe and would
+[69.0s] like to load these events either to BigQuery or Cloud Storage,
+[72.8s] depending on the user's choice at runtime.
+[75.7s] With classic templates, since the dynamic selection
+[78.5s] of sync node at template launch time is not possible,
+[82.5s] you need to create two separate variations of this template,
+[86.2s] one for writing to BigQuery and the other for Cloud Storage.
+[90.3s] To address these challenges, Google
+[92.6s] has built the next generation of templates
+[95.2s] referred to as Flex Templates.
+[97.7s] With Flex Templates, the pipeline developer
+[100.3s] packages the pipeline artifacts into Docker image
+[103.5s] and stages the image on Google Container Registry.
+[107.5s] In addition, the developer creates a metadata specification
+[111.1s] file on Cloud Storage.
+[113.2s] Users can launch a template referring
+[115.4s] to a metadata spec file stored on cloud storage
+[118.2s] by passing appropriate parameter values.
+[121.5s] Behind the scenes, the template launcher service
+[124.1s] reads the metadata spec file, downloads the Docker image,
+[127.3s] and invokes the pipeline using user-supplied values.
+[130.9s] It's important to note that with Flex Templates,
+[133.6s] the job graph is generated
+[135.5s] when the end user launches the templates,
+[138.0s] whereas with classic templates,
+[139.9s] the graph is generated when the templates are created.
+[143.5s] This distinction makes flex templates more flexible than classic templates.

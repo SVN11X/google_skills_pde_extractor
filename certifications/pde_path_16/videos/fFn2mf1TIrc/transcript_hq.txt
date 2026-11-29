@@ -1,0 +1,47 @@
+[0.3s] Hey there! My name is Omar Ismail, a solutions developer at Google Cloud. In this module,
+[7.4s] we talk about the different ways you can enhance security while running Dataflow.
+[12.5s] We discuss four security features in this module. Let us get started with data locality.
+[19.6s] Data locality ensures that all data and metadata stay in one region. When you launch a Dataflow job,
+[26.4s] A backend exists in a Google managed project that deploys and controls your pipeline.
+[32.2s] As we discussed in the IAM module, the Dataflow service account communicates between your project
+[38.6s] and the Dataflow backend. The Dataflow backend exists in a few regions across the globe and
+[44.5s] can be different from the region in which your workers run. What metadata is transferred between
+[50.0s] your project and the regional endpoint? There are regular health checks from the workers,
+[55.5s] workers requesting a work item, and the regional endpoint responding with a work item,
+[61.2s] the worker item status, and autoscaling events. Unexpected events are also transferred to the
+[69.0s] regional endpoint. For example, unhandled exceptions in user code, jobs that failed
+[75.2s] to launch because of permissions, worker item failures, and errors from another related system,
+[82.2s] such as Compute Engine. These items are stored at the regional endpoint and are visible to you
+[88.3s] on the Dataflow UI, along with any other info you see in the UI, such as pipeline parameter values,
+[95.6s] job name, job ID, and start time. There are a couple of reasons for specifying a regional endpoint.
+[103.7s] The first is to support your project's security and compliance needs. For example, if you work
+[110.0s] for a bank in certain countries, regulatory rules mandate that data does not leave the
+[115.5s] country of operation.
+[117.5s] These rules can be met by specifying the regional endpoint.
+[121.9s] You can also specify a regional endpoint to minimize network latency and network transport
+[127.3s] costs.
+[128.3s] If your pipeline sources, sinks, and staging locations are all in the same region, you
+[133.2s] will not be charged for network egress because all the info remains in the same region.
+[138.7s] If you have a pipeline with workers in North America Northeast and its regional endpoint
+[144.0s] is set to US Central 1, your network egress charge will increase because of the metadata
+[149.7s] that is transferred between your project and the regional endpoint.
+[153.7s] In the next couple of slides, we will show you how to specify the regional endpoint you
+[158.8s] want the dataflow service to run in.
+[161.7s] If you want to use a supported regional endpoint and have no zone preference within the region,
+[168.4s] Specify the region flag only.
+[171.0s] In this case, the regional endpoint automatically selects the best zone based on available capacity.
+[178.2s] In Apache Beam 2.15 and greater, specifying this flag is mandatory.
+[184.6s] If you need worker processing to occur in a specific zone of a region that has a regional
+[189.4s] endpoint, specify both region and worker zone flags.
+[194.4s] Use the region flag to specify the regional endpoint, and use the worker zone flag to
+[199.6s] specify the specific zone within that region.
+[204.3s] If you need worker processing to occur in a specific region that does not have a regional
+[209.1s] endpoint, specify both region and worker region flags.
+[214.6s] Use the region flag to specify the supported regional endpoint that is closest to the region
+[220.1s] where the worker processing must occur.
+[223.7s] Use worker region flag to specify a region where worker processing must occur.
+[229.7s] Compared to the scenarios on the two previous slides, specifying a different region for
+[234.5s] the regional endpoint and the worker has the potential to create greater latency.
+[240.2s] It is important to note that even if no regional endpoint exists in a region you want your
+[245.6s] data to be kept in, only metadata is transferred.
+[249.4s] Your application data stays in that region.

@@ -1,0 +1,364 @@
+{
+  "language": "en",
+  "language_probability": 0.9957695007324219,
+  "segments": [
+    {
+      "text": "In the last but not least part of this module, let's discover how we can also leverage another",
+      "start": 0.16,
+      "duration": 5.44,
+      "avg_logprob": -0.1227,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "API used widely, DataFrames. The Apache Beam Python SDK provides a DataFrame API for working",
+      "start": 5.6,
+      "duration": 7.12,
+      "avg_logprob": -0.1227,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "with Pandas-like DataFrame objects. The feature lets you convert a P collection to a DataFrame",
+      "start": 12.72,
+      "duration": 6.48,
+      "avg_logprob": -0.1227,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "and then interact with the DataFrame using the standard methods available on the Pandas",
+      "start": 19.2,
+      "duration": 4.32,
+      "avg_logprob": -0.1227,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "DataFrame API, like the example in the slides adding up total prices grouped by recipe.",
+      "start": 23.52,
+      "duration": 5.76,
+      "avg_logprob": -0.1227,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "The DataFrame API is built on top of the Pandas implementation,",
+      "start": 30.0,
+      "duration": 4.0,
+      "avg_logprob": -0.0814,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "and Pandas DataFrame methods are invoked on subsets of the datasets in parallel.",
+      "start": 34.64,
+      "duration": 4.64,
+      "avg_logprob": -0.0814,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "The big difference between Beam DataFrames and Pandas DataFrames",
+      "start": 39.92,
+      "duration": 4.0,
+      "avg_logprob": -0.0814,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "is that operations are deferred by the Beam API to support the Beam parallel processing model.",
+      "start": 43.92,
+      "duration": 6.4,
+      "avg_logprob": -0.0814,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "You can think of Beam DataFrames as a domain-specific language for Beam pipelines,",
+      "start": 50.32,
+      "duration": 5.6,
+      "avg_logprob": -0.0814,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "similar to beam sql dataframes is a dsl built into the beam python sdk using this dsl you can",
+      "start": 55.92,
+      "duration": 8.88,
+      "avg_logprob": -0.0778,
+      "no_speech_prob": 0.0057
+    },
+    {
+      "text": "create pipelines without referring standard beam constructs like produce and combine per keys",
+      "start": 64.8,
+      "duration": 6.32,
+      "avg_logprob": -0.0778,
+      "no_speech_prob": 0.0057
+    },
+    {
+      "text": "the beam dataframe api is intended to provide access to a familiar programming interface",
+      "start": 71.92,
+      "duration": 6.16,
+      "avg_logprob": -0.0778,
+      "no_speech_prob": 0.0057
+    },
+    {
+      "text": "within a beam pipeline in some cases the dataframe api can also improve pipeline efficiency",
+      "start": 78.08,
+      "duration": 7.28,
+      "avg_logprob": -0.0778,
+      "no_speech_prob": 0.0057
+    },
+    {
+      "text": "by deferring to the highly efficient vectorized Pandas implementation.",
+      "start": 85.36,
+      "duration": 4.72,
+      "avg_logprob": -0.1444,
+      "no_speech_prob": 0.0073
+    },
+    {
+      "text": "Let's introduce the first primitive, groupby. The more primitive groupby-key,",
+      "start": 90.08,
+      "duration": 5.6,
+      "avg_logprob": -0.1444,
+      "no_speech_prob": 0.0073
+    },
+    {
+      "text": "combine-per-key, and tuple-combine-fn are significantly more verbose and less intuitive.",
+      "start": 95.68,
+      "duration": 6.64,
+      "avg_logprob": -0.1444,
+      "no_speech_prob": 0.0073
+    },
+    {
+      "text": "You've already seen some examples of this when we cover schemas with the Java SDK.",
+      "start": 103.2,
+      "duration": 4.64,
+      "avg_logprob": -0.1444,
+      "no_speech_prob": 0.0073
+    },
+    {
+      "text": "A group-by operation involves some combination of splitting the object, applying a function,",
+      "start": 107.84,
+      "duration": 10.48,
+      "avg_logprob": -0.1719,
+      "no_speech_prob": 0.0134
+    },
+    {
+      "text": "and combining the results.",
+      "start": 118.32,
+      "duration": 2.56,
+      "avg_logprob": -0.1719,
+      "no_speech_prob": 0.0134
+    },
+    {
+      "text": "These can be used to group large amounts of data and compute operations on these groups",
+      "start": 120.88,
+      "duration": 5.32,
+      "avg_logprob": -0.1719,
+      "no_speech_prob": 0.0134
+    },
+    {
+      "text": "using an arbitrary expression like the example above, producing the expected results.",
+      "start": 126.2,
+      "duration": 5.3,
+      "avg_logprob": -0.1719,
+      "no_speech_prob": 0.0134
+    },
+    {
+      "text": "It's also possible to use the DataFrame API by passing a function to DataFrameTransform.",
+      "start": 131.5,
+      "duration": 7.1,
+      "avg_logprob": -0.1427,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "DataFrameTransform is similar to SQLTransform from the Beam SQL DSL that we introduced before.",
+      "start": 138.6,
+      "duration": 7.14,
+      "avg_logprob": -0.1427,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "Where SQLTransform translates a SQL query to a PTransform, a DataFrameTransform is a",
+      "start": 145.74,
+      "duration": 5.24,
+      "avg_logprob": -0.1427,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "PTransform that applies a function that takes and returns DataFrames.",
+      "start": 150.98,
+      "duration": 4.52,
+      "avg_logprob": -0.1427,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "A DataFrameTransform can be particularly useful if you have a standalone function that can",
+      "start": 155.5,
+      "duration": 5.26,
+      "avg_logprob": -0.1427,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "be called both on BIM and on ordinary Pandas data frames.",
+      "start": 160.76,
+      "duration": 5.76,
+      "avg_logprob": -0.1949,
+      "no_speech_prob": 0.0131
+    },
+    {
+      "text": "DataFrameTransform can accept and return multiple P-collections by name and by keyword, as shown",
+      "start": 166.52,
+      "duration": 6.96,
+      "avg_logprob": -0.1949,
+      "no_speech_prob": 0.0131
+    },
+    {
+      "text": "in the following examples.",
+      "start": 173.48,
+      "duration": 2.64,
+      "avg_logprob": -0.1949,
+      "no_speech_prob": 0.0131
+    },
+    {
+      "text": "This last slide demonstrates how simple it is to convert P-collections to BIM data frames",
+      "start": 176.12,
+      "duration": 6.66,
+      "avg_logprob": -0.1949,
+      "no_speech_prob": 0.0131
+    },
+    {
+      "text": "and vice versa.",
+      "start": 182.78,
+      "duration": 2.26,
+      "avg_logprob": -0.1949,
+      "no_speech_prob": 0.0131
+    },
+    {
+      "text": "data frames are deferred, like the rest of the BIM API, as a result, there are some limitations",
+      "start": 185.04,
+      "duration": 6.4,
+      "avg_logprob": -0.1221,
+      "no_speech_prob": 0.0091
+    },
+    {
+      "text": "on what you can do with BIM data frames, compared to the standard Pandas implementation.",
+      "start": 191.44,
+      "duration": 4.8,
+      "avg_logprob": -0.1221,
+      "no_speech_prob": 0.0091
+    },
+    {
+      "text": "Again, because all operations are deferred, the result of a given operation might not be",
+      "start": 197.12,
+      "duration": 4.88,
+      "avg_logprob": -0.1221,
+      "no_speech_prob": 0.0091
+    },
+    {
+      "text": "available for control flow or interactive visualizations. For example, you can compute",
+      "start": 202.0,
+      "duration": 5.84,
+      "avg_logprob": -0.1221,
+      "no_speech_prob": 0.0091
+    },
+    {
+      "text": "some but you can't branch on the result result columns must be computable without access to data",
+      "start": 207.84,
+      "duration": 8.56,
+      "avg_logprob": -0.0997,
+      "no_speech_prob": 0.0185
+    },
+    {
+      "text": "for example you can't use transpose also p collections in beam are inherently unordered",
+      "start": 216.4,
+      "duration": 7.28,
+      "avg_logprob": -0.0997,
+      "no_speech_prob": 0.0185
+    },
+    {
+      "text": "so pandas operations that are sensitive to the ordering of rows are unsupported for example",
+      "start": 223.68,
+      "duration": 6.4,
+      "avg_logprob": -0.0997,
+      "no_speech_prob": 0.0185
+    },
+    {
+      "text": "order-sensitive operations such as shift, commmax, commune, head, and tail are not supported.",
+      "start": 230.08,
+      "duration": 7.68,
+      "avg_logprob": -0.1587,
+      "no_speech_prob": 0.0054
+    },
+    {
+      "text": "With BIM data frames, computation doesn't take place until the pipeline runs.",
+      "start": 239.04,
+      "duration": 5.28,
+      "avg_logprob": -0.1587,
+      "no_speech_prob": 0.0054
+    },
+    {
+      "text": "Before that, only the shape or schema of the result is known, meaning that you can work with",
+      "start": 244.32,
+      "duration": 6.08,
+      "avg_logprob": -0.1587,
+      "no_speech_prob": 0.0054
+    },
+    {
+      "text": "the names and types of the columns, but not the result data itself. Here we can see the hello world",
+      "start": 250.4,
+      "duration": 6.8,
+      "avg_logprob": -0.1587,
+      "no_speech_prob": 0.0054
+    },
+    {
+      "text": "example in data processing, counting words. We first need to map the source data to a schema",
+      "start": 257.2,
+      "duration": 7.2,
+      "avg_logprob": -0.0944,
+      "no_speech_prob": 0.0065
+    },
+    {
+      "text": "to be able to see these more expressive APIs. We then need to convert to DataFrame before we",
+      "start": 264.4,
+      "duration": 7.04,
+      "avg_logprob": -0.0944,
+      "no_speech_prob": 0.0065
+    },
+    {
+      "text": "can apply a groupBy function to aggregate the sum by word to obtain the word count.",
+      "start": 271.44,
+      "duration": 5.28,
+      "avg_logprob": -0.0944,
+      "no_speech_prob": 0.0065
+    },
+    {
+      "text": "And lastly, like in Pandas DataFrame, we can directly save the results with",
+      "start": 277.44,
+      "duration": 4.56,
+      "avg_logprob": -0.0944,
+      "no_speech_prob": 0.0065
+    },
+    {
+      "text": "with the toCSB method.",
+      "start": 282.0,
+      "duration": 3.26,
+      "avg_logprob": -0.3077,
+      "no_speech_prob": 0.0328
+    },
+    {
+      "text": "Finally, data frames can also be converted back",
+      "start": 285.26,
+      "duration": 3.58,
+      "avg_logprob": -0.3077,
+      "no_speech_prob": 0.0328
+    },
+    {
+      "text": "to schema P collections.",
+      "start": 288.84,
+      "duration": 1.88,
+      "avg_logprob": -0.3077,
+      "no_speech_prob": 0.0328
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

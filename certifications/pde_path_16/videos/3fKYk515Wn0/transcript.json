@@ -1,0 +1,103 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Doofens play an important role in dataflow pipelines.",
+      "start": 0.0,
+      "duration": 3.44
+    },
+    {
+      "text": "They allow users to transform each input element.",
+      "start": 3.44,
+      "duration": 2.9600000000000004
+    },
+    {
+      "text": "In this section, we'll explore how we can",
+      "start": 7.12,
+      "duration": 2.7199999999999998
+    },
+    {
+      "text": "leverage the lifecycle of Doofen objects for micro batching if required.",
+      "start": 9.84,
+      "duration": 4.880000000000001
+    },
+    {
+      "text": "It's common to invoke external APIs as part of your pipeline.",
+      "start": 15.36,
+      "duration": 4.400000000000002
+    },
+    {
+      "text": "While working on big data use cases, it is easy to overwhelm an external service endpoint",
+      "start": 20.72,
+      "duration": 6.880000000000003
+    },
+    {
+      "text": "if you make a single call for each element flowing through the system,",
+      "start": 27.68,
+      "duration": 4.479999999999997
+    },
+    {
+      "text": "especially if you haven't applied any reducing functions.",
+      "start": 32.96,
+      "duration": 4.32
+    },
+    {
+      "text": "If you remember what we covered in the Beam Concepts review module,",
+      "start": 38.72,
+      "duration": 5.1200000000000045
+    },
+    {
+      "text": "you will remember this is what the lifecycle of a Doofen looks like.",
+      "start": 43.84,
+      "duration": 4.559999999999995
+    },
+    {
+      "text": "We recommend batching calls to external systems by leveraging start bundle and finish bundle,",
+      "start": 49.2,
+      "duration": 7.68
+    },
+    {
+      "text": "lifecycle elements. The code snippets here shows",
+      "start": 56.88,
+      "duration": 4.479999999999997
+    },
+    {
+      "text": "pseudocode to override start bundle and finish bundle functions of Doofen.",
+      "start": 61.36,
+      "duration": 5.200000000000003
+    },
+    {
+      "text": "For micro batching, you can initialize or reset the batch in start bundle",
+      "start": 67.92,
+      "duration": 5.280000000000001
+    },
+    {
+      "text": "and commit it in the finish bundle function.",
+      "start": 73.2,
+      "duration": 3.9200000000000017
+    },
+    {
+      "text": "Remember, depending on runner implementation,",
+      "start": 77.76,
+      "duration": 3.280000000000001
+    },
+    {
+      "text": "start bundle and finish bundle may be called multiple times.",
+      "start": 81.04,
+      "duration": 3.1999999999999886
+    },
+    {
+      "text": "To process more than one bundle, it is important to reset variables appropriately",
+      "start": 85.2,
+      "duration": 7.280000000000001
+    },
+    {
+      "text": "while using lifecycle functions of Doofen.",
+      "start": 92.48,
+      "duration": 3.200000000000003
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

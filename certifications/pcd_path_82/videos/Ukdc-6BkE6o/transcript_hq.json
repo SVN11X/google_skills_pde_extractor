@@ -1,0 +1,49 @@
+{
+  "language": "en",
+  "language_probability": 0.9989222288131714,
+  "segments": [
+    {
+      "text": "Welcome to Module 1 of Service Orchestration and Choreography on Google Cloud, Introduction",
+      "start": 0.77,
+      "duration": 6.42,
+      "avg_logprob": -0.1515,
+      "no_speech_prob": 0.0056
+    },
+    {
+      "text": "to Microservices.",
+      "start": 7.19,
+      "duration": 2.28,
+      "avg_logprob": -0.1515,
+      "no_speech_prob": 0.0056
+    },
+    {
+      "text": "In this module, you learn about microservices, an architectural style for developing applications.",
+      "start": 9.47,
+      "duration": 6.76,
+      "avg_logprob": -0.1515,
+      "no_speech_prob": 0.0056
+    },
+    {
+      "text": "We discuss the benefits you gain by developing your applications using microservices.",
+      "start": 16.23,
+      "duration": 5.96,
+      "avg_logprob": -0.1515,
+      "no_speech_prob": 0.0056
+    },
+    {
+      "text": "We also discuss some challenges that a microservices architecture can introduce.",
+      "start": 22.19,
+      "duration": 4.1,
+      "avg_logprob": -0.2709,
+      "no_speech_prob": 0.0013
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

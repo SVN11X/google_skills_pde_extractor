@@ -1,0 +1,263 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "text": "En los videos previos, aprendiste sobre cómo usar estados y timers para implementar transformaciones estados.",
+      "start": 0.0,
+      "duration": 6.76
+    },
+    {
+      "text": "Recuerda, hay dos tipos de timers disponibles en Apachebin.",
+      "start": 6.76,
+      "duration": 4.460000000000001
+    },
+    {
+      "text": "Los timers de tiempo procesos son buenos para implementar tie-outs",
+      "start": 11.22,
+      "duration": 3.8199999999999985
+    },
+    {
+      "text": "y los timers de tiempo eventos son buenos para output basados en completidad de data.",
+      "start": 15.04,
+      "duration": 5.260000000000002
+    },
+    {
+      "text": "El tiempo en el tiempo procesado es relativamente a los mensajes previos",
+      "start": 20.3,
+      "duration": 4.859999999999999
+    },
+    {
+      "text": "y tendrás output periódicos basados en ese tiempo relativamente.",
+      "start": 25.16,
+      "duration": 4.600000000000001
+    },
+    {
+      "text": "Los timers de tiempo eventos son basados en los timestamps de los procesos de mensajes.",
+      "start": 29.98,
+      "duration": 4.739999999999998
+    },
+    {
+      "text": "Si quieres asegurar que estás emitiendo output cuando la data es completa",
+      "start": 34.72,
+      "duration": 5.140000000000001
+    },
+    {
+      "text": "y no tienes más data, entonces utilijas los timers de tiempo eventos.",
+      "start": 39.86,
+      "duration": 4.020000000000003
+    },
+    {
+      "text": "Acabar de vernos con los timers de tiempo eventos,",
+      "start": 43.88,
+      "duration": 2.4199999999999946
+    },
+    {
+      "text": "siempre asegúrate de aclarar el estado después de emitir el output.",
+      "start": 46.3,
+      "duration": 5.420000000000002
+    },
+    {
+      "text": "Si dejaste el estado detrás, la función tendrá que esperar para nuevo data",
+      "start": 51.72,
+      "duration": 5.160000000000004
+    },
+    {
+      "text": "y que consumirá recursos en tu pipeline.",
+      "start": 56.88,
+      "duration": 3.0
+    },
+    {
+      "text": "En resumen, para las latencias shortas y predictibles",
+      "start": 59.88,
+      "duration": 3.1999999999999957
+    },
+    {
+      "text": "con los resultados completos de tiempo de procesos,",
+      "start": 63.08,
+      "duration": 4.640000000000001
+    },
+    {
+      "text": "para los output completos con las latencias posibles, utilijas los timers de tiempo eventos.",
+      "start": 67.72,
+      "duration": 6.359999999999999
+    },
+    {
+      "text": "Dependiendo del tipo de estado que quieres acumular,",
+      "start": 74.08,
+      "duration": 3.6000000000000085
+    },
+    {
+      "text": "puedes usar un tipo diferente de variables de estado.",
+      "start": 77.68,
+      "duration": 3.3599999999999994
+    },
+    {
+      "text": "El estado de valor es genético, puede obtener algún tipo de valor de algún tipo.",
+      "start": 81.04,
+      "duration": 5.799999999999997
+    },
+    {
+      "text": "Si quieres añadir varios elementos, utilijas un estado de valor de un estado más eficientemente.",
+      "start": 86.84,
+      "duration": 5.560000000000002
+    },
+    {
+      "text": "Un estado de valor retrasará los objetos que fueron añadidos anteriormente,",
+      "start": 92.4,
+      "duration": 3.0
+    },
+    {
+      "text": "pero con no garantía de orden.",
+      "start": 95.4,
+      "duration": 2.5
+    },
+    {
+      "text": "Dependiendo de objetos a un estado de valor, es muy rápido.",
+      "start": 97.9,
+      "duration": 3.339999999999989
+    },
+    {
+      "text": "Para cualquier tipo de agregación que es asociativa y commutativa,",
+      "start": 101.24,
+      "duration": 4.400000000000006
+    },
+    {
+      "text": "es mejor usar el estado de combinación.",
+      "start": 105.64,
+      "duration": 2.1599999999999966
+    },
+    {
+      "text": "Y si quieres mantener un set de valores, un map de diccionario,",
+      "start": 107.8,
+      "duration": 4.200000000000003
+    },
+    {
+      "text": "utilijas el estado de valor de un mapa.",
+      "start": 112.0,
+      "duration": 1.5999999999999943
+    },
+    {
+      "text": "Con un mapa, tienes acceso a randomes, dices un key.",
+      "start": 113.6,
+      "duration": 2.8400000000000034
+    },
+    {
+      "text": "Un mapa de estado es más eficientemente que otros variables de estado de valor retrasado de especies específicos.",
+      "start": 116.64,
+      "duration": 5.400000000000006
+    },
+    {
+      "text": "Finalmente, el estado de set.",
+      "start": 122.04,
+      "duration": 2.0999999999999943
+    },
+    {
+      "text": "Available en el modelo de programación de Apache Vim, pero no apoyado en el flow de data.",
+      "start": 124.14,
+      "duration": 4.499999999999986
+    },
+    {
+      "text": "Puedes usar el estado de valor de base, para propuestas similares.",
+      "start": 128.64,
+      "duration": 5.25
+    },
+    {
+      "text": "En un resumen, los timers y el estado ofrecen muchas nuevas posibilidades para tus funciones.",
+      "start": 133.89,
+      "duration": 5.200000000000017
+    },
+    {
+      "text": "Puedes implementar los resultados de triggers domain específicos,",
+      "start": 139.09,
+      "duration": 3.5999999999999943
+    },
+    {
+      "text": "no solo en el tiempo, pero en lo que piensas.",
+      "start": 142.69,
+      "duration": 3.9000000000000057
+    },
+    {
+      "text": "Hay también aplicaciones para lentamente cambiar las dimensiones, cuando tengas un table de dimensiones",
+      "start": 146.59,
+      "duration": 4.799999999999983
+    },
+    {
+      "text": "y solo un referencia a cada dimensione en una gran colección de data.",
+      "start": 151.39,
+      "duration": 3.8000000000000114
+    },
+    {
+      "text": "¿Cómo te updates tu gran colección de data cuando la dimensión cambia?",
+      "start": 155.19,
+      "duration": 4.199999999999989
+    },
+    {
+      "text": "Sí, con los timers y el estado.",
+      "start": 159.39,
+      "duration": 2.4000000000000057
+    },
+    {
+      "text": "Joines en streaming o joining all the elements of a graph",
+      "start": 161.79,
+      "duration": 3.0
+    },
+    {
+      "text": "with all the elements of another graph, asociado by click.",
+      "start": 164.79,
+      "duration": 4.599999999999994
+    },
+    {
+      "text": "También puedes aplicar los timers y el estado, para implementar una logica joint.",
+      "start": 169.39,
+      "duration": 3.700000000000017
+    },
+    {
+      "text": "En cualquier situación en la que necesitas el control de cómo la agregación de los elementos",
+      "start": 173.09,
+      "duration": 4.799999999999983
+    },
+    {
+      "text": "es terminada, los timers y el estado permiten implementar una logica específica y complexa.",
+      "start": 177.89,
+      "duration": 5.700000000000017
+    },
+    {
+      "text": "En general, cualquier funcionario que se aplica por la quita,",
+      "start": 183.59,
+      "duration": 3.9000000000000057
+    },
+    {
+      "text": "puede ser expresado como los timers y el estado.",
+      "start": 187.49,
+      "duration": 3.5999999999999943
+    },
+    {
+      "text": "Los timers y el estado son un futuro muy poderoso de Apache Vim.",
+      "start": 191.09,
+      "duration": 4.400000000000006
+    },
+    {
+      "text": "Puedes implementar el logica complexa en función de la función",
+      "start": 195.49,
+      "duration": 3.0
+    },
+    {
+      "text": "y hacer mucho más que solo maplar y filtrar.",
+      "start": 198.49,
+      "duration": 3.299999999999983
+    },
+    {
+      "text": "Podríamos decir que el limitado de las diferencias",
+      "start": 201.79,
+      "duration": 2.700000000000017
+    },
+    {
+      "text": "puedes hacer con la imaginación de los timers y el estado.",
+      "start": 204.49,
+      "duration": 3.1999999999999886
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

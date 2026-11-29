@@ -1,0 +1,113 @@
+[0.5s] With Windows, you decide where you put the message.
+[4.0s] But you now need to make another additional decision.
+[7.1s] When is the window going to emit the results?
+[10.3s] At the first glance, you may decide just to emit the results when the window closes.
+[14.6s] This is very intuitive if you have fixed windows.
+[18.1s] But in other situations, like session windows, it might not be so obvious.
+[23.0s] In addition to this, you will also receive late data, so you need to decide how to trigger
+[27.7s] output in the case of late data. But how is late data defined? If you are windowing by event time,
+[34.9s] your messages will be within the boundaries of the window. How do you decide if a message is late?
+[40.8s] Or that you have waited long enough for late data? This is where the concept of a watermark
+[47.2s] becomes useful. Let's focus on how windows work when there is no latency and no late data.
+[54.4s] In an ideal world, if there were no latency and everything was instantaneous,
+[59.1s] then these fixed time windows would just flash at the close of the window.
+[63.2s] At the very microsecond that the time H2 begins, a one-minute window terminates
+[70.4s] and flashes all the data. But this is only if there is no latency.
+[75.6s] But in the real world, in streaming pipelines, the order of our data will be altered.
+[81.9s] Even if you receive data in perfect order when it is processed in the pipeline in a distributed
+[87.3s] system, different messages will take different processing times, and that order will be lost.
+[93.6s] How can you decide that the window can be closed if the data is out of order?
+[98.8s] How can you be sure that no further and ordered messages will be received?
+[104.0s] In streaming pipelines, there are two dimensions of time. The relationship between the two
+[109.2s] defines what is called the watermark. The watermark is the relationship between the
+[114.6s] processing timestamp and the event timestamp. The processing timestamp is the moment the message
+[120.6s] arrives at the pipeline. Ideally, both should be the same with no delays. However,
+[128.4s] this rarely happens. There are always delays, latencies and so on. Any message that arrives
+[134.1s] before the watermark is said to be early. This happens too. If it arrives right after at the
+[140.7s] watermark, it's said to be on time. And if it arrives later, then it is late data.
+[147.2s] So the watermark is what defines whether a message is early or late.
+[151.7s] The watermark cannot be calculated because it depends on messages we have not yet seen.
+[157.1s] So Dataflow estimates the watermark as the oldest time stamp waiting to be processed.
+[163.3s] This estimation is continuously updated with every new message that is received.
+[168.8s] Now, why do you need to keep two dimensions of time and a watermark definition?
+[174.4s] Let's see how watermarks help decide when a window is complete
+[178.2s] and you can proceed with your calculations.
+[182.7s] In a real-world setting, data will always arrive with some lag time.
+[187.1s] This lag time is the difference between when the data was expected
+[190.9s] and when the data is actually arriving. This deviation from the ideal expectation is what
+[196.2s] we call the watermark. Data4 will keep track of the lag of every message, and will try to predict
+[202.5s] the value of the watermark lag in the future. When the timestamp of the last message is after
+[209.3s] or at the value of the watermark, then it means that the window can be considered complete.
+[215.3s] Any message received after this moment will be considered late.
+[220.2s] In this example, data 1 is late, because it is arriving much later than
+[225.3s] when it was expected. That is, it is arriving much later than the watermark.
+[230.6s] So data is only late when it is compared to the watermark. It doesn't make sense to talk about
+[235.2s] late data unless we have a watermark. DataFlow will wait until the watermark is
+[240.4s] trespass to close the window. It actually waits for some additional time, as a form of buffer.
+[246.2s] But after that, the window is flashed and the result is emitted.
+[250.4s] Any message coming after this moment will be considered late.
+[254.8s] You will need to make a decision about what to do with late data.
+[258.0s] The default behavior is to drop late data. But as you will see in the triggers section,
+[264.2s] you can choose to wait for late data and emit results again if there are any late messages.
+[270.4s] When you run a streaming pipeline in Dataflow, the job metrics page in Dataflow contains some details about the watermark values.
+[277.4s] The data freshness metric is actually related to the watermark of your input data.
+[282.4s] When you are processing fresh data, the data freshness metric value decreases when the window is closed, and those messages are considered now fully processed.
+[292.4s] Data has not waited until it starts being processed by Dataflow.
+[297.4s] In these situations, the watermark will be close to real time.
+[302.4s] Data freshness is the difference between real time and the timestamp of the oldest message waiting to be processed.
+[308.4s] The watermark is actually the timestamp of the oldest message that has not been processed yet.
+[313.4s] So data freshness is a measurement of how far the oldest message is far from the current moment.
+[319.4s] When you see a monotonically increasing value, it means that data has to wait at the input for more time,
+[326.4s] waiting to start to be processed.
+[329.8s] There could be two reasons for the additional wait.
+[332.0s] It could be because your pipeline
+[333.3s] is busy processing messages,
+[335.6s] or it could be because the input has increased very quickly
+[338.9s] and data is accumulating at the input,
+[341.1s] or it could be because of both.
+[343.4s] How can we distinguish between both situations?
+[346.2s] For that, system latency is a useful metric.
+[349.6s] System latency measures the time it takes
+[352.2s] to fully process a message.
+[354.1s] This includes any waiting time in the input source.
+[356.8s] If for some reason the pipeline needs more time
+[359.6s] to process a message, then system latency will increase.
+[363.7s] For instance, because the pipeline is busy
+[365.7s] processing a complex message.
+[368.2s] When system latency keeps increasing
+[371.0s] and data freshness keeps increasing too,
+[374.0s] it means that the pipeline cannot process more messages
+[377.0s] until it does not finish processing the current messages.
+[380.5s] You are not necessarily receiving a lot of more messages.
+[383.7s] The pipeline is just taking longer to process the current messages.
+[388.1s] But if system latency remains constant or reduces, and does not monotonically increase,
+[395.0s] and data freshness value is monotonically increasing, that could be because there are
+[400.4s] many more messages at the input.
+[402.9s] For instance, we have received like a peak at the input.
+[405.9s] The pipeline keeps processing data at the same pace, so latency doesn't increase system
+[410.6s] latency, but unless Dataflow adds more workers to the pipeline, it will not be able to catch
+[416.0s] up with the input peak, and data freshness increases.
+[419.8s] If you are running without scaling, in this situation, Dataflow will spin up more workers
+[424.0s] to process this additional data received at the input.
+[428.8s] So although we don't get actual watermark values from Dataflow, with the freshness and
+[434.0s] latency metrics, we can reason about the situation of our pipeline, and diagnose if we are getting
+[439.9s] more input, or if the pipeline is busy doing more calculations.
+[444.1s] Dataflow itself uses these metrics to decide when to upscale or downscale, to adapt the
+[449.5s] amount of resource used to the actual demand of data processing.
+[454.0s] The ideal situation for a streaming pipeline is to have both stable data freshness and
+[458.2s] system latency values.
+[460.2s] If data freshness monotonically increases and latency doesn't increase, that's evidence
+[465.2s] that you are receiving more input data.
+[468.0s] will spin up new workers because of the size of the backlog to be processed is increasing.
+[473.9s] If latency increases and data freshness is stable, then messages are taking more time
+[479.2s] in the pipeline to be processed.
+[481.5s] CPU usage will probably increase, so data flow will spin up new workers, but you may
+[487.0s] also see other situations that increase latency but no CPU usage.
+[492.0s] For instance, if you are accessing an external service or API and the service may be overloaded
+[497.6s] and taking a long time to respond. CPU usage will not be high, but the latency will increase.
+[503.8s] In that situation, autoscaling would not create more workers.
+[507.8s] They would be useless anyways to accelerate the pipeline in that situation.
+[512.5s] And if both metrics monotonically increase, then your backlog is increasing and your
+[518.6s] pipeline is also taking more time to process existing messages.
+[523.6s] Autoscaling should create more workers to adapt to the increasing demand.
+[527.6s] Thank you.

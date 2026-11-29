@@ -1,0 +1,360 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/table-snapshots-create",
+  "title": "Create table snapshots Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Shows how to create a snapshot of a BigQuery table from a specified time and set its expiration date.",
+  "extracted_at": "2026-11-04T12:34:03+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-definition-language",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/bq-cli-reference",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/jobs/insert",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/table-snapshots-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/access-control",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/managing-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/quotas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/locations",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/time-travel",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-types",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/running-queries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/control-access-to-resources-iam",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/table-access-controls-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/tags",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/table-snapshots-update",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/table-snapshots-restore",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/table-snapshots-scheduled",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-definition-language",
+      "kind": "link",
+      "label": "CREATE SNAPSHOT TABLE DDL statement",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/bq-cli-reference",
+      "kind": "link",
+      "label": "bq cp",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/jobs/insert",
+      "kind": "link",
+      "label": "jobs.insert",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/table-snapshots-intro",
+      "kind": "link",
+      "label": "table snapshot limitations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/access-control",
+      "kind": "link",
+      "label": "predefined IAM roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/managing-tables",
+      "kind": "link",
+      "label": "default table expiration time",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/tables",
+      "kind": "link",
+      "label": "naming rules",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/quotas",
+      "kind": "link",
+      "label": "limits",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/locations",
+      "kind": "link",
+      "label": "region",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/resource-manager/docs/creating-managing-organization",
+      "kind": "link",
+      "label": "organization",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/time-travel",
+      "kind": "link",
+      "label": "Accessing historical data using time travel",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery",
+      "kind": "link",
+      "label": "Go to BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/explorer-tab.png",
+      "kind": "image",
+      "label": "Highlighted button for the Explorer pane.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-types",
+      "kind": "link",
+      "label": "timestamp value",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/running-queries",
+      "kind": "link",
+      "label": "Run an interactive query",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery?cloudshell=true",
+      "kind": "link",
+      "label": "Go to Cloud Shell",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax",
+      "kind": "link",
+      "label": "FOR SYSTEM_TIME AS OF clause",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/control-access-to-resources-iam",
+      "kind": "link",
+      "label": "Control access to resources with IAM",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/table-access-controls-intro",
+      "kind": "link",
+      "label": "table-level access",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/tags",
+      "kind": "link",
+      "label": "tags",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/table-snapshots-update",
+      "kind": "link",
+      "label": "Update a table snapshot's description, expiration date, or\naccess policy",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/table-snapshots-restore",
+      "kind": "link",
+      "label": "Restore a table snapshot",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/table-snapshots-scheduled",
+      "kind": "link",
+      "label": "Create monthly snapshots of a table by using a service account that runs a scheduled query",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/explorer-tab.png",
+      "kind": "image",
+      "label": "Highlighted button for the Explorer pane.",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 13240
+}

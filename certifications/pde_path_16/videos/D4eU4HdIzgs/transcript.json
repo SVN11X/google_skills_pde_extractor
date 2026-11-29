@@ -1,0 +1,703 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "You have seen how the watermark is useful to have an idea of data completeness,",
+      "start": 0.0,
+      "duration": 5.0
+    },
+    {
+      "text": "and how to use metrics to see how the watermark is evolving.",
+      "start": 5.0,
+      "duration": 4.0
+    },
+    {
+      "text": "The default behavior is to trigger results when the watermark is passed,",
+      "start": 9.0,
+      "duration": 5.0
+    },
+    {
+      "text": "but that can be often a very long time.",
+      "start": 14.0,
+      "duration": 3.0
+    },
+    {
+      "text": "Do you have to wait that long before you can see results coming out of your windows?",
+      "start": 17.0,
+      "duration": 4.0
+    },
+    {
+      "text": "No, you don't.",
+      "start": 21.0,
+      "duration": 2.0
+    },
+    {
+      "text": "Triggers are useful to define in precise detail",
+      "start": 23.0,
+      "duration": 3.0
+    },
+    {
+      "text": "when we want to see the results of our window.",
+      "start": 26.0,
+      "duration": 3.0
+    },
+    {
+      "text": "Let's see how triggers work.",
+      "start": 29.0,
+      "duration": 2.0
+    },
+    {
+      "text": "By using triggers, you can control the latency to produce a result,",
+      "start": 31.0,
+      "duration": 4.0
+    },
+    {
+      "text": "or you can ensure the data completeness before you emit a result,",
+      "start": 35.0,
+      "duration": 5.0
+    },
+    {
+      "text": "or a combination of both.",
+      "start": 40.0,
+      "duration": 3.0
+    },
+    {
+      "text": "Triggers can be based on event time, for instance emit results after 30 seconds",
+      "start": 43.0,
+      "duration": 4.0
+    },
+    {
+      "text": "as measured by the message instant stamps,",
+      "start": 47.0,
+      "duration": 2.0
+    },
+    {
+      "text": "or on processing time, for instance emit results every 30 seconds",
+      "start": 49.0,
+      "duration": 5.0
+    },
+    {
+      "text": "as measured by the worker's clock, regardless of the message instant stamps.",
+      "start": 54.0,
+      "duration": 4.0
+    },
+    {
+      "text": "And they can also be based on data.",
+      "start": 58.0,
+      "duration": 3.0
+    },
+    {
+      "text": "For instance, emit some results after seeing 25 messages,",
+      "start": 61.0,
+      "duration": 5.0
+    },
+    {
+      "text": "or you can use any combination of the above triggers.",
+      "start": 66.0,
+      "duration": 3.0
+    },
+    {
+      "text": "With a composite trigger, we can implement a very complex logic",
+      "start": 69.0,
+      "duration": 4.0
+    },
+    {
+      "text": "for deciding when and how many times to trigger the results of our windows.",
+      "start": 73.0,
+      "duration": 6.0
+    },
+    {
+      "text": "The default behavior is to trigger at the watermark.",
+      "start": 79.0,
+      "duration": 3.0
+    },
+    {
+      "text": "So if you don't specify a trigger, you are actually using the trigger after watermark.",
+      "start": 82.0,
+      "duration": 5.0
+    },
+    {
+      "text": "After watermark is an event time trigger.",
+      "start": 87.0,
+      "duration": 3.0
+    },
+    {
+      "text": "We could also apply any other trigger using event time.",
+      "start": 90.0,
+      "duration": 4.0
+    },
+    {
+      "text": "The messages time stamps are used to measure time with these triggers.",
+      "start": 94.0,
+      "duration": 4.0
+    },
+    {
+      "text": "But we could also add custom triggers.",
+      "start": 98.0,
+      "duration": 3.0
+    },
+    {
+      "text": "If the trigger is based on processing time,",
+      "start": 101.0,
+      "duration": 2.0
+    },
+    {
+      "text": "the actual clock real time is used to decide when to emit the results.",
+      "start": 103.0,
+      "duration": 4.0
+    },
+    {
+      "text": "For instance, you could decide to emit exactly every 30 seconds,",
+      "start": 107.0,
+      "duration": 3.0
+    },
+    {
+      "text": "regardless of the time stamps of the messages that have arrived the window.",
+      "start": 110.0,
+      "duration": 4.0
+    },
+    {
+      "text": "After count is an example of a data driven trigger.",
+      "start": 114.0,
+      "duration": 4.0
+    },
+    {
+      "text": "Rather than emitting results based on time,",
+      "start": 118.0,
+      "duration": 3.0
+    },
+    {
+      "text": "here we trigger based on the amount of data that has arrived within the window.",
+      "start": 121.0,
+      "duration": 5.0
+    },
+    {
+      "text": "The combination of several types of triggers opens awards of possibilities",
+      "start": 126.0,
+      "duration": 4.0
+    },
+    {
+      "text": "with streaming pipelines.",
+      "start": 130.0,
+      "duration": 2.0
+    },
+    {
+      "text": "We may emit some results early, using after processing time,",
+      "start": 132.0,
+      "duration": 3.0
+    },
+    {
+      "text": "and then again at the watermark when data is complete,",
+      "start": 135.0,
+      "duration": 3.0
+    },
+    {
+      "text": "and then for the next five messages that arrive late after the watermark.",
+      "start": 138.0,
+      "duration": 5.0
+    },
+    {
+      "text": "In summary, you can use triggers to make sure that you emit results early,",
+      "start": 144.0,
+      "duration": 4.0
+    },
+    {
+      "text": "which is to say with minimal latency,",
+      "start": 148.0,
+      "duration": 2.0
+    },
+    {
+      "text": "or you can use them to make sure that you process late data",
+      "start": 150.0,
+      "duration": 3.0
+    },
+    {
+      "text": "and that your results include all the relevant messages,",
+      "start": 153.0,
+      "duration": 3.0
+    },
+    {
+      "text": "even if those messages are delayed.",
+      "start": 156.0,
+      "duration": 2.0
+    },
+    {
+      "text": "Or you can combine the two conditions.",
+      "start": 158.0,
+      "duration": 2.0
+    },
+    {
+      "text": "For instance, make sure that you emit results early",
+      "start": 160.0,
+      "duration": 3.0
+    },
+    {
+      "text": "and late to repeat the calculation and emit new results when data is complete.",
+      "start": 163.0,
+      "duration": 5.0
+    },
+    {
+      "text": "But when you emit results several times,",
+      "start": 168.0,
+      "duration": 3.0
+    },
+    {
+      "text": "how does Apache Bin repeat the calculation?",
+      "start": 171.0,
+      "duration": 3.0
+    },
+    {
+      "text": "You can actually control that.",
+      "start": 174.0,
+      "duration": 2.0
+    },
+    {
+      "text": "Let's talk about accumulation modes.",
+      "start": 176.0,
+      "duration": 3.0
+    },
+    {
+      "text": "When you trigger the window several times,",
+      "start": 179.0,
+      "duration": 4.0
+    },
+    {
+      "text": "you have to decide on the desired accumulation mode.",
+      "start": 183.0,
+      "duration": 4.0
+    },
+    {
+      "text": "There are two accumulation modes in Apache Bin,",
+      "start": 187.0,
+      "duration": 2.0
+    },
+    {
+      "text": "accumulate and discard.",
+      "start": 189.0,
+      "duration": 2.0
+    },
+    {
+      "text": "With accumulate, every time you trigger again in the same window,",
+      "start": 191.0,
+      "duration": 4.0
+    },
+    {
+      "text": "the calculation is just repeated,",
+      "start": 195.0,
+      "duration": 2.0
+    },
+    {
+      "text": "with all the messages that have been included in the window so far.",
+      "start": 197.0,
+      "duration": 4.0
+    },
+    {
+      "text": "With discard, once some messages have been used for a calculation,",
+      "start": 201.0,
+      "duration": 5.0
+    },
+    {
+      "text": "those messages are discarded.",
+      "start": 206.0,
+      "duration": 2.0
+    },
+    {
+      "text": "If new messages arrive later and there is a new trigger,",
+      "start": 208.0,
+      "duration": 4.0
+    },
+    {
+      "text": "the result will only include the new messages.",
+      "start": 212.0,
+      "duration": 3.0
+    },
+    {
+      "text": "And those messages will be discarded again",
+      "start": 215.0,
+      "duration": 3.0
+    },
+    {
+      "text": "should there be any additional trigger later.",
+      "start": 218.0,
+      "duration": 3.0
+    },
+    {
+      "text": "Let's see how these modes work with an example.",
+      "start": 221.0,
+      "duration": 3.0
+    },
+    {
+      "text": "This example is in fixed windows of 10 minutes,",
+      "start": 225.0,
+      "duration": 3.0
+    },
+    {
+      "text": "but you don't want to wait so long until you see results,",
+      "start": 228.0,
+      "duration": 3.0
+    },
+    {
+      "text": "so the trigger is set to event time every couple of minutes.",
+      "start": 231.0,
+      "duration": 4.0
+    },
+    {
+      "text": "In the first trigger, the window has only seen two messages,",
+      "start": 235.0,
+      "duration": 4.0
+    },
+    {
+      "text": "and we emit the list containing just two messages.",
+      "start": 239.0,
+      "duration": 4.0
+    },
+    {
+      "text": "By the time the next trigger fires up,",
+      "start": 243.0,
+      "duration": 4.0
+    },
+    {
+      "text": "the window has received four more messages.",
+      "start": 247.0,
+      "duration": 4.0
+    },
+    {
+      "text": "Now the trigger emits the list again containing the previous messages",
+      "start": 251.0,
+      "duration": 4.0
+    },
+    {
+      "text": "and the new messages.",
+      "start": 255.0,
+      "duration": 2.0
+    },
+    {
+      "text": "The third trigger again includes all the previous messages",
+      "start": 257.0,
+      "duration": 4.0
+    },
+    {
+      "text": "and the new messages.",
+      "start": 261.0,
+      "duration": 2.0
+    },
+    {
+      "text": "If your window is very wide,",
+      "start": 263.0,
+      "duration": 2.0
+    },
+    {
+      "text": "using accumulate as the accumulation mode may consume considerable resources,",
+      "start": 265.0,
+      "duration": 5.0
+    },
+    {
+      "text": "as the accumulated output has to be stored while the window is still open.",
+      "start": 270.0,
+      "duration": 5.0
+    },
+    {
+      "text": "The windows and the messages here are the same as in the previous slide,",
+      "start": 275.0,
+      "duration": 4.0
+    },
+    {
+      "text": "but now we have set the accumulation mode to discard.",
+      "start": 279.0,
+      "duration": 4.0
+    },
+    {
+      "text": "Every new trigger will only use the new messages that the window has received so far,",
+      "start": 283.0,
+      "duration": 5.0
+    },
+    {
+      "text": "and once the result is emitted, it will discard those messages.",
+      "start": 288.0,
+      "duration": 5.0
+    },
+    {
+      "text": "If the calculation you need to make with your windows is associative and commutative,",
+      "start": 293.0,
+      "duration": 5.0
+    },
+    {
+      "text": "you can safely update that calculation using discard mode",
+      "start": 298.0,
+      "duration": 5.0
+    },
+    {
+      "text": "without any loss of accuracy.",
+      "start": 303.0,
+      "duration": 2.0
+    },
+    {
+      "text": "In the output storage where you store the partial results,",
+      "start": 305.0,
+      "duration": 3.0
+    },
+    {
+      "text": "you should be able to aggregate the partial results to get the actual calculation value.",
+      "start": 308.0,
+      "duration": 5.0
+    },
+    {
+      "text": "The main advantage of using the discard mode",
+      "start": 313.0,
+      "duration": 4.0
+    },
+    {
+      "text": "is that the performance will not suffer even if you use a very wide window,",
+      "start": 317.0,
+      "duration": 6.0
+    },
+    {
+      "text": "because no state, no accumulation is stored for very long,",
+      "start": 323.0,
+      "duration": 5.0
+    },
+    {
+      "text": "only until the next trigger is released.",
+      "start": 328.0,
+      "duration": 3.0
+    },
+    {
+      "text": "Let's see how to specify triggers in Apache Bin.",
+      "start": 331.0,
+      "duration": 3.0
+    },
+    {
+      "text": "These examples here are in Python.",
+      "start": 334.0,
+      "duration": 3.0
+    },
+    {
+      "text": "In the example at the top, the pipeline triggers more than once per window.",
+      "start": 337.0,
+      "duration": 5.0
+    },
+    {
+      "text": "That will be a trigger 30 seconds after opening the window,",
+      "start": 342.0,
+      "duration": 4.0
+    },
+    {
+      "text": "and then again once the watermark is reached.",
+      "start": 346.0,
+      "duration": 3.0
+    },
+    {
+      "text": "After that, for every late message within the first two days,",
+      "start": 349.0,
+      "duration": 5.0
+    },
+    {
+      "text": "that will be an additional trigger.",
+      "start": 354.0,
+      "duration": 2.0
+    },
+    {
+      "text": "So every window will produce more than one output,",
+      "start": 356.0,
+      "duration": 4.0
+    },
+    {
+      "text": "bear that in mind when designing your trigger.",
+      "start": 360.0,
+      "duration": 4.0
+    },
+    {
+      "text": "In the example at the bottom, the window is not triggered at the watermark,",
+      "start": 364.0,
+      "duration": 4.0
+    },
+    {
+      "text": "but whenever the window sees a hundred messages,",
+      "start": 368.0,
+      "duration": 3.0
+    },
+    {
+      "text": "or 60 seconds have passed, whichever happens first.",
+      "start": 371.0,
+      "duration": 4.0
+    },
+    {
+      "text": "The trigger only computes the deltas.",
+      "start": 375.0,
+      "duration": 3.0
+    },
+    {
+      "text": "Once a trigger is calculated, the previous messages are discarded,",
+      "start": 378.0,
+      "duration": 4.0
+    },
+    {
+      "text": "because the window allows for two days to wait for late data,",
+      "start": 382.0,
+      "duration": 4.0
+    },
+    {
+      "text": "the trigger will produce output if we have late messages within two days",
+      "start": 386.0,
+      "duration": 5.0
+    },
+    {
+      "text": "after the watermark.",
+      "start": 391.0,
+      "duration": 2.0
+    },
+    {
+      "text": "So even if we are not triggering at the watermark,",
+      "start": 393.0,
+      "duration": 3.0
+    },
+    {
+      "text": "the watermark is still important.",
+      "start": 396.0,
+      "duration": 3.0
+    },
+    {
+      "text": "You may have heard, by the way, that the Python SDK of Apache Bin",
+      "start": 399.0,
+      "duration": 4.0
+    },
+    {
+      "text": "doesn't support setting a value for allowed lateness.",
+      "start": 403.0,
+      "duration": 3.0
+    },
+    {
+      "text": "That was the case some time ago,",
+      "start": 406.0,
+      "duration": 2.0
+    },
+    {
+      "text": "but now allowed lateness is fully supported in Python,",
+      "start": 408.0,
+      "duration": 3.0
+    },
+    {
+      "text": "in Dataflow, and other runners.",
+      "start": 411.0,
+      "duration": 4.410000000000025
+    },
+    {
+      "text": "These are the same examples, but in Java.",
+      "start": 415.41,
+      "duration": 4.0
+    },
+    {
+      "text": "Here you need to specify the type of the peak collection.",
+      "start": 419.41,
+      "duration": 3.0
+    },
+    {
+      "text": "We are assuming it's a string, but it could be actually any other type,",
+      "start": 422.41,
+      "duration": 3.0
+    },
+    {
+      "text": "even a custom class.",
+      "start": 425.41,
+      "duration": 2.0
+    },
+    {
+      "text": "The API is different than in the case of Python,",
+      "start": 427.41,
+      "duration": 3.0
+    },
+    {
+      "text": "more adapted to the customs of Java,",
+      "start": 430.41,
+      "duration": 3.0
+    },
+    {
+      "text": "but the concepts are exactly the same as those shown in the previous slide.",
+      "start": 433.41,
+      "duration": 4.0
+    },
+    {
+      "text": "You have learned how to process data in streaming with Apache Bin.",
+      "start": 437.41,
+      "duration": 4.0
+    },
+    {
+      "text": "Streaming is not only about the continuity of data.",
+      "start": 441.41,
+      "duration": 3.0
+    },
+    {
+      "text": "It has other important features as well.",
+      "start": 444.41,
+      "duration": 3.0
+    },
+    {
+      "text": "The most prominent, lack of order when receiving data.",
+      "start": 447.41,
+      "duration": 3.0
+    },
+    {
+      "text": "Windows can help with that.",
+      "start": 450.41,
+      "duration": 2.0
+    },
+    {
+      "text": "Windows, by event time, lets you recover the natural order of the data.",
+      "start": 452.41,
+      "duration": 4.0
+    },
+    {
+      "text": "But you can also use processing time, which is more like micro-batching.",
+      "start": 456.41,
+      "duration": 4.0
+    },
+    {
+      "text": "To emit results in a window,",
+      "start": 460.41,
+      "duration": 2.0
+    },
+    {
+      "text": "watermarks are important to know if our data is complete",
+      "start": 462.41,
+      "duration": 4.0
+    },
+    {
+      "text": "or whether we should still wait for more data.",
+      "start": 466.41,
+      "duration": 3.0
+    },
+    {
+      "text": "If data arrives after the watermark, that data will be considered late.",
+      "start": 469.41,
+      "duration": 5.0
+    },
+    {
+      "text": "That's not a big deal.",
+      "start": 474.41,
+      "duration": 2.0
+    },
+    {
+      "text": "With triggers, we can decide how to deal with late data.",
+      "start": 476.41,
+      "duration": 4.0
+    },
+    {
+      "text": "Remember that custom triggers let you decide when to emit results,",
+      "start": 480.41,
+      "duration": 4.0
+    },
+    {
+      "text": "early when the data is complete and so on.",
+      "start": 484.41,
+      "duration": 2.0
+    },
+    {
+      "text": "And a window may have several triggers.",
+      "start": 486.41,
+      "duration": 3.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

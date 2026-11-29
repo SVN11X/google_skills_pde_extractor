@@ -1,0 +1,42 @@
+{
+  "language": "en",
+  "language_probability": 0.9995526671409607,
+  "segments": [
+    {
+      "text": "In this module, first, you review the baseline extract, load, and transform architecture diagram.",
+      "start": 1.81,
+      "duration": 5.54,
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "Second, you look at a common ELT pipeline on Google Cloud.",
+      "start": 7.99,
+      "duration": 3.14,
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "Then, you review BigQuery's SQL scripting and scheduling capabilities.",
+      "start": 11.57,
+      "duration": 3.56,
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "Finally, you look at the functionality and use cases for Dataform.",
+      "start": 15.87,
+      "duration": 3.2,
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.0025
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

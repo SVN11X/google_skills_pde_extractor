@@ -1,0 +1,378 @@
+{
+  "language": "en",
+  "language_probability": 0.9962875843048096,
+  "segments": [
+    {
+      "text": "Hi there, my name is David Sabatatinter and I work as outbound product manager for data analytics at Google Cloud.",
+      "start": 0.02,
+      "duration": 6.46,
+      "avg_logprob": -0.1551,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "In this module, I'm going to introduce BIM schemas and also provide some code examples.",
+      "start": 6.9,
+      "duration": 4.88,
+      "avg_logprob": -0.1551,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "This module about schemas is part of the Dataflow Developing Pipelines course.",
+      "start": 12.54,
+      "duration": 5.0,
+      "avg_logprob": -0.1551,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "Let's start introducing schemas before we look at some examples.",
+      "start": 18.14,
+      "duration": 3.2,
+      "avg_logprob": -0.1551,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "A P collection must consist of elements of the same type.",
+      "start": 22.06,
+      "duration": 3.8,
+      "avg_logprob": -0.1551,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "For example, it could consist of many JSON objects.",
+      "start": 25.86,
+      "duration": 3.96,
+      "avg_logprob": -0.1551,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "or of other available object types like byte-string, also known as plaintext, afro, or protocol-buffer.",
+      "start": 30.02,
+      "duration": 9.0,
+      "avg_logprob": -0.1544,
+      "no_speech_prob": 0.0258
+    },
+    {
+      "text": "To BIM, these collections of types are blobs that are passed between transforms.",
+      "start": 39.02,
+      "duration": 6.0,
+      "avg_logprob": -0.1544,
+      "no_speech_prob": 0.0258
+    },
+    {
+      "text": "However, to support distributed processing, BIM needs to be able to encode each individual element,",
+      "start": 45.02,
+      "duration": 7.0,
+      "avg_logprob": -0.1544,
+      "no_speech_prob": 0.0258
+    },
+    {
+      "text": "for example, as a byte-string, so elements can be read and passed around to distributed workers.",
+      "start": 52.02,
+      "duration": 6.0,
+      "avg_logprob": -0.1544,
+      "no_speech_prob": 0.0258
+    },
+    {
+      "text": "Common beam sources can produce JSON, afro, protobuf, or database raw objects.",
+      "start": 58.02,
+      "duration": 8.0,
+      "avg_logprob": -0.1885,
+      "no_speech_prob": 0.0101
+    },
+    {
+      "text": "All of these types have well-defined structures, structures that can often be determined by examining the type.",
+      "start": 66.02,
+      "duration": 8.0,
+      "avg_logprob": -0.1885,
+      "no_speech_prob": 0.0101
+    },
+    {
+      "text": "Even within an SDK pipeline, simple Java POJOs, or equivalent structures in other languages, are often used as intermediate types.",
+      "start": 74.02,
+      "duration": 11.0,
+      "avg_logprob": -0.1885,
+      "no_speech_prob": 0.0101
+    },
+    {
+      "text": "These also have a clear structure that you can infer by applying a custom coder and inspecting",
+      "start": 85.02,
+      "duration": 7.44,
+      "avg_logprob": -0.1316,
+      "no_speech_prob": 0.0073
+    },
+    {
+      "text": "the class.",
+      "start": 92.46,
+      "duration": 1.1,
+      "avg_logprob": -0.1316,
+      "no_speech_prob": 0.0073
+    },
+    {
+      "text": "As we have seen in our previous slide, the types of records being processed typically",
+      "start": 93.56,
+      "duration": 5.2,
+      "avg_logprob": -0.1316,
+      "no_speech_prob": 0.0073
+    },
+    {
+      "text": "have an obvious structure.",
+      "start": 98.76,
+      "duration": 2.74,
+      "avg_logprob": -0.1316,
+      "no_speech_prob": 0.0073
+    },
+    {
+      "text": "By understanding the structure of a pipeline's records, we can provide much more concise",
+      "start": 101.5,
+      "duration": 5.48,
+      "avg_logprob": -0.1316,
+      "no_speech_prob": 0.0073
+    },
+    {
+      "text": "APIs for data processing.",
+      "start": 106.98,
+      "duration": 1.98,
+      "avg_logprob": -0.2306,
+      "no_speech_prob": 0.0215
+    },
+    {
+      "text": "And actually, database folks have known this",
+      "start": 110.22,
+      "duration": 3.68,
+      "avg_logprob": -0.2306,
+      "no_speech_prob": 0.0215
+    },
+    {
+      "text": "since the 70s using schemas.",
+      "start": 113.9,
+      "duration": 3.02,
+      "avg_logprob": -0.2306,
+      "no_speech_prob": 0.0215
+    },
+    {
+      "text": "Schemas to the rescue.",
+      "start": 116.92,
+      "duration": 1.22,
+      "avg_logprob": -0.2306,
+      "no_speech_prob": 0.0215
+    },
+    {
+      "text": "Most structured records share some common characteristics,",
+      "start": 119.12,
+      "duration": 4.28,
+      "avg_logprob": -0.2306,
+      "no_speech_prob": 0.0215
+    },
+    {
+      "text": "which can be represented as schemas.",
+      "start": 123.4,
+      "duration": 2.18,
+      "avg_logprob": -0.2306,
+      "no_speech_prob": 0.0215
+    },
+    {
+      "text": "They can be subdivided into separate name fields and values.",
+      "start": 126.66,
+      "duration": 4.06,
+      "avg_logprob": -0.2306,
+      "no_speech_prob": 0.0215
+    },
+    {
+      "text": "Fields usually have string names, but sometimes,",
+      "start": 132.08,
+      "duration": 4.04,
+      "avg_logprob": -0.2306,
+      "no_speech_prob": 0.0215
+    },
+    {
+      "text": "as in the case of indexed tuples,",
+      "start": 136.12,
+      "duration": 2.5,
+      "avg_logprob": -0.1105,
+      "no_speech_prob": 0.0083
+    },
+    {
+      "text": "have numerical indices instead.",
+      "start": 138.62,
+      "duration": 3.08,
+      "avg_logprob": -0.1105,
+      "no_speech_prob": 0.0083
+    },
+    {
+      "text": "There is a finite list of primitive types",
+      "start": 141.7,
+      "duration": 3.5,
+      "avg_logprob": -0.1105,
+      "no_speech_prob": 0.0083
+    },
+    {
+      "text": "that a field can have.",
+      "start": 145.2,
+      "duration": 1.78,
+      "avg_logprob": -0.1105,
+      "no_speech_prob": 0.0083
+    },
+    {
+      "text": "These often match primitive types",
+      "start": 146.98,
+      "duration": 3.1,
+      "avg_logprob": -0.1105,
+      "no_speech_prob": 0.0083
+    },
+    {
+      "text": "in most programming languages,",
+      "start": 150.08,
+      "duration": 2.14,
+      "avg_logprob": -0.1105,
+      "no_speech_prob": 0.0083
+    },
+    {
+      "text": "int, long, string, and so on.",
+      "start": 152.22,
+      "duration": 2.56,
+      "avg_logprob": -0.1105,
+      "no_speech_prob": 0.0083
+    },
+    {
+      "text": "Often, a field type can be marked as optional,",
+      "start": 154.78,
+      "duration": 3.78,
+      "avg_logprob": -0.1105,
+      "no_speech_prob": 0.0083
+    },
+    {
+      "text": "sometimes referred to as nullable or required.",
+      "start": 158.56,
+      "duration": 3.66,
+      "avg_logprob": -0.1105,
+      "no_speech_prob": 0.0083
+    },
+    {
+      "text": "Often, records have a nested structure.",
+      "start": 162.22,
+      "duration": 3.08,
+      "avg_logprob": -0.1105,
+      "no_speech_prob": 0.0083
+    },
+    {
+      "text": "A nested structure occurs when a field itself has subfields,",
+      "start": 165.3,
+      "duration": 4.86,
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "so the type of the field itself has a schema.",
+      "start": 170.16,
+      "duration": 2.56,
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "These structure records have some commonly feature array",
+      "start": 173.56,
+      "duration": 4.52,
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "or map type fields.",
+      "start": 178.08,
+      "duration": 1.92,
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "Now, in order to take advantage of schemas,",
+      "start": 180.0,
+      "duration": 3.1,
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "your P collection must have a schema attached to it.",
+      "start": 183.1,
+      "duration": 3.82,
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "Often, the source itself will attach a schema",
+      "start": 186.92,
+      "duration": 2.96,
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "to the P collection.",
+      "start": 189.88,
+      "duration": 1.06,
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "For example, when using Avro.io to read Avro files,",
+      "start": 190.94,
+      "duration": 4.66,
+      "avg_logprob": -0.1318,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "the source can automatically infer a Beam schema",
+      "start": 195.6,
+      "duration": 3.5,
+      "avg_logprob": -0.1318,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "from the Avro schema and attach that",
+      "start": 199.1,
+      "duration": 2.12,
+      "avg_logprob": -0.1318,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "to the Beam P collection.",
+      "start": 201.22,
+      "duration": 2.04,
+      "avg_logprob": -0.1318,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "However, not all sources produce schemas.",
+      "start": 203.26,
+      "duration": 3.98,
+      "avg_logprob": -0.1318,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "In addition, Beam pipelines often have intermediate stages",
+      "start": 207.24,
+      "duration": 3.94,
+      "avg_logprob": -0.1318,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "and types, and those also can benefit",
+      "start": 211.18,
+      "duration": 3.52,
+      "avg_logprob": -0.1318,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "from the expressiveness of schemas.",
+      "start": 214.7,
+      "duration": 2.04,
+      "avg_logprob": -0.1318,
+      "no_speech_prob": 0.0026
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

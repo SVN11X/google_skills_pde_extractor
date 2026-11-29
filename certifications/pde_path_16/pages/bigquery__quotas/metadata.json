@@ -1,0 +1,2556 @@
+{
+  "url": "https://docs.cloud.google.com/bigquery/quotas",
+  "title": "Quotas and limits Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Describes the quotas and limits that apply to BigQuery jobs, queries, tables, datasets, DML, UDFs, API requests.",
+  "extracted_at": "2026-11-04T12:32:12+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/quotas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/quotas/help/request_increase",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/quotas/quota-adjuster",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/quotas/overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/troubleshoot-quotas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/editions-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reservations-monitoring",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/projects",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/quotas/view-manage",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/quotas/permissions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/rest/v2/jobs/query",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/rest/v2/jobs/insert",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/custom-quotas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/locations",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/cloud-sql-federated-queries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/omni-aws-cross-cloud-transfer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/omni-introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/load-data-using-cross-cloud-transfer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/biglake-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/getting-support",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/global-queries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/default-configuration",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/data-definition-language",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/external-data-bigtable",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/remote-functions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/multi-statement-queries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/running-queries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/admin-jobs-explorer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/information-schema-jobs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/rest/v2/Job",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/troubleshoot-queries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/tables-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/views-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/user-defined-functions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/table-functions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/writing-results",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/monitoring",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/error-messages",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/transactions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/query-azure-data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/query-aws-data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/omni-aws-export-results-to-s3",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/omni-azure-export-results-to-azure-storage",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/dts-introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/exporting-data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reservations-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reservations-workload-management",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/export-statements",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/storage",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/loading-data-into-bigquery",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/streaming-data-into-bigquery",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/batch-loading-data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/doubleclick-campaign-transfer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/adwords-transfer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/doubleclick-publisher-transfer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/merchant-center-transfer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/play-transfer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/search-ads-transfer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/youtube-channel-transfer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/youtube-content-owner-transfer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/managing-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/copying-datasets",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/datasets",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/authorized-views",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/authorized-datasets",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/authorized-functions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/v2/datasets/insert",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/v2/datasets/patch",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/v2/datasets/update",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/v2/datasets/delete",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/rest/v2/datasets/undelete",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/write-api",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/v2/tables/insert",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/v2/tables/patch",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/v2/tables/update",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/dml-syntax",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/auditlogs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/hive-partitioned-queries-gcs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/partitioned-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/hive-partitioned-queries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/clustered-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/table-clones-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/table-snapshots-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/materialized-views-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/materialized-views-monitor",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/search-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/search-index",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/vector-search-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/vector-index",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/routines",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/spark-procedures",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/programmatic-analysis",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/saved-queries-introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/data-manipulation-language",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/recursive-ctes",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/recursive-ctes",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/row-level-security-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/column-level-security-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/column-data-masking-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/column-level-security",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-generate-text",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-generate-text",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-generate-table",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-generate",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-generate-bool",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-generate-double",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-generate-int",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/generative-ai-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-if",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-score",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-classify",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-agg",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-generate-embedding",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-embed",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-similarity",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-search",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/search_functions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-generate-embedding",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/control-genai-costs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-process-document",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-transcribe",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-annotate-image",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-translate",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-understand-text",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/graph-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/bi-engine-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/analytics-hub-introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/automatic-discovery",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/libraries-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/rest",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/rest/v2/tabledata/list",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/rest/v2/jobs/getQueryResults",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/streaming-data-into-bigquery",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/rest/v2/jobs/get",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/rest/v2/projects/list",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/paging-results",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/rest/v2/tables/insert",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/working-with-connections",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/migration/rpc",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/generate-metadata",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/reservations/rpc",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/reservations/rest/v1/projects.locations/searchAllAssignments",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/bigquerydatapolicy/rest",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/bigquerydatapolicy/rest/v1beta1/projects.locations.dataPolicies/list",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/bigquerydatapolicy/rest/v1beta1/projects.locations.dataPolicies/testIamPermissions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/bigquerydatapolicy/rest/v1beta1/projects.locations.dataPolicies/get",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/bigquerydatapolicy/rest/v1beta1/projects.locations.dataPolicies/getIamPolicy",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/bigquerydatapolicy/rest/v1beta1/projects.locations.dataPolicies/create",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/bigquerydatapolicy/rest/v1beta1/projects.locations.dataPolicies/delete",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/bigquerydatapolicy/rest/v1beta1/projects.locations.dataPolicies/setIamPolicy",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/bigquerydatapolicy/rest/v1beta1/projects.locations.dataPolicies/patch",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/data-control-language",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/authentication/api-keys",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/write-api-best-practices",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/monitoring-dashboard",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/data-replication",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/quotas",
+      "kind": "link",
+      "label": "Datasets",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/quotas/help/request_increase",
+      "kind": "link",
+      "label": "request a quota adjustment",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/quotas/quota-adjuster",
+      "kind": "link",
+      "label": "automate quota adjustments",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/quotas/overview",
+      "kind": "link",
+      "label": "Cloud Quotas overview",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/troubleshoot-quotas",
+      "kind": "link",
+      "label": "Troubleshooting quota errors",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/editions-intro",
+      "kind": "link",
+      "label": "Enterprise or Enterprise Plus",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reservations-monitoring",
+      "kind": "link",
+      "label": "Understand slot metrics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/projects",
+      "kind": "link",
+      "label": "per-project",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery?tutorial=bigquery_quota_request",
+      "kind": "link",
+      "label": "Guide me",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/quotas/view-manage",
+      "kind": "link",
+      "label": "request an adjustment",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/quotas/permissions",
+      "kind": "link",
+      "label": "Google Cloud quota permissions",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas",
+      "kind": "link",
+      "label": "Go to Quotas & System Limits",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/sdk/gcloud/reference/beta/quotas/info/list",
+      "kind": "link",
+      "label": "gcloud beta quotas info list",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/rest/v2/jobs/query",
+      "kind": "link",
+      "label": "jobs.query",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/rest/v2/jobs/insert",
+      "kind": "link",
+      "label": "jobs.insert",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigquery.googleapis.com&metric=bigquery.googleapis.com/quota/query/usage",
+      "kind": "link",
+      "label": "Query usage per day per user",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "kind": "link",
+      "label": "pricing",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/custom-quotas",
+      "kind": "link",
+      "label": "custom quotas",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigquery.googleapis.com&metric=bigquery.googleapis.com/quota/query/cloud_sql_federated_query_cross_region_bytes",
+      "kind": "link",
+      "label": "GoogleSQL federated query cross-region bytes per day",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/locations",
+      "kind": "link",
+      "label": "region",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/cloud-sql-federated-queries",
+      "kind": "link",
+      "label": "Cloud SQL\n             federated queries",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigquery.googleapis.com&metric=bigquery.googleapis.com/quota/query/cross_cloud_transfer_bytes",
+      "kind": "link",
+      "label": "BigQuery Omni transferred bytes per day",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/omni-aws-cross-cloud-transfer",
+      "kind": "link",
+      "label": "an Amazon S3\n          bucket or from Azure Blob Storage",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigquery.googleapis.com&metric=bigquery.googleapis.com/quota/query/omni_query_bytes",
+      "kind": "link",
+      "label": "BigQuery Omni total query result size per day",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/omni-introduction",
+      "kind": "link",
+      "label": "BigQuery Omni\n    Limitations",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/load-data-using-cross-cloud-transfer",
+      "kind": "link",
+      "label": "filter data",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/biglake-intro",
+      "kind": "link",
+      "label": "BigQuery Omni join costs",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/getting-support",
+      "kind": "link",
+      "label": "contact Support",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/global-queries",
+      "kind": "link",
+      "label": "global queries",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/default-configuration",
+      "kind": "link",
+      "label": "global configuration options",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/data-definition-language",
+      "kind": "link",
+      "label": "DDL",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/external-data-bigtable",
+      "kind": "link",
+      "label": "Bigtable external\n    data source",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/remote-functions",
+      "kind": "link",
+      "label": "remote functions",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/multi-statement-queries",
+      "kind": "link",
+      "label": "multi-statement queries",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/running-queries",
+      "kind": "link",
+      "label": "batch",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/admin-jobs-explorer",
+      "kind": "link",
+      "label": "compare\n      two jobs",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/information-schema-jobs",
+      "kind": "link",
+      "label": "INFORMATION_SCHEMA.JOBS",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/rest/v2/Job",
+      "kind": "link",
+      "label": "copy field",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/troubleshoot-queries",
+      "kind": "link",
+      "label": "Troubleshoot resources exceeded issues",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create",
+      "kind": "link",
+      "label": "CREATE MODEL",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/tables-intro",
+      "kind": "link",
+      "label": "tables",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/views-intro",
+      "kind": "link",
+      "label": "views",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/user-defined-functions",
+      "kind": "link",
+      "label": "user-defined functions (UDFs)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/table-functions",
+      "kind": "link",
+      "label": "table functions",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/writing-results",
+      "kind": "link",
+      "label": "writing large query\n  results to a destination table",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/monitoring",
+      "kind": "link",
+      "label": "Monitoring BigQuery using\n    Cloud Monitoring",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/error-messages",
+      "kind": "link",
+      "label": "Error messages",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/transactions",
+      "kind": "link",
+      "label": "transaction",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/query-azure-data",
+      "kind": "link",
+      "label": "Microsoft Azure",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/query-aws-data",
+      "kind": "link",
+      "label": "AWS",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/omni-aws-export-results-to-s3",
+      "kind": "link",
+      "label": "Amazon S3",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/omni-azure-export-results-to-azure-storage",
+      "kind": "link",
+      "label": "Blob Storage",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/dts-introduction",
+      "kind": "link",
+      "label": "BigQuery Data Transfer Service",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/exporting-data",
+      "kind": "link",
+      "label": "Export troubleshooting",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigquery.googleapis.com&metric=bigquery.googleapis.com/quota/extract/bytes",
+      "kind": "link",
+      "label": "Maximum number of extracted bytes per day",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reservations-intro",
+      "kind": "link",
+      "label": "reservations",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reservations-workload-management",
+      "kind": "link",
+      "label": "administration projects",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/export-statements",
+      "kind": "link",
+      "label": "EXPORT DATA",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/storage",
+      "kind": "link",
+      "label": "BigQuery Storage Read API",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigquery.googleapis.com&metric=bigquery.googleapis.com/quota/extract/count",
+      "kind": "link",
+      "label": "Maximum number of extract jobs per day",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/loading-data-into-bigquery",
+      "kind": "link",
+      "label": "load data",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/streaming-data-into-bigquery",
+      "kind": "link",
+      "label": "BigQuery Storage Write API (REST)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/batch-loading-data",
+      "kind": "link",
+      "label": "View current quota usage",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/doubleclick-campaign-transfer",
+      "kind": "link",
+      "label": "Campaign Manager",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/adwords-transfer",
+      "kind": "link",
+      "label": "Google Ads",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/doubleclick-publisher-transfer",
+      "kind": "link",
+      "label": "Google Ad Manager",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/merchant-center-transfer",
+      "kind": "link",
+      "label": "Google Merchant Center",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/play-transfer",
+      "kind": "link",
+      "label": "Google Play",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/search-ads-transfer",
+      "kind": "link",
+      "label": "Search Ads 360",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/youtube-channel-transfer",
+      "kind": "link",
+      "label": "YouTube Channel",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/youtube-content-owner-transfer",
+      "kind": "link",
+      "label": "YouTube Content Owner",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/managing-tables",
+      "kind": "link",
+      "label": "copy operation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/copying-datasets",
+      "kind": "link",
+      "label": "copying\n    datasets",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigqueryreservation.googleapis.com&metric=bigqueryreservation.googleapis.com/total_slots_eu",
+      "kind": "link",
+      "label": "Total number of slots for the EU region",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigqueryreservation.googleapis.com&metric=bigqueryreservation.googleapis.com/total_slots_us",
+      "kind": "link",
+      "label": "Total number of slots for the US region",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigqueryreservation.googleapis.com&metric=bigqueryreservation.googleapis.com/total_slots",
+      "kind": "link",
+      "label": "Total number of slots for all other regions",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigqueryreservation.googleapis.com&metric=bigqueryreservation.googleapis.com/total_slots_aws-us-east-1",
+      "kind": "link",
+      "label": "Total number of slots for BigQuery Omni regions",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigqueryreservation.googleapis.com&metric=bigqueryreservation.googleapis.com/total_admin_projects",
+      "kind": "link",
+      "label": "Number of administration projects for slot reservations",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/datasets",
+      "kind": "link",
+      "label": "datasets",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/authorized-views",
+      "kind": "link",
+      "label": "authorized views",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/authorized-datasets",
+      "kind": "link",
+      "label": "authorized datasets",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/authorized-functions",
+      "kind": "link",
+      "label": "authorized functions",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/v2/datasets/insert",
+      "kind": "link",
+      "label": "datasets.insert",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/v2/datasets/patch",
+      "kind": "link",
+      "label": "datasets.patch",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/v2/datasets/update",
+      "kind": "link",
+      "label": "datasets.update",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/v2/datasets/delete",
+      "kind": "link",
+      "label": "datasets.delete",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/rest/v2/datasets/undelete",
+      "kind": "link",
+      "label": "datasets.undelete",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/tables",
+      "kind": "link",
+      "label": "tables",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/write-api",
+      "kind": "link",
+      "label": "Storage Write API (gRPC)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/v2/tables/insert",
+      "kind": "link",
+      "label": "tables.insert",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/v2/tables/patch",
+      "kind": "link",
+      "label": "tables.patch",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/v2/tables/update",
+      "kind": "link",
+      "label": "tables.update",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/dml-syntax",
+      "kind": "link",
+      "label": "DML",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/auditlogs",
+      "kind": "link",
+      "label": "Inspect your logs",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/hive-partitioned-queries-gcs",
+      "kind": "link",
+      "label": "partition pruning",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/partitioned-tables",
+      "kind": "link",
+      "label": "partitioned tables",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/hive-partitioned-queries",
+      "kind": "link",
+      "label": "Hive-partitioned external tables",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/clustered-tables",
+      "kind": "link",
+      "label": "clustering",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/table-clones-intro",
+      "kind": "link",
+      "label": "table clones",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/table-snapshots-intro",
+      "kind": "link",
+      "label": "table snapshots",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/materialized-views-intro",
+      "kind": "link",
+      "label": "materialized views",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/materialized-views-monitor",
+      "kind": "link",
+      "label": "materialized view\n        refresh job",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/search-intro",
+      "kind": "link",
+      "label": "search indexes",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/search-index",
+      "kind": "link",
+      "label": "index with\n        column granularity",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/vector-search-intro",
+      "kind": "link",
+      "label": "vector indexes",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/vector-index",
+      "kind": "link",
+      "label": "your\n        own reservation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/routines",
+      "kind": "link",
+      "label": "routines",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/functions/quotas",
+      "kind": "link",
+      "label": "9 minutes",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/spark-procedures",
+      "kind": "link",
+      "label": "BigQuery stored procedures for\nApache Spark",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataform/docs/quotas",
+      "kind": "link",
+      "label": "Dataform quotas and limits",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/colab/docs/quotas",
+      "kind": "link",
+      "label": "Colab Enterprise quotas and limits",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/programmatic-analysis",
+      "kind": "link",
+      "label": "notebooks in BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/saved-queries-introduction",
+      "kind": "link",
+      "label": "saved queries",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/data-manipulation-language",
+      "kind": "link",
+      "label": "UPDATE, DELETE, MERGE DML concurrency",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/recursive-ctes",
+      "kind": "link",
+      "label": "recursive common table expressions (CTEs)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/recursive-ctes",
+      "kind": "link",
+      "label": "Troubleshoot iteration limit errors",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/row-level-security-intro",
+      "kind": "link",
+      "label": "row-level access policies",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/column-level-security-intro",
+      "kind": "link",
+      "label": "column-level access control",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/column-data-masking-intro",
+      "kind": "link",
+      "label": "column-level dynamic data masking",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/column-level-security",
+      "kind": "link",
+      "label": "column-level access controls",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/vertex-ai/docs/start/introduction-unified-platform",
+      "kind": "link",
+      "label": "Vertex AI services",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/vertex-ai/docs/quotas",
+      "kind": "link",
+      "label": "resource and quota\n        management",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-generate-text",
+      "kind": "link",
+      "label": "AI.GENERATE_TEXT",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-generate-text",
+      "kind": "link",
+      "label": "ML.GENERATE_TEXT",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-generate-table",
+      "kind": "link",
+      "label": "AI.GENERATE_TABLE",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-generate",
+      "kind": "link",
+      "label": "AI.GENERATE",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-generate-bool",
+      "kind": "link",
+      "label": "AI.GENERATE_BOOL",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-generate-double",
+      "kind": "link",
+      "label": "AI.GENERATE_DOUBLE",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-generate-int",
+      "kind": "link",
+      "label": "AI.GENERATE_INT",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/generative-ai-overview",
+      "kind": "link",
+      "label": "Locations",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/dynamic-shared-quota",
+      "kind": "link",
+      "label": "dynamic shared quota (DSQ)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/provisioned-throughput/overview",
+      "kind": "link",
+      "label": "Provisioned Throughput 2",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-if",
+      "kind": "link",
+      "label": "AI.IF",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-score",
+      "kind": "link",
+      "label": "AI.SCORE",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-classify",
+      "kind": "link",
+      "label": "AI.CLASSIFY",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-agg",
+      "kind": "link",
+      "label": "Locations",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/partner-models/claude/use-claude",
+      "kind": "link",
+      "label": "Quotas by model and region",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/partner-models/llama/use-llama",
+      "kind": "link",
+      "label": "Llama model region availability and quotas",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/partner-models/mistral",
+      "kind": "link",
+      "label": "Mistral AI model region availability and quotas",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-generate-embedding",
+      "kind": "link",
+      "label": "AI.GENERATE_EMBEDDING 5",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-embed",
+      "kind": "link",
+      "label": "AI.EMBED",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-similarity",
+      "kind": "link",
+      "label": "AI.SIMILARITY",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-search",
+      "kind": "link",
+      "label": "AI.SEARCH",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/search_functions",
+      "kind": "link",
+      "label": "VECTOR_SEARCH",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-generate-embedding",
+      "kind": "link",
+      "label": "ML.GENERATE_EMBEDDING 5",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/quotas",
+      "kind": "link",
+      "label": "Generative AI on Agent Platform quota limits",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/control-genai-costs",
+      "kind": "link",
+      "label": "Control costs with token quotas",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigquery.googleapis.com&metric=bigquery.googleapis.com/quota/query/ai_input_tokens",
+      "kind": "link",
+      "label": "AI input tokens per day per user",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigquery.googleapis.com&metric=bigquery.googleapis.com/quota/query/ai_output_tokens",
+      "kind": "link",
+      "label": "AI output tokens per day per user",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-process-document",
+      "kind": "link",
+      "label": "ML.PROCESS_DOCUMENT",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-transcribe",
+      "kind": "link",
+      "label": "ML.TRANSCRIBE",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-annotate-image",
+      "kind": "link",
+      "label": "ML.ANNOTATE_IMAGE",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-translate",
+      "kind": "link",
+      "label": "ML.TRANSLATE",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-understand-text",
+      "kind": "link",
+      "label": "ML.UNDERSTAND_TEXT",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/translate/quotas",
+      "kind": "link",
+      "label": "Cloud Translation API quota and limits",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/vision/quotas",
+      "kind": "link",
+      "label": "Vision API quota and limits",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/natural-language/quotas",
+      "kind": "link",
+      "label": "Natural Language API quota and limits",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/document-ai/quotas",
+      "kind": "link",
+      "label": "Document AI quota and limits",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/speech-to-text/quotas",
+      "kind": "link",
+      "label": "Speech-to-Text quota and limits",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/bigquery-ml-utils/tree/master/sql_scripts/remote_inference",
+      "kind": "link",
+      "label": "SQL scripts",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/dataform-co/dataform-bqml",
+      "kind": "link",
+      "label": "Dataform package",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/graph-overview",
+      "kind": "link",
+      "label": "BigQuery Graph",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/bi-engine-intro",
+      "kind": "link",
+      "label": "BigQuery BI Engine",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.google.com/forms/d/1KX2E2ggOy1eUNB0Hjf9l9l0Sm0TbmPuS0XvyZtdnRes/viewform",
+      "kind": "link",
+      "label": "request an increase",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/analytics-hub-introduction",
+      "kind": "link",
+      "label": "BigQuery sharing (formerly Analytics Hub)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/automatic-discovery",
+      "kind": "link",
+      "label": "Knowledge Catalog automatic discovery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/libraries-overview",
+      "kind": "link",
+      "label": "BigQuery API",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/rest",
+      "kind": "link",
+      "label": "BigQuery API",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigquery.googleapis.com&metric=bigquery.googleapis.com/unlimited_requests",
+      "kind": "link",
+      "label": "Requests per day",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigquery.googleapis.com&metric=bigquery.googleapis.com/quota/tabledata/list_bytes_us",
+      "kind": "link",
+      "label": "Maximum tabledata.list bytes per minute",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/rest/v2/tabledata/list",
+      "kind": "link",
+      "label": "tabledata.list",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/rest/v2/jobs/getQueryResults",
+      "kind": "link",
+      "label": "jobs.getQueryResults",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/streaming-data-into-bigquery",
+      "kind": "link",
+      "label": "streaming inserts",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/rest/v2/jobs/get",
+      "kind": "link",
+      "label": "jobs.get",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/rest/v2/projects/list",
+      "kind": "link",
+      "label": "projects.list",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/paging-results",
+      "kind": "link",
+      "label": "Reference: API limits\n        and criteria",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/rest/v2/tables/insert",
+      "kind": "link",
+      "label": "tables.insert",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/working-with-connections",
+      "kind": "link",
+      "label": "BigQuery Connection API",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigqueryconnection.googleapis.com&metric=bigqueryconnection.googleapis.com/read_requests",
+      "kind": "link",
+      "label": "Read requests per minute",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigqueryconnection.googleapis.com&metric=bigqueryconnection.googleapis.com/write_requests",
+      "kind": "link",
+      "label": "Write requests per minute",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigqueryconnection.googleapis.com&metric=bigqueryconnection.googleapis.com/bq_omni_connection_creations",
+      "kind": "link",
+      "label": "BigQuery Omni connections created per minute",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigqueryconnection.googleapis.com&metric=bigqueryconnection.googleapis.com/bq_omni_connection_uses",
+      "kind": "link",
+      "label": "BigQuery Omni connection uses",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/migration/rpc",
+      "kind": "link",
+      "label": "BigQuery Migration API",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigquerymigration.googleapis.com&metric=bigquerymigration.googleapis.com/edwmigration_service_list_requests",
+      "kind": "link",
+      "label": "EDWMigration Service List Requests per minute per user",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigquerymigration.googleapis.com&metric=bigquerymigration.googleapis.com/edwmigration_service_get_requests",
+      "kind": "link",
+      "label": "EDWMigration Service Get Requests per minute per user",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigquerymigration.googleapis.com&metric=bigquerymigration.googleapis.com/edwmigration_service_other_requests",
+      "kind": "link",
+      "label": "EDWMigration Service Other Requests per minute per user",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigquerymigration.googleapis.com&metric=bigquerymigration.googleapis.com/sql_translation_translate_requests",
+      "kind": "link",
+      "label": "Interactive SQL translation requests per minute per user",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/generate-metadata",
+      "kind": "link",
+      "label": "generate the metadata",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/support-hub",
+      "kind": "link",
+      "label": "Cloud Customer Care",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/reservations/rpc",
+      "kind": "link",
+      "label": "BigQuery Reservation API",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigqueryreservation.googleapis.com&metric=bigqueryreservation.googleapis.com/requests",
+      "kind": "link",
+      "label": "Requests per minute per region",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigqueryreservation.googleapis.com&metric=bigqueryreservation.googleapis.com/search_all_assignments_requests",
+      "kind": "link",
+      "label": "Requests for SearchAllAssignments per minute per region per user",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/reservations/rest/v1/projects.locations/searchAllAssignments",
+      "kind": "link",
+      "label": "SearchAllAssignments",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/bigquerydatapolicy/rest",
+      "kind": "link",
+      "label": "Data Policy API",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/products/",
+      "kind": "link",
+      "label": "preview",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/bigquerydatapolicy/rest/v1beta1/projects.locations.dataPolicies/list",
+      "kind": "link",
+      "label": "dataPolicies.list",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/bigquerydatapolicy/rest/v1beta1/projects.locations.dataPolicies/testIamPermissions",
+      "kind": "link",
+      "label": "dataPolicies.testIamPermissions",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/bigquerydatapolicy/rest/v1beta1/projects.locations.dataPolicies/get",
+      "kind": "link",
+      "label": "dataPolicies.get",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/bigquerydatapolicy/rest/v1beta1/projects.locations.dataPolicies/getIamPolicy",
+      "kind": "link",
+      "label": "dataPolicies.getIamPolicy",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/bigquerydatapolicy/rest/v1beta1/projects.locations.dataPolicies/create",
+      "kind": "link",
+      "label": "dataPolicies.create",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/bigquerydatapolicy/rest/v1beta1/projects.locations.dataPolicies/delete",
+      "kind": "link",
+      "label": "dataPolicies.delete",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/bigquerydatapolicy/rest/v1beta1/projects.locations.dataPolicies/setIamPolicy",
+      "kind": "link",
+      "label": "dataPolicies.setIamPolicy",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/bigquerydatapolicy/rest/v1beta1/projects.locations.dataPolicies/patch",
+      "kind": "link",
+      "label": "dataPolicies.patch",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/iam/docs",
+      "kind": "link",
+      "label": "Identity and Access Management",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/data-control-language",
+      "kind": "link",
+      "label": "Data control language (DCL) statements",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/iam/docs/resource-hierarchy-access-control",
+      "kind": "link",
+      "label": "IAM permission inheritance",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigquery.googleapis.com&metric=bigquery.googleapis.com/iam_policy_requests",
+      "kind": "link",
+      "label": "IamPolicy requests per minute per project",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigquery.googleapis.com&metric=bigquery.googleapis.com/set_iam_policy_requests",
+      "kind": "link",
+      "label": "Single-region SetIAMPolicy requests per minute per project",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigquery.googleapis.com&metric=bigquery.googleapis.com/set_iam_policy_requests_global",
+      "kind": "link",
+      "label": "Multi-region SetIAMPolicy requests per minute per project",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigquery.googleapis.com&metric=bigquery.googleapis.com/set_iam_policy_requests_aws-us-east-1",
+      "kind": "link",
+      "label": "Omni-region SetIAMPolicy requests per minute per project",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigquerystorage.googleapis.com&metric=bigquerystorage.googleapis.com/data_plane_requests",
+      "kind": "link",
+      "label": "Read data plane requests per minute per user",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigquerystorage.googleapis.com&metric=bigquerystorage.googleapis.com/read/max_concurrent_connections_us",
+      "kind": "link",
+      "label": "Maximum concurrent read connections",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigquerystorage.googleapis.com&metric=bigquerystorage.googleapis.com/control_plane_requests",
+      "kind": "link",
+      "label": "Read control plane requests per minute per user",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/support/",
+      "kind": "link",
+      "label": "Cloud Customer Care",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/monitoring/api/metrics_gcp_a_b",
+      "kind": "link",
+      "label": "monitoring metrics",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigquerystorage.googleapis.com&metric=bigquerystorage.googleapis.com/write/max_active_streams",
+      "kind": "link",
+      "label": "Concurrent write connections",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/authentication/api-keys",
+      "kind": "link",
+      "label": "API key",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/iam/docs/understanding-service-accounts",
+      "kind": "link",
+      "label": "service account",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/write-api-best-practices",
+      "kind": "link",
+      "label": "Storage Write API (gRPC) multiplexing",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/documentation/io/built-in/google-bigquery/",
+      "kind": "link",
+      "label": "Beam\n        connector with at-least-once semantics",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/releases/javadoc/current/org/apache/beam/sdk/io/gcp/bigquery/BigQueryOptions.html",
+      "kind": "link",
+      "label": "UseStorageApiConnectionPool",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/monitoring-dashboard",
+      "kind": "link",
+      "label": "Cloud Monitoring",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/monitoring/alerts/using-quota-metrics",
+      "kind": "link",
+      "label": "alerts",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigquerystorage.googleapis.com&metric=bigquerystorage.googleapis.com/write/append_bytes",
+      "kind": "link",
+      "label": "Throughput",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigquerystorage.googleapis.com&metric=bigquerystorage.googleapis.com/write/create_stream_requests",
+      "kind": "link",
+      "label": "CreateWriteStream requests",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigquerystorage.googleapis.com&metric=bigquerystorage.googleapis.com/write/pending_stream_bytes",
+      "kind": "link",
+      "label": "Pending stream bytes",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigquery.googleapis.com&metric=bigquery.googleapis.com/quota/streaming/insert_bytes_us",
+      "kind": "link",
+      "label": "Maximum bytes per second per project in the us and eu multi-regions",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?service=bigquery.googleapis.com&metric=bigquery.googleapis.com/quota/streaming/insert_bytes",
+      "kind": "link",
+      "label": "Maximum bytes per second per project in all other locations",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/data-replication",
+      "kind": "link",
+      "label": "cross-region dataset\nreplication",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "text_length": 107875
+}

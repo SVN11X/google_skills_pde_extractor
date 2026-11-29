@@ -1,0 +1,17 @@
+[0.9s] Managed Airflow acts as a central orchestrator, seamlessly integrating your pipelines across
+[6.7s] diverse systems, whether on Google Cloud, on-premises, or even multi-cloud environments.
+[14.6s] Managed Airflow leverages Apache Airflow, incorporating essential elements like operators,
+[20.4s] tasks, and dependencies to define and manage your workflows.
+[24.7s] Additionally, Managed Airflow offers robust features for triggering,
+[28.9s] monitoring, and logging, ensuring comprehensive control over your pipeline executions.
+[36.0s] Developing and executing workflows using Apache Airflow and Managed Airflow is easily done using
+[42.5s] Python. First, you leverage Apache Airflow operators to craft your directed acyclic graph,
+[49.0s] or DAG, defining the tasks and their dependencies. Next, the DAG is deployed to Managed Airflow,
+[55.8s] which handles the parsing and scheduling of your workflow.
+[59.3s] Managed Airflow further manages the execution of your tasks, incorporating features like
+[64.1s] error handling, retries, and monitoring to ensure smooth operation.
+[70.2s] With minimal effort, Managed Airflow can be used to run a data analytics DAG.
+[75.6s] In the example code, the workflow retrieves a file from cloud storage,
+[79.5s] loads it into BigQuery, and then performs a join operation with an existing BigQuery table.
+[84.3s] table. The joined results are then inserted into a new BigQuery table. Finally, Manage
+[90.0s] Service for Apache Spark is used for further data transformation.

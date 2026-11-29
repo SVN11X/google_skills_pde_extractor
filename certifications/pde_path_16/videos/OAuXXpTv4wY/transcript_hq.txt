@@ -1,0 +1,34 @@
+[0.2s] Hey there!
+[1.2s] My name is Omar Ismail, a Solutions Developer at Google Cloud.
+[5.7s] In this module, we learn how to troubleshoot and debug Dataflow pipelines.
+[13.1s] We will begin by looking at the general troubleshooting workflow for Dataflow.
+[18.3s] The general troubleshooting workflow involves two steps.
+[21.9s] First, checking for errors in the job, and second, looking for anomalies in the Job Metrics
+[27.9s] tab.
+[28.9s] Let us begin by looking at how to check for errors in a job.
+[33.4s] The most common first step is to look in the Dataflow jobs page and notice the status of
+[38.1s] the job in question.
+[40.2s] If the job is in the failed state, we can then click into the job and dive deeper into
+[45.1s] the root cause.
+[46.6s] It is also important to note that not all problematic jobs will be in a failed state.
+[51.6s] It is possible that certain problematic jobs are still in the running state.
+[56.5s] In the job graph view page, the most common place to look for errors is the error notification
+[61.7s] above the job graph.
+[64.0s] If the job failed then, you will also see the individual step in the job graph that
+[68.6s] failed.
+[70.3s] More detailed error messages can be found by expanding the logs section as shown below.
+[76.0s] Click the open icon to view the full logs in Cloud Logging.
+[80.8s] Job logging provides a simple UI to filter and search for logs within the job.
+[86.9s] The next part of this section involves looking for anomalies in the job using the Job Metrics
+[91.4s] tab.
+[92.5s] Data freshness and system latency are good indicators of the performance of a streaming
+[96.6s] data flow job.
+[98.7s] Increasing data freshness indicates that the pipeline workers are unable to keep up with
+[102.6s] the data being ingested into the pipeline.
+[106.3s] system latency indicates that a certain work item within the pipeline is taking a long
+[111.4s] time to get processed.
+[113.3s] For all dataflow jobs, the CPU utilization graph is a good indicator of the parallelism
+[118.6s] in a job and can also indicate if a job is CPU bound.
+[122.5s] The latter half of the CPU graph shown here is a good example of limited parallelism in
+[127.8s] a pipeline where only one or few workers have a high CPU utilization, with others close
+[133.4s] to zero.

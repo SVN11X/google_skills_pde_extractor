@@ -1,0 +1,83 @@
+[0.0s] Hi, and welcome to the second installment of the serverless data
+[4.7s] processing with Dataflow series, developing pipelines
+[8.3s] on Dataflow.
+[10.0s] My name is Moran Nazir, and I'm a product manager with Dataflow.
+[14.9s] If you've been following the data engineering progression
+[17.2s] thus far, you've learned about different Google Cloud services
+[21.0s] that you can use for your data processing needs.
+[24.1s] You might have picked to go deeper on Dataflow,
+[26.7s] Google Cloud's unified batch and streaming processing
+[29.3s] engine that's serverless, fast, and cost-effective.
+[34.1s] If you've taken the Dataflow Foundations course,
+[36.3s] the first part of this course series,
+[38.5s] you likely understand Dataflow's IAM, quotas,
+[41.8s] and security model, as well as hold
+[43.9s] a conceptual grasp of the beam portability framework
+[47.4s] and how Dataflow separates compute and storage
+[49.5s] with shuffle and streaming engine.
+[52.1s] If you remember, there are three ways
+[54.3s] to launch a Dataflow pipeline.
+[56.6s] One, launching a template using the Create Job Wizard
+[60.3s] in Cloud Console.
+[62.5s] You don't have to write code with this option.
+[64.5s] All you have to do is select your desired template
+[66.6s] from a dropdown menu, fill out a few fields,
+[69.7s] and your job can be deployed.
+[72.1s] We covered this workflow briefly in the Building Batch
+[74.9s] Pipelines course in the data engineering curriculum.
+[78.5s] Two, authoring a pipeline using the Apache Beam SDK
+[82.4s] and launching from your development environment.
+[84.9s] This can mean writing a pipeline using the Java SDK
+[88.2s] in an interactive development environment like IntelliJ,
+[91.5s] or using a read-eval print loop workflow
+[94.7s] with the Python SDK using a Jupyter Notebook.
+[97.9s] We introduced the building blocks of the Apache Beam SDK
+[100.8s] in the data engineering course.
+[102.7s] And three, writing a SQL statement
+[105.3s] and launching it in the Dataflow SQL UI.
+[109.0s] Dataflow SQL lets you launch Dataflow jobs
+[111.7s] using the familiar semantics of SQL.
+[114.4s] It includes streaming extensions that
+[116.2s] allow you to express logic for handling data in real time.
+[121.8s] In this second installment of the Dataflow course series,
+[125.0s] we are going to be diving deeper on number two,
+[128.1s] developing pipelines using the Beam SDK,
+[130.9s] and we'll dedicate one module to number three,
+[133.5s] Dataflow SQL.
+[136.7s] Developing your pipelines using the SDK
+[138.9s] allows you to tap into the full suite of possibilities
+[142.0s] afforded by the Beam model.
+[144.0s] And it's often the choice of our most advanced users.
+[149.2s] Let's take a look at what we'll be covering
+[151.1s] in the developing pipelines with Dataflow course.
+[154.2s] We will first spend some time refreshing the concepts
+[156.6s] covered in earlier courses.
+[158.7s] More specifically, we will be reviewing the building blocks
+[161.6s] of the Beam programming model.
+[164.0s] We will then review Windows, watermarks, and triggers
+[167.4s] introduced in our building streaming analytics systems
+[170.3s] course and expanded upon in this course.
+[173.8s] Next, we will review sources and sinks,
+[176.6s] which represent the extract and the load
+[179.8s] of your extract transform load or ETL pattern.
+[184.1s] From there, we'll introduce schemas,
+[186.8s] which give developers a way to express structure
+[189.4s] data in their Beam pipelines.
+[192.5s] In the next module, we will cover state and timers.
+[196.0s] These powerful primitives unlock new use cases
+[198.7s] by giving developers fine-grained control over in-flight data.
+[203.5s] After we have laid the foundations of the Beam SDK,
+[206.4s] we will discuss best practices and review common patterns
+[209.9s] that maximize performance for your Dataflow pipelines.
+[213.2s] We will dive into two domain-specific languages,
+[216.6s] SQL and DataFrames.
+[218.7s] We'll explore how SQL is implemented with Beam and Dataflow,
+[222.5s] then examine Beam DataFrames, an API that
+[225.8s] gives developers a similar interface
+[227.9s] to the popular Pandas open source project.
+[231.1s] Our last module will cover Beam notebooks,
+[233.5s] an interface for Python developers
+[235.1s] to onboard onto the Beam SDK and develop their pipelines
+[238.8s] iteratively in a Jupyter notebook environment.
+[242.0s] We'll wrap up the course with the summary
+[243.8s] of all the concepts covered.

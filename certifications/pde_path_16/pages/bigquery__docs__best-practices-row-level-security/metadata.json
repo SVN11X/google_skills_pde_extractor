@@ -1,0 +1,185 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/best-practices-row-level-security",
+  "title": "Best practices for row-level security in BigQuery Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Describes considerations for using BigQuery row-level security, including mitigation of side-channel attacks, preventing access windows during updates, using the Filtered Data Viewer role judiciously, and considering performance impact for partitioned tables.",
+  "extracted_at": "2026-11-04T12:31:11+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/row-level-security-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/managing-row-level-security",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/bq-cli-reference",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/control-access-to-resources-iam",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/column-level-security-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/access-control",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/using-row-level-security-with-features",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/row-level-security-intro",
+      "kind": "link",
+      "label": "Introduction to BigQuery row-level security",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/managing-row-level-security",
+      "kind": "link",
+      "label": "with a DDL statement",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/service-account-overview",
+      "kind": "link",
+      "label": "Create a service account",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/service-account-impersonation",
+      "kind": "link",
+      "label": "service account impersonation",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/bq-cli-reference",
+      "kind": "link",
+      "label": "bq load command",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/control-access-to-resources-iam",
+      "kind": "link",
+      "label": "table access controls",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/column-level-security-intro",
+      "kind": "link",
+      "label": "column-level security",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/access-control",
+      "kind": "link",
+      "label": "IAM",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/using-row-level-security-with-features",
+      "kind": "link",
+      "label": "pruning on partitioned and clustered tables",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "text_length": 10258
+}

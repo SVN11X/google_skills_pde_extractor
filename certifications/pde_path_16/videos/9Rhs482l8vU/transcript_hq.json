@@ -1,0 +1,140 @@
+{
+  "language": "en",
+  "language_probability": 0.9998955726623535,
+  "segments": [
+    {
+      "text": "Another security feature you can use with Dataflow is Shared VPC.",
+      "start": 0.0,
+      "duration": 4.4,
+      "avg_logprob": -0.1413,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "Dataflow can run in networks that are either in the same project or in a separate project, which we call the host project.",
+      "start": 5.4,
+      "duration": 6.88,
+      "avg_logprob": -0.1413,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "When a network exists in a host project, we call the networking setup Shared VPC.",
+      "start": 12.28,
+      "duration": 6.76,
+      "avg_logprob": -0.1413,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "Shared VPC lets organization admins delegate administrative responsibilities such as creating and managing instances to others while maintaining centralized control over network resources like subnets, routes, and firewalls.",
+      "start": 19.04,
+      "duration": 17.0,
+      "avg_logprob": -0.1129,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "When set to run in a shared VPC, Dataflow works in either a default or custom network.",
+      "start": 36.04,
+      "duration": 7.0,
+      "avg_logprob": -0.1129,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "network. The default network is the one automatically set by Google Cloud when you create a project.",
+      "start": 43.04,
+      "duration": 7.3,
+      "avg_logprob": -0.0905,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "A custom network is one where you create the network and define the regions and the subnets",
+      "start": 50.34,
+      "duration": 5.32,
+      "avg_logprob": -0.0905,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "in the network.",
+      "start": 55.66,
+      "duration": 2.06,
+      "avg_logprob": -0.0905,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "When setting the number of workers to use, remember to have enough IP addresses available.",
+      "start": 57.72,
+      "duration": 5.62,
+      "avg_logprob": -0.0905,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "For example, if you have a subnet with a slash 29 subnet and no other VMs running in it,",
+      "start": 63.34,
+      "duration": 6.96,
+      "avg_logprob": -0.0905,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "The maximum number of Dataflow workers that you can launch is 4.",
+      "start": 70.3,
+      "duration": 4.5,
+      "avg_logprob": -0.0971,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "Finally, the Dataflow service account needs the compute network user role in the host",
+      "start": 74.8,
+      "duration": 5.26,
+      "avg_logprob": -0.0971,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "project, on either a project level or subnet level.",
+      "start": 80.06,
+      "duration": 5.26,
+      "avg_logprob": -0.0971,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "We show the difference between using the network and subnetwork flags here.",
+      "start": 85.32,
+      "duration": 4.48,
+      "avg_logprob": -0.0971,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "In the Python example, the Dataflow service account has the compute network role set at",
+      "start": 89.8,
+      "duration": 5.02,
+      "avg_logprob": -0.0971,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "the project level and the user wants to deploy to the default network.",
+      "start": 94.82,
+      "duration": 4.98,
+      "avg_logprob": -0.0971,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "In the Java example, the Dataflow service account's permissions are defined at the",
+      "start": 99.8,
+      "duration": 4.42,
+      "avg_logprob": -0.1596,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "subnet level and the user is launching the job in a custom subnet.",
+      "start": 104.22,
+      "duration": 4.4,
+      "avg_logprob": -0.1596,
+      "no_speech_prob": 0.0004
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

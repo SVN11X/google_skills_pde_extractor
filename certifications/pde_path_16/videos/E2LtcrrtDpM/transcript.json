@@ -1,0 +1,118 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "PubSub is Google's highly scalable and robust messaging service.",
+      "start": 0.0,
+      "duration": 5.0
+    },
+    {
+      "text": "Dataflow and PubSub often go hand in hand, and you can connect them using PubSub.io.",
+      "start": 5.0,
+      "duration": 7.0
+    },
+    {
+      "text": "In this Java example, you're reading from a PubSub topic using PubSub.io.",
+      "start": 12.0,
+      "duration": 7.469999999999999
+    },
+    {
+      "text": "This read method automatically creates a subscription when the Dataflow job is deployed",
+      "start": 19.47,
+      "duration": 5.0
+    },
+    {
+      "text": "and is destroyed upon termination of the job.",
+      "start": 24.47,
+      "duration": 4.0
+    },
+    {
+      "text": "If you would like to have a subscription remain upon termination of the job,",
+      "start": 28.47,
+      "duration": 4.0
+    },
+    {
+      "text": "create a subscription and use the from subscription method.",
+      "start": 32.47,
+      "duration": 6.350000000000001
+    },
+    {
+      "text": "Dataflow PubSub.io automatically acknowledges the messages",
+      "start": 38.82,
+      "duration": 4.0
+    },
+    {
+      "text": "when the data is durably persisted in Dataflow,",
+      "start": 42.82,
+      "duration": 3.0
+    },
+    {
+      "text": "in other words when it is materialized in the service.",
+      "start": 45.82,
+      "duration": 4.0
+    },
+    {
+      "text": "By default, PubSub's message timestamp is used for windowing features.",
+      "start": 49.82,
+      "duration": 6.0
+    },
+    {
+      "text": "It is possible to reassign that value to take advantage of other timestamps.",
+      "start": 56.82,
+      "duration": 5.0
+    },
+    {
+      "text": "One example would be if you had a reported timestamp from the source",
+      "start": 61.82,
+      "duration": 3.999999999999993
+    },
+    {
+      "text": "versus the published timestamp in the message.",
+      "start": 65.82,
+      "duration": 3.0
+    },
+    {
+      "text": "You could use the reported timestamp to compute your windows and other calculations.",
+      "start": 68.82,
+      "duration": 6.0
+    },
+    {
+      "text": "A common scenario in any data pipeline is the ability to capture failures.",
+      "start": 74.82,
+      "duration": 5.0
+    },
+    {
+      "text": "You want to be able to capture these failures so that you can act upon them.",
+      "start": 79.82,
+      "duration": 5.0
+    },
+    {
+      "text": "One method is to use a dead letter Q.",
+      "start": 84.82,
+      "duration": 3.0
+    },
+    {
+      "text": "A dead letter Q is a Q where you divert messages that meet one or more criteria.",
+      "start": 87.82,
+      "duration": 6.0
+    },
+    {
+      "text": "This could be a failure or a piece of data that you may need to do the second look at.",
+      "start": 93.82,
+      "duration": 5.0
+    },
+    {
+      "text": "Here is an example of reading from a Kafka system and publishing it to PubSub.",
+      "start": 98.82,
+      "duration": 5.0
+    },
+    {
+      "text": "There are two scenarios and you can see the failed messages are diverted to a second topic.",
+      "start": 103.82,
+      "duration": 5.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

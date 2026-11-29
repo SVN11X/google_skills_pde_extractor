@@ -1,0 +1,446 @@
+{
+  "video_id": "jhR-Vfm8rnE",
+  "language": "en",
+  "segments": [
+    {
+      "text": "BigQuery's data\naccess capabilities",
+      "start": 0.0,
+      "duration": 3.04
+    },
+    {
+      "text": "extend beyond its own storage.",
+      "start": 3.04,
+      "duration": 4.24
+    },
+    {
+      "text": "BigQuery allows you\nto query data residing",
+      "start": 7.28,
+      "duration": 2.96
+    },
+    {
+      "text": "in sources like Cloud Storage,\nGoogle Sheets, and Bigtable",
+      "start": 10.24,
+      "duration": 3.88
+    },
+    {
+      "text": "using external tables.",
+      "start": 14.12,
+      "duration": 2.04
+    },
+    {
+      "text": "Additionally, Lakehouse\ntables provide a way",
+      "start": 16.16,
+      "duration": 2.48
+    },
+    {
+      "text": "to query data across Cloud\nStorage and even other cloud",
+      "start": 18.64,
+      "duration": 3.64
+    },
+    {
+      "text": "object stores, expanding\nBigQuery's reach and flexibility",
+      "start": 22.28,
+      "duration": 3.84
+    },
+    {
+      "text": "for data analysis.",
+      "start": 26.12,
+      "duration": 2.36
+    },
+    {
+      "text": "BigQuery offers flexibility\nin analyzing structured data.",
+      "start": 28.48,
+      "duration": 5.08
+    },
+    {
+      "text": "You can load data into\npermanent BigQuery tables",
+      "start": 33.56,
+      "duration": 2.96
+    },
+    {
+      "text": "for high-performance analytics,\nbut with data movement involved.",
+      "start": 36.52,
+      "duration": 4.76
+    },
+    {
+      "text": "External tables allow you\nto query data directly",
+      "start": 41.28,
+      "duration": 3.2
+    },
+    {
+      "text": "in Cloud Storage\nwithout loading it",
+      "start": 44.48,
+      "duration": 1.88
+    },
+    {
+      "text": "into BigQuery, which is suitable\nfor less frequent access.",
+      "start": 46.36,
+      "duration": 4.16
+    },
+    {
+      "text": "Lakehouse tables\nprovide the best",
+      "start": 50.52,
+      "duration": 2.16
+    },
+    {
+      "text": "of both worlds--\nhigh-performance analytics",
+      "start": 52.68,
+      "duration": 2.88
+    },
+    {
+      "text": "on data in Cloud\nStorage, without the need",
+      "start": 55.56,
+      "duration": 2.52
+    },
+    {
+      "text": "to load it into BigQuery\nand without data movement.",
+      "start": 58.08,
+      "duration": 5.48
+    },
+    {
+      "text": "BigQuery external tables bridge\nthe gap between Google Sheets",
+      "start": 63.56,
+      "duration": 3.96
+    },
+    {
+      "text": "and BigQuery, enabling direct\nquerying of Sheets data",
+      "start": 67.52,
+      "duration": 3.63
+    },
+    {
+      "text": "within BigQuery.",
+      "start": 71.15,
+      "duration": 1.44
+    },
+    {
+      "text": "By specifying the Google\nSheets URL and format,",
+      "start": 72.59,
+      "duration": 3.34
+    },
+    {
+      "text": "users can treat the sheet\nas a table in BigQuery,",
+      "start": 75.93,
+      "duration": 3.12
+    },
+    {
+      "text": "simplifying data analysis\nacross platforms.",
+      "start": 79.05,
+      "duration": 3.22
+    },
+    {
+      "text": "However, be aware that\nquerying external tables may",
+      "start": 82.27,
+      "duration": 3.32
+    },
+    {
+      "text": "have limitations like\nslower performance",
+      "start": 85.59,
+      "duration": 2.64
+    },
+    {
+      "text": "and the unavailability of cost\nestimation, table preview,",
+      "start": 88.23,
+      "duration": 3.72
+    },
+    {
+      "text": "and query caching.",
+      "start": 91.95,
+      "duration": 3.12
+    },
+    {
+      "text": "Lakehouse extends\nBigQuery's capabilities,",
+      "start": 95.07,
+      "duration": 3.1
+    },
+    {
+      "text": "providing a unified\ninterface to query data",
+      "start": 98.17,
+      "duration": 2.58
+    },
+    {
+      "text": "directly from your data\nlake and other sources",
+      "start": 100.75,
+      "duration": 2.68
+    },
+    {
+      "text": "without moving or copying it.",
+      "start": 103.43,
+      "duration": 2.44
+    },
+    {
+      "text": "Lakehouse leverages Apache Arrow\nfor efficient data handling",
+      "start": 105.87,
+      "duration": 3.76
+    },
+    {
+      "text": "and offers fine-grained\nsecurity and metadata caching.",
+      "start": 109.63,
+      "duration": 3.68
+    },
+    {
+      "text": "With Lakehouse, you can\nseamlessly access data",
+      "start": 113.31,
+      "duration": 2.84
+    },
+    {
+      "text": "across data lakes\nand data warehouses",
+      "start": 116.15,
+      "duration": 2.52
+    },
+    {
+      "text": "using familiar BigQuery tools.",
+      "start": 118.67,
+      "duration": 3.96
+    },
+    {
+      "text": "Lakehouse tables provide a\nseamless querying experience,",
+      "start": 122.63,
+      "duration": 3.98
+    },
+    {
+      "text": "allowing you to interact\nwith data stored",
+      "start": 126.61,
+      "duration": 1.86
+    },
+    {
+      "text": "in external sources\nlike Cloud Storage,",
+      "start": 128.47,
+      "duration": 2.64
+    },
+    {
+      "text": "just like you would with data\nin native BigQuery tables.",
+      "start": 131.11,
+      "duration": 3.64
+    },
+    {
+      "text": "You can use standard SQL\nqueries to access and analyze",
+      "start": 134.75,
+      "duration": 3.5
+    },
+    {
+      "text": "the data within\nLakehouse tables,",
+      "start": 138.25,
+      "duration": 2.06
+    },
+    {
+      "text": "including select\nstatements and joints.",
+      "start": 140.31,
+      "duration": 2.74
+    },
+    {
+      "text": "Behind the scenes,\nLakehouse leverages",
+      "start": 143.05,
+      "duration": 2.2
+    },
+    {
+      "text": "metadata caching to\nenhance query performance,",
+      "start": 145.25,
+      "duration": 2.92
+    },
+    {
+      "text": "even though the data physically\nresides outside BigQuery.",
+      "start": 148.17,
+      "duration": 3.76
+    },
+    {
+      "text": "However, some features like\nquery cost estimation and table",
+      "start": 151.93,
+      "duration": 3.76
+    },
+    {
+      "text": "preview are not available\nfor Lakehouse tables",
+      "start": 155.69,
+      "duration": 2.82
+    },
+    {
+      "text": "due to the external\nnature of the data.",
+      "start": 158.51,
+      "duration": 3.82
+    },
+    {
+      "text": "Lakehouse maintains\na metadata cache.",
+      "start": 162.33,
+      "duration": 2.96
+    },
+    {
+      "text": "The cache stores details\nabout external data.",
+      "start": 165.29,
+      "duration": 3.04
+    },
+    {
+      "text": "For example, it\ncan contain details",
+      "start": 168.33,
+      "duration": 1.96
+    },
+    {
+      "text": "about parquet files stored in\nCloud Storage, such as file",
+      "start": 170.29,
+      "duration": 3.8
+    },
+    {
+      "text": "size, row count, and\ncolumn statistics",
+      "start": 174.09,
+      "duration": 2.72
+    },
+    {
+      "text": "like minimum/maximum values.",
+      "start": 176.81,
+      "duration": 2.6
+    },
+    {
+      "text": "This cache allows\nquerying via BigQuery",
+      "start": 179.41,
+      "duration": 2.52
+    },
+    {
+      "text": "to skip listing all objects,\nprune files, and partitions",
+      "start": 181.93,
+      "duration": 3.96
+    },
+    {
+      "text": "faster and enable dynamic\npredicate pushdown,",
+      "start": 185.89,
+      "duration": 3.26
+    },
+    {
+      "text": "resulting in improved\nquery performance.",
+      "start": 189.15,
+      "duration": 2.78
+    },
+    {
+      "text": "The cache allows\nquerying by Spark",
+      "start": 191.93,
+      "duration": 2.0
+    },
+    {
+      "text": "to access metadata statistics\nthat the Spark BigQuery",
+      "start": 193.93,
+      "duration": 3.0
+    },
+    {
+      "text": "connector can leverage\nto speed up queries.",
+      "start": 196.93,
+      "duration": 3.12
+    },
+    {
+      "text": "The metadata cache has\nconfigurable staleness",
+      "start": 200.05,
+      "duration": 2.6
+    },
+    {
+      "text": "from 30 minutes to\nseven days, and it",
+      "start": 202.65,
+      "duration": 2.47
+    },
+    {
+      "text": "can be refreshed\nautomatically or manually.",
+      "start": 205.12,
+      "duration": 4.24
+    },
+    {
+      "text": "External tables in\nBigQuery require",
+      "start": 209.36,
+      "duration": 2.4
+    },
+    {
+      "text": "users to have\nseparate permissions",
+      "start": 211.76,
+      "duration": 1.68
+    },
+    {
+      "text": "for both the table itself and\nthe underlying data source.",
+      "start": 213.44,
+      "duration": 3.68
+    },
+    {
+      "text": "This can lead to more\ncomplex access management.",
+      "start": 217.12,
+      "duration": 3.32
+    },
+    {
+      "text": "Lakehouse tables offer\na streamlined approach.",
+      "start": 220.44,
+      "duration": 3.12
+    },
+    {
+      "text": "Access is delegated\nthrough a service account,",
+      "start": 223.56,
+      "duration": 2.62
+    },
+    {
+      "text": "decoupling table access\nfrom the data source.",
+      "start": 226.18,
+      "duration": 2.82
+    },
+    {
+      "text": "This simplifies\npermission management",
+      "start": 229.0,
+      "duration": 1.88
+    },
+    {
+      "text": "and enhances security.",
+      "start": 230.88,
+      "duration": 3.24
+    },
+    {
+      "text": "In summary, both external\nand Lakehouse tables",
+      "start": 234.12,
+      "duration": 3.6
+    },
+    {
+      "text": "enable querying data\nresiding outside of BigQuery.",
+      "start": 237.72,
+      "duration": 3.56
+    },
+    {
+      "text": "But Lakehouse offers\nbroader capabilities.",
+      "start": 241.28,
+      "duration": 3.16
+    },
+    {
+      "text": "Lakehouse supports a wider range\nof data formats and storage",
+      "start": 244.44,
+      "duration": 3.28
+    },
+    {
+      "text": "locations, including object\nstores across multiple cloud",
+      "start": 247.72,
+      "duration": 3.52
+    },
+    {
+      "text": "providers and provides\nadvanced security features,",
+      "start": 251.24,
+      "duration": 3.28
+    },
+    {
+      "text": "like column-level and\nrow-level security.",
+      "start": 254.52,
+      "duration": 3.08
+    },
+    {
+      "text": "External tables are\nsimpler to set up,",
+      "start": 257.6,
+      "duration": 2.34
+    },
+    {
+      "text": "but lack fine-grained\nsecurity controls.",
+      "start": 259.94,
+      "duration": 2.94
+    },
+    {
+      "text": "Lakehouse tables offer\nenhanced performance, security,",
+      "start": 262.88,
+      "duration": 3.46
+    },
+    {
+      "text": "and flexibility for\nquerying external data,",
+      "start": 266.34,
+      "duration": 2.84
+    },
+    {
+      "text": "making them suitable for\nenterprise data lake use cases.",
+      "start": 269.18,
+      "duration": 3.89
+    }
+  ]
+}

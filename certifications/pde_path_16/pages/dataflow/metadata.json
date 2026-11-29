@@ -1,0 +1,3230 @@
+{
+  "url": "https://cloud.google.com/dataflow/",
+  "title": "Dataflow",
+  "description": "Dataflow is a fully managed streaming analytics service that reduces latency, processing time, cost through autoscaling and real-time data processing.",
+  "extracted_at": "2026-11-04T01:54:36+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/machine-learning",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/machine-learning/gemma",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/gpu/gpu-support",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/right-fitting",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/data-analytics/how-shopify-improved-consumer-search-intent-with-real-time-ml",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/horizontal-autoscaling",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/notebooks/run_inference_multi_model",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/provided-templates",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/interactive-pipeline-development",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/runner-v2",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/job-builder",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/troubleshoot-streaming-stragglers",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/data-sampling",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/using-dataflow-insights",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/job-graph",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/concepts/execution-details",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/using-monitoring-intf",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/autoscaling-metrics",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/logging",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/monitoring-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/audit-logging",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/provided/pubsub-to-pubsub",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/provided/kafka-to-bigquery",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/provided/cloud-spanner-change-streams-to-bigquery",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/provided/pubsub-subscription-to-bigquery",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/provided/pubsub-to-avro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/provided/pubsub-to-splunk",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/create-template-udf",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/data-analytics/guide-to-common-cloud-dataflow-use-case-patterns-part-1",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/concepts/dataflow-templates",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/continuous-queries-introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/quickstarts/create-streaming-pipeline-template",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/machine-learning/ml-preprocess-data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/notebooks/run_inference_generative_ai",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/data-analytics/anomaly-detection-using-streaming-analytics-and-ai",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/pricing",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/cuds",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/samples",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/data-analytics/google-cloud-and-2023-forrester-wave-streaming-data-platforms",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/data-analytics/benchmarking-dataflow-and-apache-flink-at-yahoo",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/release-notes",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/docs/get-started",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/docs/terraform/blueprints/terraform-blueprints",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/docs/quotas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/architecture/framework/cost-optimization",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/docs/tutorials?doctype=quickstart",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/get-started/",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/samples",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/learn/training",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/learn/certification",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://cloudonair.withgoogle.com/events/trusted-agents-real-outcomes-agentic-data-cloud",
+      "kind": "link",
+      "label": "Join us Nov 4 to discover innovations in databases, analytics, BI and storage for trusted agents. Register now.",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/freetrial?redirectPath=/dataflow",
+      "kind": "link",
+      "label": "Try Dataflow in console",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/contact",
+      "kind": "link",
+      "label": "Contact sales",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/products/dataflow?hl=en",
+      "kind": "link",
+      "label": "Real-time ETL and data integration into BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://youtube.com/watch?v=XdsuDOQ9nkU",
+      "kind": "link",
+      "label": "Learn Dataflow in a minute, including how it works and common use cases, 1 minutes 48 seconds",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.gstatic.com/bricks/image/ee17173715c2f532b8eaa2c123882eee4df9a0eb7e5d3b84e1412938b3ca9202.svg",
+      "kind": "image",
+      "label": "Dataflow icon",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/machine-learning",
+      "kind": "link",
+      "label": "Dataflow Streaming AI and ML",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/machine-learning/gemma",
+      "kind": "link",
+      "label": "streaming AI",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.googleblog.com/en/gemma-for-streaming-ml-with-dataflow/",
+      "kind": "link",
+      "label": "Gemma models,",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/gpu/gpu-support",
+      "kind": "link",
+      "label": "Dataflow GPU",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/right-fitting",
+      "kind": "link",
+      "label": "right-fitting",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/data-analytics/how-shopify-improved-consumer-search-intent-with-real-time-ml",
+      "kind": "link",
+      "label": "Blog How Shopify improved consumer search intent with real-time ML using Dataflow Read the story",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/get-started/",
+      "kind": "link",
+      "label": "state and time",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/documentation/programming-guide/",
+      "kind": "link",
+      "label": "Beam transforms",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/documentation/io/connectors/",
+      "kind": "link",
+      "label": "I/O connectors",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/horizontal-autoscaling",
+      "kind": "link",
+      "label": "autoscaling",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=65lmwL7rSy4&list=PLc4EyrNZridc6mllWYgW-VnNpgvZQoZtX&index=16&t=17s",
+      "kind": "link",
+      "label": "Learn more about Apache Beam and Dataflow 5:39",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.gstatic.com/bricks/image/0-uDMBLojeYzTEm7b3F7jNJ04onvJwNkFOA6xJ0DeAXIoxVMu8H-CzA9JwWR32KJsEFjBGy0G5LD.jpeg",
+      "kind": "image",
+      "label": "What is Apache Beam",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/notebooks/run_inference_multi_model",
+      "kind": "link",
+      "label": "multimodal data",
+      "tag": "a"
+    },
+    {
+      "url": "https://research.google/pubs/flumejava-easy-efficient-data-parallel-pipelines/",
+      "kind": "link",
+      "label": "FlumeJava",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/provided-templates",
+      "kind": "link",
+      "label": "optimized Dataflow templates",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/interactive-pipeline-development",
+      "kind": "link",
+      "label": "Iteratively build pipelines",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/runner-v2",
+      "kind": "link",
+      "label": "Dataflow runner",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/job-builder",
+      "kind": "link",
+      "label": "job builder",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/data-cloud-extension",
+      "kind": "link",
+      "label": "Data Agent Kit",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/troubleshoot-streaming-stragglers",
+      "kind": "link",
+      "label": "Straggler detection",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/data-sampling",
+      "kind": "link",
+      "label": "data sampling",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/using-dataflow-insights",
+      "kind": "link",
+      "label": "Dataflow Insights",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/job-graph",
+      "kind": "link",
+      "label": "job graphs",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/concepts/execution-details",
+      "kind": "link",
+      "label": "execution details",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/using-monitoring-intf",
+      "kind": "link",
+      "label": "metrics",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/autoscaling-metrics",
+      "kind": "link",
+      "label": "autoscaling dashboards",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/logging",
+      "kind": "link",
+      "label": "logging",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/monitoring-overview",
+      "kind": "link",
+      "label": "job cost monitoring UI",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/audit-logging",
+      "kind": "link",
+      "label": "Dataflow audit logging",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.gstatic.com/bricks/image/267f2702-f80d-467a-a0f5-12b7f438fb19.png",
+      "kind": "image",
+      "label": "Thumbnail image of large building with Datflow icon over it, and to the right a man juggles Pub/Sub, Cloud Storage, and Cloud AutoML icons",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/provided/pubsub-to-pubsub",
+      "kind": "link",
+      "label": "Pub/Sub",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/provided/kafka-to-bigquery",
+      "kind": "link",
+      "label": "Kafka",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/provided/cloud-spanner-change-streams-to-bigquery",
+      "kind": "link",
+      "label": "CDC events",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/provided/pubsub-subscription-to-bigquery",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/provided/pubsub-to-avro",
+      "kind": "link",
+      "label": "Google Cloud Storage",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/provided/pubsub-to-splunk",
+      "kind": "link",
+      "label": "Splunk",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/create-template-udf",
+      "kind": "link",
+      "label": "integrated UDF builder",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/data-analytics/guide-to-common-cloud-dataflow-use-case-patterns-part-1",
+      "kind": "link",
+      "label": "common pattern",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/concepts/dataflow-templates",
+      "kind": "link",
+      "label": "Get started",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.gstatic.com/bricks/image/4ac66d3c-9608-4cc9-b61b-444410382574.jpg",
+      "kind": "image",
+      "label": "Streaming analytics on Google Cloud architecture",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/products/managed-service-for-apache-kafka",
+      "kind": "link",
+      "label": "Google Cloud Managed Service for Apache Kafka is now generally available",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/continuous-queries-introduction",
+      "kind": "link",
+      "label": "Stream data with SQL using BigQuery continuous queries now in preview",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/quickstarts/create-streaming-pipeline-template",
+      "kind": "link",
+      "label": "your first Dataflow job",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.cloudskillsboost.google/course_templates/218?catalog_rank=%7B%22rank%22%3A1%2C%22num_filters%22%3A1%2C%22has_search%22%3Atrue%7D&search_id=29655068",
+      "kind": "link",
+      "label": "Dataflow foundations",
+      "tag": "a"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/short-term/release/googlesymbols/build/wght100fill1/20px.svg",
+      "kind": "image",
+      "label": "{msg desc=\"Alternative text for a build icon\"}build{/msg}",
+      "tag": "img"
+    },
+    {
+      "url": "https://services.google.com/fh/files/blogs/dataflow_sketch_real_time_etl.pdf",
+      "kind": "link",
+      "label": "See the Google Cloud sketch for real-time ETL and data integration with Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.gstatic.com/bricks/image/03d23726-ca4c-4bac-9af0-1d97b8e1a1fc.png",
+      "kind": "image",
+      "label": "Real-time ETL architecture",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=S_eDmQYMRg8",
+      "kind": "link",
+      "label": "Video: Dataflow for real-time ETL and integration",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/dataflow-solution-guides/blob/main/use_cases/ETL_integration.md",
+      "kind": "link",
+      "label": "Solution guide and GitHub repository: ETL and data integration",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=ja8PzZaDOk0",
+      "kind": "link",
+      "label": "Video: Replicate MySQL data to BigQuery using Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.cloudskillsboost.google/course_templates/53?catalog_rank=%7B%22rank%22%3A4%2C%22num_filters%22%3A1%2C%22has_search%22%3Atrue%7D&search_id=29654888",
+      "kind": "link",
+      "label": "Google Cloud Skills Boost course",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/machine-learning/ml-preprocess-data",
+      "kind": "link",
+      "label": "Preprocess data with MLTransform",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/notebooks/run_inference_generative_ai",
+      "kind": "link",
+      "label": "Make predictions",
+      "tag": "a"
+    },
+    {
+      "url": "https://services.google.com/fh/files/blogs/dataflow_sketch_real_time_ml_gen_ai.pdf",
+      "kind": "link",
+      "label": "See the Google Cloud sketch for real-time ML and generative AI with Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.gstatic.com/bricks/image/l0MfJ4Yr_Cpbi3YKyADSlf8Rdf0SP7mt7tAxde1wGoDp9hlno6SY6JqVD3CaSRSXgiv4WrgssCL3.png",
+      "kind": "image",
+      "label": "Streaming ML pipeline workflow",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=CpJz2BvFnJg",
+      "kind": "link",
+      "label": "Video: Real-time ML and Generative AI with Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/dataflow-solution-guides/blob/main/use_cases/GenAI_ML.md",
+      "kind": "link",
+      "label": "Solution guide and GitHub repository: Gen AI and machine learning inference",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/data-analytics/anomaly-detection-using-streaming-analytics-and-ai",
+      "kind": "link",
+      "label": "Real-time anomaly detection with streaming and AI",
+      "tag": "a"
+    },
+    {
+      "url": "https://services.google.com/fh/files/blogs/dataflow_sketch_marketing_intelligence.pdf",
+      "kind": "link",
+      "label": "See the Google Cloud sketch for marketing intelligence with Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.gstatic.com/bricks/image/cd6af451-c305-4f38-8622-4945631edffc.png",
+      "kind": "image",
+      "label": "Marketing intelligence architecture",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=IcowYOjH4wM",
+      "kind": "link",
+      "label": "Video: Real-time marketing intelligence with Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/dataflow-solution-guides/blob/main/use_cases/Marketing_Intelligence.md",
+      "kind": "link",
+      "label": "Solution guide and GitHub repository: Marketing intelligence inference",
+      "tag": "a"
+    },
+    {
+      "url": "https://services.google.com/fh/files/blogs/dataflow_sketch_clickstream_analytics.pdf",
+      "kind": "link",
+      "label": "See the Google Cloud sketch for real-time clickstream analytics with Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.gstatic.com/bricks/image/c1366063-9241-49f8-9acf-edc61f8ce368.png",
+      "kind": "image",
+      "label": "Clickstream analytics architecture",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=CLd_yDCyUkg&list=PLIivdWyY5sqJx1cQBiySsTn7cFSpcmNqC",
+      "kind": "link",
+      "label": "Video: Clickstream analytics with Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/dataflow-solution-guides/blob/main/use_cases/Clickstream_Analytics.md",
+      "kind": "link",
+      "label": "Solution guide and GitHub repository: Clickstream analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://services.google.com/fh/files/blogs/dataflow_sketch_real_time_log_replication_analytics.pdf",
+      "kind": "link",
+      "label": "See the Google Cloud sketch for real-time clickstream analytics with Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.gstatic.com/bricks/image/e66bad28-0e17-4f60-96b5-d80983c9d534.png",
+      "kind": "image",
+      "label": "Log replication architecture",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Y9uAe4PeLjw",
+      "kind": "link",
+      "label": "Video: Log replication and analytics with Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/dataflow-solution-guides/blob/main/use_cases/Log_replication.md",
+      "kind": "link",
+      "label": "Solution guide and GitHub repository: Log replication and analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/products/gemini-enterprise-agent-platform",
+      "kind": "link",
+      "label": "Gemini",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/pricing",
+      "kind": "link",
+      "label": "View all pricing details",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/cuds",
+      "kind": "link",
+      "label": "Dataflow CUDs",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/products/calculator",
+      "kind": "link",
+      "label": "Estimate your costs",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.gstatic.com/cgc/product-v3/proof-of-concept-blue.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/overview",
+      "kind": "link",
+      "label": "Learn more",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.gstatic.com/cgc/product-v3/proof-of-concept-yellow.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.gstatic.com/cgc/product-v3/proof-of-concept-green.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/samples",
+      "kind": "link",
+      "label": "Explore now",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/data-analytics/google-cloud-and-2023-forrester-wave-streaming-data-platforms",
+      "kind": "link",
+      "label": "Read Forrester Wave",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/resources/gartner-2023-voice-of-the-customer-for-event-stream",
+      "kind": "link",
+      "label": "Google has been Peer-recognized as a Customer’s Choice for Event Stream Processing Get the report",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=SGsD0K1s8cI",
+      "kind": "link",
+      "label": "Bringing the power of ML to the world of streaming data with Spotify Watch the video",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/data-analytics/benchmarking-dataflow-and-apache-flink-at-yahoo",
+      "kind": "link",
+      "label": "Yahoo compares Dataflow versus self-managed Apache Flink for two streaming use cases Read the blog",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/",
+      "kind": "link",
+      "label": "Apache Beam",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.gstatic.com/bricks/image/6GJigWbGTh9UXzaug202c0tUBJiacDIszsfg141o23j1XSq4T8af5zQPsaC_uEklDU2OqXzuaFXU.png",
+      "kind": "image",
+      "label": "Confluent logo",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.gstatic.com/bricks/image/3jl362R3gFujkdYRpatx-fgaf2zOHikzFClg_W--sniYz5cZmBMSrkrbSAZPw28LQABU9ImSUuY.png",
+      "kind": "image",
+      "label": "Snowplow logo",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.gstatic.com/bricks/image/tJEnOZGbHSTHxztk0jhTVLydt_qmpGGUqAHR64-3Ta3193epJXfwQzWvOY5n33LxdL6be18Ulz0g.png",
+      "kind": "image",
+      "label": "Talend logo",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.gstatic.com/bricks/image/cKY_ipp5j74YAoAwdw2zKNb_e2fvHpaiL3ZFfm_lH2jNzl15Lng6dHus6yI6UDqzXeF9keG92OI.png",
+      "kind": "image",
+      "label": "Trifacta logo",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/find-a-partner/",
+      "kind": "link",
+      "label": "See all partners",
+      "tag": "a"
+    },
+    {
+      "url": "https://feedback-pa.clients6.google.com/static/proxy.html?usegapi=1&jsh=m%3B%2F_%2Fscs%2Fabc-static%2F_%2Fjs%2Fk%3Dgapi.lb.en.etOqPKhAhvg.O%2Fd%3D1%2Frs%3DAHpOoo-l5JrVgGKVELwC844E6riBHX86-w%2Fm%3D__features__",
+      "kind": "media",
+      "label": "",
+      "tag": "iframe"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/bricks/image/d5d37ee3593566c650cbb3e3724cc03e2cfe2d69d912622681ceba34ad31d198.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/release-notes",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/bricks/image/10c4a3154c4549a892cd3601c98880acb6c69c083554d7ed5c9f453cb3453b6a.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.cloudskillsboost.google/course_templates/218",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/bricks/image/493351e6617994047d49abd8551d53aa65d4c040d95b6e6602eca792b85f8116.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cgc/google-cloud-logo-fullcolor.svg",
+      "kind": "image",
+      "label": "Google Cloud",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/why-google-cloud",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/products",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/pricing",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/docs/get-started",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/docs",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/support-hub",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://console.cloud.google.com/",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://accounts.google.com/AccountChooser?continue=https://cloud.google.com/products/dataflow?hl%3Den&hl=en&prompt=select_account&service=cloudconsole",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://console.cloud.google.com/freetrial",
+      "kind": "link",
+      "label": "Start free",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/transform",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/ai",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/multicloud",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/infrastructure",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/data-cloud",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/modern-infrastructure",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/security",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://workspace.google.com/",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/executive-insights",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/analyst-reports",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/whitepapers",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/customers",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/forward.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/retail",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/retail.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/cpg",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/cpg.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/financial-services",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/finance.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/healthcare-life-sciences",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/hcls.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/media-entertainment",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/media.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/telecommunications",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/telecommunications.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/games",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/gaming.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/manufacturing",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/manufacturing.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/supply-chain-logistics",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/supply-chain.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/gov",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/government.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/edu/higher-education",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/icon-sprite.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/modernize",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/application-modernization-with-ai",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/gemini-enterprise",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/ai-infrastructure",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/mainframe-modernization",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/products/databases",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/data-lakehouse",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/data-migration",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/apis-and-applications",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/platform-engineering",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/devops",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/sre",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/ai",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/gemini-enterprise-cx",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/gemini-enterprise-cx/commerce",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/ai/gemini",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/physical-ai",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/new-channels-using-apis",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/unlocking-legacy-applications",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/open-banking-apix",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/data-analytics-and-ai",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/stream-analytics",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/marketing-analytics",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/datasets",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/business-intelligence",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/use-cases/data-analytics-agents",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/geospatial",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/data-science",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/databases",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/database-migration",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/database-modernization",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/databases/games",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/oracle",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/open-source-databases",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/sql-server",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/products/gemini/databases",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/cloud-migration-program",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/data-center-migration",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/application-migration",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/cross-cloud-network",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/hpc",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/vmware-engine",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/sap",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/windows",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://workspace.google.com/enterprise/",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://workspace.google.com/solutions/enterprise/?enterprise-benefits_activeEl=connect",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://workspace.google.com/essentials/",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/identity",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://chromeenterprise.google/",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/security",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/agentic-soc",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/security/solutions/web-app-and-api-protection",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/security/solutions/security-and-resilience",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/risk-and-compliance-as-code",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/security/solutions/software-supply-chain-security",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/security/solutions/security-foundation",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/security/solutions/secops-cybershield",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/startup",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/smb",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/saas",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/images/branding/productlogos/gemini_2025/v1/web-24dp/logo_gemini_2025_color_2x_web_24dp.png",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/products/compute",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/compute-engine.png",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/storage",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/cloud-storage.png",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/bigquery.png",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/run",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/cloud-run.png",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/kubernetes-engine",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/kubernetes-engine.png",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/looker",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/looker.png",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/apigee",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/apigee.png",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/sql",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/cloud-sql.png",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/cdn",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/networking.png",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/products/ai",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://console.cloud.google.com/agent-platform/model-garden",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/gemini-enterprise-cx/cx-agent-studio",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/products/gemini-enterprise-agent-platform/agent-search",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/speech-to-text",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/text-to-speech",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/translate",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/vision",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/contact-center-ai-platform",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/products?pds=CAE",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/data-studio",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/appengine",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/gpu",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/products/cloud-migration/virtual-machines",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/spot-vms",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/batch",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/compute/docs/nodes/sole-tenant-nodes",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/bare-metal",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/recommender/docs/whatis-activeassist",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/products?pds=CAUSAQw",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/containers",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/build",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/artifact-registry/docs",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/code",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/deploy",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/products/cloud-migration/containers",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/deep-learning-containers/docs",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://knative.dev/docs/",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/products/managed-service-for-apache-spark",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/products/dataflow",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/products/lakehouse",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/products/managed-service-for-apache-airflow",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/products/knowledge-catalog",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/products?pds=CAQ",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/products/alloydb",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/firestore",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/spanner",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/bigtable",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/datastream",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/database-migration",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/memorystore",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/products/tools",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/deployment-manager/docs",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/sdk",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/scheduler/docs",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/source-repositories/docs",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/infrastructure-manager/docs",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/workstations",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://codeassist.google/products/business",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/products?pds=CAI",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/distributed-cloud",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/distributed-cloud-connected",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/distributed-cloud-air-gapped",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/products/observability",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/products/service-mesh",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/anti-money-laundering-ai",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/healthcare-api",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/device-connect",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/telecom-network-automation",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/telecom-data-fabric",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/telecom-subscriber-insights",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/products/spectrum-access-system",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/integration-services",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/application-integration",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/workflows",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/tasks/docs",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/data-fusion",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/eventarc/docs",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/products/management",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/shell/docs",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/cloud-console",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/endpoints/docs",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/security/products/iam",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/apis",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/service-catalog/docs",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/cost-management",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/carbon-footprint",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/config-connector/docs/overview",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/active-assist",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/products?pds=CAY",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/earth-engine",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://mapsplatform.google.com/",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/livestream/docs",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.opencue.io/docs/getting-started/",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/transcoder/docs",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/video-stitcher/docs",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/products/cloud-migration",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/migration-center/docs",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/docs/terraform/blueprints/terraform-blueprints",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/transfer-appliance/docs/4.0/overview",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/storage-transfer-service",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/products/networking",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/security/products/armor",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/dns",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/load-balancing",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/nat",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/hybrid-connectivity",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/network-connectivity-center",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/network-intelligence-center",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/network-tiers",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/vpc",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/private-service-connect",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/products?pds=CAUSAQ0",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/logging",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/monitoring",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/error-reporting/docs/grouping-errors",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/managed-prometheus",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/trace/docs",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/profiler/docs",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/docs/quotas",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://about.appsheet.com/home/",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/appsheet/automation",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://workspace.google.com/solutions/enterprise/?enterprise-benefits_activeEl=connect/",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/products/security-and-identity",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/security/products/sensitive-data-protection",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/security/products/managed-defense",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/security/products/threat-intelligence",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/security/products/security-command-center",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/security/products/security-key-management",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/security/consulting/mandiant-incident-response-services",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://docs.cloud.google.com/chrome-enterprise-premium/",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/security/products/assured-workloads",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/security/products/security-operations",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/security/consulting/mandiant-services",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/products?pds=CAg",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/serverless",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/functions",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/api-gateway/docs",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/products/storage",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/products/block-storage",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/filestore",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/persistent-disk",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://firebase.google.com/products/storage",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/products/local-ssd",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/products/managed-lustre",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/netapp-volumes",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/backup-disaster-recovery",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/web3",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/blockchain-node-engine",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/products/blockchain-rpc",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/contact/form?direct=true",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/free",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/architecture/framework/cost-optimization",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/compute/all-pricing",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/sql/pricing",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/kubernetes-engine/pricing",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/storage/pricing",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/pricing/list",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solution-generator",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/docs/tutorials?doctype=quickstart",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/blog",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/learn",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/certification",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/discover",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/architecture",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/innovators/innovatorsplus",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/developers",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/events",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://discuss.google.dev/c/google-cloud/14",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/consulting",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/marketplace",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/partners",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partners.cloud.google.com/",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/trust-center",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/about/locations",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://workspace.google.com/pricing.html",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/infrastructure-modernization/",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/application-modernization",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://workspace.google.com/enterprise",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/affiliate-program",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/get-started/",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/samples",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://docs.cloud.google.com/architecture",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/learn/training",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://me.developers.google.com/",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/learn/certification",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://developers.google.com/",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://status.cloud.google.com/",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://docs.cloud.google.com/release-notes",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/partners/become-a-partner",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/podcasts",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.googlecloudpresscorner.com/",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.youtube.com/googlecloud",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.youtube.com/googlecloudplatform",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://x.com/googlecloud",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://userresearch.google.com/?reserved=1&utm_source=website&Q_Language=en&utm_medium=own_srch&utm_campaign=CloudWebFooter&utm_term=0&utm_content=0&productTag=clou&campaignDate=jul19&pType=devel&referral_code=jk212693",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://careers.google.com/cloud",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://about.google/",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://policies.google.com/privacy",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://policies.google.com/terms",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/product-terms",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/sustainability",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/newsletter",
+      "kind": "link",
+      "label": "Subscribe",
+      "tag": "shadow-dom"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://www.gstatic.com/bricks/image/ee17173715c2f532b8eaa2c123882eee4df9a0eb7e5d3b84e1412938b3ca9202.svg",
+      "kind": "image",
+      "label": "Dataflow icon",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.gstatic.com/bricks/image/0-uDMBLojeYzTEm7b3F7jNJ04onvJwNkFOA6xJ0DeAXIoxVMu8H-CzA9JwWR32KJsEFjBGy0G5LD.jpeg",
+      "kind": "image",
+      "label": "What is Apache Beam",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.gstatic.com/bricks/image/267f2702-f80d-467a-a0f5-12b7f438fb19.png",
+      "kind": "image",
+      "label": "Thumbnail image of large building with Datflow icon over it, and to the right a man juggles Pub/Sub, Cloud Storage, and Cloud AutoML icons",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.gstatic.com/bricks/image/4ac66d3c-9608-4cc9-b61b-444410382574.jpg",
+      "kind": "image",
+      "label": "Streaming analytics on Google Cloud architecture",
+      "tag": "img"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/short-term/release/googlesymbols/build/wght100fill1/20px.svg",
+      "kind": "image",
+      "label": "{msg desc=\"Alternative text for a build icon\"}build{/msg}",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.gstatic.com/bricks/image/03d23726-ca4c-4bac-9af0-1d97b8e1a1fc.png",
+      "kind": "image",
+      "label": "Real-time ETL architecture",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.gstatic.com/bricks/image/l0MfJ4Yr_Cpbi3YKyADSlf8Rdf0SP7mt7tAxde1wGoDp9hlno6SY6JqVD3CaSRSXgiv4WrgssCL3.png",
+      "kind": "image",
+      "label": "Streaming ML pipeline workflow",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.gstatic.com/bricks/image/cd6af451-c305-4f38-8622-4945631edffc.png",
+      "kind": "image",
+      "label": "Marketing intelligence architecture",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.gstatic.com/bricks/image/c1366063-9241-49f8-9acf-edc61f8ce368.png",
+      "kind": "image",
+      "label": "Clickstream analytics architecture",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.gstatic.com/bricks/image/e66bad28-0e17-4f60-96b5-d80983c9d534.png",
+      "kind": "image",
+      "label": "Log replication architecture",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.gstatic.com/cgc/product-v3/proof-of-concept-blue.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.gstatic.com/cgc/product-v3/proof-of-concept-yellow.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.gstatic.com/cgc/product-v3/proof-of-concept-green.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.gstatic.com/bricks/image/6GJigWbGTh9UXzaug202c0tUBJiacDIszsfg141o23j1XSq4T8af5zQPsaC_uEklDU2OqXzuaFXU.png",
+      "kind": "image",
+      "label": "Confluent logo",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.gstatic.com/bricks/image/3jl362R3gFujkdYRpatx-fgaf2zOHikzFClg_W--sniYz5cZmBMSrkrbSAZPw28LQABU9ImSUuY.png",
+      "kind": "image",
+      "label": "Snowplow logo",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.gstatic.com/bricks/image/tJEnOZGbHSTHxztk0jhTVLydt_qmpGGUqAHR64-3Ta3193epJXfwQzWvOY5n33LxdL6be18Ulz0g.png",
+      "kind": "image",
+      "label": "Talend logo",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.gstatic.com/bricks/image/cKY_ipp5j74YAoAwdw2zKNb_e2fvHpaiL3ZFfm_lH2jNzl15Lng6dHus6yI6UDqzXeF9keG92OI.png",
+      "kind": "image",
+      "label": "Trifacta logo",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.gstatic.com/bricks/image/d5d37ee3593566c650cbb3e3724cc03e2cfe2d69d912622681ceba34ad31d198.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/bricks/image/10c4a3154c4549a892cd3601c98880acb6c69c083554d7ed5c9f453cb3453b6a.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/bricks/image/493351e6617994047d49abd8551d53aa65d4c040d95b6e6602eca792b85f8116.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cgc/google-cloud-logo-fullcolor.svg",
+      "kind": "image",
+      "label": "Google Cloud",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/forward.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/retail.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/cpg.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/finance.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/hcls.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/media.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/telecommunications.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/gaming.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/manufacturing.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/supply-chain.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/government.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/icon-sprite.svg",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/images/branding/productlogos/gemini_2025/v1/web-24dp/logo_gemini_2025_color_2x_web_24dp.png",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/compute-engine.png",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/cloud-storage.png",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/bigquery.png",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/cloud-run.png",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/kubernetes-engine.png",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/looker.png",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/apigee.png",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/cloud-sql.png",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.gstatic.com/cloud/images/navigation/networking.png",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    }
+  ],
+  "videos": [
+    {
+      "id": "65lmwL7rSy4",
+      "url": "https://www.youtube.com/watch?v=65lmwL7rSy4"
+    },
+    {
+      "id": "CLd_yDCyUkg",
+      "url": "https://www.youtube.com/watch?v=CLd_yDCyUkg"
+    },
+    {
+      "id": "CpJz2BvFnJg",
+      "url": "https://www.youtube.com/watch?v=CpJz2BvFnJg"
+    },
+    {
+      "id": "IcowYOjH4wM",
+      "url": "https://www.youtube.com/watch?v=IcowYOjH4wM"
+    },
+    {
+      "id": "SGsD0K1s8cI",
+      "url": "https://www.youtube.com/watch?v=SGsD0K1s8cI"
+    },
+    {
+      "id": "S_eDmQYMRg8",
+      "url": "https://www.youtube.com/watch?v=S_eDmQYMRg8"
+    },
+    {
+      "id": "XdsuDOQ9nkU",
+      "url": "https://www.youtube.com/watch?v=XdsuDOQ9nkU"
+    },
+    {
+      "id": "Y9uAe4PeLjw",
+      "url": "https://www.youtube.com/watch?v=Y9uAe4PeLjw"
+    },
+    {
+      "id": "ja8PzZaDOk0",
+      "url": "https://www.youtube.com/watch?v=ja8PzZaDOk0"
+    }
+  ],
+  "text_length": 18753
+}

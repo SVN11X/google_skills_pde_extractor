@@ -1,0 +1,22 @@
+[0.3s] Hey there! My name is Omar Ismail, a solutions developer at Google Cloud.
+[6.3s] You have launched your Apache Beam pipeline onto Dataflow,
+[10.0s] and now you want to view its usage. What monitoring resources exist?
+[14.7s] There is a Dataflow monitoring page which you will learn to use for both batch and streaming jobs.
+[19.5s] Dataflow also integrates with Cloud Monitoring. Cloud Monitoring is mostly used as a backend to
+[24.7s] build the Dataflow UI, and you can use it as well to build your own custom dashboards.
+[29.6s] Let's start by looking at the job list page in Dataflow. This is the first page you see when
+[35.3s] you visit Dataflow. The job list page shows all the jobs that have run over the last 30 days.
+[45.0s] If we click on the running button, we see only the jobs that are running. In my project,
+[53.8s] I currently have two. If we toggle back to show all jobs and enable sorting,
+[61.4s] the columns become sortable. For example, I can sort by the start time or by pipeline status.
+[73.7s] Let's switch off sorting and view how filtering works. Click into the filter text box and you can
+[86.9s] choose any of the columns to filter by. I am going to select status and that shows me all the
+[99.5s] available statuses. Let me select all the ones that failed. I can use more than one filter,
+[113.0s] and set its relationship to the previous one. AND is implied by default, so if you want your
+[119.8s] condition to be an OR, you'll need to select the OR option. I am not going to set an OR, instead
+[127.5s] I'm going to filter by name, and find jobs that have the word Wikipedia in them. Imagine a use
+[142.9s] case where you want to check the status of all of your failed jobs that ran with the word wikipedia
+[148.8s] in them instead of having to add that filter every time you can bookmark that link and revisit those
+[155.6s] jobs every time if i take the link in the url copy it open a new tab and then paste and go we can see
+[173.0s] that it takes us back to the filtered view that we had.
+[177.5s] We can then go ahead and add the link as a bookmark.

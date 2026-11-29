@@ -1,0 +1,798 @@
+{
+  "language": "en",
+  "language_probability": 0.9996178150177002,
+  "segments": [
+    {
+      "text": "In this module, we discuss how you can integrate your functions with cloud databases.",
+      "start": 0.59,
+      "duration": 4.0,
+      "avg_logprob": -0.1223,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "You'll learn how to securely connect your functions to read and write data",
+      "start": 5.39,
+      "duration": 4.0,
+      "avg_logprob": -0.1223,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "from and to Firestore and Memorystore databases in Google Cloud.",
+      "start": 9.39,
+      "duration": 4.24,
+      "avg_logprob": -0.1223,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "In this module, we first discuss how to connect Cloud Run functions to Memorystore,",
+      "start": 15.07,
+      "duration": 5.76,
+      "avg_logprob": -0.1223,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "Google Cloud's cache service, and discuss how you can use environment variables with Cloud Run",
+      "start": 20.83,
+      "duration": 5.84,
+      "avg_logprob": -0.1223,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "functions. We'll then discuss how you can connect Cloud Run functions to Firestore",
+      "start": 26.67,
+      "duration": 5.44,
+      "avg_logprob": -0.0859,
+      "no_speech_prob": 0.0049
+    },
+    {
+      "text": "and how you can use secrets with Cloud Run functions.",
+      "start": 32.91,
+      "duration": 2.56,
+      "avg_logprob": -0.0859,
+      "no_speech_prob": 0.0049
+    },
+    {
+      "text": "You'll then complete a lab on integrating Cloud Run functions with Firestore.",
+      "start": 36.83,
+      "duration": 4.32,
+      "avg_logprob": -0.0859,
+      "no_speech_prob": 0.0049
+    },
+    {
+      "text": "Finally, we review what was discussed in this module. Let's begin. You can integrate Cloud",
+      "start": 42.59,
+      "duration": 7.2,
+      "avg_logprob": -0.0859,
+      "no_speech_prob": 0.0049
+    },
+    {
+      "text": "run functions with Firestore, Cloud SQL, Spanner, Bigtable, BigQuery, and with Memorystore,",
+      "start": 49.79,
+      "duration": 8.32,
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.0476
+    },
+    {
+      "text": "Google Cloud's in-memory cache service. In this module, we discuss how you can connect",
+      "start": 58.11,
+      "duration": 6.0,
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.0476
+    },
+    {
+      "text": "your Cloud Run functions to Memorystore and Firestore. For information about connecting",
+      "start": 64.11,
+      "duration": 5.92,
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.0476
+    },
+    {
+      "text": "to other cloud databases, refer to the documentation. Memorystore is a Google Cloud",
+      "start": 70.03,
+      "duration": 6.48,
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.0476
+    },
+    {
+      "text": "service that provides a highly available, scalable, and secure in-memory cache solution",
+      "start": 76.51,
+      "duration": 5.58,
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "for Redis and Memcached. It's a fully managed service that automates provisioning, replication,",
+      "start": 82.09,
+      "duration": 7.38,
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "failover, and patching. It's also integrated with IAM for secure access and with cloud monitoring",
+      "start": 89.87,
+      "duration": 7.3,
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "for service monitoring and alerting. For a complete list of features, see the memory store",
+      "start": 97.17,
+      "duration": 4.78,
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "documentation. Redis is an open source in-memory data structure store used as",
+      "start": 101.95,
+      "duration": 5.94,
+      "avg_logprob": -0.1499,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "a database, cache, message broker, and streaming engine. Memcached is an",
+      "start": 107.89,
+      "duration": 5.7,
+      "avg_logprob": -0.1499,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "open-source distributed memory object caching system.",
+      "start": 113.59,
+      "duration": 4.38,
+      "avg_logprob": -0.1499,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "You can connect to a Redis instance from Cloud Run functions by using serverless",
+      "start": 117.97,
+      "duration": 4.92,
+      "avg_logprob": -0.1499,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "VPC access. Once you've determined your Redis instance's authorized VPC network,",
+      "start": 122.89,
+      "duration": 5.34,
+      "avg_logprob": -0.1499,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "you create a serverless VPC access connector in the same region as your function.",
+      "start": 129.03,
+      "duration": 4.08,
+      "avg_logprob": -0.0861,
+      "no_speech_prob": 0.01
+    },
+    {
+      "text": "Then, attach the connector to the Redis instance's authorized VPC network.",
+      "start": 134.23,
+      "duration": 4.88,
+      "avg_logprob": -0.0861,
+      "no_speech_prob": 0.01
+    },
+    {
+      "text": "Specify the network, region, and IP address range when the VPC connector is created.",
+      "start": 140.39,
+      "duration": 6.4,
+      "avg_logprob": -0.0861,
+      "no_speech_prob": 0.01
+    },
+    {
+      "text": "Ensure that the connector is in a ready state before using it.",
+      "start": 147.83,
+      "duration": 3.52,
+      "avg_logprob": -0.0861,
+      "no_speech_prob": 0.01
+    },
+    {
+      "text": "Deploy the function specifying the path and name of the connector,",
+      "start": 152.47,
+      "duration": 3.68,
+      "avg_logprob": -0.0861,
+      "no_speech_prob": 0.01
+    },
+    {
+      "text": "and environment variables for the Redis host IP address and port. Your function",
+      "start": 156.15,
+      "duration": 7.5,
+      "avg_logprob": -0.0969,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "code can then use these environment variables to instantiate a client that",
+      "start": 163.65,
+      "duration": 5.06,
+      "avg_logprob": -0.0969,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "connects to the Redis service. To invoke the function, send an HTTP GET request to",
+      "start": 168.71,
+      "duration": 6.84,
+      "avg_logprob": -0.0969,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "the function's URL endpoint. The source code for this function can be found on",
+      "start": 175.55,
+      "duration": 5.16,
+      "avg_logprob": -0.0969,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "GitHub. Cloud Run Functions supports the use of environment variables. Environment variables are",
+      "start": 180.71,
+      "duration": 8.4,
+      "avg_logprob": -0.1111,
+      "no_speech_prob": 0.0049
+    },
+    {
+      "text": "key value pairs that can be set for Cloud Run Functions at deployment time. The variables are",
+      "start": 189.11,
+      "duration": 6.32,
+      "avg_logprob": -0.1111,
+      "no_speech_prob": 0.0049
+    },
+    {
+      "text": "accessed by a function code at runtime or as configuration information for the buildpack system.",
+      "start": 195.43,
+      "duration": 5.44,
+      "avg_logprob": -0.1111,
+      "no_speech_prob": 0.0049
+    },
+    {
+      "text": "They are stored in the Cloud Run Functions backend, are bound to a single function,",
+      "start": 202.15,
+      "duration": 4.72,
+      "avg_logprob": -0.1111,
+      "no_speech_prob": 0.0049
+    },
+    {
+      "text": "and exist within the same function lifecycle.",
+      "start": 206.87,
+      "duration": 2.32,
+      "avg_logprob": -0.1175,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "You can provide the environment variable key value pairs",
+      "start": 210.15,
+      "duration": 3.2,
+      "avg_logprob": -0.1175,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "when you deploy your function with the Gcloud CLI or in the Google Cloud Console.",
+      "start": 213.35,
+      "duration": 4.72,
+      "avg_logprob": -0.1175,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "You can store them in a YAML file in source control",
+      "start": 219.03,
+      "duration": 3.36,
+      "avg_logprob": -0.1175,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "and provide the name of the file during function deployment.",
+      "start": 222.39,
+      "duration": 2.8,
+      "avg_logprob": -0.1175,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "For more information on using environment variables with Cloud Run functions,",
+      "start": 226.15,
+      "duration": 3.92,
+      "avg_logprob": -0.1175,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "see the documentation.",
+      "start": 230.07,
+      "duration": 1.12,
+      "avg_logprob": -0.1175,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "To access runtime environment variables in your function written in Python,",
+      "start": 232.47,
+      "duration": 3.92,
+      "avg_logprob": -0.1175,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "use the OS module. To access environment variables in other language runtimes,",
+      "start": 236.39,
+      "duration": 5.52,
+      "avg_logprob": -0.0884,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "view the samples in the documentation on the Cloud Run Functions website.",
+      "start": 241.91,
+      "duration": 4.0,
+      "avg_logprob": -0.0884,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "Let's now discuss how you can connect Cloud Run Functions to Firestore.",
+      "start": 247.51,
+      "duration": 3.68,
+      "avg_logprob": -0.0884,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "Firestore is a Google Cloud service that provides a fully managed serverless",
+      "start": 252.95,
+      "duration": 5.6,
+      "avg_logprob": -0.0884,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "NoSQL document database. It provides high availability, scalability with no maintenance",
+      "start": 259.11,
+      "duration": 6.72,
+      "avg_logprob": -0.0884,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "Windows or downtime required, and multi-region replication.",
+      "start": 265.83,
+      "duration": 5.76,
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "You store a set of key-value pairs, known as a document in Firestore, and all documents",
+      "start": 271.59,
+      "duration": 6.18,
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "are stored in collections.",
+      "start": 277.77,
+      "duration": 2.74,
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "For a complete list of features, see the Firestore documentation.",
+      "start": 280.51,
+      "duration": 5.08,
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "You can extend Firestore's capabilities with Cloud Run functions by handling events that",
+      "start": 285.59,
+      "duration": 4.72,
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "are triggered by changes in your Firestore database.",
+      "start": 290.31,
+      "duration": 4.26,
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "By implementing function code to handle these events, you can easily add server-side functionality",
+      "start": 294.57,
+      "duration": 5.74,
+      "avg_logprob": -0.0936,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "to your application without running your own servers.",
+      "start": 300.31,
+      "duration": 4.82,
+      "avg_logprob": -0.0936,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "You can implement your function code to handle Firestore events that occur when a document",
+      "start": 305.13,
+      "duration": 4.38,
+      "avg_logprob": -0.0936,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "is created, updated, deleted, or when any of these events occur.",
+      "start": 309.51,
+      "duration": 7.42,
+      "avg_logprob": -0.0936,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "These events are exposed by the Cloud Run functions for Firebase SDK that you use in",
+      "start": 316.93,
+      "duration": 4.68,
+      "avg_logprob": -0.0936,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "your function's source code.",
+      "start": 321.61,
+      "duration": 2.54,
+      "avg_logprob": -0.0936,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "Triggers for Cloud Run functions are available only for Firestore in native mode.",
+      "start": 324.15,
+      "duration": 5.48,
+      "avg_logprob": -0.1426,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "It is not available for Firestore in datastore mode.",
+      "start": 329.63,
+      "duration": 4.1,
+      "avg_logprob": -0.1426,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "Functions that are triggered on Firestore events must specify a document path and an",
+      "start": 333.73,
+      "duration": 5.56,
+      "avg_logprob": -0.1426,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "event type.",
+      "start": 339.29,
+      "duration": 2.2,
+      "avg_logprob": -0.1426,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "The document path can reference a specific document or a wildcard pattern and must not",
+      "start": 341.49,
+      "duration": 6.44,
+      "avg_logprob": -0.1426,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "contain a trailing slash.",
+      "start": 347.93,
+      "duration": 3.4,
+      "avg_logprob": -0.1426,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "When a function is triggered, a snapshot of the data related to the event is available",
+      "start": 351.33,
+      "duration": 5.78,
+      "avg_logprob": -0.0485,
+      "no_speech_prob": 0.0034
+    },
+    {
+      "text": "to the function.",
+      "start": 357.11,
+      "duration": 2.06,
+      "avg_logprob": -0.0485,
+      "no_speech_prob": 0.0034
+    },
+    {
+      "text": "You can use this snapshot to read from or write to the document that triggered the event.",
+      "start": 359.17,
+      "duration": 6.64,
+      "avg_logprob": -0.0485,
+      "no_speech_prob": 0.0034
+    },
+    {
+      "text": "The document snapshot data before and after the update is available to the function.",
+      "start": 365.81,
+      "duration": 6.46,
+      "avg_logprob": -0.0485,
+      "no_speech_prob": 0.0034
+    },
+    {
+      "text": "Each function invocation is associated with a specific document in your Firestore database.",
+      "start": 372.27,
+      "duration": 6.66,
+      "avg_logprob": -0.0485,
+      "no_speech_prob": 0.0034
+    },
+    {
+      "text": "You can access that document as a document reference in the ref property of the snapshot",
+      "start": 378.93,
+      "duration": 6.2,
+      "avg_logprob": -0.0926,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "returned to your function.",
+      "start": 385.13,
+      "duration": 2.46,
+      "avg_logprob": -0.0926,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "This document reference comes from the Firestore Node.js SDK and includes methods that enable",
+      "start": 387.59,
+      "duration": 6.92,
+      "avg_logprob": -0.0926,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "you to modify the document that triggered the function.",
+      "start": 394.51,
+      "duration": 3.98,
+      "avg_logprob": -0.0926,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "You can also read and write data of documents other than the one that triggered the function",
+      "start": 398.49,
+      "duration": 5.58,
+      "avg_logprob": -0.0926,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "using the Firebase Admin SDK.",
+      "start": 404.07,
+      "duration": 4.36,
+      "avg_logprob": -0.0926,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "function supports the use of secrets. Let's review how you can use secrets with Cloud Run functions.",
+      "start": 408.43,
+      "duration": 5.6,
+      "avg_logprob": -0.0871,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "When your function code needs to access certain databases or APIs,",
+      "start": 415.71,
+      "duration": 4.24,
+      "avg_logprob": -0.0871,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "it will need to provide credentials like a database username password or API key. This",
+      "start": 419.95,
+      "duration": 6.08,
+      "avg_logprob": -0.0871,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "kind of sensitive information should be securely stored and accessed by the function when it",
+      "start": 426.03,
+      "duration": 5.6,
+      "avg_logprob": -0.0871,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "executes. You can use secrets and Google Cloud secret manager to store this information.",
+      "start": 431.63,
+      "duration": 5.6,
+      "avg_logprob": -0.0871,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "A secret is an object that contains a collection of metadata like replication locations, labels,",
+      "start": 437.95,
+      "duration": 7.12,
+      "avg_logprob": -0.1135,
+      "no_speech_prob": 0.0118
+    },
+    {
+      "text": "permissions, and other information, and the secret versions.",
+      "start": 445.07,
+      "duration": 3.52,
+      "avg_logprob": -0.1135,
+      "no_speech_prob": 0.0118
+    },
+    {
+      "text": "A secret version stores the actual secret data, such as an API key or password,",
+      "start": 449.47,
+      "duration": 5.84,
+      "avg_logprob": -0.1135,
+      "no_speech_prob": 0.0118
+    },
+    {
+      "text": "as a text string or binary blob.",
+      "start": 455.31,
+      "duration": 2.24,
+      "avg_logprob": -0.1135,
+      "no_speech_prob": 0.0118
+    },
+    {
+      "text": "To create and manage secrets, you must enable the Secret Manager API.",
+      "start": 458.59,
+      "duration": 4.32,
+      "avg_logprob": -0.1135,
+      "no_speech_prob": 0.0118
+    },
+    {
+      "text": "To access a secret, your function must first be granted access to the secret. This is achieved",
+      "start": 462.91,
+      "duration": 7.86,
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.0179
+    },
+    {
+      "text": "by granting the appropriate role role slash secret manager dot secret accessor to the",
+      "start": 470.77,
+      "duration": 6.36,
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.0179
+    },
+    {
+      "text": "function's runtime service account on the secret. To make the secret available to your function,",
+      "start": 477.13,
+      "duration": 5.84,
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.0179
+    },
+    {
+      "text": "you can mount the secret as a volume so that the function can access it from a file. Mounting the",
+      "start": 482.97,
+      "duration": 7.12,
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.0179
+    },
+    {
+      "text": "secret as a volume allows your function to reference the latest version of the",
+      "start": 490.09,
+      "duration": 4.26,
+      "avg_logprob": -0.0997,
+      "no_speech_prob": 0.0125
+    },
+    {
+      "text": "secret each time the file is read. You can also pass the secret to the function",
+      "start": 494.35,
+      "duration": 5.2,
+      "avg_logprob": -0.0997,
+      "no_speech_prob": 0.0125
+    },
+    {
+      "text": "as an environment variable. Because environment variables are resolved at",
+      "start": 499.55,
+      "duration": 4.34,
+      "avg_logprob": -0.0997,
+      "no_speech_prob": 0.0125
+    },
+    {
+      "text": "function instance start up time, with this method your function would have",
+      "start": 503.89,
+      "duration": 4.16,
+      "avg_logprob": -0.0997,
+      "no_speech_prob": 0.0125
+    },
+    {
+      "text": "access to a specific version of the secret. To provide your function access",
+      "start": 508.05,
+      "duration": 4.9,
+      "avg_logprob": -0.0997,
+      "no_speech_prob": 0.0125
+    },
+    {
+      "text": "to a secret that is in a different project than your function, grant your",
+      "start": 512.95,
+      "duration": 4.38,
+      "avg_logprob": -0.0997,
+      "no_speech_prob": 0.0125
+    },
+    {
+      "text": "function's runtime service account access to the secret as previously described.",
+      "start": 517.33,
+      "duration": 6.42,
+      "avg_logprob": -0.1181,
+      "no_speech_prob": 0.0113
+    },
+    {
+      "text": "Make the secret available to the function by specifying the secret's resource path",
+      "start": 523.75,
+      "duration": 5.1,
+      "avg_logprob": -0.1181,
+      "no_speech_prob": 0.0113
+    },
+    {
+      "text": "that includes the project ID and secret name.",
+      "start": 528.85,
+      "duration": 3.68,
+      "avg_logprob": -0.1181,
+      "no_speech_prob": 0.0113
+    },
+    {
+      "text": "A sample use case of using a secret is when your function must access an external service",
+      "start": 532.53,
+      "duration": 5.62,
+      "avg_logprob": -0.1181,
+      "no_speech_prob": 0.0113
+    },
+    {
+      "text": "or API that requires an API key to identify the calling application.",
+      "start": 538.15,
+      "duration": 6.16,
+      "avg_logprob": -0.1181,
+      "no_speech_prob": 0.0113
+    },
+    {
+      "text": "The key is considered a sensitive piece of information, so it is stored as a secret using",
+      "start": 544.31,
+      "duration": 5.52,
+      "avg_logprob": -0.0747,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "Secrets Manager.",
+      "start": 549.83,
+      "duration": 2.22,
+      "avg_logprob": -0.0747,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "Write your function code to access the secret by reading the contents of a file or environment",
+      "start": 552.05,
+      "duration": 5.78,
+      "avg_logprob": -0.0747,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "variable.",
+      "start": 557.83,
+      "duration": 1.74,
+      "avg_logprob": -0.0747,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "The file path is provided when the function is deployed.",
+      "start": 559.57,
+      "duration": 4.32,
+      "avg_logprob": -0.0747,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "When deploying the function, provide the secret name and the method to access the secret.",
+      "start": 563.89,
+      "duration": 5.64,
+      "avg_logprob": -0.0747,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "The method can be a mounted file path or environment variable.",
+      "start": 569.53,
+      "duration": 4.56,
+      "avg_logprob": -0.0747,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "To access the secret, the function's runtime service account must be granted the secret",
+      "start": 574.09,
+      "duration": 5.0,
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "manager secret accessor role on the secret.",
+      "start": 579.09,
+      "duration": 3.5,
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "the API from the function with the secret value which is the API key.",
+      "start": 582.59,
+      "duration": 4.16,
+      "avg_logprob": -0.2382,
+      "no_speech_prob": 0.0052
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": false,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

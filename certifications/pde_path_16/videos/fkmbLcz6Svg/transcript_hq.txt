@@ -1,0 +1,91 @@
+[0.2s] Let's begin with data exploration and preparation.
+[4.0s] Starting a new project is exciting, but data exploration can be challenging.
+[8.3s] I often feel like a detective with a mountain of clues, but no clear direction.
+[12.4s] Let's see how Gemini and BigQuery can help.
+[15.4s] Gemini-powered tools like Insights and Table Explorer unlock valuable discoveries from data,
+[21.5s] even for non-technical users with no coding experience.
+[26.0s] Insights automatically create queries from table metadata,
+[29.7s] making data exploration a breeze. Here's how it works. Analyze metadata. Insights first scans
+[37.3s] your table's metadata, like column names and descriptions, to grasp the data's essence.
+[43.6s] Generate queries. Inspired by this metadata, Insights then creates a list of helpful queries
+[49.4s] tailored to your tables. These ready-to-use queries hold the key to unveil the hidden patterns.
+[56.4s] Explore and refine.
+[58.0s] You dive into these queries and modify them as needed.
+[61.5s] Run and analyze.
+[63.1s] You run the query, analyze the results, and uncover the insights.
+[68.5s] Cool. How about Table Explorer?
+[70.7s] Table Explorer is your visual tool to explore individual tables.
+[75.3s] Here's the process.
+[76.7s] Select fields.
+[77.4s] You can choose up to 10 fields in a table to focus on.
+[81.3s] Generate interactive cards.
+[82.8s] Table Explorer then generates interactive cards, which show the most common values to give you a quick overview.
+[91.6s] Explore and Filter. You can click on values to drill down for more specific results.
+[97.7s] Create Queries. Table Explorer automatically creates a query based on your actions.
+[103.3s] Apply. You can apply the query directly or copy it to the Query Editor for further customization and execution.
+[110.4s] Think of both Insights and Table Explorer as tour guides of your data to help you with a cold start, navigate through mountains of information, and discover hidden patterns and paths.
+[124.7s] Amazing. This also opens a door for non-technical users like Bea and her team.
+[130.4s] Equipped with the tools, they often get deeper insights from the data than we do by leveraging their field expertise.
+[136.3s] Aside from the advantages, are there any precautions I should take when using these tools?
+[141.2s] Excellent question.
+[142.5s] Remember that both tools are limited to working with single tables at a time.
+[147.1s] This means, for now, they are not capable of performing complex operations,
+[151.6s] such as joining multiple tables together.
+[154.2s] Well, that's a great start.
+[155.7s] The next real challenge lies in data preparation.
+[158.8s] It's a time-consuming and often tedious task that eats up over 60% of my time,
+[163.4s] like many other data practitioners.
+[166.2s] Can't agree more.
+[167.1s] Big Query uses Gemini to build low-code, visual, AI-augmented data preparations.
+[174.0s] Let's check out how it can be used for data cleaning and pipeline development.
+[179.4s] For data cleaning and transformation, Gemini in Big Query provides two options.
+[184.1s] First, it automatically generates suggestions on the sidebar for tasks like filtering, standardizing, and fixing missing data.
+[191.6s] You can directly apply the code if desired.
+[193.8s] Second, you can direct Gemini to perform certain tasks by using natural language prompts.
+[200.1s] For example, ask Gemini to remove duplicate rows or convert data to a specific format.
+[206.9s] How about automating a data pipeline?
+[209.5s] Gemini and BigQuery dramatically enhances ETL, Extract, Transform, Load.
+[215.1s] It uses generative AI and ML to define transformations.
+[219.2s] It also ensures data quality with rule-based logic and anomaly detection.
+[224.6s] Plus, it visualizes the data pipeline as a graph, making it easy to understand the preparation process.
+[230.9s] This speeds up the ETL development workflow.
+[235.0s] In this demo, let's see how Insights and Table Explorer in BigQuery can help you explore data.
+[241.9s] Let's say you're curious about the order data.
+[243.8s] Start by clicking on the table, then select Insights and Generate Insights.
+[249.2s] It might take a few minutes for BigQuery to scan the metadata and create insights.
+[253.6s] Once it's done, you'll have a list of query questions tailored to this table.
+[258.3s] Want to find out most popular menu items by quantity sold?
+[262.2s] Check out this automatically generated query code.
+[265.0s] Feel free to give it a try by clicking copy to query and then run.
+[269.7s] Here are the results.
+[271.9s] Want to rank the top three items, however, don't know how to code?
+[275.9s] No worries.
+[276.8s] Just ask Gemini to do it for you.
+[279.2s] Type in the hashtag sign, followed by a simple prompt, find top three items.
+[285.0s] Accept the code, and run it.
+[289.6s] That's it.
+[292.7s] You can bring the tab over to the left pane for a better view.
+[296.6s] Feel free to go through all these auto-generated insights, explore them, run them, and modify them to your needs.
+[303.1s] Now let's check out the other tool, Table Explorer.
+[306.4s] This one helps you dive deeper into each table.
+[309.5s] Let's say you're interested in the location table.
+[312.2s] Click on the table, then select Table Explorer, and choose the fields you want.
+[317.7s] Once you save it, you'll get an interactive card for each field showing the most common values.
+[323.6s] If you're interested in certain values, choose them, and BigQuery will automatically generate the query code for you.
+[330.4s] Then you can run and modify the code as needed.
+[333.6s] This is just a quick overview of the major features of Insights and Table Explorer.
+[338.6s] Feel free to explore more on your own.
+[341.6s] Cool. Can I try it myself?
+[345.3s] Absolutely. Here's a hands-on lab for you to explore tools like Insights and Table Explorer.
+[351.6s] Hey, Diane, up for a quick quiz before the lab?
+[354.8s] Hit me with it.
+[356.1s] What does Insights do in BigQuery?
+[358.5s] A. Automatically generates queries to explore data.
+[362.0s] B. Visualizes the relationships between tables.
+[365.4s] C. Automatically transforms the data format.
+[368.4s] or D, generates interactive cards for each table.
+[375.0s] Hmm, I think it's A.
+[378.1s] You got it.
+[379.2s] How can I use the help of Gemini and BigQuery
+[381.8s] to write code and solve more complex tasks?
+[384.9s] Let's tackle that topic in the next lesson.

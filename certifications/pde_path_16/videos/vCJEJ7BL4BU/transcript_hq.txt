@@ -1,0 +1,86 @@
+[0.4s] Hello there! My name is Omar Ismail, a Solutions Developer at Google Cloud.
+[6.4s] In this module, we talk about the different IAM roles, quotas, and permissions required to run
+[12.8s] Dataflow, Google's batch and streaming analytics service based on Apache Beam. In this video,
+[19.7s] we learn how IAM provides access to the different Dataflow resources.
+[25.4s] You have your Beam code and now you want to run it on Dataflow.
+[29.6s] Let us look at what happens when your Beam code is submitted.
+[33.1s] When the pipeline is submitted, it is sent to two places.
+[37.3s] The SDK uploads your code to cloud storage and sends it to the Dataflow service.
+[43.3s] The Dataflow service does a few things.
+[46.2s] It validates and optimizes the pipeline.
+[48.8s] It creates the compute engine virtual machines in your project to run your code.
+[53.4s] It deploys the code to the VMs, and it starts to gather monitoring information for display.
+[60.9s] When all that is done, the VMs will start running your code.
+[65.3s] At each of the stages we mentioned, user submission of code, data flow validating the pipeline, and the VM running,
+[73.1s] IAM plays a role in determining whether to continue the process.
+[77.5s] We will briefly explain how IAM comes into play at each stage.
+[82.8s] Three credentials determine whether a Dataflow job can be launched.
+[87.8s] The first credential that is checked is the user role.
+[91.2s] When you submit a code, whether you are allowed to submit it is determined by the IAM role set to your account.
+[98.3s] On Google Cloud, your account is represented by your email address.
+[102.4s] For example, when I submit a Dataflow job, it is done via omar at mysuccessfulcompany.com.
+[109.2s] Three user roles can be assigned to each user or group.
+[113.6s] Each role is made up of a set of permissions that determine how much access each user or
+[119.1s] group has to the different Dataflow resources.
+[124.1s] The first role you can assign to a user or group is the Dataflow Viewer role.
+[129.1s] If you want a user or group to be able to only view Dataflow jobs, assign them the Dataflow
+[135.0s] Viewer role.
+[136.6s] This role prevents submitting, updating, and cancelling jobs.
+[140.9s] It allows users who have the role to only view Dataflow jobs either in the UI or by
+[146.6s] using the command line interface.
+[150.3s] The next role you can assign to a user or group is the Dataflow Developer role.
+[155.4s] This role is ideal for a person who is responsible for managing pipelines that are running.
+[160.9s] For a job to run on Dataflow, the user must be able to submit the job to Dataflow, stage
+[166.9s] files to cloud storage, and view the available Compute Engine quota.
+[172.6s] If a user only has the Dataflow developer role, they can view and cancel jobs that are
+[177.4s] currently running, but they cannot create jobs because the role does not have permissions
+[182.7s] to stage the files and view the Compute Engine quota.
+[186.5s] You can use the Dataflow Developer role as a building block to compose custom roles.
+[191.7s] For example, if you also want to be able to create pipelines, you can create a role that
+[197.3s] has the permissions from the Dataflow Developer role plus the permissions required to stage
+[202.2s] files to a bucket and to view the Compute Engine quota.
+[206.5s] The last role you can assign to a user or group is the Dataflow Admin role.
+[211.2s] Use this role to provide a user or group with the minimum set of permissions that allow
+[216.0s] both creating and managing Dataflow jobs.
+[220.4s] The Dataflow admin role allows a user or group
+[223.4s] to interact with Dataflow and stage files
+[226.6s] in an existing cloud storage bucket
+[228.8s] and view the Compute Engine quota.
+[232.4s] The second credential Dataflow uses
+[234.5s] is the Dataflow service account.
+[237.3s] Dataflow uses the Dataflow service account
+[239.7s] to interact between your project and Dataflow.
+[242.8s] For example, to check project quota,
+[245.1s] to create worker instances on your behalf,
+[247.8s] and to manage the job during job execution.
+[251.5s] When you run your pipeline on Dataflow,
+[253.9s] it uses the service account,
+[255.7s] service-projectnumberatdataflowserviceproducerprod.iam.gserviceaccount.com.
+[264.4s] This account is automatically created
+[266.9s] when the Dataflow API is enabled.
+[269.7s] It is assigned the Dataflow service agent role
+[272.7s] and has the necessary permissions
+[274.4s] to run a Dataflow job in your project.
+[277.6s] In our job overview diagram,
+[279.8s] the Dataflow service account is responsible
+[282.2s] for the interaction happening here
+[285.3s] between your project and Dataflow.
+[287.9s] The last credential used to run Dataflow jobs
+[290.5s] is the controller service account.
+[294.0s] The controller service account
+[295.7s] is assigned to the compute engine VMs
+[298.1s] to run your Dataflow pipeline.
+[300.3s] By default, workers use your project's
+[302.8s] Compute Engine Default Service account as the controller service account.
+[307.6s] This service account, project-number-compute at developer.gservices.com, is automatically
+[314.6s] created when you enable the Compute Engine API for your project from the API's page
+[320.4s] in the Google Cloud Console.
+[322.7s] The Compute Engine Default Service account has broad access to your project's resources,
+[328.4s] which makes it easy to get started with Dataflow.
+[331.1s] However, for production workloads, we recommend that you create a new service account with only the roles and permissions that you need.
+[338.7s] At a minimum, your service account must have the Dataflow worker role and can be used by adding the service account email flag when launching a Dataflow pipeline.
+[350.1s] When using your own service account, you might also need to add additional roles to access different Google Cloud resources.
+[357.3s] For example, if your job reads from BigQuery, your service account must also have a role
+[364.0s] like the BigQueryDataViewer role.
+[367.2s] Let us review.
+[368.7s] In our job overview diagram, where would the controller service account be?

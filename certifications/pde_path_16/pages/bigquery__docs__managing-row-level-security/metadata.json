@@ -1,0 +1,247 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/managing-row-level-security",
+  "title": "Use row-level security Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Shows how to create, update, list, and delete a table's row-level access policies, and shows how to query a table with row-access policies in BigQuery.",
+  "extracted_at": "2026-11-04T01:52:41+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/row-level-security-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/best-practices-row-level-security",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/json-data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-definition-language",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/access-control",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/rowAccessPolicies/list",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/column-level-security-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/using-row-level-security-with-features",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/row-level-security-intro",
+      "kind": "link",
+      "label": "Limitations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/workforce-identity-federation",
+      "kind": "link",
+      "label": "external identity providers",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/principal-identifiers",
+      "kind": "link",
+      "label": "principal identifiers",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/best-practices-row-level-security",
+      "kind": "link",
+      "label": "Best Practices for row-level security in BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/json-data",
+      "kind": "link",
+      "label": "JSON columns",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/workload-identity-federation",
+      "kind": "link",
+      "label": "Workload identity federation",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-definition-language",
+      "kind": "link",
+      "label": "DROP ROW ACCESS POLICY DDL statement",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/access-control",
+      "kind": "link",
+      "label": "roles/bigquery.dataViewer",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery",
+      "kind": "link",
+      "label": "Go to BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/view-row-access-policies-detail.png",
+      "kind": "image",
+      "label": "Row access policies detail",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/view-row-access-policy-permissions.png",
+      "kind": "image",
+      "label": "Row access policies detail",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/rowAccessPolicies/list",
+      "kind": "link",
+      "label": "RowAccessPolicies.List method",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/column-level-security-intro",
+      "kind": "link",
+      "label": "column-level\nsecurity",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/query-results-row-level-security.png",
+      "kind": "image",
+      "label": "Query result on table with row-level access policy",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/using-row-level-security-with-features",
+      "kind": "link",
+      "label": "Using row level security with other BigQuery features",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/view-row-access-policies-detail.png",
+      "kind": "image",
+      "label": "Row access policies detail",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/view-row-access-policy-permissions.png",
+      "kind": "image",
+      "label": "Row access policies detail",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/query-results-row-level-security.png",
+      "kind": "image",
+      "label": "Query result on table with row-level access policy",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 19136
+}

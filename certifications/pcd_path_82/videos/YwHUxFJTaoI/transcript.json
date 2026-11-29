@@ -1,0 +1,546 @@
+{
+  "language": "en",
+  "language_probability": 0.9996981620788574,
+  "segments": [
+    {
+      "text": "now that you understand the basics of service choreography and orchestration",
+      "start": 0.08,
+      "duration": 3.44,
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "we will discuss how you can choreograph services in google cloud pubsub is one of the services on",
+      "start": 4.24,
+      "duration": 6.08,
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "google cloud that can be used to choreograph services pubsub is a fully managed real-time",
+      "start": 10.32,
+      "duration": 5.68,
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "messaging service that lets you send and receive messages between independent services or",
+      "start": 16.0,
+      "duration": 5.6,
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "applications a publisher sends a message to a pubsub topic this publisher is often a custom",
+      "start": 21.6,
+      "duration": 6.56,
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "built application but it could also be a google service the message is stored within pubsub",
+      "start": 28.16,
+      "duration": 5.76,
+      "avg_logprob": -0.0582,
+      "no_speech_prob": 0.0169
+    },
+    {
+      "text": "and then delivered to the message queue for each subscriber for the topic each pubsub subscriber",
+      "start": 34.48,
+      "duration": 6.24,
+      "avg_logprob": -0.0582,
+      "no_speech_prob": 0.0169
+    },
+    {
+      "text": "then receives the message a subscriber with a pull subscription would occasionally pull for messages",
+      "start": 40.72,
+      "duration": 6.16,
+      "avg_logprob": -0.0582,
+      "no_speech_prob": 0.0169
+    },
+    {
+      "text": "that have been sent to the topic a push subscription would cause the message to",
+      "start": 46.88,
+      "duration": 4.88,
+      "avg_logprob": -0.0582,
+      "no_speech_prob": 0.0169
+    },
+    {
+      "text": "be automatically sent to a configured endpoint for the subscription the subscriber would then",
+      "start": 51.76,
+      "duration": 6.08,
+      "avg_logprob": -0.0582,
+      "no_speech_prob": 0.0169
+    },
+    {
+      "text": "acknowledge the message. Acknowledging a message removes it from the queue. The",
+      "start": 57.84,
+      "duration": 5.5,
+      "avg_logprob": -0.0683,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "deletion of the queued message follows handling of the message, which guarantees",
+      "start": 63.34,
+      "duration": 4.26,
+      "avg_logprob": -0.0683,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "that a message will be handled at least once. Here is an example of using PubSub",
+      "start": 67.6,
+      "duration": 5.54,
+      "avg_logprob": -0.0683,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "to connect services and build an application. This diagram shows an image",
+      "start": 73.14,
+      "duration": 5.1,
+      "avg_logprob": -0.0683,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "resizing application. A PubSub topic is created for image uploads. A specific",
+      "start": 78.24,
+      "duration": 6.36,
+      "avg_logprob": -0.0683,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "cloud storage bucket is configured to send a PubSub message to that topic when a new",
+      "start": 84.6,
+      "duration": 4.78,
+      "avg_logprob": -0.1119,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "image is received.",
+      "start": 89.38,
+      "duration": 2.0,
+      "avg_logprob": -0.1119,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "When the mobile device application uploads a new image to the image uploads bucket, a",
+      "start": 91.38,
+      "duration": 4.8,
+      "avg_logprob": -0.1119,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "PubSub message is automatically sent to PubSub.",
+      "start": 96.18,
+      "duration": 3.6,
+      "avg_logprob": -0.1119,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "This message is then forwarded to the two subscribers, the resizing service and the",
+      "start": 99.78,
+      "duration": 5.44,
+      "avg_logprob": -0.1119,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "upload confirm application.",
+      "start": 105.22,
+      "duration": 2.4,
+      "avg_logprob": -0.1119,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "The upload confirm application updates Firestore, storing the fact that the image upload completed",
+      "start": 107.62,
+      "duration": 5.2,
+      "avg_logprob": -0.1119,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "successfully.",
+      "start": 112.82,
+      "duration": 1.26,
+      "avg_logprob": -0.1119,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "The resizing service resizes the image, storing it in the resized image bucket, and also updating",
+      "start": 114.08,
+      "duration": 6.76,
+      "avg_logprob": -0.1189,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "Firestore with the status.",
+      "start": 120.84,
+      "duration": 2.42,
+      "avg_logprob": -0.1189,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "The application can track status updates in Firestore using Firebase real-time database",
+      "start": 123.26,
+      "duration": 5.42,
+      "avg_logprob": -0.1189,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "updates.",
+      "start": 128.68,
+      "duration": 1.0,
+      "avg_logprob": -0.1189,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "Each of the Cloud Run services can remain fairly simple, with PubSub initiating processing",
+      "start": 129.68,
+      "duration": 5.68,
+      "avg_logprob": -0.1189,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "when there's an image to act upon.",
+      "start": 135.36,
+      "duration": 2.84,
+      "avg_logprob": -0.1189,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "Event Arc is Google Cloud's fully managed eventing system that makes building event-driven",
+      "start": 138.2,
+      "duration": 4.52,
+      "avg_logprob": -0.1189,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "applications easy.",
+      "start": 142.72,
+      "duration": 2.56,
+      "avg_logprob": -0.1017,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "EventArc supports many Google Cloud products as event sources.",
+      "start": 145.28,
+      "duration": 3.9,
+      "avg_logprob": -0.1017,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "For some Google Cloud services, the source can directly send events to EventArc.",
+      "start": 149.18,
+      "duration": 5.12,
+      "avg_logprob": -0.1017,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "For Google services or event types that do not support direct access, EventArc can seamlessly",
+      "start": 154.3,
+      "duration": 5.44,
+      "avg_logprob": -0.1017,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "use Cloud Audit Logs entries to generate events.",
+      "start": 159.74,
+      "duration": 4.02,
+      "avg_logprob": -0.1017,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "Third-party providers can also utilize the EventArc API to create events.",
+      "start": 163.76,
+      "duration": 5.48,
+      "avg_logprob": -0.1017,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "don't need to write code to parse audit logs or poll for events.",
+      "start": 169.24,
+      "duration": 5.14,
+      "avg_logprob": -0.1134,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "PubSub messages to specified topics may also be used as event sources.",
+      "start": 174.38,
+      "duration": 4.18,
+      "avg_logprob": -0.1134,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "This integration allows custom applications to send events.",
+      "start": 178.56,
+      "duration": 4.16,
+      "avg_logprob": -0.1134,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "An event trigger is a rule-based filter to route specific event types from a particular",
+      "start": 182.72,
+      "duration": 5.4,
+      "avg_logprob": -0.1134,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "event source to specified event consumers or targets.",
+      "start": 188.12,
+      "duration": 5.24,
+      "avg_logprob": -0.1134,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "EventArc uses PubSub as its transport layer due to its superior reliability and observability.",
+      "start": 193.36,
+      "duration": 6.5,
+      "avg_logprob": -0.0903,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "EventArc automatically creates and manages PubSub topics and subscriptions to facilitate",
+      "start": 199.86,
+      "duration": 5.18,
+      "avg_logprob": -0.0903,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "event delivery.",
+      "start": 205.04,
+      "duration": 1.98,
+      "avg_logprob": -0.0903,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "Your applications only need to accept HTTP requests that are automatically sent by EventArc.",
+      "start": 207.02,
+      "duration": 6.52,
+      "avg_logprob": -0.0903,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "Applications do not need to use PubSub directly.",
+      "start": 213.54,
+      "duration": 3.56,
+      "avg_logprob": -0.0903,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "Events are delivered to targets using the standard CNCF cloud events format, regardless",
+      "start": 217.1,
+      "duration": 5.38,
+      "avg_logprob": -0.0903,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "of event source.",
+      "start": 222.48,
+      "duration": 2.1,
+      "avg_logprob": -0.1026,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "Whenever you create a trigger, you can see the format and fields that will be used for",
+      "start": 224.58,
+      "duration": 3.94,
+      "avg_logprob": -0.1026,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "that specific event.",
+      "start": 228.52,
+      "duration": 2.92,
+      "avg_logprob": -0.1026,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "The Cloud Events format used by Event Arc specifies a common metadata format for describing",
+      "start": 231.44,
+      "duration": 5.48,
+      "avg_logprob": -0.1026,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "event data, providing interoperability across services, platforms, and systems.",
+      "start": 236.92,
+      "duration": 6.14,
+      "avg_logprob": -0.1026,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "Publishers of events historically tended to use their own formats for their events.",
+      "start": 243.06,
+      "duration": 4.86,
+      "avg_logprob": -0.1026,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "By standardizing on a specific format, Cloud Events allows developers to use the same event",
+      "start": 247.92,
+      "duration": 5.28,
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "handling logic in their code, regardless of the source or type of the event.",
+      "start": 253.2,
+      "duration": 4.84,
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "Cloud Events provides SDKs for many of the common programming languages in use today,",
+      "start": 258.04,
+      "duration": 5.46,
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "like Python, JavaScript, Java, Go, C Sharp, Ruby, and PHP.",
+      "start": 263.5,
+      "duration": 7.08,
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "Developers can use these SDKs to easily parse incoming events, increasing code portability",
+      "start": 270.58,
+      "duration": 5.24,
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "and developer productivity.",
+      "start": 275.82,
+      "duration": 2.94,
+      "avg_logprob": -0.1087,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "EventArc is an abstraction layer on top of PubSub",
+      "start": 278.76,
+      "duration": 3.28,
+      "avg_logprob": -0.1087,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "that provides some significant benefits when designing",
+      "start": 282.04,
+      "duration": 2.7,
+      "avg_logprob": -0.1087,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "an event-driven application.",
+      "start": 284.74,
+      "duration": 1.94,
+      "avg_logprob": -0.1087,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "EventArc can use many built-in services",
+      "start": 286.68,
+      "duration": 1.98,
+      "avg_logprob": -0.1087,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "as a source for events.",
+      "start": 288.66,
+      "duration": 2.1,
+      "avg_logprob": -0.1087,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "EventArc makes it easy to detect changes",
+      "start": 290.76,
+      "duration": 2.3,
+      "avg_logprob": -0.1087,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "within many Google Cloud services and third-party applications",
+      "start": 293.06,
+      "duration": 3.7,
+      "avg_logprob": -0.1087,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "and automatically trigger code to run",
+      "start": 296.76,
+      "duration": 1.98,
+      "avg_logprob": -0.1087,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "in response to those changes.",
+      "start": 298.74,
+      "duration": 2.26,
+      "avg_logprob": -0.1087,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "EventArc provides a simple rule-based interface",
+      "start": 301.0,
+      "duration": 2.84,
+      "avg_logprob": -0.1087,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "to select the source, filter, and destination of a trigger.",
+      "start": 303.84,
+      "duration": 4.5,
+      "avg_logprob": -0.1223,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "With PubSub, you must write code to ingest events",
+      "start": 308.34,
+      "duration": 2.94,
+      "avg_logprob": -0.1223,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "and manage topics and subscriptions.",
+      "start": 311.28,
+      "duration": 2.5,
+      "avg_logprob": -0.1223,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "Finally, you should use EventArc",
+      "start": 313.78,
+      "duration": 1.56,
+      "avg_logprob": -0.1223,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "when you want a standardized event format.",
+      "start": 315.34,
+      "duration": 2.46,
+      "avg_logprob": -0.1223,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "By using the standard Cloud Events format,",
+      "start": 317.8,
+      "duration": 2.32,
+      "avg_logprob": -0.1223,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "you can use Cloud Event SDKs to create and consume events.",
+      "start": 320.12,
+      "duration": 4.0,
+      "avg_logprob": -0.1223,
+      "no_speech_prob": 0.0007
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": false,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

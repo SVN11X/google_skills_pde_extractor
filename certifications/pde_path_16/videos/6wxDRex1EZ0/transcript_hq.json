@@ -1,0 +1,350 @@
+{
+  "language": "en",
+  "language_probability": 0.9996918439865112,
+  "segments": [
+    {
+      "text": "In this section, we'll discuss the impact of external systems on a Dataflow pipeline.",
+      "start": 0.69,
+      "duration": 7.72,
+      "avg_logprob": -0.1908,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "In the Dataflow service, most sources and syncs abstract the user from the need to deal",
+      "start": 8.41,
+      "duration": 5.06,
+      "avg_logprob": -0.1908,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "with read-stage parallelism.",
+      "start": 13.47,
+      "duration": 2.54,
+      "avg_logprob": -0.1908,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "Sometimes, this hides underlying issues that impact a pipeline's performance.",
+      "start": 16.01,
+      "duration": 6.56,
+      "avg_logprob": -0.1908,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "For example, if you're reading gzip files via TextIO, gzip files can't be read in parallel.",
+      "start": 22.57,
+      "duration": 6.6,
+      "avg_logprob": -0.1908,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "a single thread will deal with each file.",
+      "start": 29.17,
+      "duration": 3.38,
+      "avg_logprob": -0.1029,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "This will have three negative effects.",
+      "start": 32.55,
+      "duration": 3.48,
+      "avg_logprob": -0.1029,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "First one is that only one machine",
+      "start": 36.03,
+      "duration": 2.2,
+      "avg_logprob": -0.1029,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "can do the read IO operation.",
+      "start": 38.23,
+      "duration": 2.34,
+      "avg_logprob": -0.1029,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "After the read stage,",
+      "start": 40.57,
+      "duration": 1.66,
+      "avg_logprob": -0.1029,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "all few stages will need to run on the same worker",
+      "start": 42.23,
+      "duration": 3.38,
+      "avg_logprob": -0.1029,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "that read the data.",
+      "start": 45.61,
+      "duration": 1.8,
+      "avg_logprob": -0.1029,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "In any shuffle stage,",
+      "start": 47.41,
+      "duration": 1.64,
+      "avg_logprob": -0.1029,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "a single machine will need to push all the data",
+      "start": 49.05,
+      "duration": 3.1,
+      "avg_logprob": -0.1029,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "from the file to all other machines.",
+      "start": 52.15,
+      "duration": 2.78,
+      "avg_logprob": -0.1029,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "This single host network becomes the bottleneck.",
+      "start": 54.93,
+      "duration": 3.64,
+      "avg_logprob": -0.1029,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "switch to uncompressed files while using text IO",
+      "start": 58.57,
+      "duration": 3.82,
+      "avg_logprob": -0.1321,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "or switch to compressed Aero format.",
+      "start": 62.39,
+      "duration": 2.5,
+      "avg_logprob": -0.1321,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "Beam runners are designed to be able to rapidly chew",
+      "start": 66.01,
+      "duration": 3.34,
+      "avg_logprob": -0.1321,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "through parallel work,",
+      "start": 69.35,
+      "duration": 1.22,
+      "avg_logprob": -0.1321,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "pin up many threads across many machines",
+      "start": 70.57,
+      "duration": 2.88,
+      "avg_logprob": -0.1321,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "to achieve this goal.",
+      "start": 73.45,
+      "duration": 1.5,
+      "avg_logprob": -0.1321,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "This can easily swamp an external system.",
+      "start": 74.95,
+      "duration": 3.3,
+      "avg_logprob": -0.1321,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "This is an issue for both batch and streaming pipelines.",
+      "start": 78.25,
+      "duration": 4.08,
+      "avg_logprob": -0.1321,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "The effect on the external system",
+      "start": 82.33,
+      "duration": 2.24,
+      "avg_logprob": -0.1321,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "are often more pronounced in batch",
+      "start": 84.57,
+      "duration": 2.6,
+      "avg_logprob": -0.1321,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "or during backlog processing in a streaming pipeline.",
+      "start": 87.17,
+      "duration": 3.74,
+      "avg_logprob": -0.1291,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "To alleviate this issue,",
+      "start": 90.91,
+      "duration": 1.52,
+      "avg_logprob": -0.1291,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "make use of a batch mechanism",
+      "start": 92.43,
+      "duration": 2.14,
+      "avg_logprob": -0.1291,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "in the call to external system.",
+      "start": 94.57,
+      "duration": 2.26,
+      "avg_logprob": -0.1291,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "And use a mechanism like group into batches,",
+      "start": 96.83,
+      "duration": 3.78,
+      "avg_logprob": -0.1291,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "transforms, or start bundle and finish bundle.",
+      "start": 100.61,
+      "duration": 3.62,
+      "avg_logprob": -0.1291,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "You should also provision external services",
+      "start": 104.23,
+      "duration": 2.88,
+      "avg_logprob": -0.1291,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "to handle the peak volume of the data flow pipeline.",
+      "start": 107.11,
+      "duration": 3.24,
+      "avg_logprob": -0.1291,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "While working in cloud,",
+      "start": 111.69,
+      "duration": 2.04,
+      "avg_logprob": -0.1291,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "it's sometimes easy to forget",
+      "start": 113.73,
+      "duration": 2.18,
+      "avg_logprob": -0.1291,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "the impact of the simple choices we make",
+      "start": 115.91,
+      "duration": 3.42,
+      "avg_logprob": -0.1236,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "while developing applications.",
+      "start": 119.33,
+      "duration": 2.14,
+      "avg_logprob": -0.1236,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "Co-location is one such aspect.",
+      "start": 121.47,
+      "duration": 2.28,
+      "avg_logprob": -0.1236,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "Using services and resources from same region",
+      "start": 123.75,
+      "duration": 3.2,
+      "avg_logprob": -0.1236,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "usually means relatively lower latency",
+      "start": 126.95,
+      "duration": 2.52,
+      "avg_logprob": -0.1236,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "for inter-service communication.",
+      "start": 129.47,
+      "duration": 2.36,
+      "avg_logprob": -0.1236,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "This lower latency may result",
+      "start": 131.83,
+      "duration": 1.86,
+      "avg_logprob": -0.1236,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "in significant performance gains,",
+      "start": 133.69,
+      "duration": 2.18,
+      "avg_logprob": -0.1236,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "especially when the pipeline involves",
+      "start": 135.87,
+      "duration": 2.04,
+      "avg_logprob": -0.1236,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "significant interaction with external services",
+      "start": 137.91,
+      "duration": 3.5,
+      "avg_logprob": -0.1236,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "like BigQuery, Bigtable, or any other service",
+      "start": 141.41,
+      "duration": 3.16,
+      "avg_logprob": -0.1236,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "outside of Dataflow.",
+      "start": 144.57,
+      "duration": 1.12,
+      "avg_logprob": -0.4806,
+      "no_speech_prob": 0.0298
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

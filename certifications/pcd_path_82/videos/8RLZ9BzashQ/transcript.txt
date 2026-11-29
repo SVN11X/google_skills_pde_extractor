@@ -1,0 +1,42 @@
+[0.0s] Google Cloud provides other tools that can help you manage the performance and stability of your
+[4.2s] application. Cloud Trace is a distributed tracing system that collects latency data from your
+[10.1s] applications and displays it in the Google Cloud console. You can track how requests propagate
+[15.7s] through your application and receive detailed near real-time performance insights. Cloud Profiler
+[21.3s] is a statistical low overhead profiler that continuously gathers CPU usage and memory
+[27.9s] allocation information from your applications. It attributes that information to the source
+[32.8s] code that generated it, which helps you identify the parts of your application that are consuming
+[37.5s] the most resources. First, we look at Cloud Trace. Cloud Trace is a distributed tracing system that
+[45.1s] collects and analyzes latency in your applications. It helps you understand how long it takes your
+[50.7s] application to handle incoming requests and how long it takes to complete operations like RPC calls
+[57.5s] when handling the requests. Latency data is reported on a per URL basis, letting you focus
+[64.2s] on the operations that are showing the most latency. Cloud Trace can help you identify
+[69.1s] changes in performance. Cloud Trace automatically creates a daily report that compares the previous
+[74.8s] day's performance with the performance from the same day of the previous week for the top
+[79.1s] endpoints. You can also create a custom analysis report and select which traces are included in
+[84.7s] the report. There are two ways to send trace data to CloudTrace. The first is automatic tracing.
+[92.9s] Some configurations support automatic tracing. Latency data for incoming and outgoing HTTP
+[98.7s] requests from Cloud Run services and functions is automatically collected. However, latency data
+[105.1s] within the services is not collected. You can also instrument the application for tracing,
+[111.5s] which provides more detailed information than is collected for automatic tracing.
+[116.2s] You may choose to instrument applications that are running on Cloud Run.
+[120.3s] When it's available for your language, OpenTelemetry and the associated Cloud
+[124.6s] Trace Exporter are the recommended solution. You can also write custom methods to send tracing
+[130.3s] data by using the Cloud Trace API or use the Cloud Trace client libraries.
+[136.9s] A tracing client collects timing data and sends it to Cloud Trace.
+[141.1s] You then use the Google Cloud Console to view and analyze the data.
+[145.7s] A trace describes the time that it takes to complete a single operation.
+[150.1s] A span describes the time that it takes to complete a sub-operation within the trace.
+[155.5s] A trace consists of one or more spans.
+[159.3s] Visualization of traces and spans can help you track down performance issues in your applications.
+[165.5s] The Trace Explorer page lets you find and examine individual traces in detail.
+[170.3s] The scatter plot displays a dot for each request in the selected time interval.
+[176.3s] The X-Y coordinates for a request correspond to the time and latency of the request.
+[182.3s] You can filter the shown requests by request attributes like methods or status codes.
+[187.3s] To explore a trace, you click a dot in the scatter plot.
+[191.3s] The trace details pane displays details about this trace and the spans contained within the trace.
+[197.3s] The dots on a span indicate events that were annotated during completion of the span sub operation.
+[203.8s] The visual indication of latency can help you determine which parts of your application are causing the performance issues.
+[211.4s] Understanding the performance of production systems is notoriously difficult.
+[216.0s] Attempting to measure performance in test environments often fails to replicate the characteristics of the production environment.
+[222.7s] Cloud Profiler is a statistical low-overhead profiler that continuously gathers CPU usage and memory allocation information from your production applications.
+[233.0s] Cloud Profiler attributes that information to the source code that generated it, which helps you identify the parts of your application that are consuming the most resources.

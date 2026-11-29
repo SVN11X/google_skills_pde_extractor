@@ -1,0 +1,43 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Let's talk about DataflowRunner V2. To use the portability features mentioned earlier,",
+      "start": 0.0,
+      "duration": 4.96
+    },
+    {
+      "text": "you must use the DataflowRunner V2. This new version of the DataflowRunner uses a more efficient",
+      "start": 4.96,
+      "duration": 5.760000000000001
+    },
+    {
+      "text": "and portable worker architecture based on the Apache Beam portability framework.",
+      "start": 10.72,
+      "duration": 4.559999999999999
+    },
+    {
+      "text": "As we will discuss in detail in a moment, it supports custom containers, multi-language",
+      "start": 15.84,
+      "duration": 4.879999999999999
+    },
+    {
+      "text": "pipelines and cross-language transforms. This runner is packaged together with the Dataflow",
+      "start": 20.72,
+      "duration": 5.359999999999999
+    },
+    {
+      "text": "Shuffle service and the streaming engine that you will see more in-depth in the next module.",
+      "start": 26.08,
+      "duration": 4.560000000000002
+    },
+    {
+      "text": "To enable it, please refer to Dataflow official documentation.",
+      "start": 30.64,
+      "duration": 4.399999999999999
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

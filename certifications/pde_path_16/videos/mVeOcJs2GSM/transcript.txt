@@ -1,0 +1,32 @@
+[0.5s] Now that we've gotten through the overview of unit testing,
+[3.5s] let's take a look at integration testing in some detail.
+[6.5s] An actual pipeline reads from two data sources and writes to BigQuery.
+[11.5s] Integration tests create a smaller amount of data
+[14.5s] and assert that the output of the transforms are what we expect.
+[18.5s] For large integration tests, we work with data on closer to a production scale.
+[23.5s] To do this, we can clone data from a production project to a non-production project.
+[28.5s] This diagram looks at a batch pipeline reading from two sources on cloud storage
+[32.5s] and writing to BigQuery.
+[34.5s] We can use the storage transfer service to copy cloud storage data.
+[38.5s] We can copy a BigQuery data set or even work with the production data set as read only.
+[44.5s] Let's take a look at large integration testing for streaming pipelines.
+[48.5s] One of the nice things about streaming data sources like Cloud PubSub
+[52.5s] is that you can easily attach extra subscriptions to a topic.
+[56.5s] This comes at an extra cost, but for any major updates,
+[59.5s] you should consider cloning the production environment
+[61.5s] and running through the various lifecycle events.
+[64.5s] To clone the PubSub stream, you can simply create a new subscription
+[68.5s] against the production topic.
+[70.5s] You may also consider doing this activity on a regular cadence,
+[73.5s] such as after you have had a certain number of minor updates to your pipelines.
+[78.5s] The other option this brings is the ability to carry out AB testing.
+[82.5s] This can be dependent on the pipeline and on the update,
+[85.5s] but if the data you're streaming can be split, for example, on entry to the topic,
+[89.5s] and the syncs can tolerate different versions of the transforms,
+[92.5s] then this gives you a great way to ensure everything goes smoothly in production.
+[98.5s] In integration tests, we typically test the entire pipeline without sources and syncs.
+[104.5s] In this example, we see a pTransform subclass called WeatherStatsPipeline
+[108.5s] that summarizes integers representing weather data.
+[112.5s] We create a test pipeline instance and test WeatherStatsPipeline
+[116.5s] by creating a pCollection of integers
+[118.5s] and asserting that the result of the pipeline transformations match the data we expect.

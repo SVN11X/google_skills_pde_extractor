@@ -1,0 +1,991 @@
+{
+  "url": "https://cloud.google.com/pubsub/access_control",
+  "title": "Access control with Identity and Access Management Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "",
+  "extracted_at": "2026-11-04T13:23:23+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.topics/create",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.topics/delete",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.topics/get",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.topics/getIamPolicy",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.topics/list",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.topics/patch",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.topics/publish",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.topics/setIamPolicy",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.topics/testIamPermissions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions/acknowledge",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions/create",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions/delete",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions/detach",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions/get",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions/getIamPolicy",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions/list",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions/modifyAckDeadline",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions/modifyPushConfig",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions/patch",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions/pull",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions/seek",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions/setIamPolicy",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions/testIamPermissions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.schemas/commit",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.schemas/create",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.schemas/delete",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.schemas/deleteRevision",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.schemas/get",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.schemas/getIamPolicy",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.schemas/list",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.schemas/listRevisions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.schemas/rollback",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.schemas/validate",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.schemas/validateMessage",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.snapshots/create",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.snapshots/delete",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.snapshots/getIamPolicy",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.snapshots/list",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.snapshots/patch",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.snapshots/setIamPolicy",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.snapshots/testIamPermissions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/create-topic-client-libraries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/samples?language=golang&text=deprecated",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/samples?language=ruby&text=deprecated",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/troubleshooting",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs",
+      "kind": "link",
+      "label": "Pub/Sub",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/overview",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam",
+      "kind": "link",
+      "label": "IAM documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/granting-changing-revoking-access",
+      "kind": "link",
+      "label": "Granting, changing, and revoking access to resources",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-overview",
+      "kind": "link",
+      "label": "Custom roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions",
+      "kind": "link",
+      "label": "Predefined roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.topics/create",
+      "kind": "link",
+      "label": "projects.topics.create",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.topics/delete",
+      "kind": "link",
+      "label": "projects.topics.delete",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.topics/get",
+      "kind": "link",
+      "label": "projects.topics.get",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.topics/getIamPolicy",
+      "kind": "link",
+      "label": "get a policy for a topic",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.topics/list",
+      "kind": "link",
+      "label": "projects.topics.list",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.topics/patch",
+      "kind": "link",
+      "label": "projects.topics.patch",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.topics/publish",
+      "kind": "link",
+      "label": "projects.topics.publish",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.topics/setIamPolicy",
+      "kind": "link",
+      "label": "set a policy for a topic",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.topics/testIamPermissions",
+      "kind": "link",
+      "label": "test permissions for a topic",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions/acknowledge",
+      "kind": "link",
+      "label": "projects.subscriptions.acknowledge",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions/create",
+      "kind": "link",
+      "label": "projects.subscriptions.create",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions/delete",
+      "kind": "link",
+      "label": "projects.subscriptions.delete",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions/detach",
+      "kind": "link",
+      "label": "projects.subscriptions.detach",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions/get",
+      "kind": "link",
+      "label": "projects.subscriptions.get",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions/getIamPolicy",
+      "kind": "link",
+      "label": "get a policy for a subscription",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions/list",
+      "kind": "link",
+      "label": "projects.subscriptions.list",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions/modifyAckDeadline",
+      "kind": "link",
+      "label": "projects.subscriptions.modifyAckDeadline",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions/modifyPushConfig",
+      "kind": "link",
+      "label": "projects.subscriptions.modifyPushConfig",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions/patch",
+      "kind": "link",
+      "label": "projects.subscriptions.patch",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions/pull",
+      "kind": "link",
+      "label": "projects.subscriptions.pull",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions/seek",
+      "kind": "link",
+      "label": "projects.subscriptions.seek",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions/setIamPolicy",
+      "kind": "link",
+      "label": "set a policy for a subscription",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions/testIamPermissions",
+      "kind": "link",
+      "label": "projects.subscriptions.testIamPermissions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.schemas/commit",
+      "kind": "link",
+      "label": "projects.schemas.commit",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.schemas/create",
+      "kind": "link",
+      "label": "projects.schemas.create",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.schemas/delete",
+      "kind": "link",
+      "label": "projects.schemas.delete",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.schemas/deleteRevision",
+      "kind": "link",
+      "label": "projects.schemas.deleteRevision",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.schemas/get",
+      "kind": "link",
+      "label": "projects.schemas.get",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.schemas/getIamPolicy",
+      "kind": "link",
+      "label": "projects.schemas.getIamPolicy",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.schemas/list",
+      "kind": "link",
+      "label": "projects.schemas.list",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.schemas/listRevisions",
+      "kind": "link",
+      "label": "projects.schemas.listRevisions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.schemas/rollback",
+      "kind": "link",
+      "label": "projects.schemas.rollback",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.schemas/validate",
+      "kind": "link",
+      "label": "projects.schemas.validate",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.schemas/validateMessage",
+      "kind": "link",
+      "label": "projects.schemas.validateMessage",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.snapshots/create",
+      "kind": "link",
+      "label": "projects.snapshots.create",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.snapshots/delete",
+      "kind": "link",
+      "label": "projects.snapshots.delete",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.snapshots/getIamPolicy",
+      "kind": "link",
+      "label": "projects.snapshots.getIamPolicy",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.snapshots/list",
+      "kind": "link",
+      "label": "projects.snapshots.list",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.snapshots/patch",
+      "kind": "link",
+      "label": "projects.snapshots.patch",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.snapshots/setIamPolicy",
+      "kind": "link",
+      "label": "projects.snapshots.setIamPolicy",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.snapshots/testIamPermissions",
+      "kind": "link",
+      "label": "projects.snapshots.testIamPermissions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/service-agents",
+      "kind": "link",
+      "label": "service agents",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/project/_/iam-admin/iam",
+      "kind": "link",
+      "label": "Go\n  to IAM",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/cloudpubsub/topic/list",
+      "kind": "link",
+      "label": "Go\n  to Topics",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/managing-policies",
+      "kind": "link",
+      "label": "attach a policy",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/create-topic-client-libraries",
+      "kind": "link",
+      "label": "Quickstart: Using Client Libraries",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dotnet/docs/reference/Google.Cloud.PubSub.V1/latest",
+      "kind": "link",
+      "label": "Pub/Sub C# API reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.Iam.V1/latest/Google.Cloud.Iam.V1.html",
+      "kind": "link",
+      "label": "Google.Cloud.Iam.V1",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.PubSub.V1/latest/Google.Cloud.PubSub.V1.html",
+      "kind": "link",
+      "label": "Google.Cloud.PubSub.V1",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.PubSub.V1/latest/Google.Cloud.PubSub.V1.PublisherServiceApiClient.html",
+      "kind": "link",
+      "label": "IAMPolicyClient",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.PubSub.V1/latest/Google.Cloud.PubSub.V1.SubscriptionName.html",
+      "kind": "link",
+      "label": "FromProjectSubscription",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.Iam.V1/latest/Google.Cloud.Iam.V1.Policy.html",
+      "kind": "link",
+      "label": "Policy",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.Iam.V1/latest/Google.Cloud.Iam.V1.GetIamPolicyRequest.html",
+      "kind": "link",
+      "label": "GetIamPolicyRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/googleapis/google-cloud-go/blob/main/pubsub/MIGRATING.md",
+      "kind": "link",
+      "label": "the migration guide to v2",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/samples?language=golang&text=deprecated",
+      "kind": "link",
+      "label": "the deprecated code samples",
+      "tag": "a"
+    },
+    {
+      "url": "https://pkg.go.dev/cloud.google.com/go/pubsub/v2",
+      "kind": "link",
+      "label": "Pub/Sub Go API reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/go/docs/reference/cloud.google.com/go/iam/latest/apiv1/iampb.html",
+      "kind": "link",
+      "label": "TestIamPermissions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/java/docs/reference/google-cloud-pubsub/latest/overview",
+      "kind": "link",
+      "label": "Pub/Sub   Java API reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-pubsub/latest/com.google.cloud.pubsub.v1.SubscriptionAdminClient.html",
+      "kind": "link",
+      "label": "SubscriptionAdminClient",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/proto-google-iam-v1/latest/com.google.iam.v1.GetIamPolicyRequest.html",
+      "kind": "link",
+      "label": "GetIamPolicyRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/proto-google-iam-v1/latest/com.google.iam.v1.Policy.html",
+      "kind": "link",
+      "label": "Policy",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-pubsub/latest/com.google.pubsub.v1.ProjectSubscriptionName.html",
+      "kind": "link",
+      "label": "toString",
+      "tag": "a"
+    },
+    {
+      "url": "https://googleapis.dev/nodejs/pubsub/latest",
+      "kind": "link",
+      "label": "Pub/Sub Node.js API reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/nodejs/docs/reference/pubsub/latest/overview.html",
+      "kind": "link",
+      "label": "@google-cloud/pubsub",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/nodejs/docs/reference/pubsub/latest/pubsub/pubsub.html",
+      "kind": "link",
+      "label": "PubSub",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/nodejs/docs/reference/pubsub/latest/pubsub/iam.html",
+      "kind": "link",
+      "label": "testPermissions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/php/docs/reference/cloud-pubsub/latest",
+      "kind": "link",
+      "label": "Pub/Sub PHP API reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/python/docs/reference/pubsub/latest",
+      "kind": "link",
+      "label": "Pub/Sub Python API reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/pubsublite/latest/google.cloud.pubsublite.cloudpubsub.subscriber_client.SubscriberClient.html",
+      "kind": "link",
+      "label": "SubscriberClient",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/pubsub/latest/google.cloud.pubsub_v1.subscriber.client.Client.html",
+      "kind": "link",
+      "label": "close",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/googleapis/google-cloud-ruby/blob/main/google-cloud-pubsub/MIGRATION_GUIDE.md",
+      "kind": "link",
+      "label": "the migration guide to v3",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/samples?language=ruby&text=deprecated",
+      "kind": "link",
+      "label": "the deprecated code samples",
+      "tag": "a"
+    },
+    {
+      "url": "https://googleapis.dev/ruby/google-cloud-pubsub/latest/Google/Cloud/PubSub.html",
+      "kind": "link",
+      "label": "Pub/Sub Ruby API reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/ruby/docs/reference/google-cloud-pubsub-v1/latest/Google-Cloud-PubSub.html",
+      "kind": "link",
+      "label": "PubSub",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/ruby/docs/reference/google-cloud-pubsub/latest/Google-Cloud-PubSub.html",
+      "kind": "link",
+      "label": "new",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/ruby/docs/reference/google-cloud-pubsub/latest/Google-Cloud-PubSub-Project.html",
+      "kind": "link",
+      "label": "iam",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.PubSub.V1/latest/Google.Cloud.PubSub.V1.TopicName.html",
+      "kind": "link",
+      "label": "FromProjectTopic",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-pubsub/latest/com.google.cloud.pubsub.v1.TopicAdminClient.html",
+      "kind": "link",
+      "label": "TopicAdminClient",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-pubsub/latest/com.google.pubsub.v1.TopicName.html",
+      "kind": "link",
+      "label": "toString",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/pubsublite/latest/google.cloud.pubsublite.cloudpubsub.publisher_client.PublisherClient.html",
+      "kind": "link",
+      "label": "PublisherClient",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.Iam.V1/latest/Google.Cloud.Iam.V1.Binding.html",
+      "kind": "link",
+      "label": "Binding",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.Iam.V1/latest/Google.Cloud.Iam.V1.SetIamPolicyRequest.html",
+      "kind": "link",
+      "label": "SetIamPolicyRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/reference/rest/v1/Policy",
+      "kind": "link",
+      "label": "Policy",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/proto-google-iam-v1/latest/com.google.iam.v1.Binding.html",
+      "kind": "link",
+      "label": "Binding",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/proto-google-iam-v1/latest/com.google.iam.v1.SetIamPolicyRequest.html",
+      "kind": "link",
+      "label": "SetIamPolicyRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/proto-google-iam-v1/latest/com.google.iam.v1.Binding.Builder.html",
+      "kind": "link",
+      "label": "addMembers",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/proto-google-iam-v1/latest/com.google.iam.v1.Policy.Builder.html",
+      "kind": "link",
+      "label": "addBindings",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/proto-google-iam-v1/latest/com.google.iam.v1.SetIamPolicyRequest.Builder.html",
+      "kind": "link",
+      "label": "setPolicy",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/ruby/docs/reference/google-cloud-pubsub-v1/latest/Google-Cloud-PubSub-V1.html",
+      "kind": "link",
+      "label": "V1",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.Iam.V1/latest/Google.Cloud.Iam.V1.TestIamPermissionsRequest.html",
+      "kind": "link",
+      "label": "TestIamPermissionsRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.Iam.V1/latest/Google.Cloud.Iam.V1.TestIamPermissionsResponse.html",
+      "kind": "link",
+      "label": "TestIamPermissionsResponse",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/proto-google-iam-v1/latest/com.google.iam.v1.TestIamPermissionsRequest.html",
+      "kind": "link",
+      "label": "TestIamPermissionsRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/proto-google-iam-v1/latest/com.google.iam.v1.TestIamPermissionsResponse.html",
+      "kind": "link",
+      "label": "TestIamPermissionsResponse",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-pubsub/latest/com.google.pubsub.v1.ProjectTopicName.html",
+      "kind": "link",
+      "label": "toString",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/troubleshooting",
+      "kind": "link",
+      "label": "General troubleshooting",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "text_length": 68677
+}

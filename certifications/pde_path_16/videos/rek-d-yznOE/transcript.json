@@ -1,0 +1,271 @@
+{
+  "video_id": "rek-d-yznOE",
+  "language": "en",
+  "segments": [
+    {
+      "text": "SPEAKER: Let's discuss\ndifferent streaming data",
+      "start": 0.76,
+      "duration": 2.4
+    },
+    {
+      "text": "processing options.",
+      "start": 3.16,
+      "duration": 3.24
+    },
+    {
+      "text": "Batch processing\ninvolves analyzing",
+      "start": 6.4,
+      "duration": 2.48
+    },
+    {
+      "text": "a fixed set of stored data,\nsuitable for tasks like payroll",
+      "start": 8.88,
+      "duration": 4.0
+    },
+    {
+      "text": "or billing systems.",
+      "start": 12.88,
+      "duration": 1.56
+    },
+    {
+      "text": "On the other hand,\nstreaming data processing",
+      "start": 14.44,
+      "duration": 2.68
+    },
+    {
+      "text": "handles a continuous flow of\ndata from various sources,",
+      "start": 17.12,
+      "duration": 3.66
+    },
+    {
+      "text": "making it ideal for\nreal-time applications,",
+      "start": 20.78,
+      "duration": 2.54
+    },
+    {
+      "text": "like fraud or\nintrusion detection.",
+      "start": 23.32,
+      "duration": 4.12
+    },
+    {
+      "text": "Streaming ETL workloads\non Google Cloud",
+      "start": 27.44,
+      "duration": 2.68
+    },
+    {
+      "text": "involve the continuous\ningestion of event data,",
+      "start": 30.12,
+      "duration": 3.06
+    },
+    {
+      "text": "often through Pub/Sub.",
+      "start": 33.18,
+      "duration": 1.58
+    },
+    {
+      "text": "This data is often\nprocessed in real time",
+      "start": 34.76,
+      "duration": 2.4
+    },
+    {
+      "text": "using Dataflow, allowing for\ntransformations and enrichment.",
+      "start": 37.16,
+      "duration": 4.12
+    },
+    {
+      "text": "Finally, the processed\ndata is loaded",
+      "start": 41.28,
+      "duration": 2.04
+    },
+    {
+      "text": "into various destinations,\nlike BigQuery for analytics,",
+      "start": 43.32,
+      "duration": 3.62
+    },
+    {
+      "text": "enabling near\nreal-time insights,",
+      "start": 46.94,
+      "duration": 2.18
+    },
+    {
+      "text": "or Bigtable for NoSQL storage.",
+      "start": 49.12,
+      "duration": 4.32
+    },
+    {
+      "text": "Pub/Sub can efficiently manage\nhigh volumes of event data.",
+      "start": 53.44,
+      "duration": 4.2
+    },
+    {
+      "text": "Pub/Sub acts as a central\nhub, receiving events",
+      "start": 57.64,
+      "duration": 2.72
+    },
+    {
+      "text": "like new employee or new\ncontractor from various sources.",
+      "start": 60.36,
+      "duration": 4.64
+    },
+    {
+      "text": "Pub/Sub then\ndistributes these events",
+      "start": 65.0,
+      "duration": 1.56
+    },
+    {
+      "text": "to relevant systems like\nbadge activation, facilities,",
+      "start": 66.56,
+      "duration": 3.36
+    },
+    {
+      "text": "and account provisioning,\nensuring reliable delivery",
+      "start": 69.92,
+      "duration": 3.2
+    },
+    {
+      "text": "and enabling\ndecoupled asynchronous",
+      "start": 73.12,
+      "duration": 2.16
+    },
+    {
+      "text": "communication between systems.",
+      "start": 75.28,
+      "duration": 3.68
+    },
+    {
+      "text": "Dataflow leverages the Apache\nBeam programming framework",
+      "start": 78.96,
+      "duration": 3.64
+    },
+    {
+      "text": "to efficiently process both\nbatch and streaming data.",
+      "start": 82.6,
+      "duration": 3.88
+    },
+    {
+      "text": "This unified approach\nsimplifies development,",
+      "start": 86.48,
+      "duration": 2.98
+    },
+    {
+      "text": "allowing you to use languages\nlike Java, Python, or Go.",
+      "start": 89.46,
+      "duration": 4.06
+    },
+    {
+      "text": "Dataflow seamlessly integrates\nwith other Google Cloud services",
+      "start": 93.52,
+      "duration": 3.76
+    },
+    {
+      "text": "and offers features\nlike a pipeline runner,",
+      "start": 97.28,
+      "duration": 2.38
+    },
+    {
+      "text": "serverless execution,\ntemplates, and notebooks",
+      "start": 99.66,
+      "duration": 3.02
+    },
+    {
+      "text": "for a streamlined experience.",
+      "start": 102.68,
+      "duration": 4.08
+    },
+    {
+      "text": "This code example\ndemonstrates how",
+      "start": 106.76,
+      "duration": 1.92
+    },
+    {
+      "text": "to use Apache Beam to stream\nmessages from Pub/Sub,",
+      "start": 108.68,
+      "duration": 3.84
+    },
+    {
+      "text": "transform them using\na parsing function,",
+      "start": 112.52,
+      "duration": 2.54
+    },
+    {
+      "text": "and then write the\nresults into BigQuery.",
+      "start": 115.06,
+      "duration": 2.62
+    },
+    {
+      "text": "The ReadFromPubSub function\nretrieves messages,",
+      "start": 117.68,
+      "duration": 3.44
+    },
+    {
+      "text": "beam.Map applies the\nparsing transformation,",
+      "start": 121.12,
+      "duration": 3.2
+    },
+    {
+      "text": "and WriteToBigQuery loads\nthe transformed data",
+      "start": 124.32,
+      "duration": 3.0
+    },
+    {
+      "text": "into a specified BigQuery table,\ncreating the table if necessary,",
+      "start": 127.32,
+      "duration": 4.08
+    },
+    {
+      "text": "and appending new data to it.",
+      "start": 131.4,
+      "duration": 3.52
+    },
+    {
+      "text": "Dataflow templates allow you\nto create reusable pipelines",
+      "start": 134.92,
+      "duration": 3.72
+    },
+    {
+      "text": "for recurring tasks.",
+      "start": 138.64,
+      "duration": 1.76
+    },
+    {
+      "text": "You can separate the pipeline\ndesign from its deployment,",
+      "start": 140.4,
+      "duration": 3.34
+    },
+    {
+      "text": "making it easier to\nmanage and update.",
+      "start": 143.74,
+      "duration": 2.66
+    },
+    {
+      "text": "By using parameters,\nyou can customize",
+      "start": 146.4,
+      "duration": 2.48
+    },
+    {
+      "text": "the pipeline for\ndifferent inputs,",
+      "start": 148.88,
+      "duration": 2.06
+    },
+    {
+      "text": "increasing its versatility.",
+      "start": 150.94,
+      "duration": 1.94
+    },
+    {
+      "text": "These templated pipelines\ncan be easily deployed",
+      "start": 152.88,
+      "duration": 2.8
+    },
+    {
+      "text": "through various\nmethods, and Google",
+      "start": 155.68,
+      "duration": 2.0
+    },
+    {
+      "text": "provides prebuilt templates\nfor common scenarios.",
+      "start": 157.68,
+      "duration": 3.89
+    }
+  ]
+}

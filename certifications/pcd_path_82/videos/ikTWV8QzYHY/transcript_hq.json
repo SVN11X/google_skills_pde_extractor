@@ -1,0 +1,63 @@
+{
+  "language": "en",
+  "language_probability": 0.999030590057373,
+  "segments": [
+    {
+      "text": "This is the end of the first module of the course,",
+      "start": 0.34,
+      "duration": 3.0,
+      "avg_logprob": -0.1043,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "Service Orchestration and Choreography in Google Cloud.",
+      "start": 3.34,
+      "duration": 4.0,
+      "avg_logprob": -0.1043,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "In this module, Introduction to Microservices,",
+      "start": 7.34,
+      "duration": 3.0,
+      "avg_logprob": -0.1043,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "you learned about microservices which were compared",
+      "start": 10.34,
+      "duration": 3.0,
+      "avg_logprob": -0.1043,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "to monolithic and SOA applications.",
+      "start": 13.34,
+      "duration": 3.0,
+      "avg_logprob": -0.1043,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "You also learned about the benefits and challenges",
+      "start": 16.34,
+      "duration": 3.0,
+      "avg_logprob": -0.1043,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "of using a microservices architecture.",
+      "start": 19.34,
+      "duration": 3.0,
+      "avg_logprob": -0.1043,
+      "no_speech_prob": 0.0027
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

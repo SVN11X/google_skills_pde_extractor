@@ -1,0 +1,42 @@
+{
+  "language": "en",
+  "language_probability": 0.9981780052185059,
+  "segments": [
+    {
+      "text": "Welcome to Developing Applications with Google Cloud, Foundations, Module 8, Monitoring and Performance Tuning.",
+      "start": 0.43,
+      "duration": 7.0,
+      "avg_logprob": -0.1333,
+      "no_speech_prob": 0.0159
+    },
+    {
+      "text": "Google Cloud Observability combines metrics, logs, and metadata.",
+      "start": 11.02,
+      "duration": 4.14,
+      "avg_logprob": -0.1333,
+      "no_speech_prob": 0.0159
+    },
+    {
+      "text": "Whether you're running on Google Cloud, Amazon Web Services, on-premises infrastructure, or a hybrid cloud,",
+      "start": 15.88,
+      "duration": 6.82,
+      "avg_logprob": -0.1333,
+      "no_speech_prob": 0.0159
+    },
+    {
+      "text": "you can quickly understand service behaviors and issues from a single, comprehensive view of your environment, and act if needed.",
+      "start": 23.74,
+      "duration": 7.52,
+      "avg_logprob": -0.1333,
+      "no_speech_prob": 0.0159
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": false,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

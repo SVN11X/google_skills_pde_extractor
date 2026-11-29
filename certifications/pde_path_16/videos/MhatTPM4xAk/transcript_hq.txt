@@ -1,0 +1,16 @@
+[0.6s] Event Arc enables the creation of a unified, event-driven architecture for loosely coupled services.
+[9.5s] Event Arc connects various event sources, including Google Cloud Services, third-party systems, and custom events via PubSub,
+[17.5s] to a range of event targets like Cloud Run functions and more.
+[21.8s] By using a standardized cloud event message format, Event Arc simplifies the integration of diverse systems
+[28.1s] and facilitates the development of responsive, scalable applications.
+[34.5s] EventArc enables deep monitoring of logging and other events which occur less frequently on Google Cloud.
+[41.2s] In the example code, EventArc is used to trigger actions in response to data insertion events in BigQuery.
+[48.1s] When an insert operation occurs in a BigQuery table, it generates a Cloud Audit Log event.
+[54.3s] EventArc can capture this event and initiate various actions,
+[57.9s] such as rebuilding a dashboard, retraining an ML model, or executing any other custom action
+[63.9s] based on the specific requirements. In summary, there are various Google Cloud data-related
+[70.9s] automation options. Cloud Scheduler and Managed Airflow are suitable for scheduled or manual
+[76.4s] triggers, while Cloud Run Functions and EventArc are event-driven. Cloud Scheduler offers low
+[82.5s] coding effort with YAML, and Managed Airflow requires medium effort with Python. Cloud Run
+[88.2s] functions support multiple languages, while Event Arc is language agnostic.
+[92.7s] As a final note, all options except Managed Airflow are serverless.

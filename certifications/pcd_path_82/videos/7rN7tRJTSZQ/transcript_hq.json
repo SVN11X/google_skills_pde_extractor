@@ -1,0 +1,210 @@
+{
+  "language": "en",
+  "language_probability": 0.9995976090431213,
+  "segments": [
+    {
+      "text": "Next, we look at BigQuery and Memorystore, and then compare the storage services.",
+      "start": 0.0,
+      "duration": 4.32,
+      "avg_logprob": -0.1064,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "BigQuery is a fully managed, serverless enterprise data warehouse for analytics.",
+      "start": 5.36,
+      "duration": 4.32,
+      "avg_logprob": -0.1064,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "BigQuery has built-in features like machine learning, geospatial analysis,",
+      "start": 10.48,
+      "duration": 4.32,
+      "avg_logprob": -0.1064,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "and business intelligence. BigQuery can scan terabytes in seconds and petabytes in minutes.",
+      "start": 14.8,
+      "duration": 5.92,
+      "avg_logprob": -0.1064,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "It's a great solution for online analytical processing, or OLAP workloads,",
+      "start": 20.72,
+      "duration": 4.88,
+      "avg_logprob": -0.1064,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "for big data exploration and processing and for reporting with business intelligence tools",
+      "start": 25.6,
+      "duration": 4.88,
+      "avg_logprob": -0.0662,
+      "no_speech_prob": 0.0099
+    },
+    {
+      "text": "applications that you run on google cloud can achieve high levels of performance",
+      "start": 31.52,
+      "duration": 4.48,
+      "avg_logprob": -0.0662,
+      "no_speech_prob": 0.0099
+    },
+    {
+      "text": "by using either redis or memcached without the burden of managing complex deployments",
+      "start": 36.0,
+      "duration": 6.16,
+      "avg_logprob": -0.0662,
+      "no_speech_prob": 0.0099
+    },
+    {
+      "text": "memory store supports both of these highly scalable available and secure open source",
+      "start": 42.16,
+      "duration": 4.96,
+      "avg_logprob": -0.0662,
+      "no_speech_prob": 0.0099
+    },
+    {
+      "text": "caching engines and is fully protocol compatible with each engine memory store is ideal for",
+      "start": 47.12,
+      "duration": 5.44,
+      "avg_logprob": -0.0662,
+      "no_speech_prob": 0.0099
+    },
+    {
+      "text": "scalable web applications gaming and stream processing where a distributed in-memory data",
+      "start": 52.56,
+      "duration": 5.28,
+      "avg_logprob": -0.0474,
+      "no_speech_prob": 0.0096
+    },
+    {
+      "text": "store allows for fast real-time access or processing of data as a fully managed service",
+      "start": 57.84,
+      "duration": 6.4,
+      "avg_logprob": -0.0474,
+      "no_speech_prob": 0.0096
+    },
+    {
+      "text": "provisioning replication failover and patching are all automated you can also monitor instances",
+      "start": 64.24,
+      "duration": 6.88,
+      "avg_logprob": -0.0474,
+      "no_speech_prob": 0.0096
+    },
+    {
+      "text": "and set up alerts with cloud monitoring memory store can be protected from the internet by using",
+      "start": 71.12,
+      "duration": 4.72,
+      "avg_logprob": -0.0474,
+      "no_speech_prob": 0.0096
+    },
+    {
+      "text": "vpc networks and internal ip addresses memory store also integrates with identity and access",
+      "start": 75.84,
+      "duration": 5.92,
+      "avg_logprob": -0.0474,
+      "no_speech_prob": 0.0096
+    },
+    {
+      "text": "Management or IAM. Here are the Google Cloud storage options at a glance. To choose the",
+      "start": 81.76,
+      "duration": 6.64,
+      "avg_logprob": -0.0973,
+      "no_speech_prob": 0.0148
+    },
+    {
+      "text": "right storage option for your application, it's important to understand what a product is and",
+      "start": 88.4,
+      "duration": 4.72,
+      "avg_logprob": -0.0973,
+      "no_speech_prob": 0.0148
+    },
+    {
+      "text": "isn't ideal for by design. This slide includes a simple description of the products and use cases",
+      "start": 93.12,
+      "duration": 5.52,
+      "avg_logprob": -0.0973,
+      "no_speech_prob": 0.0148
+    },
+    {
+      "text": "that are ideal for each product. Use cases that are not ideal for each product are also listed.",
+      "start": 98.64,
+      "duration": 4.72,
+      "avg_logprob": -0.0973,
+      "no_speech_prob": 0.0148
+    },
+    {
+      "text": "Other considerations for choosing a storage option for your application include read-write latency,",
+      "start": 105.04,
+      "duration": 4.88,
+      "avg_logprob": -0.0973,
+      "no_speech_prob": 0.0148
+    },
+    {
+      "text": "typical size of your data, and storage type.",
+      "start": 109.92,
+      "duration": 2.56,
+      "avg_logprob": -0.1273,
+      "no_speech_prob": 0.0076
+    },
+    {
+      "text": "When you're designing the database needs of your applications,",
+      "start": 112.48,
+      "duration": 2.72,
+      "avg_logprob": -0.1273,
+      "no_speech_prob": 0.0076
+    },
+    {
+      "text": "remember that you are not limited to a single database.",
+      "start": 115.2,
+      "duration": 2.32,
+      "avg_logprob": -0.1273,
+      "no_speech_prob": 0.0076
+    },
+    {
+      "text": "Choose the database that is most suitable for each use case.",
+      "start": 118.24,
+      "duration": 3.2,
+      "avg_logprob": -0.1273,
+      "no_speech_prob": 0.0076
+    },
+    {
+      "text": "Size limits are per database, so you can exceed the size limits shown here",
+      "start": 121.44,
+      "duration": 4.16,
+      "avg_logprob": -0.1273,
+      "no_speech_prob": 0.0076
+    },
+    {
+      "text": "by splitting your data into multiple databases.",
+      "start": 125.6,
+      "duration": 2.4,
+      "avg_logprob": -0.1273,
+      "no_speech_prob": 0.0076
+    },
+    {
+      "text": "Refer to the table or Google Cloud documentation",
+      "start": 128.72,
+      "duration": 2.96,
+      "avg_logprob": -0.1273,
+      "no_speech_prob": 0.0076
+    },
+    {
+      "text": "to identify the best storage option for your application.",
+      "start": 131.68,
+      "duration": 2.72,
+      "avg_logprob": -0.1273,
+      "no_speech_prob": 0.0076
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

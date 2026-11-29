@@ -1,0 +1,173 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Now, let us check out how to create a flex template and run the dataflow job from a flex template.",
+      "start": 0.5,
+      "duration": 6.76
+    },
+    {
+      "text": "Turning a dataflow pipeline into a flex template is easy and straightforward.",
+      "start": 7.26,
+      "duration": 4.640000000000001
+    },
+    {
+      "text": "First, create a metadata file indicating the pipeline parameters.",
+      "start": 11.9,
+      "duration": 4.4399999999999995
+    },
+    {
+      "text": "Next, run the flex template, build gcloud command.",
+      "start": 16.34,
+      "duration": 3.9200000000000017
+    },
+    {
+      "text": "Let us cover these steps in detail.",
+      "start": 20.26,
+      "duration": 2.84
+    },
+    {
+      "text": "Create a metadata.json file with details like the pipeline name, description, and",
+      "start": 23.1,
+      "duration": 5.439999999999998
+    },
+    {
+      "text": "parameter details.",
+      "start": 28.54,
+      "duration": 1.8000000000000007
+    },
+    {
+      "text": "You can also specify regexes for any parameters that need to be validated against user supplied",
+      "start": 30.34,
+      "duration": 6.120000000000001
+    },
+    {
+      "text": "values before the template is launched.",
+      "start": 36.46,
+      "duration": 3.1599999999999966
+    },
+    {
+      "text": "This fail-fast approach avoids the overhead of launching a job that may potentially fail",
+      "start": 39.62,
+      "duration": 5.080000000000005
+    },
+    {
+      "text": "due to incorrect parameter values.",
+      "start": 44.7,
+      "duration": 2.9199999999999946
+    },
+    {
+      "text": "The gcloud dataflow flex template build command can be used to build a flex template.",
+      "start": 47.62,
+      "duration": 5.560000000000002
+    },
+    {
+      "text": "In this command, you will provide the paths to store the Docker image and template specification",
+      "start": 53.18,
+      "duration": 4.880000000000003
+    },
+    {
+      "text": "file.",
+      "start": 58.06,
+      "duration": 1.0
+    },
+    {
+      "text": "Refer to the metadata file created in previous steps, specify the artifact details such as",
+      "start": 59.06,
+      "duration": 6.159999999999997
+    },
+    {
+      "text": ".jar file in this example, and entry point for execution.",
+      "start": 65.22,
+      "duration": 4.840000000000003
+    },
+    {
+      "text": "Executing this command will package the pipeline artifacts into a Docker image, pushes the image",
+      "start": 70.06,
+      "duration": 5.480000000000004
+    },
+    {
+      "text": "into Google Container Registry, create a template spec file on cloud storage containing the",
+      "start": 75.54,
+      "duration": 5.559999999999988
+    },
+    {
+      "text": "image URL, and parameter details.",
+      "start": 81.1,
+      "duration": 3.440000000000012
+    },
+    {
+      "text": "For detailed instructions, check out our public documentation.",
+      "start": 84.54,
+      "duration": 4.3999999999999915
+    },
+    {
+      "text": "Flex templates can be launched through several channels like Google Cloud Console, GCloud, Rust",
+      "start": 88.94,
+      "duration": 5.519999999999996
+    },
+    {
+      "text": "API, or Cloud Scheduler.",
+      "start": 94.46,
+      "duration": 2.960000000000008
+    },
+    {
+      "text": "To launch a flex template from the Google Cloud Console, select the custom template from",
+      "start": 97.42,
+      "duration": 4.719999999999999
+    },
+    {
+      "text": "dataflow template dropdown, enter the cloud storage path referring to a template specification",
+      "start": 102.14,
+      "duration": 5.319999999999993
+    },
+    {
+      "text": "file, provide the pipeline options, and run the job.",
+      "start": 107.46,
+      "duration": 4.6000000000000085
+    },
+    {
+      "text": "To launch a flex template from gcloud, use the flex template run command by referring",
+      "start": 112.06,
+      "duration": 4.799999999999997
+    },
+    {
+      "text": "to the template specification file and passing the template parameters as required by the pipeline.",
+      "start": 116.86,
+      "duration": 6.680000000000007
+    },
+    {
+      "text": "Alternatively, you can also run the template with a Rust API request.",
+      "start": 123.54,
+      "duration": 4.039999999999992
+    },
+    {
+      "text": "Remember that classic templates and flex templates use different endpoints.",
+      "start": 127.58,
+      "duration": 5.720000000000013
+    },
+    {
+      "text": "Flex templates can also be scheduled using the native cloud scheduler.",
+      "start": 133.3,
+      "duration": 4.679999999999978
+    },
+    {
+      "text": "In this example, the template has been scheduled to run every 30 minutes.",
+      "start": 137.98,
+      "duration": 5.600000000000023
+    },
+    {
+      "text": "This table provides the detailed comparison of classic and flex templates.",
+      "start": 143.66,
+      "duration": 5.200000000000017
+    },
+    {
+      "text": "Google recommends using flex templates for any dataflow pipeline that you would like to reuse.",
+      "start": 148.86,
+      "duration": 5.799999999999983
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

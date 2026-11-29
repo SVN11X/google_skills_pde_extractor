@@ -1,0 +1,136 @@
+[0.2s] Have you ever wished
+[1.4s] you could instantly understand
+the true sentiments of your customers
+[5.2s] and use that feedback to create a recipe for success?
+[9.3s] Are you eager to leverage cutting-edge generative
+[12.1s] AI technologies like Gemini models
+to uncover hidden trends, optimize
+[17.0s] your marketing strategies, and ultimately
+brew up a more profitable business?
+[21.4s] If so, you're in the right place.
+[24.4s] This course starts with a use case
+involving social media sentiment analysis,
+[29.2s] highlighting the common challenges faced in everyday work.
+[32.9s] It then introduces the fundamental concepts and workflow
+[37.1s] for leveraging AI/ML models
+like Gemini to tackle these challenges.
+[42.6s] The course concludes by showcasing
+solutions using Gemini models
+[46.6s] in BigQuery with both SQL and Python notebooks.
+[50.8s] This caters to different user
+[52.5s] profiles, including data analysts and data scientists.
+[56.3s] Let's embark on this learning journey!
+[59.0s] Diane is a data analyst, while Tate is a data scientist.
+[64.0s] They both work for Data Beans,
+a digital native company, which leverages
+[68.7s] data and AI technologies to solve business
+challenges for its clients.
+[73.9s] They have a new client called Coffee on
+Wheels, which sells coffee on food trucks.
+[79.5s] It is an international company operating in metropolitan cities
+[83.1s] like London, New York, San Francisco, and Tokyo.
+[87.2s] As a modern food provider, Coffee on
+Wheels relies heavily on the internet,
+[91.7s] particularly on social media, to grow its customer base, gain
+[95.7s] insights into consumer preferences,
+and customize marketing campaigns.
+[100.3s] However, the abundance and fast-paced
+nature of data from diverse sources
+[105.2s] makes this process complex and time-intensive.
+[109.1s] The company is facing a big challenge on how to manage
+[112.1s] customer relationships in an efficient and scalable way.
+[116.6s] To begin with, Diane and Tate need
+to understand the business requirements.
+[121.7s] They met with Bea, the manager at Coffee on Wheels.
+[125.0s] The trio collaboratively analyzed
+the overarching challenge and broke it
+[129.1s] down into smaller, manageable subtasks,
+forming a streamlined workflow.
+[134.6s] First is data ingestion: Gather customer
+reviews across social media platforms,
+[140.1s] and process data in multiple modalities like text and images.
+[144.6s] Second is model creation: Locate and connect pre-trained
+[149.3s] AI models that are right for the job. Third is data analysis: Extract
+[155.1s] keywords, analyze sentiment, and examine
+images and audio from feedback.
+[160.0s] Summarize results to inform business decisions.
+[163.6s] Last is actions: Generate suitable responses to customer reviews
+[168.5s] and develop a marketing campaign based on the insights.
+[172.5s] With a clearly defined target, the next step is to find the right tool.
+[177.5s] Diane and Tate outlined several critical features
+[180.3s] that the development platform must
+support: Cloud-based infrastructure
+[185.5s] Seamless data-to-AI integration Generative AI capabilities
+[191.0s] Multimodal data handling SQL and Python support for both users
+[196.9s] After exploring various data and AI development
+[199.8s] platforms, Diana and Tate became interested in Google Cloud's tools,
+[204.1s] particularly BigQuery and the Gemini models.
+[208.3s] BigQuery is Google’s data warehouse providing two services in one.
+[212.8s] It’s a fully managed storage facility to ingest, store,
+[216.9s] and optimize data, and a fast SQL-based analytical engine.
+[221.6s] And Gemini is Google's most intelligent AI.
+[225.4s] It understands and creates text, code,
+[229.1s] images, audios, and videos.
+[232.6s] Gemini models were first introduced in May 2023,
+[236.2s] and now Gemini has a family of models
+coming in different sizes for different
+[240.4s] needs, from small and efficient like Gemini Nano,
+[243.8s] to large and powerful like Gemini Pro and Gemini Ultra.
+[247.6s] Gemini Flash is the newest member of the family,
+[251.3s] characterized by its low latency and cost-effectiveness.
+[255.2s] To stay up-to-date on the latest Google models and their versions,
+[258.8s] check out the Google Models list in the reading material.
+[262.5s] How can you leverage the combined power of BigQuery and Gemini
+[266.0s] models to drive your data and AI applications?
+[270.0s] Beyond its robust data analytics
+capabilities, BigQuery extends its reach
+[274.7s] to artificial intelligence (AI) and machine
+[277.9s] learning through a built-in feature
+called BigQuery Machine Learning (BQML).
+[281.8s] This tool enables users to train
+[285.5s] and run AI/ML models within BigQuery.
+[289.0s] It also allows access to the remote generative AI (Gen AI)
+[293.4s] models on Agent Platform, Google's AI platform.
+[297.2s] This means you can perform Gen AI tasks in BigQuery
+[301.1s] by using pre-trained foundation models like Gemini, which is capable
+[305.2s] of processing multimodal data and generating content.
+[309.1s] You can also leverage Google Cloud AI services through APIs
+[312.9s] such as Cloud Natural Language, Cloud Translation, and Document AI.
+[318.4s] They assist in solving tasks related to language
+[321.2s] understanding, translation, and document analysis.
+[325.1s] An additional benefit is that BigQuery offers
+[328.2s] both SQL and Python development
+environments, allowing Diane and Tate
+[332.7s] to use their preferred programming languages.
+[335.8s] Having checked all the boxes and identified BigQuery and Gemini
+[339.5s] as suitable tools for development, Diane
+and Tate worked together to create a demo.
+[345.3s] Now, it's showtime!
+[347.3s] In London, business is booming with
+exceptional revenue figures and solid
+[351.6s] truck performance.
+[352.8s] However, customer loyalty needs attention.
+[355.5s] Let's dive deeper.
+[357.3s] Powered by Gen AI technologies and Gemini
+models, this app is a game-changer.
+[362.7s] Real-time positive and negative reviews
+[365.1s] appear on the left, sourced from various social media platforms.
+[369.0s] Approximately 10% of the reviews are negative,
+[371.7s] so let's focus on those to understand customer pain points.
+[375.5s] “Bad service” and “long wait time” are common complaints.
+[380.3s] Ouch! That stings!
+[382.8s] The app extracts keywords like “bad service” and “long wait
+[386.1s] time,” providing suggested responses to address these concerns.
+[390.2s] If not thrilled, simply refresh for
+alternatives till you're happy with it.
+[394.6s] But that's not all.
+[396.5s] Curious about the performance of individual trucks?
+[399.1s] Click on a truck to reveal its menu.
+[401.3s] If you spot an underperforming coffee item like “Mocha Magic,”
+[405.1s] you can replace it with something new with just a few clicks.
+[408.5s] And now for the most exciting part: the app can even create
+[412.1s] a marketing campaign and post it to your target audience.
+[415.1s] Isn't that incredible?
+[417.5s] Want to know how Diane and Tate
+[419.5s] built such a data-to-AI solution with Gemini and BigQuery?
+[423.6s] Find out the details in the lessons that follow.

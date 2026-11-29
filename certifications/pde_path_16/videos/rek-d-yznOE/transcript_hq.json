@@ -1,0 +1,245 @@
+{
+  "language": "en",
+  "language_probability": 0.9979292154312134,
+  "segments": [
+    {
+      "text": "Let's discuss different streaming data processing options.",
+      "start": 0.5,
+      "duration": 4.0,
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.0081
+    },
+    {
+      "text": "Batch processing involves analyzing a fixed set of stored data,",
+      "start": 4.5,
+      "duration": 6.4,
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.0081
+    },
+    {
+      "text": "suitable for tasks like payroll or billing systems.",
+      "start": 10.9,
+      "duration": 3.0,
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.0081
+    },
+    {
+      "text": "On the other hand, streaming data processing handles a continuous flow of data from various sources,",
+      "start": 13.9,
+      "duration": 7.0,
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.0081
+    },
+    {
+      "text": "making it ideal for real-time applications like fraud or intrusion detection.",
+      "start": 20.9,
+      "duration": 6.32,
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.0081
+    },
+    {
+      "text": "Streaming ETL workloads on Google Cloud involve the continuous ingestion of event data, often",
+      "start": 27.22,
+      "duration": 6.14,
+      "avg_logprob": -0.1445,
+      "no_speech_prob": 0.0104
+    },
+    {
+      "text": "through PubSub.",
+      "start": 33.36,
+      "duration": 1.6,
+      "avg_logprob": -0.1445,
+      "no_speech_prob": 0.0104
+    },
+    {
+      "text": "This data is often processed in real-time using Dataflow, allowing for transformations",
+      "start": 34.96,
+      "duration": 4.94,
+      "avg_logprob": -0.1445,
+      "no_speech_prob": 0.0104
+    },
+    {
+      "text": "and enrichment.",
+      "start": 39.9,
+      "duration": 1.0,
+      "avg_logprob": -0.1445,
+      "no_speech_prob": 0.0104
+    },
+    {
+      "text": "Finally, the processed data is loaded into various destinations, like BigQuery for analytics,",
+      "start": 40.9,
+      "duration": 6.28,
+      "avg_logprob": -0.1445,
+      "no_speech_prob": 0.0104
+    },
+    {
+      "text": "enabling near real-time insights, or Bigtable for NoSQL storage.",
+      "start": 47.18,
+      "duration": 6.5,
+      "avg_logprob": -0.1445,
+      "no_speech_prob": 0.0104
+    },
+    {
+      "text": "can efficiently manage high volumes of event data. PubSub acts as a central hub, receiving",
+      "start": 53.68,
+      "duration": 6.24,
+      "avg_logprob": -0.1052,
+      "no_speech_prob": 0.02
+    },
+    {
+      "text": "events like new employee or new contractor from various sources. PubSub then distributes these",
+      "start": 59.92,
+      "duration": 6.24,
+      "avg_logprob": -0.1052,
+      "no_speech_prob": 0.02
+    },
+    {
+      "text": "events to relevant systems like badge activation, facilities, and account provisioning, ensuring",
+      "start": 66.16,
+      "duration": 5.68,
+      "avg_logprob": -0.1052,
+      "no_speech_prob": 0.02
+    },
+    {
+      "text": "reliable delivery and enabling decoupled asynchronous communication between systems.",
+      "start": 71.84,
+      "duration": 4.96,
+      "avg_logprob": -0.1052,
+      "no_speech_prob": 0.02
+    },
+    {
+      "text": "Dataflow leverages the Apache Beam programming framework to efficiently process both batch",
+      "start": 78.94,
+      "duration": 5.68,
+      "avg_logprob": -0.1052,
+      "no_speech_prob": 0.02
+    },
+    {
+      "text": "and streaming data this unified approach simplifies development allowing you to use",
+      "start": 84.62,
+      "duration": 5.52,
+      "avg_logprob": -0.0793,
+      "no_speech_prob": 0.0478
+    },
+    {
+      "text": "languages like java python or go dataflow seamlessly integrates with other google cloud",
+      "start": 90.14,
+      "duration": 6.24,
+      "avg_logprob": -0.0793,
+      "no_speech_prob": 0.0478
+    },
+    {
+      "text": "services and offers features like a pipeline runner serverless execution templates and",
+      "start": 96.38,
+      "duration": 5.44,
+      "avg_logprob": -0.0793,
+      "no_speech_prob": 0.0478
+    },
+    {
+      "text": "notebooks for a streamlined experience this code example demonstrates how to use apache beam to",
+      "start": 101.82,
+      "duration": 8.5,
+      "avg_logprob": -0.0793,
+      "no_speech_prob": 0.0478
+    },
+    {
+      "text": "stream messages from pub sub transform them using a parsing function and then write the results into",
+      "start": 110.32,
+      "duration": 5.92,
+      "avg_logprob": -0.0793,
+      "no_speech_prob": 0.0478
+    },
+    {
+      "text": "to BigQuery.",
+      "start": 116.24,
+      "duration": 1.44,
+      "avg_logprob": -0.1007,
+      "no_speech_prob": 0.0212
+    },
+    {
+      "text": "The readFromPubSub function retrieves messages,",
+      "start": 117.68,
+      "duration": 3.42,
+      "avg_logprob": -0.1007,
+      "no_speech_prob": 0.0212
+    },
+    {
+      "text": "beam.map applies the parsing transformation,",
+      "start": 121.1,
+      "duration": 3.3,
+      "avg_logprob": -0.1007,
+      "no_speech_prob": 0.0212
+    },
+    {
+      "text": "and writeToBigQuery loads the transformed data",
+      "start": 124.4,
+      "duration": 3.0,
+      "avg_logprob": -0.1007,
+      "no_speech_prob": 0.0212
+    },
+    {
+      "text": "into a specified BigQuery table, creating the table if necessary",
+      "start": 127.4,
+      "duration": 4.08,
+      "avg_logprob": -0.1007,
+      "no_speech_prob": 0.0212
+    },
+    {
+      "text": "and appending new data to it.",
+      "start": 131.48,
+      "duration": 3.5,
+      "avg_logprob": -0.1007,
+      "no_speech_prob": 0.0212
+    },
+    {
+      "text": "Dataflow templates allow you to create reusable pipelines",
+      "start": 134.98,
+      "duration": 3.72,
+      "avg_logprob": -0.1007,
+      "no_speech_prob": 0.0212
+    },
+    {
+      "text": "for recurring tasks.",
+      "start": 138.7,
+      "duration": 1.74,
+      "avg_logprob": -0.1007,
+      "no_speech_prob": 0.0212
+    },
+    {
+      "text": "You can separate the pipeline design from its deployment,",
+      "start": 140.44,
+      "duration": 3.24,
+      "avg_logprob": -0.1007,
+      "no_speech_prob": 0.0212
+    },
+    {
+      "text": "making it easier to manage and update.",
+      "start": 143.68,
+      "duration": 2.76,
+      "avg_logprob": -0.1007,
+      "no_speech_prob": 0.0212
+    },
+    {
+      "text": "By using parameters, you can customize the pipeline for different inputs, increasing its versatility.",
+      "start": 146.44,
+      "duration": 5.64,
+      "avg_logprob": -0.1144,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "These templated pipelines can be easily deployed through various methods, and Google provides pre-built templates for common scenarios.",
+      "start": 152.94,
+      "duration": 7.3,
+      "avg_logprob": -0.1144,
+      "no_speech_prob": 0.003
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

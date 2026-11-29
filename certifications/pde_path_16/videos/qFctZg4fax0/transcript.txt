@@ -1,0 +1,11 @@
+[0.0s] The next section covers error handling. In this section, we'll explore best practices to handle
+[6.2s] errors and exceptions in a Dataflow pipeline. How should I handle errors and exceptions
+[12.1s] in my Dataflow pipeline? As you might already know, errors and exceptions are part of any
+[17.8s] data processing pipeline. To write a performant fault tolerant pipeline, it is important to
+[24.3s] handle them appropriately. Always wrap the user code in dofun functions with a try
+[30.4s] catch block. Handle the different exceptions according to their severity. In the
+[36.0s] exception block, rather than just log the issue, send the raw data out as side
+[42.6s] output into a storage medium such as BigQuery or Quicktable using a string
+[48.3s] column to store the raw unprocessed data. You can use double tags to write output to
+[55.4s] multiple syncs. In case of error news records, you can use double tags to send
+[61.0s] data to a dead-letter queue.

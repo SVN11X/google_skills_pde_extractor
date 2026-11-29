@@ -1,0 +1,189 @@
+{
+  "language": "en",
+  "language_probability": 0.9998218417167664,
+  "segments": [
+    {
+      "text": "Workflows, EventArc, Cloud Tasks, and Cloud Scheduler provide a powerful set of features",
+      "start": 0.28,
+      "duration": 5.56,
+      "avg_logprob": -0.0927,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "that can be used to create exciting applications when using a microservices architecture.",
+      "start": 5.84,
+      "duration": 5.44,
+      "avg_logprob": -0.0927,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "In this lab, you use these four services to implement a series of steps that occur when",
+      "start": 11.28,
+      "duration": 5.04,
+      "avg_logprob": -0.0927,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "an image is added to a cloud storage bucket.",
+      "start": 16.32,
+      "duration": 2.76,
+      "avg_logprob": -0.0927,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "You create an EventArc trigger that detects when an image file is uploaded to a cloud",
+      "start": 19.08,
+      "duration": 4.24,
+      "avg_logprob": -0.0927,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "storage bucket.",
+      "start": 23.32,
+      "duration": 1.38,
+      "avg_logprob": -0.0927,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "The trigger starts a workflow to analyze the image and create a thumbnail.",
+      "start": 24.7,
+      "duration": 4.38,
+      "avg_logprob": -0.0927,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "Another EventArc trigger will run a delete image service",
+      "start": 29.08,
+      "duration": 2.84,
+      "avg_logprob": -0.1217,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "in Cloud Run when an image file is deleted from the bucket.",
+      "start": 31.92,
+      "duration": 4.36,
+      "avg_logprob": -0.1217,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "You create a workflow that receives the file creation",
+      "start": 36.28,
+      "duration": 2.9,
+      "avg_logprob": -0.1217,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "event from EventArc.",
+      "start": 39.18,
+      "duration": 2.4,
+      "avg_logprob": -0.1217,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "This workflow calls the Cloud Vision API",
+      "start": 41.58,
+      "duration": 2.84,
+      "avg_logprob": -0.1217,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "to analyze the photo, and then the workflow",
+      "start": 44.42,
+      "duration": 2.56,
+      "avg_logprob": -0.1217,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "extracts metadata from the Cloud Vision response.",
+      "start": 46.98,
+      "duration": 3.68,
+      "avg_logprob": -0.1217,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "If the image content is safe, the image metadata",
+      "start": 50.66,
+      "duration": 3.04,
+      "avg_logprob": -0.1217,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "is stored in Firestore, and a cloud task",
+      "start": 53.7,
+      "duration": 2.9,
+      "avg_logprob": -0.1217,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "is queued to create an image thumbnail.",
+      "start": 56.6,
+      "duration": 3.18,
+      "avg_logprob": -0.1325,
+      "no_speech_prob": 0.0195
+    },
+    {
+      "text": "The Cloud Task starts a Cloud Run service",
+      "start": 59.78,
+      "duration": 2.0,
+      "avg_logprob": -0.1325,
+      "no_speech_prob": 0.0195
+    },
+    {
+      "text": "that creates a thumbnail of the uploaded image.",
+      "start": 61.78,
+      "duration": 2.7,
+      "avg_logprob": -0.1325,
+      "no_speech_prob": 0.0195
+    },
+    {
+      "text": "Finally, Cloud Scheduler starts a Cloud Run service",
+      "start": 64.48,
+      "duration": 2.92,
+      "avg_logprob": -0.1325,
+      "no_speech_prob": 0.0195
+    },
+    {
+      "text": "every minute to create a collage of the latest image",
+      "start": 67.4,
+      "duration": 3.24,
+      "avg_logprob": -0.1325,
+      "no_speech_prob": 0.0195
+    },
+    {
+      "text": "thumbnails.",
+      "start": 70.64,
+      "duration": 1.32,
+      "avg_logprob": -0.1325,
+      "no_speech_prob": 0.0195
+    },
+    {
+      "text": "This lab shows how easy it is to build compelling applications",
+      "start": 71.96,
+      "duration": 3.2,
+      "avg_logprob": -0.1325,
+      "no_speech_prob": 0.0195
+    },
+    {
+      "text": "in Google Cloud using Event Arc, Workflows, Cloud Tasks,",
+      "start": 75.16,
+      "duration": 4.12,
+      "avg_logprob": -0.1325,
+      "no_speech_prob": 0.0195
+    },
+    {
+      "text": "and Cloud Scheduler.",
+      "start": 79.28,
+      "duration": 0.88,
+      "avg_logprob": -0.1325,
+      "no_speech_prob": 0.0195
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": false,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

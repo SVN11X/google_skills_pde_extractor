@@ -1,0 +1,208 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "In this section, we will discuss the effects of data shape on a pipeline's performance.",
+      "start": 0.69,
+      "duration": 7.0
+    },
+    {
+      "text": "Unique characteristics of data you are processing also affects the performance of Dataflow pipelines.",
+      "start": 7.69,
+      "duration": 6.999999999999999
+    },
+    {
+      "text": "For example, Datasku often results in unbalanced data processing.",
+      "start": 14.69,
+      "duration": 5.000000000000002
+    },
+    {
+      "text": "As discussed in the serverless data processing with Dataflow course,",
+      "start": 19.69,
+      "duration": 5.0
+    },
+    {
+      "text": "operations like Group by Key merge multiple P collections into one.",
+      "start": 24.69,
+      "duration": 4.0
+    },
+    {
+      "text": "During a group by key or combined operation, keys will be shuffled to workers.",
+      "start": 28.69,
+      "duration": 5.9999999999999964
+    },
+    {
+      "text": "All values related to one key will be sent to the same machine throughout the process.",
+      "start": 34.69,
+      "duration": 5.0
+    },
+    {
+      "text": "This can be a problem when the data you are processing is skewed.",
+      "start": 39.69,
+      "duration": 5.0
+    },
+    {
+      "text": "For example, columns used as keys that are nullable often end up being hotkeys.",
+      "start": 44.69,
+      "duration": 8.0
+    },
+    {
+      "text": "To mitigate the hotkey issue, we can use one of the following three techniques.",
+      "start": 52.69,
+      "duration": 5.0
+    },
+    {
+      "text": "The first one is to use the helper API with fan out.",
+      "start": 57.69,
+      "duration": 5.0
+    },
+    {
+      "text": "This allows for the definition of intermediate workers before the final combined step.",
+      "start": 62.69,
+      "duration": 7.0
+    },
+    {
+      "text": "Another similar API is with hotkey fan out.",
+      "start": 69.69,
+      "duration": 4.0
+    },
+    {
+      "text": "It is available for combined per key and allows for a function to determine intermediate steps.",
+      "start": 73.69,
+      "duration": 8.0
+    },
+    {
+      "text": "Using Dataflow shuffle for batch or streaming services also alleviates this issue.",
+      "start": 81.69,
+      "duration": 7.0
+    },
+    {
+      "text": "The Dataflow shuffle or streaming service offloads the shuffle operation to a backend service.",
+      "start": 88.69,
+      "duration": 6.0
+    },
+    {
+      "text": "This means that shuffle operation is not constrained by resources available on a single worker machine.",
+      "start": 94.69,
+      "duration": 7.0
+    },
+    {
+      "text": "The Dataflow service makes it easier to detect and surface hotkeys.",
+      "start": 101.69,
+      "duration": 6.0
+    },
+    {
+      "text": "To do so, set hotkey logging enabled flag to true.",
+      "start": 107.69,
+      "duration": 4.0
+    },
+    {
+      "text": "Enabling this flag will print the specific keys that are bottlenecked,",
+      "start": 111.69,
+      "duration": 5.0
+    },
+    {
+      "text": "which can help Dataflow developers to implement custom logic for those specific keys.",
+      "start": 116.69,
+      "duration": 6.0
+    },
+    {
+      "text": "Without the flag, Dataflow service will print if they think they detected a hotkey,",
+      "start": 122.69,
+      "duration": 6.0
+    },
+    {
+      "text": "but cannot reveal what the key is.",
+      "start": 128.69,
+      "duration": 4.0
+    },
+    {
+      "text": "Key space used in your pipeline also has an impact on its performance.",
+      "start": 132.69,
+      "duration": 5.0
+    },
+    {
+      "text": "For example, the maximum amount of parallelism is determined by the number of keys.",
+      "start": 137.69,
+      "duration": 6.0
+    },
+    {
+      "text": "More machines will not be able to do any more work if your key space is limited.",
+      "start": 143.69,
+      "duration": 6.0
+    },
+    {
+      "text": "Below are some general guidelines regarding key space.",
+      "start": 149.69,
+      "duration": 4.0
+    },
+    {
+      "text": "Too few keys is bad, it's hard to share workload,",
+      "start": 153.69,
+      "duration": 4.0
+    },
+    {
+      "text": "and per key ordering will keep performance if your pipeline key space is limited.",
+      "start": 157.69,
+      "duration": 6.0
+    },
+    {
+      "text": "Too many keys can also lead to issues, it can be bad too.",
+      "start": 163.69,
+      "duration": 4.0
+    },
+    {
+      "text": "Overhead starts to creep in if your key space is very large.",
+      "start": 167.69,
+      "duration": 4.0
+    },
+    {
+      "text": "If the key space is very large, consider using hashes separating keys out internally.",
+      "start": 171.69,
+      "duration": 6.0
+    },
+    {
+      "text": "This is especially useful if keys carry datetime information.",
+      "start": 177.69,
+      "duration": 5.0
+    },
+    {
+      "text": "In this case, you can reuse processing keys from the past that are no longer active,",
+      "start": 182.69,
+      "duration": 5.0
+    },
+    {
+      "text": "essentially for free.",
+      "start": 187.69,
+      "duration": 3.0
+    },
+    {
+      "text": "Pro tip, if windows are distinct, the window can be added",
+      "start": 190.69,
+      "duration": 4.0
+    },
+    {
+      "text": "as part of the key to shard work across more workers.",
+      "start": 194.69,
+      "duration": 4.0
+    },
+    {
+      "text": "Adding the window to the key improves the ability of the system",
+      "start": 198.69,
+      "duration": 4.0
+    },
+    {
+      "text": "to parallelize processing since those keys can now be processed",
+      "start": 202.69,
+      "duration": 4.0
+    },
+    {
+      "text": "in parallel on different machines since they are now recognized as unrelated.",
+      "start": 206.69,
+      "duration": 5.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

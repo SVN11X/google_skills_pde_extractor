@@ -1,0 +1,116 @@
+[0.0s] In the previous lesson, you explored the workflow for building an AI project in BigQuery,
+[6.1s] along with the key technologies and concepts involved in the process.
+[10.8s] Now Diane, the data analyst, is excited to show you how to analyze customer reviews with Gemini
+[16.7s] using PeerSQL in BigQuery.
+[19.5s] Get ready for some SQL magic!
+[22.4s] Let's first take a quick tour of your workspace, BigQuery Studio.
+[26.0s] This nifty graphic user interface GUI will be your playground for discovering,
+[31.3s] exploring, analyzing, and predicting data in BigQuery like a pro. On the left
+[37.2s] you'll find the menu acting as your command center. In the middle meet the
+[42.0s] explorer, your project folder, and organizational guru for queries,
+[46.7s] notebooks, external connections, models, and tables. It's like a filing cabinet but
+[53.3s] way cooler and on the right behold your real workspace the place where the magic happens
+[60.1s] start a sql query whip up a python notebook or unleash your creativity with data canvas
+[66.4s] the possibilities are endless remember diane tate and b the fantastic trio who are about to conquer
+[73.7s] the challenge of customer relationship management for coffee on wheels their quest began with data
+[79.1s] ingestion model creation data analysis and finally actions ready to conquer the coffee world
+[86.7s] from a technical perspective the workflow can be broken down into a five-step pipeline establish
+[93.3s] a connection to the generative ai remote models hosted on agent platform construct a data set
+[99.8s] from multimodal data using an object table that stores unstructured data such as text and images
+[106.2s] create a remote model to reference the endpoint of the Gemini model analyze customer reviews by
+[114.6s] extracting keywords determining sentiment and producing a report take action by formulating
+[121.4s] responses to customer feedback and planning marketing campaigns let's dive into each of
+[127.6s] these steps in greater detail in the previous lesson you learned that you can create three
+[133.8s] main types of AI models in BigQuery. Local, remote, and imported. The type of
+[140.5s] model you create depends on where the model is hosted. Which category do Gemini
+[145.9s] models fall into? Yes, Gemini models, like other large
+[151.5s] foundation models, are remote models trained and deployed in Agent Platform,
+[155.7s] Google's AI development platform. To use them in BigQuery, you must first
+[161.3s] establish the connection. This can be done either through the UI or code.
+[166.8s] Create the connection. In the Google Cloud console, click Add. Choose
+[172.4s] Connections to External Data Sources. Select Agent Platform Remote Models.
+[178.8s] No coding is required. Grant Permission. Specify permissions to grant access.
+[185.2s] Choose the agent platform user to allow access to all resources in agent
+[190.3s] platform for more information on roles refer to agent platform access control with iam in the
+[196.7s] reading list ready to build the multimodal data set if you have unstructured data like text and
+[203.5s] image most likely your data is saved on cloud storage use the sql statement load data from
+[209.7s] files you need to specify the file name each column the data format which in this case is the
+[216.4s] the CSV file that includes customer feedback in text,
+[220.3s] and the file location on Cloud Storage.
+[223.9s] You then upload the image data using an object table.
+[228.0s] Object tables provide a structured way
+[230.2s] to access and analyze unstructured data stored
+[233.0s] in Cloud Storage.
+[234.6s] Think of them as a magical bridge that connects BigQuery
+[237.7s] with your messy data, such as images, songs, and movies.
+[243.5s] It's like giving BigQuery superpowers
+[245.6s] to handle all kinds of unstructured multimodal data,
+[248.9s] not just structured data like the numbers in tables.
+[253.2s] What does an object table do?
+[255.8s] It stores the references to data objects in cloud storage.
+[260.0s] Each row represents an object,
+[262.4s] and columns contain metadata
+[264.2s] such as uniform resource identifier, URI,
+[267.5s] content type, and size.
+[270.1s] One more thing to note,
+[271.6s] object tables use access delegation
+[274.2s] so users can access the object table
+[276.7s] without directly accessing Cloud Storage, which
+[279.4s] adds an additional layer of security.
+[282.4s] Let's examine the coding.
+[284.3s] Use the SQL statement CREATE EXTERNAL TABLE
+[287.5s] with the connection you created in the previous step.
+[290.7s] Set the following options.
+[292.6s] Object metadata.
+[294.1s] Specify how BigQuery should handle metadata
+[296.7s] associated with the unstructured data objects you're accessing.
+[300.5s] URIs.
+[301.8s] Specify the Cloud Storage Paths, URIs, where your unstructured data files are located.
+[308.8s] What happens next to the unstructured data in an object table?
+[313.2s] Well, through a technology called embeddings, that data is converted to numeric vectors
+[318.6s] that represent semantic meanings.
+[321.0s] Combined with structured data, these vectors form the input for AI and ML models,
+[326.6s] enabling further tasks such as prediction or generation.
+[330.1s] want to dive deeper into embeddings check out our vector search and embeddings course in the
+[336.1s] reading list once the data is prepared you proceed to create the Gemini models currently the widely
+[344.2s] used Gemini models include Gemini Pro and Gemini flash you get a chance to try both in the labs as
+[351.3s] you have learned from the previous lesson in addition to a regular create model statement
+[356.4s] you must specify the remote connection and the endpoint that refers to the Gemini model you want to use.
+[363.0s] Diane also needs to create a Gemini vision model to process image data.
+[368.1s] Once the model is created, use it to analyze customer reviews.
+[372.5s] The ml.generate underscore text function enables you to perform generative natural language tasks
+[379.4s] using data from BigQuery standard tables or object tables.
+[383.2s] This function works by sending requests to a remote BigQuery ML model like Gemini and then returning the model's response.
+[392.2s] You need to specify the model you want to use and the object table for unstructured data, if any.
+[398.2s] Use struct to define the parameters for the generation tasks.
+[403.2s] For example, prompt the instruction to the model.
+[406.2s] Customize the model's response by adjusting parameters such as topP and temperature.
+[412.2s] Top P controls the range of words considered for output, while temperature influences the randomness within that range.
+[420.5s] For more information about parameter tuning, refer to the Introduction to Agent Studio course in the reading list.
+[427.3s] Let's explore the coding examples.
+[430.3s] ml.generate underscore text. This is where the magic happens.
+[435.0s] Specify the model you want to use, which is the Gemini model you created earlier.
+[440.3s] create a prompt to tell the model to extract the keywords and set the parameters follow the same
+[446.9s] syntax for the sentiment analysis only with a different prompt this time you tell the gemini
+[453.1s] model to classify a review as either positive or negative you can also prompt to analyze the images
+[460.1s] for example providing a caption and generating keywords note that here you refer to the gemini
+[466.3s] pro vision model and draft a prompt to explain the instructions as specifically as possible
+[472.8s] after thoroughly analyzing customer reviews the next step involves taking appropriate actions
+[478.8s] using the gemini model you can create responses to customer reviews automatically to personalize
+[485.4s] the response according to your preferences you can train the model by providing it with
+[489.8s] some examples this process is known as prompt tuning three primary methods are available
+[497.1s] zero shot prompting give instructions to the model without any examples
+[502.0s] for example you could simply prompt gemini ai to generate a response to the customer review
+[508.3s] one shot prompting provide a single example of the task you can illustrate to gemini if a customer
+[514.3s] says that the coffee tastes fresh the response can be thank you for choosing us we're delighted
+[519.3s] you enjoyed our service. Few-shot prompting provide numerous examples. For instance,
+[525.1s] you can guide Gemini's responses to different customer reviews including both positive and
+[530.6s] negative comments. You'll practice prompt tuning in the lab. Last but not least, prompts can be
+[537.5s] utilized to strategize marketing campaigns. Quiz time! Unleash your knowledge. In BigQuery,
+[545.5s] Which function can be used to perform language tasks by leveraging remote GenAI models?
+[551.9s] ml.generate underscore text ml.create underscore model
+[557.9s] ml.generate underscore prompt ml.create underscore table
+[565.7s] Did you get it right?
+[568.4s] Time for some hands-on practice!
+[570.5s] Join a lab session to analyze customer reviews and uncover valuable insights with Gemini
+[576.0s] in Bigquery using SQL. Get ready for a journey of discovery.

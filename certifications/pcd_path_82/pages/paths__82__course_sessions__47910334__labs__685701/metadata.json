@@ -1,0 +1,606 @@
+{
+  "url": "https://partner.skills.google/paths/82/course_sessions/47910334/labs/685701",
+  "title": "Overview",
+  "description": "In this lab, you create a bookshelf application written in Python. You update the application to use Cloud Client Libraries to store book data in a Firestore database. You also use Cloud Client Libraries to upload book cover images to a Cloud Storage bucket.",
+  "extracted_at": "2026-11-28T13:58:27+00:00",
+  "activities": [
+    {
+      "title": "Developing Applications with Google Cloud: Storing Application Data",
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/labs/685701",
+      "description": "In this lab, you create a bookshelf application written in Python. You update the application to use Cloud Client Libraries to store book data in a Firestore database. You also use Cloud Client Libraries to upload book cover images to a Cloud Storage bucket.",
+      "is_locked": false,
+      "id": "685701"
+    },
+    {
+      "title": "Developing Applications on Google Cloud: Adding User Authentication and Intelligence to Your Application",
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/labs/685716",
+      "description": "In this lab, you add user authentication and user profiles to a Python application. You also use Secret Manager to store sensitive application data, and use a Google Cloud machine learning API to add a feature to the application.",
+      "is_locked": false,
+      "id": "685716"
+    },
+    {
+      "title": "Developing Applications on Google Cloud: Deploying and Maintaining Your Application",
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/labs/685737",
+      "description": "In this lab, you containerize a Python application and deploy it to Cloud Run. You also explore tools in Google Cloud's operations suite that can help you maintain the health of your application.",
+      "is_locked": false,
+      "id": "685737"
+    },
+    {
+      "title": "",
+      "url": "https://partner.skills.google/paths/82/course_templates/874",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api2/anchor?ar=1&k=6LeOI8IUAAAAAPkHlMAE9NReCD_1WD81iYlBlCnV&co=aHR0cHM6Ly9wYXJ0bmVyLnNraWxscy5nb29nbGU6NDQz&hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=normal&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=tzef3c8tpox",
+      "kind": "media",
+      "label": "",
+      "tag": "iframe"
+    },
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api/fallback?k=6LeOI8IUAAAAAPkHlMAE9NReCD_1WD81iYlBlCnV",
+      "kind": "media",
+      "label": "",
+      "tag": "iframe"
+    },
+    {
+      "url": "https://partner.skills.google/focuses/923262959/resume_on_desktop_email?parent=course_session",
+      "kind": "link",
+      "label": "",
+      "tag": "ql-button"
+    },
+    {
+      "url": "https://cloud.google.com/apis/docs/client-libraries-explained",
+      "kind": "link",
+      "label": "Cloud Client Libraries",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/firestore/docs/",
+      "kind": "link",
+      "label": "Firestore",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/",
+      "kind": "link",
+      "label": "Cloud Storage",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.python.org/",
+      "kind": "link",
+      "label": "Python",
+      "tag": "a"
+    },
+    {
+      "url": "https://flask.palletsprojects.com/",
+      "kind": "link",
+      "label": "Flask",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud",
+      "kind": "link",
+      "label": "gcloud CLI overview guide",
+      "tag": "a"
+    },
+    {
+      "url": "https://pythonbasics.org/what-is-flask-python/",
+      "kind": "link",
+      "label": "Flask",
+      "tag": "a"
+    },
+    {
+      "url": "https://gunicorn.org/",
+      "kind": "link",
+      "label": "Gunicorn",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/logging",
+      "kind": "link",
+      "label": "Cloud Logging",
+      "tag": "a"
+    },
+    {
+      "url": "https://pypi.org/project/pip/",
+      "kind": "link",
+      "label": "pip",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.python.org/3/tutorial/datastructures.html",
+      "kind": "link",
+      "label": "dictionary",
+      "tag": "a"
+    },
+    {
+      "url": "https://flask.palletsprojects.com/en/stable/tutorial/templates/",
+      "kind": "link",
+      "label": "Templates",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/python/docs/reference/firestore/latest",
+      "kind": "link",
+      "label": "Python client for the Firestore API",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/buckets",
+      "kind": "link",
+      "label": "Cloud Storage bucket",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/learn/training/application-development",
+      "kind": "link",
+      "label": "application development",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.youtube.com/@GoogleDevelopers",
+      "kind": "link",
+      "label": "Google for Developers YouTube channel",
+      "tag": "a"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685700",
+      "kind": "link",
+      "label": "Previous",
+      "tag": "ql-button"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/quizzes/685702",
+      "kind": "link",
+      "label": "Next",
+      "tag": "ql-button"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_templates/874",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685686",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685687",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685688",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/quizzes/685689",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685690",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685691",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685692",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685693",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685694",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/quizzes/685695",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685696",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685697",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685698",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685699",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/labs/685701",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685703",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685704",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685705",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685706",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685707",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685708",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685709",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/quizzes/685710",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685711",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685712",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685713",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685714",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685715",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/labs/685716",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/quizzes/685717",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685718",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685719",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685720",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685721",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/quizzes/685722",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685723",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685724",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685725",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685726",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685727",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685728",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/quizzes/685729",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685730",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685731",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685732",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685733",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685734",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685735",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685736",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/labs/685737",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/quizzes/685738",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/video/685739",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910334/documents/685740",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api.js?render=6LeVI8IUAAAAAJNdox5eTkYrw9SbvhZ1TFyv3iHr",
+      "kind": "media",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api2/anchor?ar=1&k=6LeVI8IUAAAAAJNdox5eTkYrw9SbvhZ1TFyv3iHr&co=aHR0cHM6Ly9wYXJ0bmVyLnNraWxscy5nb29nbGU6NDQz&hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=normal&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=9b7fj8dc30ce",
+      "kind": "media",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/lab-activity-shape-chip_dark_4f4a42a84f5e81d1ee6e34e7c996cf3ffa0624532f40d32957cda37a3ccf0fe7.svg",
+      "kind": "image",
+      "label": "lab icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api.js",
+      "kind": "media",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/assets/labs/send_link_image-5f833bd146929134c423c83e4bb520429ce72180.png",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/9Fk8NYFp3quE9mF%2FilWF6%2FlXY9OUBi3UWtb2Ne4uXNU%3D",
+      "kind": "image",
+      "label": "Navigation menu icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/WGBFVIap4CrFWut%2BGdNFzNxeelWYHF1IqYSMFH6Ouq4%3D",
+      "kind": "image",
+      "label": "Highlighted Cloud Shell icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hmMK0W41Txk%2B20bQyuDP9g60vCdBajIS%2B52iI2f4bYk%3D",
+      "kind": "image",
+      "label": "Project ID highlighted in the Cloud Shell Terminal",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/BdJ6YPaXhY5Ur8QPphISm0iMu0EMX5BtgkcbwYaj814%3D",
+      "kind": "image",
+      "label": "Web Preview on port 8080",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/tkgw1TDgj4Q%2BYKQUW4jUFd0O5OEKlUMBRYbhlCrF0WY%3D",
+      "kind": "image",
+      "label": "Navigation menu icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/qKd0ELBCt7rOjI7TspvpL1J7iACTo0nP87u7XLEqqNg%3D",
+      "kind": "image",
+      "label": "Hamlet book cover",
+      "tag": "shadow-dom"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/lab-activity-shape-chip_dark_4f4a42a84f5e81d1ee6e34e7c996cf3ffa0624532f40d32957cda37a3ccf0fe7.svg",
+      "kind": "image",
+      "label": "lab icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/assets/labs/send_link_image-5f833bd146929134c423c83e4bb520429ce72180.png",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/9Fk8NYFp3quE9mF%2FilWF6%2FlXY9OUBi3UWtb2Ne4uXNU%3D",
+      "kind": "image",
+      "label": "Navigation menu icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/WGBFVIap4CrFWut%2BGdNFzNxeelWYHF1IqYSMFH6Ouq4%3D",
+      "kind": "image",
+      "label": "Highlighted Cloud Shell icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hmMK0W41Txk%2B20bQyuDP9g60vCdBajIS%2B52iI2f4bYk%3D",
+      "kind": "image",
+      "label": "Project ID highlighted in the Cloud Shell Terminal",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/BdJ6YPaXhY5Ur8QPphISm0iMu0EMX5BtgkcbwYaj814%3D",
+      "kind": "image",
+      "label": "Web Preview on port 8080",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/tkgw1TDgj4Q%2BYKQUW4jUFd0O5OEKlUMBRYbhlCrF0WY%3D",
+      "kind": "image",
+      "label": "Navigation menu icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/qKd0ELBCt7rOjI7TspvpL1J7iACTo0nP87u7XLEqqNg%3D",
+      "kind": "image",
+      "label": "Hamlet book cover",
+      "tag": "shadow-dom"
+    }
+  ],
+  "videos": [],
+  "text_length": 42127
+}

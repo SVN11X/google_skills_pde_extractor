@@ -1,0 +1,803 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/biglake-iceberg-tables-in-bigquery",
+  "title": "Apache Iceberg managed tables Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Describes how to use Iceberg managed tables.",
+  "extracted_at": "2026-11-04T13:35:23+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/write-api",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/managing-table-schemas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/conversion_rules",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/time-travel",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/column-level-security-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/row-level-security-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/column-data-masking-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/running-queries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/write-api-grpc",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/create-cloud-resource-connection",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/getting-support",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/working-with-connections",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/default-connections",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/batch-loading-data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/tables/insert",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/hive-partitioned-loads-gcs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/other-statements",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/load-statements",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/subscription-properties",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/continuous-queries-introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/continuous-queries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/exporting-data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/scheduling-queries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/transactions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/partitioned-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/clustered-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-definition-language",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/bq-cli-reference",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/managing-partitioned-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/iceberg-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/information-schema-jobs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/managing-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/table-clones-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/table-snapshots-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-types",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/default-values",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/materialized-views-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/authorized-views",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/managed-disaster-recovery",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/change-history",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/write-api",
+      "kind": "link",
+      "label": "BigQuery Storage Write API (gRPC)",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/managing-table-schemas",
+      "kind": "link",
+      "label": "Modifying table schemas",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/conversion_rules",
+      "kind": "link",
+      "label": "Conversion rules",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/time-travel",
+      "kind": "link",
+      "label": "fail-safe\nwindows",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/column-level-security-intro",
+      "kind": "link",
+      "label": "column-level access\ncontrol",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/row-level-security-intro",
+      "kind": "link",
+      "label": "row-level\nsecurity",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/column-data-masking-intro",
+      "kind": "link",
+      "label": "data masking",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataform/docs/create-tables",
+      "kind": "link",
+      "label": "Table creation in Dataform workflows",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/running-queries",
+      "kind": "link",
+      "label": "BigQuery advanced runtime",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/write-api-grpc",
+      "kind": "link",
+      "label": "BigQuery Storage Write API (gRPC)",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/tables",
+      "kind": "link",
+      "label": "creating\nBigQuery tables",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/create-cloud-resource-connection",
+      "kind": "link",
+      "label": "Cloud resource\nconnection",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/getting-support",
+      "kind": "link",
+      "label": "support",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/locations",
+      "kind": "link",
+      "label": "location",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/autoclass",
+      "kind": "link",
+      "label": "Autoclass",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/storage-classes",
+      "kind": "link",
+      "label": "storage class",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/uniform-bucket-level-access",
+      "kind": "link",
+      "label": "uniform bucket-level access",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/public-access-prevention",
+      "kind": "link",
+      "label": "public access prevention",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/access-control/using-iam-permissions",
+      "kind": "link",
+      "label": "bucket permission policy",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/encryption/default-keys",
+      "kind": "link",
+      "label": "google-managed",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/encryption/customer-managed-keys",
+      "kind": "link",
+      "label": "customer-managed",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/audit-logging",
+      "kind": "link",
+      "label": "audit logging",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/soft-delete",
+      "kind": "link",
+      "label": "soft delete policy",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/access-control/lists",
+      "kind": "link",
+      "label": "Object access control lists (ACLs)",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/encryption/customer-supplied-keys",
+      "kind": "link",
+      "label": "Customer-supplied encryption keys",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/object-versioning",
+      "kind": "link",
+      "label": "Object versioning",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/using-object-lock",
+      "kind": "link",
+      "label": "Object lock",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/bucket-lock",
+      "kind": "link",
+      "label": "Bucket lock",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/working-with-connections",
+      "kind": "link",
+      "label": "Manage\nconnections",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/bigquery",
+      "kind": "link",
+      "label": "BigQuery User",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/storage",
+      "kind": "link",
+      "label": "Storage Legacy Bucket Reader",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/granting-changing-revoking-access",
+      "kind": "link",
+      "label": "Manage access to projects, folders, and organizations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/creating-custom-roles",
+      "kind": "link",
+      "label": "custom roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-overview",
+      "kind": "link",
+      "label": "predefined roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/default-connections",
+      "kind": "link",
+      "label": "default connection",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/batch-loading-data",
+      "kind": "link",
+      "label": "Batch loading",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/tables/insert",
+      "kind": "link",
+      "label": "tables.insert",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/tables",
+      "kind": "link",
+      "label": "timePartitioning property",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/hive-partitioned-loads-gcs",
+      "kind": "link",
+      "label": "Load externally partitioned data",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/other-statements",
+      "kind": "link",
+      "label": "EXPORT DATA statement",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/load-statements",
+      "kind": "link",
+      "label": "LOAD\nDATA statements",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/subscription-properties",
+      "kind": "link",
+      "label": "Pub/Sub BigQuery\nsubscription",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/continuous-queries-introduction",
+      "kind": "link",
+      "label": "BigQuery continuous query",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/continuous-queries",
+      "kind": "link",
+      "label": "Write data to a BigQuery or Apache Iceberg managed tables",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/exporting-data",
+      "kind": "link",
+      "label": "EXPORT TABLE\nMETADATA",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/scheduling-queries",
+      "kind": "link",
+      "label": "scheduled query",
+      "tag": "a"
+    },
+    {
+      "url": "https://iceberg.apache.org/releases/",
+      "kind": "link",
+      "label": "Iceberg releases",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/transactions",
+      "kind": "link",
+      "label": "multi-statement transaction limitations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/partitioned-tables",
+      "kind": "link",
+      "label": "BigQuery partitioned table limitations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/clustered-tables",
+      "kind": "link",
+      "label": "combining clustered and partitioned tables",
+      "tag": "a"
+    },
+    {
+      "url": "https://iceberg.apache.org/docs/1.5.1/evolution/",
+      "kind": "link",
+      "label": "Partition evolution",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-definition-language",
+      "kind": "link",
+      "label": "CREATE OR REPLACE\nTABLE",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/bq-cli-reference",
+      "kind": "link",
+      "label": "--time_partitioning_field and --time_partitioning_type flags",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/managing-partitioned-tables",
+      "kind": "link",
+      "label": "partition expiration",
+      "tag": "a"
+    },
+    {
+      "url": "https://iceberg.apache.org/docs/latest/partitioning/",
+      "kind": "link",
+      "label": "Iceberg hidden partitioning",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/iceberg-tables",
+      "kind": "link",
+      "label": "enabling metadata snapshots",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage",
+      "kind": "link",
+      "label": "Cloud Storage",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/pricing",
+      "kind": "link",
+      "label": "Cloud Storage\nPricing",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/products/biglake/pricing",
+      "kind": "link",
+      "label": "Iceberg managed table pricing",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "kind": "link",
+      "label": "Enterprise edition\npay as you go\nslots",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/information-schema-jobs",
+      "kind": "link",
+      "label": "EXPORT TABLE METADATA jobs",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/managing-tables",
+      "kind": "link",
+      "label": "table copies",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/table-clones-intro",
+      "kind": "link",
+      "label": "table clones",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/table-snapshots-intro",
+      "kind": "link",
+      "label": "table snapshots",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-types",
+      "kind": "link",
+      "label": "field collations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/default-values",
+      "kind": "link",
+      "label": "default value expressions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/materialized-views-intro",
+      "kind": "link",
+      "label": "materialized\nviews",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/authorized-views",
+      "kind": "link",
+      "label": "authorized\nviews",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/managed-disaster-recovery",
+      "kind": "link",
+      "label": "managed disaster recovery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/change-history",
+      "kind": "link",
+      "label": "APPENDS table-valued function (TVF)",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "text_length": 27868
+}

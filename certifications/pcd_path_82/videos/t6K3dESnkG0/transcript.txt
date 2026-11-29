@@ -1,0 +1,16 @@
+[0.1s] We began the discussion by reviewing authorization with Identity and Access Management, or IAM.
+[6.7s] IAM lets you manage access control by defining who has what access for which resource.
+[13.1s] Application access to Google Cloud APIs may be controlled using service accounts.
+[18.2s] Your application assumes the identity of the service account to invoke Google Cloud APIs.
+[24.0s] You can create one or more service accounts to restrict access to different resources in
+[27.7s] in your application.
+[29.5s] You also learned about risks associated with service account keys.
+[32.5s] A diagram helped explain how to decide which authentication method is best for your application.
+[38.9s] Identity-Aware Proxy, or IAP for short, lets you control access to your application.
+[44.2s] It verifies the user's identity and checks whether that user should be allowed to access
+[48.4s] the application.
+[49.9s] End users simply use an internet accessible URL to access IAP-secured applications.
+[56.6s] VPN is required. Firebase authentication and identity platform let you add
+[61.3s] application users and we discuss the differences between them. Finally, we
+[65.7s] looked at secret manager which can help you securely store sensitive information
+[69.6s] for use in your applications.

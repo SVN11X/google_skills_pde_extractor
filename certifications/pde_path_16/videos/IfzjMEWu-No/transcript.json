@@ -1,0 +1,53 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Now that we have seen where all the Dataflow jobs are listed,",
+      "start": 0.0,
+      "duration": 4.0
+    },
+    {
+      "text": "let us explore how we can monitor one job.",
+      "start": 4.0,
+      "duration": 3.0
+    },
+    {
+      "text": "The first page you see when you click on a job is the Job Graph page.",
+      "start": 7.0,
+      "duration": 5.0
+    },
+    {
+      "text": "Let's go over what we see on the screen.",
+      "start": 12.0,
+      "duration": 3.0
+    },
+    {
+      "text": "To the right, we have the Job Info panel.",
+      "start": 15.0,
+      "duration": 2.0
+    },
+    {
+      "text": "This shows basic metadata about the job,",
+      "start": 17.0,
+      "duration": 3.0
+    },
+    {
+      "text": "such as the regional endpoint being used, the worker location, and the encryption type.",
+      "start": 20.0,
+      "duration": 6.0
+    },
+    {
+      "text": "Below that, we see the number of resources that are in use",
+      "start": 26.0,
+      "duration": 3.0
+    },
+    {
+      "text": "and below that, we see the parameters used to run the pipeline.",
+      "start": 29.0,
+      "duration": 4.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

@@ -1,0 +1,20 @@
+[0.0s] Now, let's discuss how to separate compute and storage with Dataflow.
+[4.7s] This module contains four sections. In this video, we talk about Dataflow.
+[9.8s] Dataflow allows you to execute your beam pipelines on Google Cloud.
+[13.8s] There are several reasons why our customers love Dataflow so much.
+[18.1s] First, it's because it is fully managed and auto configured.
+[22.2s] Second, Dataflow optimizes the graph execution by fusing operations efficiently
+[27.4s] and by not waiting for previous steps to finish before starting a new one,
+[31.3s] unless there is a dependency involved.
+[34.1s] Third, autoscaling happens step by step in the middle of a pipeline job.
+[38.9s] As a job needs more resources, it receives them automatically.
+[42.5s] You don't have to manually scale resources to match job needs
+[45.9s] and you don't pay for VM resources that aren't being used.
+[49.6s] Dataflow will turn down the workers as the job demand decreases.
+[53.3s] All of this happens while maintaining strong streaming semantics.
+[58.7s] Aggregations like sums and counts are correct even if the input source send duplicate records.
+[64.5s] As we mentioned in a previous course, Dataflow can also handle
+[68.4s] later arriving records with intelligent watermarking.
+[71.8s] Now, let's talk about how to separate compute and storage and save money
+[76.4s] and time with Dataflow Shuffle Service, Dataflow Streaming Engine
+[81.0s] and Flexible Resource Scheduling.

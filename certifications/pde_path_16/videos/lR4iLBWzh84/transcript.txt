@@ -1,0 +1,148 @@
+[0.2s] Hi, my name is Reza Okni and I'm a Google Cloud Developer
+[4.1s] Advocate for Google Cloud Dataflow.
+[6.8s] And today, as you can see on the agenda,
+[8.5s] we're going to be looking at Beam notebooks
+[11.7s] and running them on the Dataflow service.
+[14.9s] If we think about the way that we would normally develop a
+[17.9s] Apache Beam pipeline, the SDK allows us to declaratively
+[21.5s] describe the pipeline that we would like the service to run.
+[26.0s] As we can see in this example here,
+[27.9s] with the store sales and the online sales,
+[30.9s] which comes and describes a directly slightly graph
+[34.6s] of computation, a DAG.
+[36.5s] Once we've done this, we actually submit it to the service
+[39.6s] and the service goes ahead and runs that pipeline for us.
+[43.1s] The, this is fantastic for production use cases
+[47.4s] because it allows the runner to be able to do fancy
+[52.1s] optimizations like Dataflow Fusion,
+[54.4s] where it can collapse stages together
+[56.6s] and make it very efficient for the processing
+[59.1s] that's going to happen.
+[60.3s] However, it's not the best experience
+[62.5s] when you're first developing your pipeline
+[64.3s] because we often get into this write, submit job,
+[68.4s] read, waiting for logs, waiting for print statements.
+[73.1s] This is especially true when we're still exploring our data,
+[78.0s] where we would not only like access to the data
+[80.3s] as we process it, but access to the data
+[82.5s] as our transforms are transforming that data.
+[86.7s] Now with Apache Beam, we do have the interactive runner
+[91.9s] that's available and the interactive runner
+[94.5s] allows us to be able to get access to the pipeline.
+[100.5s] So specifically, it gives us access
+[103.1s] to the intermediate results that are available
+[105.4s] from our transformations, allowing us to do exploration
+[108.6s] and the next stages of our development.
+[113.2s] Importantly, as you would expect with Apache Beam,
+[115.6s] the interactive runner also works
+[117.2s] with batch and stream sources.
+[119.6s] So we no longer have to mock out our objects
+[121.9s] as we're doing our development,
+[122.9s] we can actually, when needed,
+[124.4s] run directly against the real data,
+[128.0s] even if that source is unbounded and in stream.
+[133.2s] So going on to the, how we get to run this,
+[138.2s] we'll look at the Beam notebooks.
+[140.2s] And on this slide, you actually see the various steps
+[144.0s] we need to take with the Dataflow Service UI
+[147.4s] to be able to set up a notebook environment.
+[149.6s] So we start the Dataflow notebooks,
+[152.6s] that gives us access to creating new instances.
+[155.8s] And the nice thing there is that once a new instance
+[158.7s] has been created, which is the host for our notebooks,
+[162.3s] all of the libraries and things that we need
+[164.0s] for Beam already in place.
+[165.4s] So we can immediately start doing our development.
+[169.6s] The notebooks environment also comes
+[172.3s] with some ready-made examples,
+[174.3s] which are great for exploration and learning,
+[176.4s] but also very useful for code snippets.
+[179.4s] Specifically, we'll talk a little bit more
+[181.5s] about one of the examples, the WordCount example,
+[183.9s] and we won't reproduce it completely in this session.
+[187.6s] That's for you to hopefully do
+[189.2s] once you start exploring the notebooks directly.
+[192.2s] But just to take a few snippets
+[193.6s] and some of the options that will be available
+[196.1s] when you do start making use of the notebooks.
+[198.9s] So in this slide,
+[200.7s] we can actually see some of the transformations
+[203.0s] in that WordCount example.
+[204.8s] First, we need to read from our unbounded source,
+[206.9s] which we do with read from Pub-Sub.
+[208.7s] This puts it into the words P collection.
+[211.2s] We then apply a fixed window to those elements,
+[215.0s] a fixed window of 10 seconds.
+[216.7s] This puts it into the window words P collection.
+[219.2s] And finally, we do a count.
+[221.8s] Now, if we were doing this without the interactive runner,
+[224.4s] at this point, we'd have the fourth transform
+[226.2s] would do some logging or turn it converted to a sync
+[229.0s] where we can then look at the data.
+[231.3s] But because we are using the interactive runner,
+[232.8s] we can access intermediate results.
+[234.8s] However, we do need a way to tell the system
+[236.7s] when to stop reading
+[237.8s] from this unbounded source of information.
+[240.5s] And the way that we do that is
+[241.8s] with a couple of options from the interactive runner,
+[243.8s] which is the IB options,
+[246.6s] either recording duration to be said,
+[248.8s] or recording size limits.
+[251.5s] The duration gives a fixed amount of time
+[254.2s] for the interactive runner to record data.
+[256.6s] And the recording size limit
+[259.5s] gives us a fixed amount of bytes to read.
+[262.2s] The latter is very useful
+[263.4s] when you're working with a real stream of information
+[265.4s] where you might have a very large volume of data.
+[267.4s] And you don't want all of that to be put into your notebook
+[269.9s] as you're doing the experimentation.
+[274.1s] The other important factor is that
+[277.6s] we have the option to actually reuse
+[282.0s] the stream of information that we've gathered
+[284.8s] or to get fresh data.
+[287.1s] So the reuse is useful
+[288.6s] because then as we're exploring data and manipulating it,
+[291.4s] we're working with the same dataset.
+[294.1s] In terms of looking at those peak collections
+[297.9s] and looking at that intermediate result,
+[300.2s] IB.show allows us to visually see the information,
+[305.2s] as we can see in this slide example here.
+[309.1s] The option include window info
+[311.1s] will also give us some extra metadata
+[313.5s] about each element, for example, the event time
+[315.9s] and the window that that data belongs to.
+[319.5s] Visualization is obviously very useful,
+[321.2s] but we also then want to be able to use this data
+[324.0s] and manipulate it directly within our code.
+[327.8s] And for that, we can use IB.collect,
+[329.4s] which allows us to then output this
+[331.4s] into a pandas data frame,
+[333.8s] which then we can do our manipulation against.
+[336.6s] If we wanted to actually do further visualization
+[339.4s] of data with graphs, et cetera,
+[341.0s] the notebook comes in built with a feature via IB.show,
+[346.2s] which is to set visualize data to true.
+[349.0s] This gives us access to the UI that you're seeing here
+[353.0s] and you can do various visual exploration of the information.
+[359.2s] With these core primitives,
+[360.8s] we can now start getting out of that right,
+[363.3s] submit to service life cycle
+[365.0s] when we are dealing with our data.
+[368.0s] But obviously once we complete our development,
+[370.3s] we then want to be able to submit the job to the service.
+[373.6s] And we want to do that with as little as code as possible.
+[377.2s] So finally, until we're going from development to production,
+[381.2s] there's very little we actually need to do with the code
+[383.3s] because at the end of the day,
+[384.5s] we're just writing a beam SDK code for this whole process.
+[389.7s] We just need to enable running on the service
+[394.0s] by importing the data flow runner,
+[396.8s] by providing options, pipeline options,
+[399.9s] for example, the project and the staging directory, et cetera.
+[403.7s] And then we just do a runner done run pipeline,
+[407.2s] which will submit that job to the service.
+[410.3s] So hopefully with this, you've had a nice overview
+[412.3s] of what will be available when you start working
+[415.7s] with the notebooks and thank you.

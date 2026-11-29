@@ -1,0 +1,24 @@
+[0.1s] Many applications built using microservices will benefit from an event-driven architecture.
+[5.9s] Before we discuss event-driven architecture, we must understand events.
+[10.9s] An event is a record of something that has happened.
+[14.5s] Examples of events are an employee logging into an application,
+[18.6s] or a product being added to a shopping cart.
+[21.3s] That definition may seem obvious.
+[24.2s] However, when we are discussing event-driven architectures,
+[26.9s] there are other important attributes of events.
+[30.1s] First, an event is typically treated as an immutable fact.
+[36.6s] It's an historical record of an occurrence, and it should not be modified or deleted.
+[42.7s] Second, an event can be generated even if it's never consumed.
+[48.9s] Many applications that produce events don't know whether the events they generate are
+[53.2s] ever consumed.
+[55.1s] Third, an event can be persisted indefinitely and can be consumed as many times as necessary.
+[62.9s] A single event can be consumed by many services, allowing event processing to occur in parallel.
+[69.8s] As discussed earlier, the spider web of point-to-point communication between microservices can be
+[74.9s] a challenge.
+[76.8s] Each service must know how to communicate with all downstream services.
+[82.3s] communication tends to introduce coupling between the microservices. An event-driven
+[87.4s] architecture inserts an event intermediary between the services. When a service acts
+[93.3s] as an event producer, it sends events to the intermediary. It isn't necessary for the
+[99.0s] service to know anything about the services that are consuming the events. A service can
+[104.0s] also act as an event consumer, receiving events from the intermediary. Event consumers understand
+[110.4s] how to handle an event. The consumers do not have to know any details about the event producer.

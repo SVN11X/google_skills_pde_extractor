@@ -1,0 +1,210 @@
+{
+  "language": "en",
+  "language_probability": 0.9999182224273682,
+  "segments": [
+    {
+      "text": "There are several benefits of event-driven applications.",
+      "start": 0.14,
+      "duration": 4.0,
+      "avg_logprob": -0.0739,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "A centralized event service can simplify the auditing and control for a distributed application.",
+      "start": 4.14,
+      "duration": 6.0,
+      "avg_logprob": -0.0739,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "A log of immutable events can be used for auditing purposes.",
+      "start": 10.14,
+      "duration": 5.0,
+      "avg_logprob": -0.0739,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "Events can provide a timed, ordered record of every change to the state of an application.",
+      "start": 15.14,
+      "duration": 6.0,
+      "avg_logprob": -0.0739,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "A centralized event service can also help you control access to particular services and data.",
+      "start": 21.14,
+      "duration": 7.32,
+      "avg_logprob": -0.0739,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "By requiring authentication and authorization at the event service, you can limit access to each of your event-based services.",
+      "start": 28.46,
+      "duration": 9.0,
+      "avg_logprob": -0.0859,
+      "no_speech_prob": 0.007
+    },
+    {
+      "text": "When using an event intermediary, the producer and consumer of an event are decoupled.",
+      "start": 37.46,
+      "duration": 6.0,
+      "avg_logprob": -0.0859,
+      "no_speech_prob": 0.007
+    },
+    {
+      "text": "Services can create an event without having to send direct requests to any services that consume the event.",
+      "start": 43.46,
+      "duration": 8.0,
+      "avg_logprob": -0.0859,
+      "no_speech_prob": 0.007
+    },
+    {
+      "text": "Services can also consume an event without knowing anything about the service that generated the event.",
+      "start": 51.46,
+      "duration": 5.3,
+      "avg_logprob": -0.1592,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "This decoupling means that there's no point-to-point spiderweb of communication.",
+      "start": 58.4,
+      "duration": 4.06,
+      "avg_logprob": -0.1592,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "Each event travels through the event intermediary, which routes the event to the correct consumer or consumers.",
+      "start": 63.6,
+      "duration": 5.92,
+      "avg_logprob": -0.1592,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "A producer or consumer is only required to know the format of a specific event.",
+      "start": 70.54,
+      "duration": 4.74,
+      "avg_logprob": -0.1592,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "An extra benefit of this decoupling is that new event consumers can be added to your application",
+      "start": 75.28,
+      "duration": 6.68,
+      "avg_logprob": -0.1147,
+      "no_speech_prob": 0.0103
+    },
+    {
+      "text": "without modifying any existing services. Microservices applications are sometimes",
+      "start": 81.96,
+      "duration": 5.8,
+      "avg_logprob": -0.1147,
+      "no_speech_prob": 0.0103
+    },
+    {
+      "text": "designed to use synchronous request-response calls. The health of a service is affected by",
+      "start": 87.76,
+      "duration": 6.42,
+      "avg_logprob": -0.1147,
+      "no_speech_prob": 0.0103
+    },
+    {
+      "text": "the health of the services that it calls, directly or indirectly. When a single service fails,",
+      "start": 94.18,
+      "duration": 6.76,
+      "avg_logprob": -0.1147,
+      "no_speech_prob": 0.0103
+    },
+    {
+      "text": "it can bring down your entire application. With an event based architecture, events are",
+      "start": 100.94,
+      "duration": 7.26,
+      "avg_logprob": -0.0999,
+      "no_speech_prob": 0.0133
+    },
+    {
+      "text": "generated asynchronously and events are created without waiting for a response. An architecture",
+      "start": 108.2,
+      "duration": 6.14,
+      "avg_logprob": -0.0999,
+      "no_speech_prob": 0.0133
+    },
+    {
+      "text": "can be designed to survive the temporary loss of a service. Events sent to the unhealthy service",
+      "start": 114.34,
+      "duration": 6.68,
+      "avg_logprob": -0.0999,
+      "no_speech_prob": 0.0133
+    },
+    {
+      "text": "can be replayed or re-delivered when the service comes back up. This asynchronous handling of",
+      "start": 121.02,
+      "duration": 6.38,
+      "avg_logprob": -0.0999,
+      "no_speech_prob": 0.0133
+    },
+    {
+      "text": "events leads to more resilient applications. When services are",
+      "start": 127.4,
+      "duration": 4.62,
+      "avg_logprob": -0.1392,
+      "no_speech_prob": 0.0159
+    },
+    {
+      "text": "asynchronous, push-based messaging allows clients to receive updates without",
+      "start": 132.02,
+      "duration": 4.8,
+      "avg_logprob": -0.1392,
+      "no_speech_prob": 0.0159
+    },
+    {
+      "text": "needing to continuously pull remote services. When using a polling model,",
+      "start": 136.82,
+      "duration": 4.18,
+      "avg_logprob": -0.1392,
+      "no_speech_prob": 0.0159
+    },
+    {
+      "text": "consumers must continuously pull to determine when there's work to be done.",
+      "start": 141.0,
+      "duration": 4.4,
+      "avg_logprob": -0.1392,
+      "no_speech_prob": 0.0159
+    },
+    {
+      "text": "Pulling typically leads to increased network I.O. and unnecessary delays in",
+      "start": 145.4,
+      "duration": 4.86,
+      "avg_logprob": -0.1392,
+      "no_speech_prob": 0.0159
+    },
+    {
+      "text": "processing. A push-based model allows consumers to automatically be notified",
+      "start": 150.26,
+      "duration": 5.58,
+      "avg_logprob": -0.1392,
+      "no_speech_prob": 0.0159
+    },
+    {
+      "text": "when there are events to be consumed.",
+      "start": 155.84,
+      "duration": 2.0,
+      "avg_logprob": -0.2312,
+      "no_speech_prob": 0.0215
+    },
+    {
+      "text": "Events are efficiently routed to consumers.",
+      "start": 157.84,
+      "duration": 3.0,
+      "avg_logprob": -0.2312,
+      "no_speech_prob": 0.0215
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

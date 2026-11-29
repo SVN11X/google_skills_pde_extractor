@@ -1,0 +1,274 @@
+{
+  "url": "https://partner.skills.google/paths/82/course_sessions/47910717/labs/633123",
+  "title": "Overview",
+  "description": "In this lab, you develop an app using the Streamlit framework with the Gemini API in Agent Platform, and deploy the app to Cloud Run.",
+  "extracted_at": "2026-11-28T14:00:05+00:00",
+  "activities": [
+    {
+      "title": "Develop an App with the Gemini API in Gemini Enterprise Agent Platform",
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910717/labs/633123",
+      "description": "In this lab, you develop an app using the Streamlit framework with the Gemini API in Agent Platform, and deploy the app to Cloud Run.",
+      "is_locked": false,
+      "id": "633123"
+    },
+    {
+      "title": "",
+      "url": "https://partner.skills.google/paths/82/course_templates/980",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://partner.skills.google/focuses/923268161/resume_on_desktop_email?parent=course_session",
+      "kind": "link",
+      "label": "",
+      "tag": "ql-button"
+    },
+    {
+      "url": "https://ai.google.dev/gemini-api/docs/models",
+      "kind": "link",
+      "label": "documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud",
+      "kind": "link",
+      "label": "gcloud CLI overview guide",
+      "tag": "a"
+    },
+    {
+      "url": "https://streamlit.io/",
+      "kind": "link",
+      "label": "Streamlit",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/logging",
+      "kind": "link",
+      "label": "Cloud Logging",
+      "tag": "a"
+    },
+    {
+      "url": "https://pypi.org/project/pip",
+      "kind": "link",
+      "label": "pip",
+      "tag": "a"
+    },
+    {
+      "url": "https://ai.google.dev/docs/safety_setting_gemini",
+      "kind": "link",
+      "label": "safety settings documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vertex-ai/docs/general/access-control",
+      "kind": "link",
+      "label": "https://cloud.google.com/vertex-ai/docs/general/access-control#service-agents",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.docker.com/get-started/overview/",
+      "kind": "link",
+      "label": "Docker",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform",
+      "kind": "link",
+      "label": "Gemini Enterprise Agent Platform",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/overview",
+      "kind": "link",
+      "label": "Models",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/reference/models/inference",
+      "kind": "link",
+      "label": "Gemini API reference",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/artifact-registry/docs/overview",
+      "kind": "link",
+      "label": "Artifact Registry",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/build/docs/overview",
+      "kind": "link",
+      "label": "Cloud Build",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/run/docs/overview/what-is-cloud-run",
+      "kind": "link",
+      "label": "Cloud Run",
+      "tag": "a"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910717/quizzes/633122",
+      "kind": "link",
+      "label": "Previous",
+      "tag": "ql-button"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910717/html_bundles/633124",
+      "kind": "link",
+      "label": "Next",
+      "tag": "ql-button"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_templates/980",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910717/html_bundles/633119",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910717/html_bundles/633120",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910717/html_bundles/633121",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910717/labs/633123",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910717/documents/633125",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api.js?render=6Ldbs-gsAAAAANKLZGGZxjSSQxSE2YxuUdpnina-",
+      "kind": "media",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api2/anchor?ar=1&k=6Ldbs-gsAAAAANKLZGGZxjSSQxSE2YxuUdpnina-&co=aHR0cHM6Ly9wYXJ0bmVyLnNraWxscy5nb29nbGU6NDQz&hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=normal&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=1ioit7695zjk",
+      "kind": "media",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/lab-activity-shape-chip_dark_4f4a42a84f5e81d1ee6e34e7c996cf3ffa0624532f40d32957cda37a3ccf0fe7.svg",
+      "kind": "image",
+      "label": "lab icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/assets/labs/send_link_image-5f833bd146929134c423c83e4bb520429ce72180.png",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/ep8HmqYGdD%2FkUncAAYpV47OYoHwC8%2Bg0WK%2F8sidHquE%3D",
+      "kind": "image",
+      "label": "Activate Cloud Shell icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/BdJ6YPaXhY5Ur8QPphISm0iMu0EMX5BtgkcbwYaj814%3D",
+      "kind": "image",
+      "label": "Web Preview on port 8080",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/HO%2BW0zX%2FypXmZ5lRwW6O37E1ibIuIiaKLh8xFIKuXUE%3D",
+      "kind": "image",
+      "label": "Living room scene",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/%2FjtyGiQuRW09GEL%2BqP%2FUGTqXMU2L2tFsBaDr5%2BgOyKs%3D",
+      "kind": "image",
+      "label": "Oven control panel",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/1nWEEsfR8SL2VBAO4W9vBio2NPqGNyG2kC%2B6pc9el3Q%3D",
+      "kind": "image",
+      "label": "ER diagram",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/OicLJfbCMIE7qm4rX6nVeLgQeC%2FVNEkZ8k0aipcpUbI%3D",
+      "kind": "image",
+      "label": "Math equation",
+      "tag": "shadow-dom"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/lab-activity-shape-chip_dark_4f4a42a84f5e81d1ee6e34e7c996cf3ffa0624532f40d32957cda37a3ccf0fe7.svg",
+      "kind": "image",
+      "label": "lab icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/assets/labs/send_link_image-5f833bd146929134c423c83e4bb520429ce72180.png",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/ep8HmqYGdD%2FkUncAAYpV47OYoHwC8%2Bg0WK%2F8sidHquE%3D",
+      "kind": "image",
+      "label": "Activate Cloud Shell icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/BdJ6YPaXhY5Ur8QPphISm0iMu0EMX5BtgkcbwYaj814%3D",
+      "kind": "image",
+      "label": "Web Preview on port 8080",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/HO%2BW0zX%2FypXmZ5lRwW6O37E1ibIuIiaKLh8xFIKuXUE%3D",
+      "kind": "image",
+      "label": "Living room scene",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/%2FjtyGiQuRW09GEL%2BqP%2FUGTqXMU2L2tFsBaDr5%2BgOyKs%3D",
+      "kind": "image",
+      "label": "Oven control panel",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/1nWEEsfR8SL2VBAO4W9vBio2NPqGNyG2kC%2B6pc9el3Q%3D",
+      "kind": "image",
+      "label": "ER diagram",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/OicLJfbCMIE7qm4rX6nVeLgQeC%2FVNEkZ8k0aipcpUbI%3D",
+      "kind": "image",
+      "label": "Math equation",
+      "tag": "shadow-dom"
+    }
+  ],
+  "videos": [],
+  "text_length": 54327
+}

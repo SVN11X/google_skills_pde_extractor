@@ -1,0 +1,16 @@
+[0.3s] In this video we'll look at container environments.
+[3.5s] The Beam SDK runtime environment can be containerized with Docker to isolate it from
+[8.4s] other runtime systems. Each user operation has an associated environment in which to execute.
+[15.5s] Typically, supported SDKs provide a default environment that you can further customize.
+[21.4s] Because of containerization you can benefit from ahead-of-time installation,
+[25.8s] you can include arbitrary dependencies and even further customization is possible
+[31.0s] now let's see how you can run your pipeline with custom containers to use this feature you need
+[37.1s] to have the apache beam sdk version 2.25.0 or later installed if you want to test your pipeline
+[44.4s] locally you also need to have docker installed to create a custom container image create a docker
+[50.4s] file in which you specify the apache beam image as the parent image then add your own customizations
+[58.2s] after creating your custom docker file you need to build the image and push it to a container
+[62.9s] registry to do so you need to specify your project the name of the image repository the tag that you
+[70.2s] want to associate with your image and the image registry host name then you can use either cloud
+[76.7s] or Docker to build the image and push it to a container registry like gcr.io.
+[82.7s] Finally, you can launch your Dataflow job by referencing the regular parameters
+[86.7s] and the location of the custom container image.

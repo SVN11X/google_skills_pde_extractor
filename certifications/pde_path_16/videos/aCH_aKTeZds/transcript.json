@@ -1,0 +1,118 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Hi, my name is Pratap. I'm a cloud data engineer at Google.",
+      "start": 0.02,
+      "duration": 4.300000000000001
+    },
+    {
+      "text": "Welcome to Dataflow Flex Templates module.",
+      "start": 4.32,
+      "duration": 3.1999999999999993
+    },
+    {
+      "text": "In this module, we will cover review of Dataflow templates,",
+      "start": 7.52,
+      "duration": 7.66
+    },
+    {
+      "text": "what are Flex templates, how to create a Flex template,",
+      "start": 15.18,
+      "duration": 4.199999999999999
+    },
+    {
+      "text": "and Google provided templates.",
+      "start": 19.38,
+      "duration": 3.0
+    },
+    {
+      "text": "Let's start with classic templates.",
+      "start": 22.38,
+      "duration": 3.0
+    },
+    {
+      "text": "You might already know about Dataflow templates and why are they required,",
+      "start": 25.38,
+      "duration": 5.5
+    },
+    {
+      "text": "as covered in our earlier course, serverless data processing with Dataflow.",
+      "start": 30.88,
+      "duration": 5.0000000000000036
+    },
+    {
+      "text": "Let us do a quick recap.",
+      "start": 35.88,
+      "duration": 2.0
+    },
+    {
+      "text": "In normal cases, when a developer executes a beam pipeline,",
+      "start": 37.88,
+      "duration": 4.0
+    },
+    {
+      "text": "the SDK stages all the pipeline dependencies on Google Cloud Storage",
+      "start": 41.88,
+      "duration": 5.0
+    },
+    {
+      "text": "and calls the Dataflow Jobs API to create a job by passing a job request object.",
+      "start": 46.88,
+      "duration": 6.0
+    },
+    {
+      "text": "To launch a pipeline, this workflow requires runtime dependencies to be installed",
+      "start": 52.88,
+      "duration": 5.0
+    },
+    {
+      "text": "which can be challenging for non-technical users.",
+      "start": 57.88,
+      "duration": 4.0
+    },
+    {
+      "text": "This dependency also limits using cloud-native services like Cloud Scheduler for scheduling.",
+      "start": 61.88,
+      "duration": 6.999999999999993
+    },
+    {
+      "text": "Dataflow templates enables the separation of development activities and the execution activities.",
+      "start": 68.88,
+      "duration": 7.0
+    },
+    {
+      "text": "The initial version of templates are now referred to as classic templates.",
+      "start": 75.88,
+      "duration": 5.0
+    },
+    {
+      "text": "With classic templates, the developer stages the pipeline as a template file on Google Cloud Storage.",
+      "start": 80.88,
+      "duration": 6.0
+    },
+    {
+      "text": "Now, users can launch the pipeline referring to the template file",
+      "start": 86.88,
+      "duration": 4.0
+    },
+    {
+      "text": "without need for any runtime dependencies.",
+      "start": 90.88,
+      "duration": 3.0
+    },
+    {
+      "text": "This new approach facilitates more opportunities for automation",
+      "start": 93.88,
+      "duration": 5.0
+    },
+    {
+      "text": "and reusability of pipelines across the teams.",
+      "start": 98.88,
+      "duration": 3.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

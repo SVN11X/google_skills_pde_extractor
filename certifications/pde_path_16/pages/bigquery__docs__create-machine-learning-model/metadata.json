@@ -1,0 +1,421 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/create-machine-learning-model",
+  "title": "Create a machine learning model in BigQuery ML by using SQL Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Create a machine learning model by using BigQuery ML and SQL queries.",
+  "extracted_at": "2026-11-04T13:14:03+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/create-machine-learning-model-console",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-evaluate",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-predict",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/bq-cli-reference",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/datasets/insert",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/datasets",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/dataframes-quickstart",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/docs/authentication/set-up-adc-local-dev-environment",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-train",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-roc",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/bqml-introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/bigquery-web-ui",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://support.google.com/analytics/answer/7586738?ref_topic=3416089",
+      "kind": "link",
+      "label": "Google Analytics sample dataset for BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://support.google.com/analytics/answer/3437719",
+      "kind": "link",
+      "label": "BigQuery export schema",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/create-machine-learning-model-console",
+      "kind": "link",
+      "label": "work with models by using a UI",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create",
+      "kind": "link",
+      "label": "CREATE MODEL statement",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-evaluate",
+      "kind": "link",
+      "label": "ML.EVALUATE function",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-predict",
+      "kind": "link",
+      "label": "ML.PREDICT function",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "kind": "link",
+      "label": "BigQuery ML pricing",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/freetrial",
+      "kind": "link",
+      "label": "create an account",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/granting-changing-revoking-access",
+      "kind": "link",
+      "label": "Learn how to grant roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/projectselector2/home/dashboard",
+      "kind": "link",
+      "label": "Go to project selector",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/billing/docs/how-to/verify-billing-enabled",
+      "kind": "link",
+      "label": "Verify that billing is enabled for your Google Cloud project",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/projectselector/iam-admin/iam?supportedpurview=project",
+      "kind": "link",
+      "label": "Go to IAM",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/apis/enableflow?apiid=bigquery",
+      "kind": "link",
+      "label": "Enable the API",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery",
+      "kind": "link",
+      "label": "Go to BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/explorer-tab.png",
+      "kind": "image",
+      "label": "Highlighted button for the Explorer pane.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/bq-cli-reference",
+      "kind": "link",
+      "label": "bq mk --dataset command",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/datasets/insert",
+      "kind": "link",
+      "label": "datasets.insert",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/datasets",
+      "kind": "link",
+      "label": "dataset resource",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/dataframes-quickstart",
+      "kind": "link",
+      "label": "BigQuery quickstart\n    using BigQuery DataFrames",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/python/docs/reference/bigframes/latest",
+      "kind": "link",
+      "label": "BigQuery DataFrames reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/docs/authentication/set-up-adc-local-dev-environment",
+      "kind": "link",
+      "label": "Set\n    up ADC for a local development environment",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquery/latest",
+      "kind": "link",
+      "label": "bigquery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquery/latest/google.cloud.bigquery.client.Client.html",
+      "kind": "link",
+      "label": "create_dataset",
+      "tag": "a"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Logistic_regression",
+      "kind": "link",
+      "label": "logistic\nregression",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigframes/latest/bigframes.bigquery.ml.html",
+      "kind": "link",
+      "label": "predict",
+      "tag": "a"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Training,_validation,_and_test_data_sets",
+      "kind": "link",
+      "label": "training and evaluation sets",
+      "tag": "a"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Overfitting",
+      "kind": "link",
+      "label": "overfitting",
+      "tag": "a"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cross-entropy",
+      "kind": "link",
+      "label": "log loss",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-train",
+      "kind": "link",
+      "label": "ML.TRAINING_INFO function",
+      "tag": "a"
+    },
+    {
+      "url": "https://dataframes.bigquery.dev/reference/api/bigframes.bigquery.ml.evaluate.html",
+      "kind": "link",
+      "label": "bigframes.bigquery.ml.evaluate BigQuery DataFrames function",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-roc",
+      "kind": "link",
+      "label": "ML.ROC_CURVE function",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/",
+      "kind": "link",
+      "label": "ROC",
+      "tag": "a"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/F1_score",
+      "kind": "link",
+      "label": "f1_score",
+      "tag": "a"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cross_entropy",
+      "kind": "link",
+      "label": "log_loss",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/crash-course/classification/video-lecture",
+      "kind": "link",
+      "label": "Classification",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/projects",
+      "kind": "link",
+      "label": "Go to Manage resources",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/crash-course/",
+      "kind": "link",
+      "label": "Machine learning crash course",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/bqml-introduction",
+      "kind": "link",
+      "label": "Introduction to BigQuery ML",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/bigquery-web-ui",
+      "kind": "link",
+      "label": "Using the Google Cloud console",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/explorer-tab.png",
+      "kind": "image",
+      "label": "Highlighted button for the Explorer pane.",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 36633
+}

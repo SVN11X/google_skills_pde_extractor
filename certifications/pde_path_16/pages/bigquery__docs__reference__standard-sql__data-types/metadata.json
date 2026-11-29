@@ -1,0 +1,338 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-types",
+  "title": "Data types Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "",
+  "extracted_at": "2026-11-04T02:02:53+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/quotas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/lexical",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/geography_functions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/quotas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/arrays",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/array_functions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/string_functions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/graph-schema-statements",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/utility-functions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/aggregate_functions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/aggregate-function-calls",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/graph-sql-queries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/graph-measures",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/schemas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/mathematical_functions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/range-functions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/quotas",
+      "kind": "link",
+      "label": "Reference",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/lexical",
+      "kind": "link",
+      "label": "Timestamp literals",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax",
+      "kind": "link",
+      "label": "JOIN Types",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/geography_functions",
+      "kind": "link",
+      "label": "Geography Function",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/quotas",
+      "kind": "link",
+      "label": "maximum row size",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/arrays",
+      "kind": "link",
+      "label": "Work with\narrays",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/array_functions",
+      "kind": "link",
+      "label": "GENERATE_DATE_ARRAY",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/string_functions",
+      "kind": "link",
+      "label": "TO_BASE64 function",
+      "tag": "a"
+    },
+    {
+      "url": "http://www.opengeospatial.org/standards/sfs",
+      "kind": "link",
+      "label": "OGC Simple\nFeatures specification (SFS)",
+      "tag": "a"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/World_Geodetic_System",
+      "kind": "link",
+      "label": "WGS84 reference ellipsoid",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/graph-schema-statements",
+      "kind": "link",
+      "label": "element properties definition",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/utility-functions",
+      "kind": "link",
+      "label": "TYPEOF",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/terms/service-terms",
+      "kind": "link",
+      "label": "Service Specific Terms",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/products",
+      "kind": "link",
+      "label": "launch stage descriptions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/aggregate_functions",
+      "kind": "link",
+      "label": "AGG function",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/aggregate-function-calls",
+      "kind": "link",
+      "label": "multi-level aggregation",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/graph-sql-queries",
+      "kind": "link",
+      "label": "GRAPH_EXPAND TVF",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/graph-measures",
+      "kind": "link",
+      "label": "Work with measures",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/schemas",
+      "kind": "link",
+      "label": "rounding mode",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/mathematical_functions",
+      "kind": "link",
+      "label": "Mathematical functions",
+      "tag": "a"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Floating-point_arithmetic",
+      "kind": "link",
+      "label": "limited precision",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/range-functions",
+      "kind": "link",
+      "label": "RANGE",
+      "tag": "a"
+    },
+    {
+      "url": "http://www.iana.org/time-zones",
+      "kind": "link",
+      "label": "tz database",
+      "tag": "a"
+    },
+    {
+      "url": "https://datatracker.ietf.org/doc/html/rfc3339",
+      "kind": "link",
+      "label": "RFC\n3339-format",
+      "tag": "a"
+    },
+    {
+      "url": "http://en.wikipedia.org/wiki/List_of_tz_database_time_zones",
+      "kind": "link",
+      "label": "List of tz database time zones",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "text_length": 55757
+}

@@ -1,0 +1,63 @@
+{
+  "language": "en",
+  "language_probability": 0.9993846416473389,
+  "segments": [
+    {
+      "text": "Let's talk about Dataflow Runner v2. To use the portability features mentioned earlier,",
+      "start": 0.16,
+      "duration": 4.88,
+      "avg_logprob": -0.0735,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "you must use the Dataflow Runner v2. This new version of the Dataflow Runner uses a more",
+      "start": 5.04,
+      "duration": 5.2,
+      "avg_logprob": -0.0735,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "efficient and portable worker architecture based on the Apache Beam portability framework. As we",
+      "start": 10.24,
+      "duration": 5.92,
+      "avg_logprob": -0.0735,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "will discuss in detail in a moment, it supports custom containers, multi-language pipelines,",
+      "start": 16.16,
+      "duration": 5.12,
+      "avg_logprob": -0.0735,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "and cross-language transforms. This runner is packaged together with the Dataflow Shuffle",
+      "start": 21.28,
+      "duration": 5.2,
+      "avg_logprob": -0.0735,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "service and the streaming engine that you will see more in-depth in the next module.",
+      "start": 26.48,
+      "duration": 4.16,
+      "avg_logprob": -0.2332,
+      "no_speech_prob": 0.0179
+    },
+    {
+      "text": "To enable it, please refer to Dataflow official documentation.",
+      "start": 30.64,
+      "duration": 3.84,
+      "avg_logprob": -0.2332,
+      "no_speech_prob": 0.0179
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

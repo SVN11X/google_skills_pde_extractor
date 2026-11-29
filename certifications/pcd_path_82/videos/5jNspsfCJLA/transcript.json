@@ -1,0 +1,77 @@
+{
+  "language": "en",
+  "language_probability": 0.9992885589599609,
+  "segments": [
+    {
+      "text": "In this module, we discussed some of the best practices when writing functions,",
+      "start": 3.44,
+      "duration": 5.0,
+      "avg_logprob": -0.1163,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "and how to optimize them for performance and networking.",
+      "start": 8.44,
+      "duration": 4.0,
+      "avg_logprob": -0.1163,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "We discussed how to enable and optimize function retry,",
+      "start": 12.44,
+      "duration": 4.0,
+      "avg_logprob": -0.1163,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "and the error conditions that trigger the retrying of functions.",
+      "start": 16.44,
+      "duration": 4.0,
+      "avg_logprob": -0.1163,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "You learned about best practices when implementing IAM policies for your functions,",
+      "start": 20.44,
+      "duration": 6.0,
+      "avg_logprob": -0.1163,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "and to configure functions to control the amount of memory used and avoid function timeouts.",
+      "start": 26.44,
+      "duration": 6.0,
+      "avg_logprob": -0.1163,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "Finally, we discussed how functions are scaled, and how you can control the scaling behavior",
+      "start": 32.44,
+      "duration": 6.62,
+      "avg_logprob": -0.1609,
+      "no_speech_prob": 0.0097
+    },
+    {
+      "text": "with configuration, and you learned how to split traffic between different revisions",
+      "start": 39.06,
+      "duration": 4.64,
+      "avg_logprob": -0.1609,
+      "no_speech_prob": 0.0097
+    },
+    {
+      "text": "of a Cloud Run function.",
+      "start": 43.7,
+      "duration": 1.24,
+      "avg_logprob": -0.1609,
+      "no_speech_prob": 0.0097
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": false,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

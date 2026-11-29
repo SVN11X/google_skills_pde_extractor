@@ -1,0 +1,79 @@
+[0.7s] Hi, it's me again, Israel Erraiz, a strategic cloud engineer at Google.
+[5.8s] In this video, you will learn about how to process data in streaming with Dataflow.
+[11.1s] For that, there are three main concepts that you need to learn.
+[14.5s] How to group data in Windows, the importance of watermarks to know when the window is ready
+[19.3s] to produce results, and how you can control when and how many times the window will emit
+[24.5s] output.
+[25.5s] Let's start talking about Windows.
+[29.2s] is likely that your first experience with data processing pipelines is processing data in batch.
+[34.4s] Batch pipelines are often run on some schedule, for instance once a day,
+[38.6s] so they produce fresh results with frequency. Running batch pipelines with a certain frequency
+[45.2s] is also a way to chunk data. So when we have large amounts of data, we can divide the processing
+[51.2s] and handle all the data by doing batches. In situations like this, what you probably need
+[57.8s] as a streaming pipeline.
+[60.3s] It is likely that your data is not stationary, despite being processed in batches.
+[65.3s] The batches are artificial splits to simplify the processing of data.
+[71.5s] If your data is not stationary, Apache Veeam lets you handle it as a string of continuous
+[78.0s] data.
+[79.0s] However, dealing with strings is not only a matter of continuity and making splits to
+[84.0s] process data.
+[85.0s] there are other inherent problems to processing data and streaming.
+[89.5s] One of the main problems you have to deal with when processing data and streaming is a lack of
+[95.1s] order. Imagine a situation where you are processing events coming from a mobile application. One of
+[101.5s] your users, here shown as a green square, started using the application at home at eight in the
+[106.6s] morning. You received some messages in your pipeline. Good. Then another user, shown here
+[113.8s] as a yellow hexagon did the same but this user was riding the subway in a tunnel with no phone
+[120.3s] coverage. When the user returns to the surface and there is phone coverage, you get the message
+[125.3s] with some delay. But wait, it may be worse. Yet another user, the circle in blue here,
+[132.3s] was using your fantastic application while flying on a very long transcontinental flight
+[139.1s] using their mobile phone in airplane mode. This user enables the phone signal when they
+[145.0s] arrive at the destination and suddenly you start getting more messages that were produced at 8 in
+[150.8s] the morning, but that you are only seeing hours later. How can you deal with out of order data?
+[158.3s] And how can you make splits to process data? The answer to both is Windows. But
+[164.4s] But these windows are not just simple groups or batches of data, let's see why.
+[170.6s] So a window is just a way to divide data in groups, in order to do some transformations
+[174.5s] with the data.
+[176.2s] Windowing divides data into time-based finite chunks.
+[181.9s] Windows are required when doing aggregations over unbounded data using bin primitives,
+[187.7s] such as a group by key or combiners.
+[189.8s] However, you can also do aggregations using state and timers without having to use a window.
+[195.1s] In streaming pipelines, there are two dimensions of time, processing time and event time.
+[201.5s] In processing time, Dataflow assigns the current timestamp to every new message.
+[207.0s] In event time, we use instead the timestamp of the messages, as it was set in the original
+[212.9s] source when the message was produced.
+[216.1s] If you group messages by processing time, this is the same as micro-batching.
+[221.4s] Messages that were produced around the same time, if they arrive out of order, will be
+[226.0s] assigned to different batches.
+[229.0s] Processing time is fine depending on the kind of calculations you want to perform, but event
+[233.4s] time enables you to apply a more complex aggregation logic to the data.
+[239.8s] In event time, messages are grouped together depending on their timestamps generated at
+[244.3s] the source, not depending on the moment of their arrival.
+[248.9s] For instance, one message may be late and arrive very closely to another on-time message.
+[256.3s] These two messages belong to different windows, but are arriving at approximately the same
+[262.2s] time.
+[263.2s] Dataflow reads the message's timestamps, determines that one of the messages was actually
+[269.1s] late and assigns it back to the proper window, assuming the window is still open or waiting
+[276.0s] for late data. By doing this, we can recover the order and groups of data as they were
+[282.0s] produced in the source, even if they arrive out of order to data flow.
+[287.2s] This is a very powerful feature of streaming pipelines, and herein lies the possibilities
+[292.3s] of doing complex and sophisticated calculations in streaming pipelines, even in the case of
+[299.4s] out-of-order delivery.
+[302.6s] Apache Bean includes three different types of windows that are available by default.
+[307.8s] Fixed, sliding, and sessions.
+[311.0s] We can also create custom window types.
+[314.3s] Fixed windows are those that are divided into tiny slices.
+[317.7s] For example, hourly, daily, monthly fixed time windows consist of consistent non-overlapping
+[325.4s] intervals.
+[328.0s] Sliding time windows also represent time intervals in the data stream.
+[331.8s] However, sliding time windows may overlap.
+[336.3s] For example, each window will make capture 60 seconds worth of data, but a new window
+[341.6s] will start every 30 seconds.
+[343.9s] The frequency with which sliding windows begin is called a period.
+[348.2s] A typical application of sliding windows would be to calculate a moving average.
+[353.9s] Session-based windows capture bursts of user activity.
+[357.9s] Session windows are defined by a minimum gap duration and the timing is triggered by another
+[363.2s] element.
+[364.6s] Session windows are data-dependent windows.
+[366.8s] They are not known ahead of time.
+[369.6s] You need to look at the data to figure them out.
+[373.4s] Those are user sessions, user navigating on a website, etc.

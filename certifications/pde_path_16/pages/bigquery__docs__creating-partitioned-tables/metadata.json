@@ -1,0 +1,550 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/creating-partitioned-tables",
+  "title": "Create partitioned tables Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "",
+  "extracted_at": "2026-11-04T12:44:09+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/partitioned-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/schemas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/bq-cli-reference",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/managing-partitioned-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/docs/security/encryption/default-encryption",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-definition-language",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/running-queries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/date_functions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/authentication",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/tables/insert",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/quickstarts/quickstart-client-libraries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/managing-partitioned-table-data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/jobs/insert",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/tags",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/table-access-controls-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/querying-partitioned-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/partitioned-tables",
+      "kind": "link",
+      "label": "Introduction to partitioned tables",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/bigquery",
+      "kind": "link",
+      "label": "BigQuery Data Editor",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/granting-changing-revoking-access",
+      "kind": "link",
+      "label": "Manage access to projects, folders, and organizations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/creating-custom-roles",
+      "kind": "link",
+      "label": "custom roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-overview",
+      "kind": "link",
+      "label": "predefined roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/tables",
+      "kind": "link",
+      "label": "standard table",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery",
+      "kind": "link",
+      "label": "Go to BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/schemas",
+      "kind": "link",
+      "label": "Specifying a schema",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/bq-cli-reference",
+      "kind": "link",
+      "label": "partition",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/managing-partitioned-tables",
+      "kind": "link",
+      "label": "Managing partitioned tables",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/docs/security/encryption/default-encryption",
+      "kind": "link",
+      "label": "encrypts customer content stored at rest",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-definition-language",
+      "kind": "link",
+      "label": "OPTIONS clause",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/running-queries",
+      "kind": "link",
+      "label": "Run an interactive query",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/date_functions",
+      "kind": "link",
+      "label": "DATE_TRUNC",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/?cloudshell=true",
+      "kind": "link",
+      "label": "Activate Cloud Shell",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/shell/docs/how-cloud-shell-works",
+      "kind": "link",
+      "label": "Cloud Shell",
+      "tag": "a"
+    },
+    {
+      "url": "https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/bigquery_table",
+      "kind": "link",
+      "label": "google_bigquery_table",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/authentication",
+      "kind": "link",
+      "label": "Set up authentication for client libraries",
+      "tag": "a"
+    },
+    {
+      "url": "https://shell.cloud.google.com/",
+      "kind": "link",
+      "label": "Cloud Shell",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/",
+      "kind": "link",
+      "label": "Open your Google Cloud project",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/tables/insert",
+      "kind": "link",
+      "label": "tables.insert",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/tables",
+      "kind": "link",
+      "label": "table resource",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/quickstarts/quickstart-client-libraries",
+      "kind": "link",
+      "label": "BigQuery quickstart using\n            client libraries",
+      "tag": "a"
+    },
+    {
+      "url": "https://godoc.org/cloud.google.com/go/bigquery",
+      "kind": "link",
+      "label": "BigQuery Go API\n    reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/go/docs/reference/cloud.google.com/go/bigquery/latest/index.html",
+      "kind": "link",
+      "label": "TimePartitioning",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/overview",
+      "kind": "link",
+      "label": "BigQuery Java API\n    reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.BigQuery.html",
+      "kind": "link",
+      "label": "create",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.BigQueryException.html",
+      "kind": "link",
+      "label": "BigQueryException",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.BigQueryOptions.html",
+      "kind": "link",
+      "label": "BigQueryOptions",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.Field.html",
+      "kind": "link",
+      "label": "Field",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.Schema.html",
+      "kind": "link",
+      "label": "Schema",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.StandardSQLTypeName.html",
+      "kind": "link",
+      "label": "StandardSQLTypeName",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.StandardTableDefinition.html",
+      "kind": "link",
+      "label": "StandardTableDefinition",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.TableId.html",
+      "kind": "link",
+      "label": "TableId",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.TableInfo.html",
+      "kind": "link",
+      "label": "TableInfo",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.TimePartitioning.html",
+      "kind": "link",
+      "label": "TimePartitioning",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.TimePartitioning.Builder.html",
+      "kind": "link",
+      "label": "setExpirationMs",
+      "tag": "a"
+    },
+    {
+      "url": "https://googleapis.dev/nodejs/bigquery/latest/index.html",
+      "kind": "link",
+      "label": "BigQuery Node.js API\n    reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/nodejs/docs/reference/bigquery/latest/overview.html",
+      "kind": "link",
+      "label": "@google-cloud/bigquery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/nodejs/docs/reference/bigquery/latest/bigquery/bigquery.html",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/nodejs/docs/reference/bigquery/latest/bigquery/dataset.html",
+      "kind": "link",
+      "label": "createTable",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/python/docs/reference/bigquery/latest",
+      "kind": "link",
+      "label": "BigQuery Python API\n    reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquery/latest",
+      "kind": "link",
+      "label": "bigquery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquery/latest/google.cloud.bigquery.client.Client.html",
+      "kind": "link",
+      "label": "create_table",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquery/latest/google.cloud.bigquery.schema.SchemaField.html",
+      "kind": "link",
+      "label": "SchemaField",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquery/latest/google.cloud.bigquery.table.Table.html",
+      "kind": "link",
+      "label": "Table",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquery/latest/google.cloud.bigquery.table.TimePartitioning.html",
+      "kind": "link",
+      "label": "TimePartitioning",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquery/latest/google.cloud.bigquery.table.TimePartitioningType.html",
+      "kind": "link",
+      "label": "DAY",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.RangePartitioning.html",
+      "kind": "link",
+      "label": "RangePartitioning",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/nodejs/docs/reference/bigquery-data-transfer/latest/bigquery-data-transfer/protos.google.cloud.bigquery.datatransfer.v1.datasourceparameter.type.html",
+      "kind": "link",
+      "label": "INTEGER",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquery/latest/google.cloud.bigquery.table.RangePartitioning.html",
+      "kind": "link",
+      "label": "RangePartitioning",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquery/latest/google.cloud.bigquery.table.PartitionRange.html",
+      "kind": "link",
+      "label": "PartitionRange",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/managing-partitioned-table-data",
+      "kind": "link",
+      "label": "partition decorator",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/jobs/insert",
+      "kind": "link",
+      "label": "jobs.insert",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/tags",
+      "kind": "link",
+      "label": "tags",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/table-access-controls-intro",
+      "kind": "link",
+      "label": "Introduction to table access controls",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/querying-partitioned-tables",
+      "kind": "link",
+      "label": "Querying partitioned tables",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "text_length": 47739
+}

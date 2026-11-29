@@ -1,0 +1,798 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Hi again, my name is David Sabata-Dinter and I work as Outbound Product Manager for Data",
+      "start": 0.0,
+      "duration": 5.12
+    },
+    {
+      "text": "Analytics at Google Cloud.",
+      "start": 5.12,
+      "duration": 2.08
+    },
+    {
+      "text": "This model is part of the Dataflow Developing Pipelines course and we are going to introduce",
+      "start": 7.2,
+      "duration": 4.839999999999999
+    },
+    {
+      "text": "two new APIs to represent your business logic in Beam, SQL and DataFrames.",
+      "start": 12.04,
+      "duration": 7.359999999999999
+    },
+    {
+      "text": "Let's start with SQL, a label in our Dataflow runner and also within the Beam SDK.",
+      "start": 19.4,
+      "duration": 5.440000000000001
+    },
+    {
+      "text": "You might remember this slide from the Schema section where one of the key takeaways",
+      "start": 24.84,
+      "duration": 4.199999999999999
+    },
+    {
+      "text": "was that by understanding the structure of a pipeline's records, we can provide much",
+      "start": 29.08,
+      "duration": 5.079999999999998
+    },
+    {
+      "text": "more concise APIs for data processing.",
+      "start": 34.16,
+      "duration": 2.6400000000000006
+    },
+    {
+      "text": "Do you remember what API is used by database folks since the 70s?",
+      "start": 36.8,
+      "duration": 5.720000000000006
+    },
+    {
+      "text": "SQL, that's right.",
+      "start": 42.52,
+      "duration": 2.239999999999995
+    },
+    {
+      "text": "Have you ever wondered why?",
+      "start": 44.76,
+      "duration": 2.0
+    },
+    {
+      "text": "Let's discuss briefly.",
+      "start": 46.76,
+      "duration": 2.240000000000002
+    },
+    {
+      "text": "SQL reduces boilerplate code and is easy to understand by implementing simple SQL statements",
+      "start": 49.0,
+      "duration": 6.079999999999998
+    },
+    {
+      "text": "describing your transformations.",
+      "start": 55.08,
+      "duration": 2.520000000000003
+    },
+    {
+      "text": "It can also automatically optimize the pipeline execution.",
+      "start": 57.6,
+      "duration": 4.600000000000001
+    },
+    {
+      "text": "SQL planners can actually optimize on every execution, probably more so than our handwritten",
+      "start": 62.2,
+      "duration": 5.3999999999999915
+    },
+    {
+      "text": "code, and workers are also able to perform further optimizations.",
+      "start": 67.6,
+      "duration": 4.920000000000002
+    },
+    {
+      "text": "SQL is a domain-specific language used in programming and designing for managing",
+      "start": 72.52,
+      "duration": 4.760000000000005
+    },
+    {
+      "text": "data held in a relational database management system, or more relevant here for stream",
+      "start": 77.28,
+      "duration": 6.1200000000000045
+    },
+    {
+      "text": "processing in a relational data stream management system.",
+      "start": 83.4,
+      "duration": 3.6799999999999926
+    },
+    {
+      "text": "The data is accessed through relational algebra, where, for example, projections are used to",
+      "start": 87.08,
+      "duration": 6.359999999999999
+    },
+    {
+      "text": "pick a subset of the columns to query, filters to apply certain conditions to the rows",
+      "start": 93.44,
+      "duration": 5.640000000000001
+    },
+    {
+      "text": "being returned, and finally, apply aggregation via the group by close.",
+      "start": 99.08,
+      "duration": 6.079999999999998
+    },
+    {
+      "text": "It includes also syntax to operate on nested structures.",
+      "start": 105.16,
+      "duration": 3.799999999999997
+    },
+    {
+      "text": "Okay, don't worry about reading the code here.",
+      "start": 108.96,
+      "duration": 4.400000000000006
+    },
+    {
+      "text": "This is just to show you a whole verbose.",
+      "start": 113.36,
+      "duration": 2.3200000000000074
+    },
+    {
+      "text": "It can be to write a join in the Java SDK.",
+      "start": 115.68,
+      "duration": 3.319999999999993
+    },
+    {
+      "text": "You might remember the example that was used to introduce schemas in the other section.",
+      "start": 119.0,
+      "duration": 6.1200000000000045
+    },
+    {
+      "text": "The important part is to understand what a join is.",
+      "start": 125.12,
+      "duration": 2.960000000000008
+    },
+    {
+      "text": "Fundamentally, this is joining two datasets to obtain one output dataset.",
+      "start": 128.08,
+      "duration": 5.639999999999986
+    },
+    {
+      "text": "Let's now show why Dataflow SQL can help you to implement your data processing",
+      "start": 133.72,
+      "duration": 4.680000000000007
+    },
+    {
+      "text": "pipelines.",
+      "start": 138.4,
+      "duration": 1.0
+    },
+    {
+      "text": "Again, see the amount of lines of code required to implement a join in the",
+      "start": 139.4,
+      "duration": 3.759999999999991
+    },
+    {
+      "text": "Java SDK without using schemas and SQL.",
+      "start": 143.16,
+      "duration": 4.240000000000009
+    },
+    {
+      "text": "Most of the extra code is required to annotate types, mapping key values, and so on.",
+      "start": 147.4,
+      "duration": 5.47999999999999
+    },
+    {
+      "text": "If we use instead the Scala SDK with SIO, developed by Spotify and available as",
+      "start": 152.88,
+      "duration": 5.599999999999994
+    },
+    {
+      "text": "open-source Apache license, we can reduce the code verbosity significantly, thanks",
+      "start": 158.48,
+      "duration": 5.880000000000024
+    },
+    {
+      "text": "to lambdas and type inference features from Scala.",
+      "start": 164.36,
+      "duration": 4.359999999999985
+    },
+    {
+      "text": "With SQL, we are providing the ability to translate the business logic written in",
+      "start": 168.72,
+      "duration": 4.719999999999999
+    },
+    {
+      "text": "SQL back to Apache Beam primitives to be executed in our Dataflow serverless",
+      "start": 173.44,
+      "duration": 5.439999999999998
+    },
+    {
+      "text": "service in a scalable and overall concise way.",
+      "start": 178.88,
+      "duration": 3.719999999999999
+    },
+    {
+      "text": "What are we trying to do here?",
+      "start": 182.6,
+      "duration": 2.039999999999992
+    },
+    {
+      "text": "We can see in this slide how these primitives are derived and chained",
+      "start": 184.64,
+      "duration": 4.200000000000017
+    },
+    {
+      "text": "together in a directed acyclic graph to execute our logic.",
+      "start": 188.84,
+      "duration": 5.079999999999984
+    },
+    {
+      "text": "Before we go into detail about Dataflow SQL, let's first distinguish some",
+      "start": 193.92,
+      "duration": 4.200000000000017
+    },
+    {
+      "text": "important components associated with the personas and their user",
+      "start": 198.16,
+      "duration": 3.5200000000000102
+    },
+    {
+      "text": "journeys or how they interact with the service.",
+      "start": 201.68,
+      "duration": 2.5600000000000023
+    },
+    {
+      "text": "First, a data analyst will typically start interacting with the",
+      "start": 204.24,
+      "duration": 3.4799999999999898
+    },
+    {
+      "text": "historical data in the BigQuery UI, running SQL statements on historical",
+      "start": 207.72,
+      "duration": 4.719999999999999
+    },
+    {
+      "text": "data to test their hypothesis about what happened, right, from the past,",
+      "start": 212.44,
+      "duration": 4.400000000000006
+    },
+    {
+      "text": "typically referred as batch data.",
+      "start": 216.84,
+      "duration": 3.6399999999999864
+    },
+    {
+      "text": "After testing on historical data, they will ideally want to test the same",
+      "start": 220.48,
+      "duration": 3.920000000000016
+    },
+    {
+      "text": "business logic in the form of SQL statements over real time this time.",
+      "start": 224.48,
+      "duration": 5.0800000000000125
+    },
+    {
+      "text": "Switching to the Dataflow SQL UI to test the same logic over real time,",
+      "start": 229.56,
+      "duration": 4.639999999999986
+    },
+    {
+      "text": "data involves very few changes.",
+      "start": 234.2,
+      "duration": 1.6000000000000227
+    },
+    {
+      "text": "Nice.",
+      "start": 235.8,
+      "duration": 1.1999999999999886
+    },
+    {
+      "text": "Lastly, once the data analyst is happy with the logic, they will be able",
+      "start": 237.0,
+      "duration": 4.1200000000000045
+    },
+    {
+      "text": "to pass those SQL statements to the data engineer who will be able to",
+      "start": 241.12,
+      "duration": 4.079999999999984
+    },
+    {
+      "text": "implement them with little change in the form of SQL transforms",
+      "start": 245.2,
+      "duration": 4.439999999999998
+    },
+    {
+      "text": "inside the Beam Java SDK.",
+      "start": 249.64,
+      "duration": 2.4000000000000057
+    },
+    {
+      "text": "Please note that Beam SQL and Dataflow SQL are effectively identical.",
+      "start": 252.08,
+      "duration": 7.19999999999996
+    },
+    {
+      "text": "But while Beam SQL offers a programmatic interface, Dataflow SQL",
+      "start": 259.28,
+      "duration": 4.240000000000009
+    },
+    {
+      "text": "also offers a UI interface.",
+      "start": 263.52,
+      "duration": 3.0400000000000205
+    },
+    {
+      "text": "Let's work through this journey together.",
+      "start": 266.56,
+      "duration": 2.160000000000025
+    },
+    {
+      "text": "First, we begin with the common denominator, which is Beam SQL.",
+      "start": 268.72,
+      "duration": 4.159999999999968
+    },
+    {
+      "text": "It allows a Beam user to query bounded and unbounded",
+      "start": 272.88,
+      "duration": 3.759999999999991
+    },
+    {
+      "text": "peak collections with SQL statements.",
+      "start": 276.64,
+      "duration": 3.0
+    },
+    {
+      "text": "It's also referred to as querying data in batch and streaming mode.",
+      "start": 279.64,
+      "duration": 3.840000000000032
+    },
+    {
+      "text": "Your SQL query is embedded using SQL transforms, an encapsulation",
+      "start": 283.48,
+      "duration": 4.399999999999977
+    },
+    {
+      "text": "segment of a Beam pipeline similar to P transforms.",
+      "start": 287.88,
+      "duration": 4.1200000000000045
+    },
+    {
+      "text": "You can freely mix SQL transforms and other P transforms",
+      "start": 292.0,
+      "duration": 3.079999999999984
+    },
+    {
+      "text": "in your pipeline if needed, so that's quite handy.",
+      "start": 295.08,
+      "duration": 2.9600000000000364
+    },
+    {
+      "text": "It also supports UDF or user-definite functions.",
+      "start": 298.04,
+      "duration": 3.759999999999991
+    },
+    {
+      "text": "Beam SQL includes the following dialects to interpret SQL",
+      "start": 301.8,
+      "duration": 4.680000000000007
+    },
+    {
+      "text": "statements, which we'll cover later, Apache calcite SQL",
+      "start": 306.48,
+      "duration": 4.399999999999977
+    },
+    {
+      "text": "and Google CTA SQL.",
+      "start": 310.88,
+      "duration": 1.6800000000000068
+    },
+    {
+      "text": "Finally, it integrates the schema peak collections",
+      "start": 312.56,
+      "duration": 2.920000000000016
+    },
+    {
+      "text": "and also supports windowing when aggregating unbounded data.",
+      "start": 315.48,
+      "duration": 4.439999999999998
+    },
+    {
+      "text": "As mentioned earlier, Beam SQL supports two dialects",
+      "start": 319.92,
+      "duration": 3.159999999999968
+    },
+    {
+      "text": "to understand the relational algebra.",
+      "start": 323.08,
+      "duration": 2.640000000000043
+    },
+    {
+      "text": "The Beam calcite SQL is a variant of Apache calcite,",
+      "start": 325.72,
+      "duration": 4.919999999999959
+    },
+    {
+      "text": "a dialect widespread in big data processing,",
+      "start": 330.64,
+      "duration": 2.840000000000032
+    },
+    {
+      "text": "compatible with Apache fling SQL, for example.",
+      "start": 333.48,
+      "duration": 3.3999999999999773
+    },
+    {
+      "text": "Beam calcite SQL is the default Beam SQL dialect",
+      "start": 336.88,
+      "duration": 4.0
+    },
+    {
+      "text": "and supports Java UDFs among other mature features.",
+      "start": 340.88,
+      "duration": 4.0400000000000205
+    },
+    {
+      "text": "Beam CTA SQL is more compatible with BigQuery,",
+      "start": 344.92,
+      "duration": 3.359999999999957
+    },
+    {
+      "text": "so it's especially useful in pipelines",
+      "start": 348.28,
+      "duration": 2.8800000000000523
+    },
+    {
+      "text": "that write to or read from BigQuery tables,",
+      "start": 351.16,
+      "duration": 2.839999999999975
+    },
+    {
+      "text": "for example, when using the Dataflow SQL UI",
+      "start": 354.0,
+      "duration": 3.480000000000018
+    },
+    {
+      "text": "writing to BigQuery.",
+      "start": 357.48,
+      "duration": 1.6399999999999864
+    },
+    {
+      "text": "Now, let's talk about Dataflow SQL.",
+      "start": 359.12,
+      "duration": 3.3999999999999773
+    },
+    {
+      "text": "Our Dataflow SQL integrates with Apache Beam SQL",
+      "start": 362.52,
+      "duration": 3.759999999999991
+    },
+    {
+      "text": "and supports a variant of the CTA SQL query syntax,",
+      "start": 366.28,
+      "duration": 3.840000000000032
+    },
+    {
+      "text": "using SQL transforms in a Dataflow flex template.",
+      "start": 370.12,
+      "duration": 3.5600000000000023
+    },
+    {
+      "text": "But all transparent to you, the user.",
+      "start": 373.68,
+      "duration": 2.680000000000007
+    },
+    {
+      "text": "You can actually write your SQL logic through the UI",
+      "start": 376.36,
+      "duration": 3.159999999999968
+    },
+    {
+      "text": "or G Cloud Client command line.",
+      "start": 379.52,
+      "duration": 2.319999999999993
+    },
+    {
+      "text": "CTA SQL provides the same dialect as BigQuery standard",
+      "start": 381.84,
+      "duration": 3.400000000000034
+    },
+    {
+      "text": "SQL.",
+      "start": 385.24,
+      "duration": 2.1999999999999886
+    },
+    {
+      "text": "And lastly, it can optionally be",
+      "start": 387.44,
+      "duration": 2.480000000000018
+    },
+    {
+      "text": "used as a long-running batch engine.",
+      "start": 389.92,
+      "duration": 3.0399999999999636
+    },
+    {
+      "text": "As you might remember from the personas we describe it,",
+      "start": 392.96,
+      "duration": 2.680000000000007
+    },
+    {
+      "text": "one of the core use cases for Dataflow SQL",
+      "start": 395.64,
+      "duration": 2.920000000000016
+    },
+    {
+      "text": "is to help data analysts query streaming data",
+      "start": 398.56,
+      "duration": 2.8799999999999955
+    },
+    {
+      "text": "using a common language, SQL.",
+      "start": 401.44,
+      "duration": 2.480000000000018
+    },
+    {
+      "text": "A typical use case will select from Pub-Sub,",
+      "start": 403.92,
+      "duration": 4.680000000000007
+    },
+    {
+      "text": "join with the batch data, aggregate some metrics",
+      "start": 408.6,
+      "duration": 4.159999999999968
+    },
+    {
+      "text": "over a particular window, and finally",
+      "start": 412.76,
+      "duration": 2.1999999999999886
+    },
+    {
+      "text": "publish to BigQuery or Pub-Sub topic.",
+      "start": 414.96,
+      "duration": 2.8799999999999955
+    },
+    {
+      "text": "It's also worth mentioning that the Dataflow SQL is not",
+      "start": 417.84,
+      "duration": 3.2000000000000455
+    },
+    {
+      "text": "only restricted to GCP native services like BigQuery or Pub-Sub,",
+      "start": 421.04,
+      "duration": 4.9599999999999795
+    },
+    {
+      "text": "we are also planning to integrate with many others",
+      "start": 426.0,
+      "duration": 2.6399999999999864
+    },
+    {
+      "text": "like Kafka and Bigtable or HBase.",
+      "start": 428.64,
+      "duration": 3.080000000000041
+    },
+    {
+      "text": "As we described earlier, data analysts",
+      "start": 431.72,
+      "duration": 2.7199999999999704
+    },
+    {
+      "text": "can use their existing SQL skills",
+      "start": 434.44,
+      "duration": 2.519999999999982
+    },
+    {
+      "text": "to develop and run streaming pipelines",
+      "start": 436.96,
+      "duration": 2.160000000000025
+    },
+    {
+      "text": "from the BigQuery web UI.",
+      "start": 439.12,
+      "duration": 2.9599999999999795
+    },
+    {
+      "text": "You don't need to set up an SDK environment",
+      "start": 442.08,
+      "duration": 3.7200000000000273
+    },
+    {
+      "text": "or know how to program in Java or Python.",
+      "start": 445.8,
+      "duration": 3.0399999999999636
+    },
+    {
+      "text": "By using the familiar BigQuery UI,",
+      "start": 448.84,
+      "duration": 2.480000000000018
+    },
+    {
+      "text": "one could easily join streams, such as Pub-Sub,",
+      "start": 451.32,
+      "duration": 3.920000000000016
+    },
+    {
+      "text": "with a snapshot of data sets.",
+      "start": 455.24,
+      "duration": 2.4399999999999977
+    },
+    {
+      "text": "BigQuery tables are an example, but Kafka and Bigtable",
+      "start": 457.68,
+      "duration": 4.0
+    },
+    {
+      "text": "are also coming soon, as already mentioned.",
+      "start": 461.68,
+      "duration": 3.519999999999982
+    },
+    {
+      "text": "You can query your streams at static data sets with SQL",
+      "start": 465.2,
+      "duration": 3.840000000000032
+    },
+    {
+      "text": "by associating schemas with objects,",
+      "start": 469.04,
+      "duration": 2.6399999999999864
+    },
+    {
+      "text": "such as tables, files, and Cloud Pub-Sub topics.",
+      "start": 471.68,
+      "duration": 4.519999999999982
+    },
+    {
+      "text": "You create a job and specify the output location,",
+      "start": 476.2,
+      "duration": 3.6000000000000227
+    },
+    {
+      "text": "for example, writing your results into BigQuery tables",
+      "start": 479.8,
+      "duration": 3.519999999999982
+    },
+    {
+      "text": "for analysis and dashboarding.",
+      "start": 483.32,
+      "duration": 2.8000000000000114
+    },
+    {
+      "text": "This is just as simple as selecting Dataflow",
+      "start": 486.12,
+      "duration": 3.240000000000009
+    },
+    {
+      "text": "as the execution engine for SQL statements,",
+      "start": 489.36,
+      "duration": 3.240000000000009
+    },
+    {
+      "text": "using the BigQuery web UI and your destination data set",
+      "start": 492.6,
+      "duration": 4.199999999999989
+    },
+    {
+      "text": "and table.",
+      "start": 496.8,
+      "duration": 1.599999999999966
+    },
+    {
+      "text": "Renemer always to ensure the original endpoint,",
+      "start": 498.4,
+      "duration": 2.7200000000000273
+    },
+    {
+      "text": "sources, and destination are within the same region",
+      "start": 501.12,
+      "duration": 3.240000000000009
+    },
+    {
+      "text": "if possible.",
+      "start": 504.36,
+      "duration": 1.3600000000000136
+    },
+    {
+      "text": "You can directly access the Dataflow UI",
+      "start": 505.72,
+      "duration": 2.6399999999999864
+    },
+    {
+      "text": "to monitor the underlying Dataflow job running your query.",
+      "start": 508.36,
+      "duration": 3.840000000000032
+    },
+    {
+      "text": "In case you want to launch Dataflow SQL jobs",
+      "start": 512.2,
+      "duration": 2.67999999999995
+    },
+    {
+      "text": "programmatically instead of relying on the UI,",
+      "start": 514.88,
+      "duration": 3.32000000000005
+    },
+    {
+      "text": "there is also an option to use the GCloud command tool",
+      "start": 518.2,
+      "duration": 3.0799999999999272
+    },
+    {
+      "text": "for offering jobs through the Dataflow SQL client.",
+      "start": 521.28,
+      "duration": 4.279999999999973
+    },
+    {
+      "text": "The Dataflow SQL interface is integrated with GCloud",
+      "start": 525.56,
+      "duration": 2.9600000000000364
+    },
+    {
+      "text": "to give you that capability through your command line",
+      "start": 528.52,
+      "duration": 2.8799999999999955
+    },
+    {
+      "text": "interface.",
+      "start": 531.4,
+      "duration": 0.8000000000000682
+    },
+    {
+      "text": "Finally, as described in the user journeys,",
+      "start": 532.2,
+      "duration": 3.0399999999999636
+    },
+    {
+      "text": "the data engineer will be able to apply the SQL logic",
+      "start": 535.24,
+      "duration": 3.0
+    },
+    {
+      "text": "implemented by the data analyst within existing pipelines.",
+      "start": 538.24,
+      "duration": 3.9600000000000364
+    },
+    {
+      "text": "In this case, note the use of pcollection as a table name.",
+      "start": 542.2,
+      "duration": 4.599999999999909
+    },
+    {
+      "text": "Name tuples can also be accessed by name.",
+      "start": 546.8,
+      "duration": 2.6800000000000637
+    },
+    {
+      "text": "And before closing this section, you",
+      "start": 549.48,
+      "duration": 1.7999999999999545
+    },
+    {
+      "text": "can see here a simplified version of the Dataflow template",
+      "start": 551.28,
+      "duration": 3.480000000000018
+    },
+    {
+      "text": "being submitted when using the Dataflow SQL UI.",
+      "start": 554.76,
+      "duration": 4.240000000000009
+    },
+    {
+      "text": "Actually, data engineers are free to actually implement",
+      "start": 559.0,
+      "duration": 3.32000000000005
+    },
+    {
+      "text": "a similar template to be able to encapsulate",
+      "start": 562.32,
+      "duration": 3.0399999999999636
+    },
+    {
+      "text": "all that logic from the data analyst",
+      "start": 565.36,
+      "duration": 2.199999999999932
+    },
+    {
+      "text": "in a more programmatic and scalable way.",
+      "start": 567.56,
+      "duration": 4.360000000000014
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

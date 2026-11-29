@@ -1,0 +1,46 @@
+[0.0s] This is our last section on dataflow best practices.
+[3.4s] Here we'll explore a few things that we should keep in mind
+[7.1s] while designing our dataflow pipelines.
+[9.9s] Let's look into some general guidelines
+[12.7s] we should consider while developing dataflow pipelines.
+[18.0s] Whenever possible, filter data early in the pipeline
+[22.7s] and move any steps that reduce data volume up in your pipeline.
+[28.4s] This will reduce the overall data volume flowing through the pipeline,
+[32.6s] enabling efficient use of the pipeline resources.
+[37.2s] This includes placing them above window operations as well,
+[41.2s] even though the window transform itself does nothing more than
+[45.6s] tag element in preparation for the next aggregation step in the DAG.
+[50.4s] Data collected from external systems often needs cleaning.
+[54.5s] Since a single message can suffer from multiple issues,
+[58.3s] that needs correction, think carefully about the direct acyclic graph
+[63.5s] or DAG you will need.
+[65.6s] If an element contains data with multiple defects,
+[68.7s] you must ensure that the elements flows through all of the appropriate transforms.
+[74.4s] Whenever possible, apply data transformation serially
+[78.7s] to let the dataflow service optimize DAG for you.
+[82.6s] Whenever transformations are applied serially,
+[85.3s] they can be merged together in single stage,
+[88.3s] enabling them to be processed in the same worker nodes
+[92.2s] and reducing costly ION network operations.
+[95.7s] If your pipeline interacts with external systems,
+[98.5s] look out for back pressure and external systems
+[101.8s] may be a key value store like Bigtable or HBase
+[105.9s] used for lookups in your pipeline
+[108.4s] or an EDW sync your pipeline writes to.
+[112.5s] It is recommended that you ensure the appropriate capacity
+[116.4s] of external systems to avoid back pressure issues.
+[121.1s] Enabling autoscaling for your dataflow pipelines
+[124.5s] is also a good idea.
+[126.7s] If for some reason your external system is backlogged,
+[130.2s] your dataflow pipeline can scale down
+[132.5s] instead of under utilizing pipeline resources.
+[136.6s] In this module, we started with intro to beam schemas.
+[140.2s] We discussed its usefulness while dealing with structured data.
+[144.0s] Then we looked into best practices
+[146.5s] for handling unprocessable or error-neous records.
+[149.8s] Next, we covered best practices around error handling
+[153.8s] and generation of pojos.
+[156.1s] We wrapped up the session with overview of DAG optimizations
+[159.7s] and ways to exploit lifecycle of Doofen
+[163.6s] to do batch processing.
+[165.9s] Thanks for joining.

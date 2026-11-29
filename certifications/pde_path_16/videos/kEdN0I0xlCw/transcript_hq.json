@@ -1,0 +1,413 @@
+{
+  "language": "en",
+  "language_probability": 0.9989818930625916,
+  "segments": [
+    {
+      "text": "Now, we will discuss how a good monitoring strategy can improve the reliability of your",
+      "start": 0.75,
+      "duration": 5.2,
+      "avg_logprob": -0.1994,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "dataflow workloads.",
+      "start": 5.95,
+      "duration": 1.4,
+      "avg_logprob": -0.1994,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "First, we start with a reminder that for batch jobs, tasks with failing items are retried",
+      "start": 7.35,
+      "duration": 5.4,
+      "avg_logprob": -0.1994,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "up to four times.",
+      "start": 12.75,
+      "duration": 1.88,
+      "avg_logprob": -0.1994,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "After four failures, the job will fail.",
+      "start": 14.63,
+      "duration": 2.76,
+      "avg_logprob": -0.1994,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "As mentioned before, a batch job can be rerun with little fear of data loss or interruption",
+      "start": 17.39,
+      "duration": 4.74,
+      "avg_logprob": -0.1994,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "of existing services, as long as it is rerun within a user-desired service-level objective,",
+      "start": 22.13,
+      "duration": 5.02,
+      "avg_logprob": -0.1994,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "or SLO.",
+      "start": 27.15,
+      "duration": 1.1,
+      "avg_logprob": -0.1994,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "For streaming pipelines, failing work items will be retried indefinitely.",
+      "start": 28.25,
+      "duration": 3.44,
+      "avg_logprob": -0.1314,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "In the rest of this module, we will discuss techniques to prevent your streaming workloads",
+      "start": 31.69,
+      "duration": 4.4,
+      "avg_logprob": -0.1314,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "from being stuck forever.",
+      "start": 36.09,
+      "duration": 2.12,
+      "avg_logprob": -0.1314,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "Erroneous records may cause your pipeline to get stuck or fail outright.",
+      "start": 38.21,
+      "duration": 4.44,
+      "avg_logprob": -0.1314,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "As described in previous modules, we highly recommend implementing a dead-letter queue",
+      "start": 42.65,
+      "duration": 4.82,
+      "avg_logprob": -0.1314,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "and error logging to prevent these failure modes.",
+      "start": 47.47,
+      "duration": 3.46,
+      "avg_logprob": -0.1314,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "This can help catch problems in user code or in data shapes.",
+      "start": 50.93,
+      "duration": 4.12,
+      "avg_logprob": -0.1314,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "This code snippet shows an example of a pattern written in Java.",
+      "start": 55.05,
+      "duration": 4.12,
+      "avg_logprob": -0.1497,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "There are a few things to note here.",
+      "start": 59.17,
+      "duration": 1.64,
+      "avg_logprob": -0.1497,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "We wrap user code inside a process element function with a try-catch block.",
+      "start": 60.81,
+      "duration": 5.2,
+      "avg_logprob": -0.1497,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "Inside of the catch block, we do not log every error or exception, as it may overwhelm the",
+      "start": 66.01,
+      "duration": 4.86,
+      "avg_logprob": -0.1497,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "whole pipeline.",
+      "start": 70.87,
+      "duration": 1.0,
+      "avg_logprob": -0.1497,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "Instead, we send the erroneous record to an alternative dead-letter sink.",
+      "start": 71.87,
+      "duration": 5.58,
+      "avg_logprob": -0.1497,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "We use tuple tags so that we can write to multiple outputs in the resulting P collection.",
+      "start": 77.45,
+      "duration": 6.08,
+      "avg_logprob": -0.1497,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "This helps us ride to downstream P-collections as well as send raw data to a persistent storage",
+      "start": 83.53,
+      "duration": 4.58,
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "medium like BigQuery or Cloud Storage so that we can inspect them offline.",
+      "start": 88.11,
+      "duration": 5.66,
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "To maximize the reliability of your workloads, it is essential to implement a robust monitoring",
+      "start": 93.77,
+      "duration": 5.1,
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "and alerting strategy.",
+      "start": 98.87,
+      "duration": 2.7,
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "Monitoring and alerting policies can help you catch issues with your data processing",
+      "start": 101.57,
+      "duration": 3.76,
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "before they bring down production systems.",
+      "start": 105.33,
+      "duration": 2.98,
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "It lets you combine different types of metrics and observe important service level indicators",
+      "start": 108.31,
+      "duration": 4.46,
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "or SLIs of pipeline performance.",
+      "start": 112.77,
+      "duration": 3.1,
+      "avg_logprob": -0.1126,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "If you are comparing those SLIs against acceptable threshold,",
+      "start": 115.87,
+      "duration": 4.08,
+      "avg_logprob": -0.1126,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "monitoring can give you critical insights",
+      "start": 119.95,
+      "duration": 2.0,
+      "avg_logprob": -0.1126,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "for early detection of potential issues.",
+      "start": 121.95,
+      "duration": 3.76,
+      "avg_logprob": -0.1126,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "Dataflow provides a web-based monitoring interface",
+      "start": 125.71,
+      "duration": 2.98,
+      "avg_logprob": -0.1126,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "that can be used to view and manage jobs.",
+      "start": 128.69,
+      "duration": 3.0,
+      "avg_logprob": -0.1126,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "You can create metrics-based alerts with a couple of clicks.",
+      "start": 131.69,
+      "duration": 3.84,
+      "avg_logprob": -0.1126,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "We've covered this in our monitoring module.",
+      "start": 135.53,
+      "duration": 3.3,
+      "avg_logprob": -0.1126,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "In addition, Dataflow's integration",
+      "start": 138.83,
+      "duration": 2.06,
+      "avg_logprob": -0.1126,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "cloud monitoring provides extensive flexibility for pipeline monitoring. You can collect custom",
+      "start": 140.89,
+      "duration": 5.68,
+      "avg_logprob": -0.0824,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "metrics that point to health conditions that are relevant for your use case, like the number of",
+      "start": 146.57,
+      "duration": 4.72,
+      "avg_logprob": -0.0824,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "erroneous records that have been detected. The possibilities are endless with data flows",
+      "start": 151.29,
+      "duration": 5.12,
+      "avg_logprob": -0.0824,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "monitoring integration. For batch workloads, you might be interested in the overall runtime of your",
+      "start": 156.41,
+      "duration": 6.56,
+      "avg_logprob": -0.0824,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "job. If the job runs on a recurring schedule, you might want to ensure that the job completes",
+      "start": 162.97,
+      "duration": 5.52,
+      "avg_logprob": -0.0824,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "successfully within a given period of time some variance in pipeline execution time is expected",
+      "start": 168.49,
+      "duration": 6.56,
+      "avg_logprob": -0.0646,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "across runs due to a variety of factors but if they are violating your service level objectives",
+      "start": 175.05,
+      "duration": 5.44,
+      "avg_logprob": -0.0646,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "or slos you need to be notified right away with cloud monitoring you can track the elapsed time",
+      "start": 180.49,
+      "duration": 6.16,
+      "avg_logprob": -0.0646,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "for a job and create an alert that goes off if the elapsed time exceeds a threshold that",
+      "start": 186.65,
+      "duration": 4.72,
+      "avg_logprob": -0.0646,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "is equivalent to your slo this can be entirely done using its integration with dataflow",
+      "start": 191.37,
+      "duration": 6.24,
+      "avg_logprob": -0.0646,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "For streaming pipelines, you want steady and sustained data processing.",
+      "start": 198.49,
+      "duration": 4.86,
+      "avg_logprob": -0.1483,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "Datablo provides standard metrics like data freshness and system latency that make it",
+      "start": 203.35,
+      "duration": 5.46,
+      "avg_logprob": -0.1483,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "easy to track whether your pipeline is falling behind.",
+      "start": 208.81,
+      "duration": 3.96,
+      "avg_logprob": -0.1483,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "You can create an alert with a couple of clicks from the Dataflow monitoring UI that will",
+      "start": 212.77,
+      "duration": 4.1,
+      "avg_logprob": -0.1483,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "be triggered if these selected metrics fall behind a specified threshold.",
+      "start": 216.87,
+      "duration": 4.76,
+      "avg_logprob": -0.1483,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "This is an example of a simple alerting policy.",
+      "start": 221.63,
+      "duration": 2.9,
+      "avg_logprob": -0.1483,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "You can combine it with custom metrics or with other statistics to determine the failure",
+      "start": 224.53,
+      "duration": 4.32,
+      "avg_logprob": -0.1997,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "condition that matters to your workload.",
+      "start": 228.85,
+      "duration": 3.0,
+      "avg_logprob": -0.1997,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "These alerts are essential for improving the reliability posture of your dataflow pipelines.",
+      "start": 231.85,
+      "duration": 5.06,
+      "avg_logprob": -0.1997,
+      "no_speech_prob": 0.0007
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

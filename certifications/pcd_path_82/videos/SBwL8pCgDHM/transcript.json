@@ -1,0 +1,406 @@
+{
+  "language": "en",
+  "language_probability": 0.9998499155044556,
+  "segments": [
+    {
+      "text": "Error reporting notifies you of errors in your application and helps you investigate",
+      "start": 0.32,
+      "duration": 4.32,
+      "avg_logprob": -0.1344,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "the cause.",
+      "start": 4.64,
+      "duration": 2.36,
+      "avg_logprob": -0.1344,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "Error reporting counts, analyzes, and aggregates the crashes in your running cloud services.",
+      "start": 7.0,
+      "duration": 7.22,
+      "avg_logprob": -0.1344,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "A centralized error management interface provides sorting and filtering capabilities and shows",
+      "start": 14.22,
+      "duration": 5.38,
+      "avg_logprob": -0.1344,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "error details such as timing, occurrences, first and last seen dates, and number of affected",
+      "start": 19.6,
+      "duration": 6.04,
+      "avg_logprob": -0.1344,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "users.",
+      "start": 25.64,
+      "duration": 1.52,
+      "avg_logprob": -0.1344,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "You can opt-in to receive email and mobile alerts when new errors are found.",
+      "start": 27.16,
+      "duration": 6.32,
+      "avg_logprob": -0.0928,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "Application error events are processed and displayed in the interface within seconds.",
+      "start": 33.48,
+      "duration": 4.74,
+      "avg_logprob": -0.0928,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "Errors are either reported by the Error Reporting API, or inferred to be errors when Error Reporting",
+      "start": 38.22,
+      "duration": 5.36,
+      "avg_logprob": -0.0928,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "inspects log entries for common text patterns such as stack traces.",
+      "start": 43.58,
+      "duration": 5.46,
+      "avg_logprob": -0.0928,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "Error events are intelligently grouped into error groups and deduplicated by analyzing",
+      "start": 49.04,
+      "duration": 4.9,
+      "avg_logprob": -0.0928,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "stack traces, helping you understand the different errors you're encountering, regardless of",
+      "start": 53.94,
+      "duration": 4.82,
+      "avg_logprob": -0.0803,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "the number of occurrences.",
+      "start": 58.76,
+      "duration": 2.26,
+      "avg_logprob": -0.0803,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "You can see your application's top or new errors in a clear dashboard.",
+      "start": 61.02,
+      "duration": 4.96,
+      "avg_logprob": -0.0803,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "Stack traces are parsed and displayed in a way that helps you focus on what matters.",
+      "start": 65.98,
+      "duration": 5.14,
+      "avg_logprob": -0.0803,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "The stack trace for an error event is displayed along with a list of occurrences within the",
+      "start": 71.12,
+      "duration": 4.46,
+      "avg_logprob": -0.0803,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "error group, so it's easy to investigate similar error events at the same time.",
+      "start": 75.58,
+      "duration": 5.16,
+      "avg_logprob": -0.0803,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "Gemini Cloud Assist can help you debug and resolve",
+      "start": 80.74,
+      "duration": 3.18,
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "Google Cloud errors through in-console explanations,",
+      "start": 83.92,
+      "duration": 3.54,
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "conversational debugging, and deployment and infrastructure",
+      "start": 87.46,
+      "duration": 3.3,
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "diagnostics.",
+      "start": 90.76,
+      "duration": 2.34,
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "You might need to enable error reporting,",
+      "start": 93.1,
+      "duration": 2.04,
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "depending on where your service is running.",
+      "start": 95.14,
+      "duration": 3.0,
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "Error reporting is automatically enabled for Cloud Run services",
+      "start": 98.14,
+      "duration": 3.48,
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "and functions.",
+      "start": 101.62,
+      "duration": 1.72,
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "You can enable error reporting on Google Kubernetes Engine",
+      "start": 103.34,
+      "duration": 3.06,
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "by adding the Cloud Platform Access Scope",
+      "start": 106.4,
+      "duration": 2.58,
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "when you create the cluster.",
+      "start": 108.98,
+      "duration": 1.44,
+      "avg_logprob": -0.0988,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "Apps running on Compute Engine will report error events",
+      "start": 111.58,
+      "duration": 3.42,
+      "avg_logprob": -0.0988,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "by granting the VM service account",
+      "start": 115.0,
+      "duration": 2.24,
+      "avg_logprob": -0.0988,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "the error reporting writer role.",
+      "start": 117.24,
+      "duration": 3.59,
+      "avg_logprob": -0.0988,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "Error reporting can be used in many popular languages,",
+      "start": 120.83,
+      "duration": 2.92,
+      "avg_logprob": -0.0988,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "including Go, Java, Node.js, PHP, Python, Ruby, or .NET.",
+      "start": 123.75,
+      "duration": 5.0,
+      "avg_logprob": -0.0988,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "You can use client libraries, the REST API,",
+      "start": 130.57,
+      "duration": 2.64,
+      "avg_logprob": -0.0988,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "or send errors with cloud logging.",
+      "start": 133.21,
+      "duration": 1.74,
+      "avg_logprob": -0.0988,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "Here's an example of using the client library",
+      "start": 135.89,
+      "duration": 2.52,
+      "avg_logprob": -0.0988,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "to report errors in a node.js app.",
+      "start": 138.41,
+      "duration": 3.0,
+      "avg_logprob": -0.1026,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "After including the error reporting library,",
+      "start": 141.41,
+      "duration": 2.24,
+      "avg_logprob": -0.1026,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "you just need to create a client and a new error event,",
+      "start": 143.65,
+      "duration": 3.48,
+      "avg_logprob": -0.1026,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "add the details to the error event,",
+      "start": 147.13,
+      "duration": 1.76,
+      "avg_logprob": -0.1026,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "and then report the error.",
+      "start": 148.89,
+      "duration": 2.04,
+      "avg_logprob": -0.1026,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "The error event is reported asynchronously",
+      "start": 150.93,
+      "duration": 2.4,
+      "avg_logprob": -0.1026,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "so that your code can continue processing",
+      "start": 153.33,
+      "duration": 2.04,
+      "avg_logprob": -0.1026,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "without waiting for delivery of the error event.",
+      "start": 155.37,
+      "duration": 2.4,
+      "avg_logprob": -0.1026,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "To see your errors, open the error reporting page",
+      "start": 158.93,
+      "duration": 2.68,
+      "avg_logprob": -0.1026,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "in the Google Cloud Console.",
+      "start": 161.61,
+      "duration": 1.46,
+      "avg_logprob": -0.1026,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "By default, error reporting shows you a list",
+      "start": 163.97,
+      "duration": 2.42,
+      "avg_logprob": -0.1026,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "recently occurring open and acknowledged errors in order of frequency. Errors are grouped and",
+      "start": 166.39,
+      "duration": 6.48,
+      "avg_logprob": -0.0731,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "deduplicated by analyzing their stack traces. Error reporting recognizes the common frameworks",
+      "start": 172.87,
+      "duration": 6.64,
+      "avg_logprob": -0.0731,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "used for your language and groups errors accordingly. You can sort errors based on",
+      "start": 179.51,
+      "duration": 5.28,
+      "avg_logprob": -0.0731,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "number of occurrences or by first and last seen. You can also link an issue tracker link to an",
+      "start": 184.79,
+      "duration": 6.16,
+      "avg_logprob": -0.0731,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "an error group. Selecting an error entry opens an error details page. On this page,",
+      "start": 190.95,
+      "duration": 6.54,
+      "avg_logprob": -0.1131,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "you can examine information about the error group, including the number of",
+      "start": 197.49,
+      "duration": 3.54,
+      "avg_logprob": -0.1131,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "occurrences over time, specific error events, and stack traces. To view the log",
+      "start": 201.03,
+      "duration": 5.3,
+      "avg_logprob": -0.1131,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "entry associated with a sample error, click View Logs from any entry in the",
+      "start": 206.33,
+      "duration": 4.36,
+      "avg_logprob": -0.1131,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "Recent Samples panel and you will be taken to Logs Explorer.",
+      "start": 210.69,
+      "duration": 5.06,
+      "avg_logprob": -0.1131,
+      "no_speech_prob": 0.0043
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": false,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

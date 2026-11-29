@@ -1,0 +1,238 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Text.io and File.io are used for sources and syncs when you need to work with text or files respectively.",
+      "start": 0.0,
+      "duration": 7.0
+    },
+    {
+      "text": "Let's dive into an example in Java for Text.io.",
+      "start": 7.0,
+      "duration": 4.0
+    },
+    {
+      "text": "This is a simple read using Text.io.",
+      "start": 11.0,
+      "duration": 4.0
+    },
+    {
+      "text": "There are various different read methods available for Text.io.",
+      "start": 15.0,
+      "duration": 5.0
+    },
+    {
+      "text": "Now let's take a look at a couple of Python examples.",
+      "start": 20.0,
+      "duration": 5.0
+    },
+    {
+      "text": "In the first example, you provide a file name as the first step and pass that into the second step,",
+      "start": 25.0,
+      "duration": 6.0
+    },
+    {
+      "text": "which uses the file name to read from a file.",
+      "start": 31.0,
+      "duration": 3.0
+    },
+    {
+      "text": "This is an example where the second step is also a source and not necessarily the first step.",
+      "start": 34.0,
+      "duration": 7.0
+    },
+    {
+      "text": "For the second example, you're reading from a file by passing in the file name.",
+      "start": 41.0,
+      "duration": 6.0
+    },
+    {
+      "text": "Use the method that best suits your needs.",
+      "start": 47.0,
+      "duration": 3.0
+    },
+    {
+      "text": "Here's an example of File.io in Java using a file match pattern.",
+      "start": 50.0,
+      "duration": 8.049999999999997
+    },
+    {
+      "text": "The match keyword and the argument file pattern will allow you to search for a pattern as seen here.",
+      "start": 58.05,
+      "duration": 8.850000000000009
+    },
+    {
+      "text": "You're able to use the file name and other metadata as part of the read.",
+      "start": 66.9,
+      "duration": 5.0
+    },
+    {
+      "text": "In the Python example shown here, you're mapping the file to the variable x",
+      "start": 71.9,
+      "duration": 5.0
+    },
+    {
+      "text": "and using the object to access the contents and the metadata.",
+      "start": 76.9,
+      "duration": 5.0
+    },
+    {
+      "text": "File pattern matching is useful when you need to grab a range of files.",
+      "start": 81.9,
+      "duration": 4.0
+    },
+    {
+      "text": "Beam file.io is also able to continuously monitor a location for a particular pattern.",
+      "start": 85.9,
+      "duration": 8.669999999999987
+    },
+    {
+      "text": "This Java example will monitor the location every 30 seconds for an hour",
+      "start": 94.57,
+      "duration": 5.0
+    },
+    {
+      "text": "to see if new files match the pattern provided.",
+      "start": 99.57,
+      "duration": 4.0
+    },
+    {
+      "text": "This pattern is useful for times when you have files flowing in",
+      "start": 103.57,
+      "duration": 4.0
+    },
+    {
+      "text": "but have a sliding in the window in which they will arrive.",
+      "start": 107.57,
+      "duration": 4.0
+    },
+    {
+      "text": "Here's another example.",
+      "start": 111.57,
+      "duration": 2.0
+    },
+    {
+      "text": "But rather than providing the file names, you read off a message queue",
+      "start": 113.57,
+      "duration": 4.0
+    },
+    {
+      "text": "such as PubSub using PubSub.io.",
+      "start": 117.57,
+      "duration": 3.0
+    },
+    {
+      "text": "Certain systems like Google Cloud Storage have the native ability",
+      "start": 120.57,
+      "duration": 4.0
+    },
+    {
+      "text": "to trigger a message to PubSub on metadata changes.",
+      "start": 124.57,
+      "duration": 4.0
+    },
+    {
+      "text": "The message is then parsed to return the file name for the subsequent step",
+      "start": 128.57,
+      "duration": 5.0
+    },
+    {
+      "text": "that can now target a file for a read.",
+      "start": 133.57,
+      "duration": 4.0
+    },
+    {
+      "text": "This method lets you read a stream of files.",
+      "start": 137.57,
+      "duration": 4.659999999999997
+    },
+    {
+      "text": "Contextual.io provides many mechanisms to enhance the behavior of text reading.",
+      "start": 142.23,
+      "duration": 5.0
+    },
+    {
+      "text": "Historically, when more complicated text.io's reads are required,",
+      "start": 147.23,
+      "duration": 5.0
+    },
+    {
+      "text": "you are relegated to using file.io.",
+      "start": 152.23,
+      "duration": 3.0
+    },
+    {
+      "text": "Contextual.io lets you use text.io for those use cases.",
+      "start": 155.23,
+      "duration": 4.0
+    },
+    {
+      "text": "For example, you are able to return things such as ordinal position",
+      "start": 159.23,
+      "duration": 5.0
+    },
+    {
+      "text": "or read multi-line CSV records.",
+      "start": 164.23,
+      "duration": 3.0
+    },
+    {
+      "text": "This is an example of a sync written in Java using text.io to write your output to a file.",
+      "start": 167.23,
+      "duration": 8.210000000000008
+    },
+    {
+      "text": "You can write to many different file systems and object stores.",
+      "start": 175.44,
+      "duration": 5.0
+    },
+    {
+      "text": "Here is another example of a simple write using text.io, this time in Python.",
+      "start": 180.44,
+      "duration": 6.0
+    },
+    {
+      "text": "Dynamic destinations allow you to determine the sync destination at runtime.",
+      "start": 186.44,
+      "duration": 6.920000000000016
+    },
+    {
+      "text": "You can invoke this with the write dynamic function in Java.",
+      "start": 193.36,
+      "duration": 5.0
+    },
+    {
+      "text": "This example allows you to use the transaction type to determine the file name.",
+      "start": 198.36,
+      "duration": 6.0
+    },
+    {
+      "text": "In this Python example, you take the dynamic destinations a step further",
+      "start": 204.36,
+      "duration": 5.0
+    },
+    {
+      "text": "by writing to different syncs depending on the characteristics of the data.",
+      "start": 209.36,
+      "duration": 5.0
+    },
+    {
+      "text": "In this example, the record type determines the destination file type.",
+      "start": 214.36,
+      "duration": 5.0
+    },
+    {
+      "text": "Dynamic destinations are useful when you are unsure of the specific destination at runtime.",
+      "start": 219.36,
+      "duration": 6.0
+    },
+    {
+      "text": "In these examples, you can expand the range of your destinations without altering the code.",
+      "start": 225.36,
+      "duration": 6.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

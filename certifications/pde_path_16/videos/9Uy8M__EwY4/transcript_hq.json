@@ -1,0 +1,91 @@
+{
+  "language": "en",
+  "language_probability": 0.999291181564331,
+  "segments": [
+    {
+      "text": "The BigQuery data transfer service",
+      "start": 2.06,
+      "duration": 2.54,
+      "avg_logprob": -0.1427,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "enables seamless loading of structured data",
+      "start": 4.6,
+      "duration": 2.38,
+      "avg_logprob": -0.1427,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "from diverse sources, like SAS applications, object stores,",
+      "start": 6.98,
+      "duration": 4.76,
+      "avg_logprob": -0.1427,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "and other data warehouses into BigQuery.",
+      "start": 11.74,
+      "duration": 3.14,
+      "avg_logprob": -0.1427,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "The service provides scheduling options",
+      "start": 14.88,
+      "duration": 2.06,
+      "avg_logprob": -0.1427,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "for recurring or on-demand transfers,",
+      "start": 16.94,
+      "duration": 2.64,
+      "avg_logprob": -0.1427,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "along with configuration options for data source details",
+      "start": 19.58,
+      "duration": 3.48,
+      "avg_logprob": -0.1427,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "and destination settings.",
+      "start": 23.06,
+      "duration": 2.48,
+      "avg_logprob": -0.1427,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "It is a managed and serverless solution,",
+      "start": 25.54,
+      "duration": 2.58,
+      "avg_logprob": -0.1427,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "eliminating infrastructure management overhead.",
+      "start": 28.12,
+      "duration": 2.94,
+      "avg_logprob": -0.1427,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "In addition, its no-code approach simplifies data transfer setup and management.",
+      "start": 31.06,
+      "duration": 4.9,
+      "avg_logprob": -0.2445,
+      "no_speech_prob": 0.0012
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

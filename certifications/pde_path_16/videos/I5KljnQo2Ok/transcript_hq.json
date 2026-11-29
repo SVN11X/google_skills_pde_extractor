@@ -1,0 +1,714 @@
+{
+  "language": "en",
+  "language_probability": 0.9985764026641846,
+  "segments": [
+    {
+      "text": "Congratulations! You've made it to the end of the operations course and the",
+      "start": 0.75,
+      "duration": 4.64,
+      "avg_logprob": -0.0985,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "final installment of the Dataflow series. You're ready to build a modern data",
+      "start": 5.39,
+      "duration": 4.16,
+      "avg_logprob": -0.0985,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "platform now. Before we do that, let's summarize the main concepts we covered",
+      "start": 9.55,
+      "duration": 6.3,
+      "avg_logprob": -0.0985,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "in each of the modules in the operations course. We started this course with the",
+      "start": 15.85,
+      "duration": 4.7,
+      "avg_logprob": -0.0985,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "walkthrough of the Dataflow monitoring experience. We learned how to use the",
+      "start": 20.55,
+      "duration": 4.44,
+      "avg_logprob": -0.0985,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "jobs list page to filter for jobs that we wanted to monitor or investigate. We",
+      "start": 24.99,
+      "duration": 5.0,
+      "avg_logprob": -0.0985,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "We looked at how the Job Graph, Job Info, and Job Metrics tabs",
+      "start": 29.99,
+      "duration": 4.32,
+      "avg_logprob": -0.0954,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "collectively provide a comprehensive summary",
+      "start": 34.31,
+      "duration": 2.28,
+      "avg_logprob": -0.0954,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "of your Dataflow job.",
+      "start": 36.59,
+      "duration": 2.28,
+      "avg_logprob": -0.0954,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "Lastly, we learned how we can use Dataflow's integration",
+      "start": 38.87,
+      "duration": 3.12,
+      "avg_logprob": -0.0954,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "with Metrics Explorer for creating alerting policies",
+      "start": 41.99,
+      "duration": 2.84,
+      "avg_logprob": -0.0954,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "for Dataflow metrics.",
+      "start": 44.83,
+      "duration": 2.38,
+      "avg_logprob": -0.0954,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "We explored two important integrations",
+      "start": 47.21,
+      "duration": 2.0,
+      "avg_logprob": -0.0954,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "in the Dataflow operational toolkit,",
+      "start": 49.21,
+      "duration": 2.18,
+      "avg_logprob": -0.0954,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "logging and error reporting.",
+      "start": 51.39,
+      "duration": 2.06,
+      "avg_logprob": -0.0954,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "The Logging panel helps you sift through job and worker",
+      "start": 53.45,
+      "duration": 2.46,
+      "avg_logprob": -0.0954,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "logs and provides a Diagnostics tab that surfaces errors.",
+      "start": 55.91,
+      "duration": 4.54,
+      "avg_logprob": -0.1142,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "You can click through to the error reporting interface",
+      "start": 60.45,
+      "duration": 2.36,
+      "avg_logprob": -0.1142,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "to investigate the frequency of these errors",
+      "start": 62.81,
+      "duration": 2.36,
+      "avg_logprob": -0.1142,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "and examine the full stack traces of these errors.",
+      "start": 65.17,
+      "duration": 3.96,
+      "avg_logprob": -0.1142,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "We use the monitoring, logging, and error reporting",
+      "start": 69.13,
+      "duration": 2.4,
+      "avg_logprob": -0.1142,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "capabilities and incorporated them",
+      "start": 71.53,
+      "duration": 1.6,
+      "avg_logprob": -0.1142,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "into our recommended troubleshooting workflow,",
+      "start": 73.13,
+      "duration": 2.76,
+      "avg_logprob": -0.1142,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "which leverages Dataflow's integrated error reporting",
+      "start": 75.89,
+      "duration": 2.64,
+      "avg_logprob": -0.1142,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "and jobs metrics tab.",
+      "start": 78.53,
+      "duration": 1.92,
+      "avg_logprob": -0.1142,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "We then reviewed four common modes of failure for Dataflow,",
+      "start": 80.45,
+      "duration": 3.3,
+      "avg_logprob": -0.1142,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "failure to build the pipeline, failure",
+      "start": 83.75,
+      "duration": 2.16,
+      "avg_logprob": -0.1142,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "to start the pipeline on Dataflow,",
+      "start": 85.91,
+      "duration": 2.12,
+      "avg_logprob": -0.1007,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "failure during pipeline execution,",
+      "start": 88.03,
+      "duration": 2.02,
+      "avg_logprob": -0.1007,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "and performance issues.",
+      "start": 90.05,
+      "duration": 1.96,
+      "avg_logprob": -0.1007,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "Performance is a key consideration",
+      "start": 92.01,
+      "duration": 1.62,
+      "avg_logprob": -0.1007,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "for any data engineer operating a data processing system.",
+      "start": 93.63,
+      "duration": 3.74,
+      "avg_logprob": -0.1007,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "In this module, we review how pipeline design",
+      "start": 97.37,
+      "duration": 2.54,
+      "avg_logprob": -0.1007,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "can impact your performance.",
+      "start": 99.91,
+      "duration": 2.02,
+      "avg_logprob": -0.1007,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "The topology, coders, windows, and logging that you implement",
+      "start": 101.93,
+      "duration": 4.54,
+      "avg_logprob": -0.1007,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "can have adverse impacts on your pipeline performance",
+      "start": 106.47,
+      "duration": 3.14,
+      "avg_logprob": -0.1007,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "if not taken into careful consideration.",
+      "start": 109.61,
+      "duration": 2.58,
+      "avg_logprob": -0.1007,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "The shape of your data, specifically",
+      "start": 112.19,
+      "duration": 2.0,
+      "avg_logprob": -0.1007,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "if your key space is skewed, can cause worker imbalances",
+      "start": 114.19,
+      "duration": 3.58,
+      "avg_logprob": -0.0912,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "and cause underutilization for your pipeline.",
+      "start": 117.77,
+      "duration": 3.14,
+      "avg_logprob": -0.0912,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "Your Dataflow pipeline will interact with sources, sinks,",
+      "start": 120.91,
+      "duration": 2.88,
+      "avg_logprob": -0.0912,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "and external systems.",
+      "start": 123.79,
+      "duration": 1.5,
+      "avg_logprob": -0.0912,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "A well-tuned pipeline will take the limitations",
+      "start": 125.29,
+      "duration": 2.16,
+      "avg_logprob": -0.0912,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "and constraints of these pieces into account.",
+      "start": 127.45,
+      "duration": 2.44,
+      "avg_logprob": -0.0912,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "Lastly, Shuffle and Streaming Engine",
+      "start": 129.89,
+      "duration": 1.76,
+      "avg_logprob": -0.0912,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "can help offload data storage from worker-attached disks",
+      "start": 131.65,
+      "duration": 3.54,
+      "avg_logprob": -0.0912,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "onto a highly scalable backend that",
+      "start": 135.19,
+      "duration": 1.76,
+      "avg_logprob": -0.0912,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "will deliver performance benefits to your pipeline.",
+      "start": 136.95,
+      "duration": 3.16,
+      "avg_logprob": -0.0912,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "As your data requirements evolve,",
+      "start": 140.11,
+      "duration": 1.7,
+      "avg_logprob": -0.0912,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "so do your Dataflow pipelines.",
+      "start": 141.81,
+      "duration": 2.26,
+      "avg_logprob": -0.0912,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "A robust Dataflow architecture implements testing",
+      "start": 144.07,
+      "duration": 2.46,
+      "avg_logprob": -0.1063,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "at various abstraction layers, starting with the do functions",
+      "start": 146.53,
+      "duration": 3.54,
+      "avg_logprob": -0.1063,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "at the lowest level, then P transforms, then pipelines,",
+      "start": 150.07,
+      "duration": 3.76,
+      "avg_logprob": -0.1063,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "and finally, for entire end-to-end systems.",
+      "start": 153.83,
+      "duration": 3.14,
+      "avg_logprob": -0.1063,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "Dataflow's continuous integration,",
+      "start": 156.97,
+      "duration": 1.64,
+      "avg_logprob": -0.1063,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "continuous deployment model requires",
+      "start": 158.61,
+      "duration": 2.08,
+      "avg_logprob": -0.1063,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "using the direct runner to validate your pipeline",
+      "start": 160.69,
+      "duration": 2.46,
+      "avg_logprob": -0.1063,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "in a local environment, followed by testing it",
+      "start": 163.15,
+      "duration": 2.64,
+      "avg_logprob": -0.1063,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "on a production runner before it is pushed to production.",
+      "start": 165.79,
+      "duration": 3.16,
+      "avg_logprob": -0.1063,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "Beam provides helpful functions like P assert, test pipeline,",
+      "start": 168.95,
+      "duration": 3.68,
+      "avg_logprob": -0.1063,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "and test stream to help implement this testing",
+      "start": 172.63,
+      "duration": 2.82,
+      "avg_logprob": -0.0912,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "architecture.",
+      "start": 175.45,
+      "duration": 1.56,
+      "avg_logprob": -0.0912,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "Dataflow offers features such as update, drain, snapshots,",
+      "start": 177.01,
+      "duration": 3.84,
+      "avg_logprob": -0.0912,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "and cancel so that you can adjust",
+      "start": 180.85,
+      "duration": 1.96,
+      "avg_logprob": -0.0912,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "the deployment of your streaming pipelines as needed.",
+      "start": 182.81,
+      "duration": 3.8,
+      "avg_logprob": -0.0912,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "Next, we discussed how to implement reliability",
+      "start": 186.61,
+      "duration": 2.52,
+      "avg_logprob": -0.0912,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "best practices for your Dataflow pipelines.",
+      "start": 189.13,
+      "duration": 2.82,
+      "avg_logprob": -0.0912,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "Monitoring dashboards and alerts can help notify you",
+      "start": 191.95,
+      "duration": 3.3,
+      "avg_logprob": -0.0912,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "when your system is encountering a bottleneck.",
+      "start": 195.25,
+      "duration": 2.4,
+      "avg_logprob": -0.0912,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "And using dead letter queues and error logging",
+      "start": 197.65,
+      "duration": 2.16,
+      "avg_logprob": -0.0912,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "can prevent pipelines from going down when corrupted data enters",
+      "start": 199.81,
+      "duration": 3.6,
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "the pipeline.",
+      "start": 203.41,
+      "duration": 1.84,
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "Protecting your pipelines from zonal and regional outages",
+      "start": 205.25,
+      "duration": 3.14,
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "require thoughtfulness about how you specify",
+      "start": 208.39,
+      "duration": 2.18,
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "the location of your sources, sinks, and Dataflow job.",
+      "start": 210.57,
+      "duration": 4.06,
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "But data loss can be mitigated with PubSub and Dataflow",
+      "start": 214.63,
+      "duration": 2.6,
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "snapshots.",
+      "start": 217.23,
+      "duration": 1.34,
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "High availability can be implemented",
+      "start": 218.57,
+      "duration": 1.54,
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "by running redundant pipelines in different zones or regions.",
+      "start": 220.11,
+      "duration": 4.24,
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "Our last module covers flex templates,",
+      "start": 224.35,
+      "duration": 2.66,
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "which makes it easy to share and standardize Dataflow pipelines",
+      "start": 227.01,
+      "duration": 3.22,
+      "avg_logprob": -0.0924,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "for your organization.",
+      "start": 230.23,
+      "duration": 1.88,
+      "avg_logprob": -0.0924,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "Templates allow you to call Dataflow pipelines",
+      "start": 232.11,
+      "duration": 2.18,
+      "avg_logprob": -0.0924,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "by making an API call without the fuss",
+      "start": 234.29,
+      "duration": 2.62,
+      "avg_logprob": -0.0924,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "of installing runtime dependencies",
+      "start": 236.91,
+      "duration": 1.68,
+      "avg_logprob": -0.0924,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "in your development environment.",
+      "start": 238.59,
+      "duration": 2.16,
+      "avg_logprob": -0.0924,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "Google offers a variety of templates",
+      "start": 240.75,
+      "duration": 1.58,
+      "avg_logprob": -0.0924,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "directly in Cloud Console, which allows",
+      "start": 242.33,
+      "duration": 2.2,
+      "avg_logprob": -0.0924,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "you to launch Dataflow jobs without writing",
+      "start": 244.53,
+      "duration": 1.74,
+      "avg_logprob": -0.0924,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "a single line of code.",
+      "start": 246.27,
+      "duration": 1.9,
+      "avg_logprob": -0.0924,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "Flex Templates offers advantages over classic Dataflow templates",
+      "start": 248.17,
+      "duration": 3.3,
+      "avg_logprob": -0.0924,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "and are encouraged for all templating needs.",
+      "start": 251.47,
+      "duration": 3.98,
+      "avg_logprob": -0.0924,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "To conclude, Dataflow offers a whole suite of features",
+      "start": 255.45,
+      "duration": 3.12,
+      "avg_logprob": -0.1143,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "that makes it easy to manage your data processing system.",
+      "start": 258.57,
+      "duration": 3.94,
+      "avg_logprob": -0.1143,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "This operational toolkit will help",
+      "start": 262.51,
+      "duration": 1.62,
+      "avg_logprob": -0.1143,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "you focus your efforts on insights, not infrastructure,",
+      "start": 264.13,
+      "duration": 3.32,
+      "avg_logprob": -0.1143,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "and ensure that you can spend your time creating",
+      "start": 267.45,
+      "duration": 2.0,
+      "avg_logprob": -0.1143,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "value for your customers, not keeping the lights on.",
+      "start": 269.45,
+      "duration": 3.62,
+      "avg_logprob": -0.1143,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "We're excited to see what your organization builds",
+      "start": 273.07,
+      "duration": 2.34,
+      "avg_logprob": -0.1143,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "on Dataflow.",
+      "start": 275.41,
+      "duration": 2.04,
+      "avg_logprob": -0.1143,
+      "no_speech_prob": 0.0002
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

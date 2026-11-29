@@ -1,0 +1,343 @@
+{
+  "url": "https://cloud.google.com/dataflow/docs/guides/right-fitting",
+  "title": "Right fitting Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Optimize Dataflow pipelines. Use right fitting and Apache Beam resource hints to customize worker resources and save costs.",
+  "extracted_at": "2026-11-04T13:00:24+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/horizontal-autoscaling",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/reference/pipeline-options",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/enable-dataflow-prime",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/reference/service-options",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/vertical-autoscaling",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/gpu/gpu-support",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/gpu/use-gpus",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/gpu",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/auto-vm-selection",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/create-pipeline-java",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/create-pipeline-python",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/installing-beam-sdk",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/pipeline-lifecycle",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/autoscaling-metrics",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "kind": "link",
+      "label": "Cloud Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/overview",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/documentation/runtime/resource-hints/",
+      "kind": "link",
+      "label": "Apache Beam resource hints",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/horizontal-autoscaling",
+      "kind": "link",
+      "label": "disable Horizontal Autoscaling",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/reference/pipeline-options",
+      "kind": "link",
+      "label": "--experiments=max_num_accelerators= MAX_NUM_ACCELERATORS pipeline option",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/enable-dataflow-prime",
+      "kind": "link",
+      "label": "Dataflow Prime",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/reference/service-options",
+      "kind": "link",
+      "label": "service option",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/vertical-autoscaling",
+      "kind": "link",
+      "label": "Vertical Autoscaling",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/gpu/gpu-support",
+      "kind": "link",
+      "label": "Dataflow support for GPUs",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/compute/docs/gpus",
+      "kind": "link",
+      "label": "GPU platforms",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/gpu/use-gpus",
+      "kind": "link",
+      "label": "configuration option",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/gpu",
+      "kind": "link",
+      "label": "GPUs with Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/auto-vm-selection",
+      "kind": "link",
+      "label": "Auto VM Selection",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/dataflow/flex-template/run",
+      "kind": "link",
+      "label": "gcloud dataflow flex-template run command",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/create-pipeline-java",
+      "kind": "link",
+      "label": "Create a Dataflow pipeline using Java",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/create-pipeline-python",
+      "kind": "link",
+      "label": "Python tutorial",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/installing-beam-sdk",
+      "kind": "link",
+      "label": "Install the Apache Beam SDK",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/apache/beam/blob/master/sdks/java/core/src/main/java/org/apache/beam/sdk/transforms/resourcehints/ResourceHints.java",
+      "kind": "link",
+      "label": "ResourceHints class",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/apache/beam/blob/master/sdks/java/core/src/main/java/org/apache/beam/sdk/transforms/resourcehints/ResourceHintsOptions.java",
+      "kind": "link",
+      "label": "ResourceHintsOptions interface",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/apache/beam/blob/dd20b4fd7547d5421eeae7ef0d1d62c3e3d6727a/sdks/python/apache_beam/transforms/ptransform.py",
+      "kind": "link",
+      "label": "PTransforms.with_resource_hints class",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/apache/beam/blob/master/sdks/python/apache_beam/transforms/resources.py",
+      "kind": "link",
+      "label": "ResourceHint class",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/pipeline-lifecycle",
+      "kind": "link",
+      "label": "Prevent fusion",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/cpu-gpu-autoscaling-table-right-fitting.png",
+      "kind": "image",
+      "label": "Table showing two pools autoscaling.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/cpu-graph-right-fitting.png",
+      "kind": "image",
+      "label": "Graph showing CPU utilizations of workers from two different pools.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/autoscaling-metrics",
+      "kind": "link",
+      "label": "autoscaling metrics",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/autoscaling-table-right-fitting.png",
+      "kind": "image",
+      "label": "Table showing the worker history of a pipeline with multiple pools when right fitting is enabled.",
+      "tag": "img"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/cpu-gpu-autoscaling-table-right-fitting.png",
+      "kind": "image",
+      "label": "Table showing two pools autoscaling.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/cpu-graph-right-fitting.png",
+      "kind": "image",
+      "label": "Graph showing CPU utilizations of workers from two different pools.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/autoscaling-table-right-fitting.png",
+      "kind": "image",
+      "label": "Table showing the worker history of a pipeline with multiple pools when right fitting is enabled.",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 15935
+}

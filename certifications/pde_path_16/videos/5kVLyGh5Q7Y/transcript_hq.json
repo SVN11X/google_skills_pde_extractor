@@ -1,0 +1,63 @@
+{
+  "language": "en",
+  "language_probability": 0.9996554851531982,
+  "segments": [
+    {
+      "text": "In this module, first you learn about the role of a data engineer.",
+      "start": 2.48,
+      "duration": 4.0,
+      "avg_logprob": -0.1243,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "Second, we will cover the differences between a data source and a data sink.",
+      "start": 6.48,
+      "duration": 6.0,
+      "avg_logprob": -0.1243,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "Then we will review different types of data formats that a data engineer will encounter.",
+      "start": 12.48,
+      "duration": 5.0,
+      "avg_logprob": -0.1243,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "The next topic addresses the options for storing data on Google Cloud.",
+      "start": 17.48,
+      "duration": 4.0,
+      "avg_logprob": -0.1243,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "Then we cover the choices available for metadata management.",
+      "start": 21.48,
+      "duration": 4.0,
+      "avg_logprob": -0.1243,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "Finally, we will look at the features of Analytics Hub that allow you to easily share data sets",
+      "start": 25.48,
+      "duration": 6.0,
+      "avg_logprob": -0.1243,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "both within and outside your organization.",
+      "start": 31.48,
+      "duration": 3.0,
+      "avg_logprob": -0.3876,
+      "no_speech_prob": 0.2164
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

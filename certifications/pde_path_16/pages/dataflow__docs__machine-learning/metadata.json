@@ -1,0 +1,731 @@
+{
+  "url": "https://cloud.google.com/dataflow/docs/machine-learning",
+  "title": "Prediction and inference with pre-trained models",
+  "description": "",
+  "extracted_at": "2026-11-04T12:59:56+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/machine-learning",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/machine-learning/ml-about",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/machine-learning/ml-preprocess-data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/notebooks/run_inference_pytorch",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/notebooks/run_inference_sklearn",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/notebooks/run_inference_tensorflow",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/notebooks/run_inference_vertex_ai",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/notebooks/per_key_models",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/notebooks/vertex_ai_text_embeddings",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/notebooks/huggingface_text_embeddings",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/notebooks/compute_and_apply_vocab",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/notebooks/scale_data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/notebooks/gemma_2_sentiment_and_summarization",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/notebooks/run_inference_huggingface",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/notebooks/run_inference_with_tensorflow_hub",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/notebooks/run_inference_generative_ai",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/machine-learning/ml-data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/notebooks/anomaly_detection_zscore",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/concepts/gpu-support",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/tpu/tpu-support",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/guides/right-fitting",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/guides/enrichment",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/notebooks/automatic_model_refresh",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/notebooks/tfma_beam",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/concepts/security-and-permissions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/create-and-retrieve-embeddings-with-a-few-lines-of-dataflow-ml-code",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "kind": "link",
+      "label": "Cloud Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/machine-learning",
+      "kind": "link",
+      "label": "See use cases",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.youtube.com/embed/CpJz2BvFnJg?origin=https%3A%2F%2Fdocs.cloud.google.com&autoplay&controls&embed_domain&enablejsapi=1&end&hl&showinfo=0&start&video-id=CpJz2BvFnJg&widgetid=1&forigin=https%3A%2F%2Fdocs.cloud.google.com%2Fdataflow%2Fdocs%2Fmachine-learning%3Fhl%3Den&aoriginsup=1&vf=1",
+      "kind": "media",
+      "label": "",
+      "tag": "iframe"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/machine-learning/ml-about",
+      "kind": "link",
+      "label": "About Dataflow ML",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing02.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/machine-learning/ml-preprocess-data",
+      "kind": "link",
+      "label": "Learn more",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing01.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://beam.apache.org/documentation/ml/overview/",
+      "kind": "link",
+      "label": "Run Inference transform",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/documentation/ml/data-processing",
+      "kind": "link",
+      "label": "MLTransform code",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/notebooks/run_inference_pytorch",
+      "kind": "link",
+      "label": "I have a Pytorch model",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/notebooks/run_inference_sklearn",
+      "kind": "link",
+      "label": "I have a scikit-learn model",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/notebooks/run_inference_tensorflow",
+      "kind": "link",
+      "label": "I have a TensorFlow model",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/notebooks/run_inference_vertex_ai",
+      "kind": "link",
+      "label": "I have an Agent Platform (previously Vertex AI) model handler",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/notebooks/per_key_models",
+      "kind": "link",
+      "label": "I want to use multiple differently-trained models in my pipeline",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/notebooks/vertex_ai_text_embeddings",
+      "kind": "link",
+      "label": "I want to generate text embeddings for my LLM by using Agent Platform (previously Vertex AI)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/notebooks/huggingface_text_embeddings",
+      "kind": "link",
+      "label": "I want to generate text embeddings for my LLM by using Hugging Face",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/notebooks/compute_and_apply_vocab",
+      "kind": "link",
+      "label": "I want to compute a vocabulary from a dataset",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/notebooks/scale_data",
+      "kind": "link",
+      "label": "I want to scale my data to train my ML model",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/notebooks/gemma_2_sentiment_and_summarization",
+      "kind": "link",
+      "label": "I want to do sentiment analysis and summarization",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/notebooks/run_inference_huggingface",
+      "kind": "link",
+      "label": "I have a trained model from Hugging Face",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/notebooks/run_inference_with_tensorflow_hub",
+      "kind": "link",
+      "label": "I have a trained model from TensorFlow Hub",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/notebooks/run_inference_generative_ai",
+      "kind": "link",
+      "label": "I want to do generative AI",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/machine-learning/ml-data",
+      "kind": "link",
+      "label": "I want to use Dataflow with KFP",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/notebooks/anomaly_detection_zscore",
+      "kind": "link",
+      "label": "Anomaly Detection with statistical methods",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/concepts/gpu-support",
+      "kind": "link",
+      "label": "Learn about using GPUs",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/tpu/tpu-support",
+      "kind": "link",
+      "label": "Learn about using TPUs",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/guides/right-fitting",
+      "kind": "link",
+      "label": "Enable right fitting",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/guides/enrichment",
+      "kind": "link",
+      "label": "Learn more",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/notebooks/automatic_model_refresh",
+      "kind": "link",
+      "label": "See an example",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/notebooks/tfma_beam",
+      "kind": "link",
+      "label": "See an example",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/documentation/ml/multi-language-inference/",
+      "kind": "link",
+      "label": "Build a pipeline",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/concepts/security-and-permissions",
+      "kind": "link",
+      "label": "Learn about permissions",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/apache/beam/tree/master/examples/notebooks/beam-ml",
+      "kind": "link",
+      "label": "View on GitHub",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/create-and-retrieve-embeddings-with-a-few-lines-of-dataflow-ml-code",
+      "kind": "link",
+      "label": "Read blog post",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing02_36.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing02_48.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing02_72.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing02_96.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing02_480.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing02_720.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing02_856.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing02_960.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing02_1440.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing02_1920.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing02_2880.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing01_36.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing01_48.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing01_72.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing01_96.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing01_480.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing01_720.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing01_856.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing01_960.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing01_1440.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing01_1920.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing01_2880.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing02.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing01.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing02_36.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing02_48.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing02_72.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing02_96.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing02_480.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing02_720.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing02_856.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing02_960.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing02_1440.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing02_1920.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing02_2880.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing01_36.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing01_48.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing01_72.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing01_96.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing01_480.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing01_720.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing01_856.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing01_960.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing01_1440.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing01_1920.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/dataflow/images/ml-landing01_2880.png",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    }
+  ],
+  "videos": [
+    {
+      "id": "CpJz2BvFnJg",
+      "url": "https://www.youtube.com/watch?v=CpJz2BvFnJg"
+    }
+  ],
+  "text_length": 8157
+}

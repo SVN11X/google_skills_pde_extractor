@@ -1,0 +1,51 @@
+[0.0s] SPEAKER: The extract and
+load data pipeline pattern
+[3.2s] focuses on the tools and
+options to bring data
+[6.2s] into BigQuery by eliminating the
+need for upfront transformation.
+[12.3s] Extract and load greatly
+simplifies data ingestion
+[15.6s] into BigQuery.
+[17.0s] Extract and load leverages tools
+like bq load and Data Transfer
+[21.0s] Service to directly load
+data from various sources,
+[24.8s] or uses external tables and
+Lakehouse tables to make
+[28.1s] data accessible via BigQuery.
+[30.7s] This pattern also offers
+scheduling capabilities
+[33.5s] and eliminates the
+need for data copying,
+[36.0s] promoting efficiency
+in data pipelines.
+[40.1s] BigQuery provides extensive
+flexibility in data handling.
+[44.2s] It supports loading data from
+various formats like Avro,
+[47.9s] Parquet, ORC, CSV, JSON, as
+well as Firestore exports.
+[54.0s] Similarly, you can export
+BigQuery artifacts,
+[56.9s] including query
+results and table data,
+[59.3s] into formats like CSV,
+JSON, Avro, and Parquet,
+[63.6s] facilitating easy integration
+with other tools and systems.
+[68.9s] BigQuery offers two
+ways to load data--
+[72.0s] through its friendly user
+interface for file uploads,
+[75.2s] or via the LOAD
+DATA SQL statement.
+[78.6s] The UI simplifies
+the process, allowing
+[81.2s] you to select files, specify
+formats, and even autodetect
+[85.2s] schema.
+[86.5s] LOAD DATA provides more
+control, ideal for automation
+[90.3s] and appending or
+overwriting existing tables.

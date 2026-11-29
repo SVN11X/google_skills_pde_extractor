@@ -1,0 +1,168 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Now that we've gotten through the overview of unit testing,",
+      "start": 0.53,
+      "duration": 3.0
+    },
+    {
+      "text": "let's take a look at integration testing in some detail.",
+      "start": 3.53,
+      "duration": 3.0000000000000004
+    },
+    {
+      "text": "An actual pipeline reads from two data sources and writes to BigQuery.",
+      "start": 6.53,
+      "duration": 4.999999999999999
+    },
+    {
+      "text": "Integration tests create a smaller amount of data",
+      "start": 11.53,
+      "duration": 3.0
+    },
+    {
+      "text": "and assert that the output of the transforms are what we expect.",
+      "start": 14.53,
+      "duration": 4.000000000000002
+    },
+    {
+      "text": "For large integration tests, we work with data on closer to a production scale.",
+      "start": 18.53,
+      "duration": 5.0
+    },
+    {
+      "text": "To do this, we can clone data from a production project to a non-production project.",
+      "start": 23.53,
+      "duration": 5.0
+    },
+    {
+      "text": "This diagram looks at a batch pipeline reading from two sources on cloud storage",
+      "start": 28.53,
+      "duration": 4.0
+    },
+    {
+      "text": "and writing to BigQuery.",
+      "start": 32.53,
+      "duration": 2.0
+    },
+    {
+      "text": "We can use the storage transfer service to copy cloud storage data.",
+      "start": 34.53,
+      "duration": 4.0
+    },
+    {
+      "text": "We can copy a BigQuery data set or even work with the production data set as read only.",
+      "start": 38.53,
+      "duration": 6.0
+    },
+    {
+      "text": "Let's take a look at large integration testing for streaming pipelines.",
+      "start": 44.53,
+      "duration": 4.0
+    },
+    {
+      "text": "One of the nice things about streaming data sources like Cloud PubSub",
+      "start": 48.53,
+      "duration": 4.0
+    },
+    {
+      "text": "is that you can easily attach extra subscriptions to a topic.",
+      "start": 52.53,
+      "duration": 4.0
+    },
+    {
+      "text": "This comes at an extra cost, but for any major updates,",
+      "start": 56.53,
+      "duration": 3.0
+    },
+    {
+      "text": "you should consider cloning the production environment",
+      "start": 59.53,
+      "duration": 2.0
+    },
+    {
+      "text": "and running through the various lifecycle events.",
+      "start": 61.53,
+      "duration": 3.0
+    },
+    {
+      "text": "To clone the PubSub stream, you can simply create a new subscription",
+      "start": 64.53,
+      "duration": 4.0
+    },
+    {
+      "text": "against the production topic.",
+      "start": 68.53,
+      "duration": 2.0
+    },
+    {
+      "text": "You may also consider doing this activity on a regular cadence,",
+      "start": 70.53,
+      "duration": 3.0
+    },
+    {
+      "text": "such as after you have had a certain number of minor updates to your pipelines.",
+      "start": 73.53,
+      "duration": 5.0
+    },
+    {
+      "text": "The other option this brings is the ability to carry out AB testing.",
+      "start": 78.53,
+      "duration": 4.0
+    },
+    {
+      "text": "This can be dependent on the pipeline and on the update,",
+      "start": 82.53,
+      "duration": 3.0
+    },
+    {
+      "text": "but if the data you're streaming can be split, for example, on entry to the topic,",
+      "start": 85.53,
+      "duration": 4.0
+    },
+    {
+      "text": "and the syncs can tolerate different versions of the transforms,",
+      "start": 89.53,
+      "duration": 3.0
+    },
+    {
+      "text": "then this gives you a great way to ensure everything goes smoothly in production.",
+      "start": 92.53,
+      "duration": 6.0
+    },
+    {
+      "text": "In integration tests, we typically test the entire pipeline without sources and syncs.",
+      "start": 98.53,
+      "duration": 6.0
+    },
+    {
+      "text": "In this example, we see a pTransform subclass called WeatherStatsPipeline",
+      "start": 104.53,
+      "duration": 4.0
+    },
+    {
+      "text": "that summarizes integers representing weather data.",
+      "start": 108.53,
+      "duration": 4.0
+    },
+    {
+      "text": "We create a test pipeline instance and test WeatherStatsPipeline",
+      "start": 112.53,
+      "duration": 4.0
+    },
+    {
+      "text": "by creating a pCollection of integers",
+      "start": 116.53,
+      "duration": 2.0
+    },
+    {
+      "text": "and asserting that the result of the pipeline transformations match the data we expect.",
+      "start": 118.53,
+      "duration": 5.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

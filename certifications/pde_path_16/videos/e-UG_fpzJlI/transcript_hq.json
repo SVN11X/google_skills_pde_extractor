@@ -1,0 +1,91 @@
+{
+  "language": "en",
+  "language_probability": 0.9998086094856262,
+  "segments": [
+    {
+      "text": "The Google Cloud SDK's bq command offers a programmatic way to interact with BigQuery.",
+      "start": 2.48,
+      "duration": 6.0,
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "You can create BigQuery objects like datasets and tables with the familiar Linux-like command bqmk.",
+      "start": 8.48,
+      "duration": 8.0,
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "The bqload command efficiently loads data into BigQuery tables.",
+      "start": 16.48,
+      "duration": 5.0,
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "Key parameters for bqload include specifying the source format, such as CSV,",
+      "start": 21.48,
+      "duration": 7.0,
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "skipping header rows, and defining the target data",
+      "start": 28.48,
+      "duration": 3.06,
+      "avg_logprob": -0.1203,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "set and table.",
+      "start": 31.54,
+      "duration": 1.54,
+      "avg_logprob": -0.1203,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "You can load data from multiple files in Cloud Storage",
+      "start": 33.08,
+      "duration": 2.76,
+      "avg_logprob": -0.1203,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "using wildcards and optionally provide a schema file",
+      "start": 35.84,
+      "duration": 3.38,
+      "avg_logprob": -0.1203,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "for the table structure.",
+      "start": 39.22,
+      "duration": 1.98,
+      "avg_logprob": -0.1203,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "These options provide flexibility and control",
+      "start": 41.2,
+      "duration": 2.88,
+      "avg_logprob": -0.1203,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "for loading data into BigQuery from various sources.",
+      "start": 44.08,
+      "duration": 2.96,
+      "avg_logprob": -0.1203,
+      "no_speech_prob": 0.0025
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

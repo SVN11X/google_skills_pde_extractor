@@ -1,0 +1,10 @@
+[0.0s] The next section covers error handling. In this section, we will explore best practices to handle
+[6.2s] errors and exceptions in a data flow pipeline. How should I handle errors and exceptions in my
+[12.4s] data flow pipeline? As you might already know, errors and exceptions are part of any data
+[18.1s] processing pipeline. To write a performant fault-tolerant pipeline, it is important to
+[24.3s] handle them appropriately always wrap the user code in do fun functions with a try catch block
+[31.7s] handle the different exceptions according to their severity in the exception block rather
+[37.6s] than just log the issue send the raw data out as side output into a storage medium such as big
+[45.5s] query or quick table using a string column to store the raw unprocessed data you can use tuple
+[53.1s] tags to write output to multiple sinks. In case of erroneous records, you can use
+[59.5s] tuple tags to send data to a dead letter queue.

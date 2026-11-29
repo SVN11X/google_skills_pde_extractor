@@ -1,0 +1,616 @@
+{
+  "language": "en",
+  "language_probability": 0.9997040629386902,
+  "segments": [
+    {
+      "text": "Hello there! My name is Omar Ismail, a Solutions Developer at Google Cloud.",
+      "start": 0.43,
+      "duration": 5.44,
+      "avg_logprob": -0.1047,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "In this module, we talk about the different IAM roles, quotas, and permissions required to run",
+      "start": 6.43,
+      "duration": 6.4,
+      "avg_logprob": -0.1047,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "Dataflow, Google's batch and streaming analytics service based on Apache Beam. In this video,",
+      "start": 12.83,
+      "duration": 6.88,
+      "avg_logprob": -0.1047,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "we learn how IAM provides access to the different Dataflow resources.",
+      "start": 19.71,
+      "duration": 4.72,
+      "avg_logprob": -0.1047,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "You have your Beam code and now you want to run it on Dataflow.",
+      "start": 25.39,
+      "duration": 3.44,
+      "avg_logprob": -0.1047,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "Let us look at what happens when your Beam code is submitted.",
+      "start": 29.55,
+      "duration": 2.74,
+      "avg_logprob": -0.2144,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "When the pipeline is submitted, it is sent to two places.",
+      "start": 33.09,
+      "duration": 3.28,
+      "avg_logprob": -0.2144,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "The SDK uploads your code to cloud storage and sends it to the Dataflow service.",
+      "start": 37.27,
+      "duration": 5.38,
+      "avg_logprob": -0.2144,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "The Dataflow service does a few things.",
+      "start": 43.31,
+      "duration": 2.18,
+      "avg_logprob": -0.2144,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "It validates and optimizes the pipeline.",
+      "start": 46.21,
+      "duration": 2.18,
+      "avg_logprob": -0.2144,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "It creates the compute engine virtual machines in your project to run your code.",
+      "start": 48.83,
+      "duration": 4.6,
+      "avg_logprob": -0.2144,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "It deploys the code to the VMs, and it starts to gather monitoring information for display.",
+      "start": 53.43,
+      "duration": 6.66,
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "When all that is done, the VMs will start running your code.",
+      "start": 60.87,
+      "duration": 3.52,
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "At each of the stages we mentioned, user submission of code, data flow validating the pipeline, and the VM running,",
+      "start": 65.31,
+      "duration": 7.12,
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "IAM plays a role in determining whether to continue the process.",
+      "start": 73.07,
+      "duration": 3.86,
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "We will briefly explain how IAM comes into play at each stage.",
+      "start": 77.49,
+      "duration": 4.48,
+      "avg_logprob": -0.154,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "Three credentials determine whether a Dataflow job can be launched.",
+      "start": 82.79,
+      "duration": 4.2,
+      "avg_logprob": -0.1391,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "The first credential that is checked is the user role.",
+      "start": 87.77,
+      "duration": 2.74,
+      "avg_logprob": -0.1391,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "When you submit a code, whether you are allowed to submit it is determined by the IAM role set to your account.",
+      "start": 91.23,
+      "duration": 6.38,
+      "avg_logprob": -0.1391,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "On Google Cloud, your account is represented by your email address.",
+      "start": 98.29,
+      "duration": 3.58,
+      "avg_logprob": -0.1391,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "For example, when I submit a Dataflow job, it is done via omar at mysuccessfulcompany.com.",
+      "start": 102.41,
+      "duration": 6.76,
+      "avg_logprob": -0.1391,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "Three user roles can be assigned to each user or group.",
+      "start": 109.17,
+      "duration": 4.44,
+      "avg_logprob": -0.0774,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "Each role is made up of a set of permissions that determine how much access each user or",
+      "start": 113.61,
+      "duration": 5.46,
+      "avg_logprob": -0.0774,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "group has to the different Dataflow resources.",
+      "start": 119.07,
+      "duration": 5.02,
+      "avg_logprob": -0.0774,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "The first role you can assign to a user or group is the Dataflow Viewer role.",
+      "start": 124.09,
+      "duration": 5.02,
+      "avg_logprob": -0.0774,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "If you want a user or group to be able to only view Dataflow jobs, assign them the Dataflow",
+      "start": 129.11,
+      "duration": 5.9,
+      "avg_logprob": -0.0774,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "Viewer role.",
+      "start": 135.01,
+      "duration": 1.54,
+      "avg_logprob": -0.0774,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "This role prevents submitting, updating, and cancelling jobs.",
+      "start": 136.55,
+      "duration": 4.32,
+      "avg_logprob": -0.0816,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "It allows users who have the role to only view Dataflow jobs either in the UI or by",
+      "start": 140.87,
+      "duration": 5.72,
+      "avg_logprob": -0.0816,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "using the command line interface.",
+      "start": 146.59,
+      "duration": 3.72,
+      "avg_logprob": -0.0816,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "The next role you can assign to a user or group is the Dataflow Developer role.",
+      "start": 150.31,
+      "duration": 5.08,
+      "avg_logprob": -0.0816,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "This role is ideal for a person who is responsible for managing pipelines that are running.",
+      "start": 155.39,
+      "duration": 5.52,
+      "avg_logprob": -0.0816,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "For a job to run on Dataflow, the user must be able to submit the job to Dataflow, stage",
+      "start": 160.91,
+      "duration": 5.96,
+      "avg_logprob": -0.0695,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "files to cloud storage, and view the available Compute Engine quota.",
+      "start": 166.87,
+      "duration": 5.72,
+      "avg_logprob": -0.0695,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "If a user only has the Dataflow developer role, they can view and cancel jobs that are",
+      "start": 172.59,
+      "duration": 4.78,
+      "avg_logprob": -0.0695,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "currently running, but they cannot create jobs because the role does not have permissions",
+      "start": 177.37,
+      "duration": 5.32,
+      "avg_logprob": -0.0695,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "to stage the files and view the Compute Engine quota.",
+      "start": 182.69,
+      "duration": 3.8,
+      "avg_logprob": -0.0695,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "You can use the Dataflow Developer role as a building block to compose custom roles.",
+      "start": 186.49,
+      "duration": 5.16,
+      "avg_logprob": -0.0734,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "For example, if you also want to be able to create pipelines, you can create a role that",
+      "start": 191.65,
+      "duration": 5.7,
+      "avg_logprob": -0.0734,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "has the permissions from the Dataflow Developer role plus the permissions required to stage",
+      "start": 197.35,
+      "duration": 4.86,
+      "avg_logprob": -0.0734,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "files to a bucket and to view the Compute Engine quota.",
+      "start": 202.21,
+      "duration": 4.32,
+      "avg_logprob": -0.0734,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "The last role you can assign to a user or group is the Dataflow Admin role.",
+      "start": 206.53,
+      "duration": 4.64,
+      "avg_logprob": -0.0734,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "Use this role to provide a user or group with the minimum set of permissions that allow",
+      "start": 211.17,
+      "duration": 4.84,
+      "avg_logprob": -0.0734,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "both creating and managing Dataflow jobs.",
+      "start": 216.01,
+      "duration": 3.08,
+      "avg_logprob": -0.1141,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "The Dataflow admin role allows a user or group",
+      "start": 220.37,
+      "duration": 3.04,
+      "avg_logprob": -0.1141,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "to interact with Dataflow and stage files",
+      "start": 223.41,
+      "duration": 3.2,
+      "avg_logprob": -0.1141,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "in an existing cloud storage bucket",
+      "start": 226.61,
+      "duration": 2.24,
+      "avg_logprob": -0.1141,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "and view the Compute Engine quota.",
+      "start": 228.85,
+      "duration": 2.26,
+      "avg_logprob": -0.1141,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "The second credential Dataflow uses",
+      "start": 232.39,
+      "duration": 2.12,
+      "avg_logprob": -0.1141,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "is the Dataflow service account.",
+      "start": 234.51,
+      "duration": 1.8,
+      "avg_logprob": -0.1141,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "Dataflow uses the Dataflow service account",
+      "start": 237.29,
+      "duration": 2.4,
+      "avg_logprob": -0.1141,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "to interact between your project and Dataflow.",
+      "start": 239.69,
+      "duration": 3.08,
+      "avg_logprob": -0.1141,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "For example, to check project quota,",
+      "start": 242.77,
+      "duration": 2.36,
+      "avg_logprob": -0.1141,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "to create worker instances on your behalf,",
+      "start": 245.13,
+      "duration": 2.72,
+      "avg_logprob": -0.1217,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "and to manage the job during job execution.",
+      "start": 247.85,
+      "duration": 3.64,
+      "avg_logprob": -0.1217,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "When you run your pipeline on Dataflow,",
+      "start": 251.49,
+      "duration": 2.46,
+      "avg_logprob": -0.1217,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "it uses the service account,",
+      "start": 253.95,
+      "duration": 1.76,
+      "avg_logprob": -0.1217,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "service-projectnumberatdataflowserviceproducerprod.iam.gserviceaccount.com.",
+      "start": 255.71,
+      "duration": 5.0,
+      "avg_logprob": -0.1217,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "This account is automatically created",
+      "start": 264.39,
+      "duration": 2.54,
+      "avg_logprob": -0.1217,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "when the Dataflow API is enabled.",
+      "start": 266.93,
+      "duration": 2.8,
+      "avg_logprob": -0.1217,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "It is assigned the Dataflow service agent role",
+      "start": 269.73,
+      "duration": 2.96,
+      "avg_logprob": -0.1217,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "and has the necessary permissions",
+      "start": 272.69,
+      "duration": 1.68,
+      "avg_logprob": -0.1217,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "to run a Dataflow job in your project.",
+      "start": 274.37,
+      "duration": 3.26,
+      "avg_logprob": -0.0936,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "In our job overview diagram,",
+      "start": 277.63,
+      "duration": 2.2,
+      "avg_logprob": -0.0936,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "the Dataflow service account is responsible",
+      "start": 279.83,
+      "duration": 2.36,
+      "avg_logprob": -0.0936,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "for the interaction happening here",
+      "start": 282.19,
+      "duration": 3.08,
+      "avg_logprob": -0.0936,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "between your project and Dataflow.",
+      "start": 285.27,
+      "duration": 2.66,
+      "avg_logprob": -0.0936,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "The last credential used to run Dataflow jobs",
+      "start": 287.93,
+      "duration": 2.6,
+      "avg_logprob": -0.0936,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "is the controller service account.",
+      "start": 290.53,
+      "duration": 2.24,
+      "avg_logprob": -0.0936,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "The controller service account",
+      "start": 293.97,
+      "duration": 1.74,
+      "avg_logprob": -0.0936,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "is assigned to the compute engine VMs",
+      "start": 295.71,
+      "duration": 2.38,
+      "avg_logprob": -0.0936,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "to run your Dataflow pipeline.",
+      "start": 298.09,
+      "duration": 2.24,
+      "avg_logprob": -0.0936,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "By default, workers use your project's",
+      "start": 300.33,
+      "duration": 2.42,
+      "avg_logprob": -0.0936,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "Compute Engine Default Service account as the controller service account.",
+      "start": 302.75,
+      "duration": 4.9,
+      "avg_logprob": -0.1481,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "This service account, project-number-compute at developer.gservices.com, is automatically",
+      "start": 307.65,
+      "duration": 6.98,
+      "avg_logprob": -0.1481,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "created when you enable the Compute Engine API for your project from the API's page",
+      "start": 314.63,
+      "duration": 5.78,
+      "avg_logprob": -0.1481,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "in the Google Cloud Console.",
+      "start": 320.41,
+      "duration": 2.28,
+      "avg_logprob": -0.1481,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "The Compute Engine Default Service account has broad access to your project's resources,",
+      "start": 322.69,
+      "duration": 5.68,
+      "avg_logprob": -0.1481,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "which makes it easy to get started with Dataflow.",
+      "start": 328.37,
+      "duration": 2.78,
+      "avg_logprob": -0.1481,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "However, for production workloads, we recommend that you create a new service account with only the roles and permissions that you need.",
+      "start": 331.15,
+      "duration": 7.28,
+      "avg_logprob": -0.0764,
+      "no_speech_prob": 0.0
+    },
+    {
+      "text": "At a minimum, your service account must have the Dataflow worker role and can be used by adding the service account email flag when launching a Dataflow pipeline.",
+      "start": 338.67,
+      "duration": 10.66,
+      "avg_logprob": -0.0764,
+      "no_speech_prob": 0.0
+    },
+    {
+      "text": "When using your own service account, you might also need to add additional roles to access different Google Cloud resources.",
+      "start": 350.13,
+      "duration": 7.18,
+      "avg_logprob": -0.0764,
+      "no_speech_prob": 0.0
+    },
+    {
+      "text": "For example, if your job reads from BigQuery, your service account must also have a role",
+      "start": 357.31,
+      "duration": 6.72,
+      "avg_logprob": -0.2113,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "like the BigQueryDataViewer role.",
+      "start": 364.03,
+      "duration": 3.2,
+      "avg_logprob": -0.2113,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "Let us review.",
+      "start": 367.23,
+      "duration": 1.48,
+      "avg_logprob": -0.2113,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "In our job overview diagram, where would the controller service account be?",
+      "start": 368.71,
+      "duration": 5.88,
+      "avg_logprob": -0.2113,
+      "no_speech_prob": 0.0027
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

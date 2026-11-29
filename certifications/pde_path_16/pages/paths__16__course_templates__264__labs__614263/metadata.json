@@ -1,0 +1,611 @@
+{
+  "url": "https://www.skills.google/paths/16/course_templates/264/labs/614263",
+  "title": "Overview",
+  "description": "In this lab you (i)convert a custom pipeline into a Dataflow Flex Template, ii) and run a Dataflow Flex Template.",
+  "extracted_at": "2026-11-04T01:45:52+00:00",
+  "activities": [
+    {
+      "title": "Serverless Data Processing with Dataflow - Monitoring, Logging and Error Reporting for Dataflow Jobs",
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/labs/614234",
+      "description": "In this lab, you a)configure logging for your dataflow jobs, and b)explore the Error Reporting page",
+      "is_locked": false,
+      "id": "614234"
+    },
+    {
+      "title": "Serverless Data Processing with Dataflow - Testing with Apache Beam (Java)",
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/labs/614248",
+      "description": "In this lab you will learn and implement testing concepts for Cloud Dataflow.",
+      "is_locked": false,
+      "id": "614248"
+    },
+    {
+      "title": "Serverless Data Processing with Dataflow - Testing with Apache Beam (Python)",
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/labs/614249",
+      "description": "In this lab you will learn and implement testing concepts for Dataflow.",
+      "is_locked": false,
+      "id": "614249"
+    },
+    {
+      "title": "Serverless Data Processing with Dataflow - Custom Dataflow Flex Templates (Java)",
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/labs/614263",
+      "description": "In this lab you (i)convert a custom pipeline into a Dataflow Flex Template, ii) and run a Dataflow Flex Template.",
+      "is_locked": false,
+      "id": "614263"
+    },
+    {
+      "title": "Serverless Data Processing with Dataflow - Custom Dataflow Flex Templates (Python)",
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/labs/614264",
+      "description": "In this lab, you (i)convert a custom pipeline into a Dataflow Flex Template, (ii)run a Dataflow Flex Template.",
+      "is_locked": false,
+      "id": "614264"
+    },
+    {
+      "title": "",
+      "url": "https://www.skills.google/focuses/911168462/resume_on_desktop_email?parent=course_session",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/provided-templates",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/using-flex-templates",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://www.skills.google/paths/16/course_templates/264",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api2/anchor?ar=1&k=6LeOI8IUAAAAAPkHlMAE9NReCD_1WD81iYlBlCnV&co=aHR0cHM6Ly93d3cuc2tpbGxzLmdvb2dsZTo0NDM.&hl=en&v=bSuJ2xBC8cHT21-c68JXN31m&size=normal&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=g1fxicxnk0g8",
+      "kind": "media",
+      "label": "",
+      "tag": "iframe"
+    },
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api/fallback?k=6LeOI8IUAAAAAPkHlMAE9NReCD_1WD81iYlBlCnV",
+      "kind": "media",
+      "label": "",
+      "tag": "iframe"
+    },
+    {
+      "url": "https://www.skills.google/focuses/911168462/resume_on_desktop_email?parent=course_session",
+      "kind": "link",
+      "label": "",
+      "tag": "ql-button"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/provided-templates",
+      "kind": "link",
+      "label": "Get started with Google documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/using-flex-templates",
+      "kind": "link",
+      "label": "Dataflow Flex Template",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud",
+      "kind": "link",
+      "label": "gcloud CLI overview guide",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/compute/instances",
+      "kind": "link",
+      "label": "GCE console",
+      "tag": "a"
+    },
+    {
+      "url": "https://maven.apache.org/plugins/maven-shade-plugin/",
+      "kind": "link",
+      "label": "plugin",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/cloud-build/docs/quickstart-build",
+      "kind": "link",
+      "label": "Cloud Build",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/cloud-build/builds",
+      "kind": "link",
+      "label": "Cloud Build UI",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/artifacts",
+      "kind": "link",
+      "label": "Artifact Registry",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/training-data-analyst/tree/master/quests/dataflow/2_Branching_Pipelines/solution/metadata.json",
+      "kind": "link",
+      "label": "solution",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/storage/browser",
+      "kind": "link",
+      "label": "Cloud Storage",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/dataflow",
+      "kind": "link",
+      "label": "Dataflow page",
+      "tag": "a"
+    },
+    {
+      "url": "http://console.cloud.google.com/compute",
+      "kind": "link",
+      "label": "Compute Engine",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/quizzes/614262",
+      "kind": "link",
+      "label": "Previous",
+      "tag": "ql-button"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/labs/614264",
+      "kind": "link",
+      "label": "Next",
+      "tag": "ql-button"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/264",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/video/614219",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/video/614220",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/video/614221",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/video/614222",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/video/614223",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/video/614224",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/quizzes/614225",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/documents/614226",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/video/614227",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/video/614228",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/quizzes/614229",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/documents/614230",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/video/614231",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/video/614232",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/quizzes/614233",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/labs/614234",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/documents/614235",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/video/614236",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/video/614237",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/video/614238",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/video/614239",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/quizzes/614240",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/documents/614241",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/video/614242",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/video/614243",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/video/614244",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/video/614245",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/video/614246",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/quizzes/614247",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/labs/614248",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/labs/614249",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/documents/614250",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/video/614251",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/video/614252",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/video/614253",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/video/614254",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/video/614255",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/quizzes/614256",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/documents/614257",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/video/614258",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/video/614259",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/video/614260",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/video/614261",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/labs/614263",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/documents/614265",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967774/video/614266",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api.js?render=6LeVI8IUAAAAAJNdox5eTkYrw9SbvhZ1TFyv3iHr",
+      "kind": "media",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api2/anchor?ar=1&k=6LeVI8IUAAAAAJNdox5eTkYrw9SbvhZ1TFyv3iHr&co=aHR0cHM6Ly93d3cuc2tpbGxzLmdvb2dsZTo0NDM.&hl=en&v=bSuJ2xBC8cHT21-c68JXN31m&size=normal&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=vdnk6yikj4rm",
+      "kind": "media",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/lab-activity-shape-chip_dark_4f4a42a84f5e81d1ee6e34e7c996cf3ffa0624532f40d32957cda37a3ccf0fe7.svg",
+      "kind": "image",
+      "label": "lab icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api.js",
+      "kind": "media",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/assets/labs/send_link_image-5f833bd146929134c423c83e4bb520429ce72180.png",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/WGBFVIap4CrFWut%2BGdNFzNxeelWYHF1IqYSMFH6Ouq4%3D",
+      "kind": "image",
+      "label": "Highlighted Cloud Shell icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hmMK0W41Txk%2B20bQyuDP9g60vCdBajIS%2B52iI2f4bYk%3D",
+      "kind": "image",
+      "label": "Project ID highlighted in the Cloud Shell Terminal",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/tkgw1TDgj4Q%2BYKQUW4jUFd0O5OEKlUMBRYbhlCrF0WY%3D",
+      "kind": "image",
+      "label": "Navigation menu icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/1nytD9OUuNUV9undyjUWeOS7LJmekReBDmkUjveCjcU%3D",
+      "kind": "image",
+      "label": "Compute Engine default service account name and editor status highlighted on the Permissions tabbed page",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/DTobPzZcrAXS2tW9PquHxQ3MjYiIaSW5YjH4oexjs8o%3D",
+      "kind": "image",
+      "label": "Credentials pane displaying the ide_url",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/Znf3Pv3yPS6ZhXu5Pmfthaz9%2BOWO9qglohCKGaBq65I%3D",
+      "kind": "image",
+      "label": "Expanded File Explorer menu with the labs folder highlighted",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/o3Hxy07QcEZ%2FwAucqGRJPFyRJWB0negMcYJph7S%2FDh4%3D",
+      "kind": "image",
+      "label": "New Terminal option highlighted in the Terminal menu",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/9OfODxpqFvxlC03TY5ILCTVgGDlOkdejSu5VJH0I010%3D",
+      "kind": "image",
+      "label": "Terminal dislaying the gcloud auth list command",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/jDH1qGTOJ%2B1Hy2nxOPm1DPmO1JgUCjOmBvwycVWgqEk%3D",
+      "kind": "image",
+      "label": "Both the Reset button and VM instance name highlighted on the VM instances page",
+      "tag": "shadow-dom"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/lab-activity-shape-chip_dark_4f4a42a84f5e81d1ee6e34e7c996cf3ffa0624532f40d32957cda37a3ccf0fe7.svg",
+      "kind": "image",
+      "label": "lab icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/assets/labs/send_link_image-5f833bd146929134c423c83e4bb520429ce72180.png",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/WGBFVIap4CrFWut%2BGdNFzNxeelWYHF1IqYSMFH6Ouq4%3D",
+      "kind": "image",
+      "label": "Highlighted Cloud Shell icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hmMK0W41Txk%2B20bQyuDP9g60vCdBajIS%2B52iI2f4bYk%3D",
+      "kind": "image",
+      "label": "Project ID highlighted in the Cloud Shell Terminal",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/tkgw1TDgj4Q%2BYKQUW4jUFd0O5OEKlUMBRYbhlCrF0WY%3D",
+      "kind": "image",
+      "label": "Navigation menu icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/1nytD9OUuNUV9undyjUWeOS7LJmekReBDmkUjveCjcU%3D",
+      "kind": "image",
+      "label": "Compute Engine default service account name and editor status highlighted on the Permissions tabbed page",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/DTobPzZcrAXS2tW9PquHxQ3MjYiIaSW5YjH4oexjs8o%3D",
+      "kind": "image",
+      "label": "Credentials pane displaying the ide_url",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/Znf3Pv3yPS6ZhXu5Pmfthaz9%2BOWO9qglohCKGaBq65I%3D",
+      "kind": "image",
+      "label": "Expanded File Explorer menu with the labs folder highlighted",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/o3Hxy07QcEZ%2FwAucqGRJPFyRJWB0negMcYJph7S%2FDh4%3D",
+      "kind": "image",
+      "label": "New Terminal option highlighted in the Terminal menu",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/9OfODxpqFvxlC03TY5ILCTVgGDlOkdejSu5VJH0I010%3D",
+      "kind": "image",
+      "label": "Terminal dislaying the gcloud auth list command",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/jDH1qGTOJ%2B1Hy2nxOPm1DPmO1JgUCjOmBvwycVWgqEk%3D",
+      "kind": "image",
+      "label": "Both the Reset button and VM instance name highlighted on the VM instances page",
+      "tag": "shadow-dom"
+    }
+  ],
+  "videos": [],
+  "text_length": 14945
+}

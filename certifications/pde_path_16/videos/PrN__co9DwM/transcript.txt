@@ -1,0 +1,57 @@
+[0.2s] Now that we've gotten the overview of the life cycle, let's take a look at unit testing in some detail.
+[6.2s] Unit tests are fundamental to all software development and Beam is no exception.
+[10.2s] We use unit tests in Beam to assert behavior of one small testable piece of your production pipeline.
+[17.2s] These small portions are usually either individual do-funds or P-transforms.
+[23.2s] These tests should complete quickly and they should run locally with no dependencies on external systems.
+[30.2s] To get started with unit testing in Beam Java Pipelines, we need a few dependencies.
+[35.2s] Beam uses JUnit4 for unit testing and here you can see an example of the dependency section of a Maven POM for a Beam pipeline.
+[44.2s] In a regular Beam pipeline, the pipeline object represents your pipeline.
+[48.2s] Test pipeline is a class included in the Beam SDK specifically for testing transforms.
+[54.2s] So when writing tests, use test pipeline in place of pipeline where you would create a pipeline object.
+[61.2s] Unlike pipeline.create, test pipeline.create handles setting pipeline options internally.
+[67.2s] P-Assert is another class provided as part of Beam that lets you check the output of your transforms.
+[75.7s] Assertions on the contents of a P collection are incorporated into the pipeline.
+[79.7s] These assertions can be checked no matter what kind of pipeline runner is used.
+[84.7s] P-Assert becomes part of your pipeline alongside the transforms.
+[88.7s] P-Assert works on both local and production runners.
+[93.7s] Putting this all together, unit tests help you ensure the correct functioning of your pipeline.
+[98.7s] Your pipeline is made up of do-fund subclasses and composite transforms, which might combine multiple do-funds.
+[105.7s] Unit tests let you provide known input to your do-funds and composite transforms,
+[110.7s] then compare the output of those transforms with a verified set of expected outputs.
+[115.7s] The Apache Beam SDK provides a JUnit rule called TestPipeline for unit testing individual transforms like your do-fund subclasses,
+[123.7s] composite transforms like your P-Transform subclasses, and entire pipelines.
+[129.7s] You can use TestPipeline on a Beam pipeline runner such as the DirectRunner or the DataflowRunner
+[134.7s] to apply assertions on the contents of P collection objects using P-Assert as shown in the code snippet here.
+[141.7s] In this minimal example, we instantiate a test pipeline, then create a TestP collection containing some data.
+[148.7s] Then we assert that the P collection contains the data we expect in any order.
+[153.7s] One thing to keep in mind when you're developing your pipeline is that it's an anti-pattern to design your pipeline too much around anonymous subclasses of do-fund.
+[162.7s] Anonymous subclasses make it impossible to test the correctness of the transform without duplicating the code in the test,
+[169.7s] which will quickly become a challenge to maintain.
+[172.7s] Anonymous classes are also not as reusable as named subclasses would be.
+[177.7s] So prefer named subclasses to anonymous ones.
+[181.7s] When we compare the right-hand code block to the anti-pattern in the left block,
+[185.7s] we see that the do-funds are now named subclasses.
+[188.7s] In other words, rather than putting the do-fund code in line in our Pardoo, we create an instance of the transform.
+[197.2s] Named subclasses are easily testable, so we can validate their behavior independently without having to execute the entire pipeline.
+[205.2s] In addition to the functionality of our transforms, we can and should test our assumptions about how windowed transforms will behave.
+[212.2s] BEAM provides a create.timestamped method which can be used to create timestamped elements in a testing P collection.
+[219.2s] You can manipulate the timestamped directly as we do in this example by adding the window duration to the timestamp of the last element.
+[227.2s] Then, in the right-hand code block, you can see that we apply fixed windows of window duration and perform a count on the windowed elements.
+[236.2s] We can then assert that the resulting P collection contains the windowed calculations we expect.
+[241.2s] Note that windowing takes place in both batch and streaming pipelines.
+[245.2s] Testing how your windowed transforms behave is useful in both types of pipelines.
+[250.2s] Speaking of streaming pipelines, let's talk about how to test those.
+[255.5s] Teststream is a testing input that generates an unbounded P collection of elements, advancing the watermark and processing time as elements are emitted.
+[263.5s] After all of the specified elements are emitted, Teststream stops producing output.
+[268.5s] Each call to a teststream.builder method will only be reflected in the state of the pipeline after each method before it has completed and no more progress can be made by the pipeline.
+[279.5s] A pipeline runner must ensure that no more progress can be made in the pipeline before advancing the state of the teststream.
+[286.5s] For streaming pipeline tests, we'll use Teststream to create a pipeline object that enables you to model the effect of element timings.
+[294.5s] Let's take a look at what this looks like in code.
+[297.5s] To use Teststream, you first create a Teststream instance.
+[301.5s] Then you add timestamped elements to it.
+[305.5s] You can manipulate the timestamps in the Teststream by adjusting the timestamp object and manipulate the position of the watermark using an instant object.
+[315.5s] Advancing the watermark to infinity closes all windows so that you can perform your windowed calculation and assert on the result.
+[324.5s] Teststream is supported by the Direct Runner and the Dataflow Runner. Use both to carry out your streaming pipeline tests.
+[332.5s] We can also test more complex streaming interactions.
+[336.5s] In this example, we're asserting on the presence of certain elements in particular panes of a window.
+[342.5s] We also ensure that for all the panes, none have less than three elements or more than five.

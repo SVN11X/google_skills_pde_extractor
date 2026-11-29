@@ -1,0 +1,153 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Hello, my name is Israeli Reith and I work as a strategic cloud engineer at Google.",
+      "start": 0.11,
+      "duration": 6.68
+    },
+    {
+      "text": "In this video you will learn the main concepts of Apache Bin and how to apply them to write",
+      "start": 6.79,
+      "duration": 5.3999999999999995
+    },
+    {
+      "text": "your own data processing pipelines.",
+      "start": 12.19,
+      "duration": 3.280000000000001
+    },
+    {
+      "text": "Let's start with the main concepts of Apache Bin.",
+      "start": 15.47,
+      "duration": 2.880000000000001
+    },
+    {
+      "text": "The genius of Bin is that it provides abstractions that unify traditional batch programming concepts",
+      "start": 18.35,
+      "duration": 6.439999999999998
+    },
+    {
+      "text": "and stream processing concepts.",
+      "start": 24.79,
+      "duration": 2.4400000000000013
+    },
+    {
+      "text": "Applying batch programming and stream processing is a big innovation in data engineering.",
+      "start": 27.23,
+      "duration": 5.48
+    },
+    {
+      "text": "The four main concepts are P-transforms, P-collections, Pipelines and Pipeline Runners.",
+      "start": 32.71,
+      "duration": 9.799999999999997
+    },
+    {
+      "text": "A pipeline identifies the data to be processed and the actions to be taken on the data.",
+      "start": 42.51,
+      "duration": 7.280000000000001
+    },
+    {
+      "text": "The data is held on a distributed data abstraction called a P-collection.",
+      "start": 49.79,
+      "duration": 5.759999999999998
+    },
+    {
+      "text": "The P-collection is immutable and it changes that happens when a pipeline receives one P-collection",
+      "start": 55.55,
+      "duration": 6.160000000000004
+    },
+    {
+      "text": "as input and creates a new P-collection as output.",
+      "start": 61.71,
+      "duration": 4.240000000000002
+    },
+    {
+      "text": "It doesn't change the incoming P-collection.",
+      "start": 65.95,
+      "duration": 2.719999999999999
+    },
+    {
+      "text": "The actions are contained in an abstraction called a P-transform.",
+      "start": 68.67,
+      "duration": 4.439999999999998
+    },
+    {
+      "text": "A P-transform handles input, transformation and output of the data.",
+      "start": 73.11,
+      "duration": 5.760000000000005
+    },
+    {
+      "text": "The data in a P-collection is passed along a graph from one P-transform to another.",
+      "start": 78.87,
+      "duration": 6.359999999999999
+    },
+    {
+      "text": "Pipeline Runners are analogous to container hosts such as Kubernetes Engine.",
+      "start": 85.23,
+      "duration": 5.959999999999994
+    },
+    {
+      "text": "The identical pipeline can be run on a local computer, in a virtual machine in the data",
+      "start": 91.19,
+      "duration": 4.560000000000002
+    },
+    {
+      "text": "center or in a service in the cloud such as Dataflow.",
+      "start": 95.75,
+      "duration": 4.799999999999997
+    },
+    {
+      "text": "The only differences are scale and access to platform-specific services, for instance",
+      "start": 100.55,
+      "duration": 6.1200000000000045
+    },
+    {
+      "text": "Google Cloud Storage.",
+      "start": 106.67,
+      "duration": 3.039999999999992
+    },
+    {
+      "text": "Immutable data is one of the key differences between batch programming and stream processing.",
+      "start": 109.71,
+      "duration": 5.680000000000007
+    },
+    {
+      "text": "The assumption in the bone-newman architecture was that data would be operated on and changed",
+      "start": 115.39,
+      "duration": 5.280000000000001
+    },
+    {
+      "text": "in place.",
+      "start": 120.67,
+      "duration": 1.6799999999999926
+    },
+    {
+      "text": "This was very memory efficient and this made sense when memory was expensive and scarce,",
+      "start": 122.35,
+      "duration": 6.640000000000015
+    },
+    {
+      "text": "so making a copy of data was expensive.",
+      "start": 128.99,
+      "duration": 3.3999999999999773
+    },
+    {
+      "text": "Nowadays, in distributed systems, immutable data where each transform results in a new",
+      "start": 132.39,
+      "duration": 7.0
+    },
+    {
+      "text": "copy means that there is no need to coordinate access control or sharing of the original",
+      "start": 139.39,
+      "duration": 5.600000000000023
+    },
+    {
+      "text": "ingested data, so it enables or at least simplifies distributed processing.",
+      "start": 144.99,
+      "duration": 5.199999999999989
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

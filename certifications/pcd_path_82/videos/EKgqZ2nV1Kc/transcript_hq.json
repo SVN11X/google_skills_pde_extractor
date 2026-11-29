@@ -1,0 +1,294 @@
+{
+  "language": "en",
+  "language_probability": 0.9997355341911316,
+  "segments": [
+    {
+      "text": "Google Cloud's Workflows platform can be used to implement the service orchestration pattern.",
+      "start": 0.08,
+      "duration": 4.96,
+      "avg_logprob": -0.1072,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "Workflows is a fully managed orchestration platform which acts as the central orchestrator",
+      "start": 5.6,
+      "duration": 5.6,
+      "avg_logprob": -0.1072,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "for the service orchestration pattern. You design and deploy workflows which orchestrate",
+      "start": 11.2,
+      "duration": 4.96,
+      "avg_logprob": -0.1072,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "Google Cloud services and API calls to build stateful, automated processes.",
+      "start": 16.16,
+      "duration": 4.88,
+      "avg_logprob": -0.1072,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "A workflow provides a central source of truth for the application flow.",
+      "start": 21.6,
+      "duration": 3.68,
+      "avg_logprob": -0.1072,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "Each execution of a workflow is logged and is observable, which makes it easier to understand the current state of the workflow and troubleshoot any issues.",
+      "start": 25.28,
+      "duration": 9.0,
+      "avg_logprob": -0.0996,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "A workflow can hold state, retry, pull, or wait for up to a year.",
+      "start": 34.28,
+      "duration": 6.0,
+      "avg_logprob": -0.0996,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "This flexibility allows for creation of long-running business processes.",
+      "start": 40.28,
+      "duration": 5.0,
+      "avg_logprob": -0.0996,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "Here's an example product ordering workflow.",
+      "start": 45.28,
+      "duration": 3.0,
+      "avg_logprob": -0.0996,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "The first step in the workflow process is to check the Firestore inventory database for availability of the ordered products.",
+      "start": 48.28,
+      "duration": 9.0,
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.0072
+    },
+    {
+      "text": "If the items are available, they are locked.",
+      "start": 57.28,
+      "duration": 3.0,
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.0072
+    },
+    {
+      "text": "The workflow follows one of two paths, depending on whether any of the items are out of stock.",
+      "start": 60.28,
+      "duration": 6.0,
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.0072
+    },
+    {
+      "text": "The out-of-stock Boolean condition is available throughout the workflow, and is also used at the end of the process.",
+      "start": 66.28,
+      "duration": 7.0,
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.0072
+    },
+    {
+      "text": "If every item in the order is available,",
+      "start": 73.28,
+      "duration": 2.22,
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "the workflow calls a Cloud Run function",
+      "start": 75.5,
+      "duration": 2.32,
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "to prepare the order confirmation message.",
+      "start": 77.82,
+      "duration": 3.1,
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "If one or more items is out of stock,",
+      "start": 80.92,
+      "duration": 2.04,
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "a Cloud Run service is triggered",
+      "start": 82.96,
+      "duration": 1.76,
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "to request more inventory from the relevant suppliers.",
+      "start": 84.72,
+      "duration": 3.36,
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "After the Cloud Run service is called,",
+      "start": 88.08,
+      "duration": 2.16,
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "a we're sorry message is prepared for the customer.",
+      "start": 90.24,
+      "duration": 2.84,
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "Next, the inventory and order details are updated",
+      "start": 94.34,
+      "duration": 3.06,
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "in the Firestore databases.",
+      "start": 97.4,
+      "duration": 1.52,
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "The customer is then sent an email",
+      "start": 99.94,
+      "duration": 1.6,
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "indicating whether the order was successful or not.",
+      "start": 101.54,
+      "duration": 2.64,
+      "avg_logprob": -0.0959,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "Finally, if one or more items is out of stock,",
+      "start": 105.08,
+      "duration": 2.66,
+      "avg_logprob": -0.0959,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "a Slack message is posted to notify the sales rep.",
+      "start": 107.74,
+      "duration": 2.72,
+      "avg_logprob": -0.0959,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "Each workflow execution, which handles a single transaction,",
+      "start": 111.84,
+      "duration": 3.44,
+      "avg_logprob": -0.0959,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "is logged for troubleshooting or tracing.",
+      "start": 115.28,
+      "duration": 2.24,
+      "avg_logprob": -0.0959,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "The workflow handles retries or exceptions thrown by APIs,",
+      "start": 118.58,
+      "duration": 3.5,
+      "avg_logprob": -0.0959,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "improving the reliability of the entire process.",
+      "start": 122.08,
+      "duration": 4.74,
+      "avg_logprob": -0.0959,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "Workflows is an excellent choice",
+      "start": 126.82,
+      "duration": 1.66,
+      "avg_logprob": -0.0959,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "when you want to chain HTTP-based microservices",
+      "start": 128.48,
+      "duration": 3.38,
+      "avg_logprob": -0.0959,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "into durable and stateful workflows.",
+      "start": 131.86,
+      "duration": 2.74,
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "Workflows lets you implement long running processes",
+      "start": 134.6,
+      "duration": 2.64,
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "and maintain observability for each execution.",
+      "start": 137.24,
+      "duration": 3.32,
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "Workflows is also a great choice for performing operations",
+      "start": 140.56,
+      "duration": 3.12,
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "on a set of items or batch data.",
+      "start": 143.68,
+      "duration": 2.7,
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "Robust error handling can guarantee",
+      "start": 146.38,
+      "duration": 1.98,
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "that each item is processed correctly.",
+      "start": 148.36,
+      "duration": 2.02,
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.0011
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

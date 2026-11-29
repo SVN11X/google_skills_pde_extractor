@@ -1,0 +1,806 @@
+{
+  "video_id": "zYerAL_nw2U",
+  "language": "en",
+  "segments": [
+    {
+      "text": "SPEAKER: Welcome to Developing\nApplications with Google Cloud--",
+      "start": 0.533,
+      "duration": 2.937
+    },
+    {
+      "text": "Foundations.",
+      "start": 3.47,
+      "duration": 1.201
+    },
+    {
+      "text": "Module 1-- Best Practices for\nCloud Application Development.",
+      "start": 4.671,
+      "duration": 5.072
+    },
+    {
+      "text": "Before we discuss the details\nof Google Cloud application",
+      "start": 9.743,
+      "duration": 2.969
+    },
+    {
+      "text": "development, we look at some\nbest practices for application",
+      "start": 12.712,
+      "duration": 3.37
+    },
+    {
+      "text": "development in the cloud.",
+      "start": 16.082,
+      "duration": 3.07
+    },
+    {
+      "text": "Applications that\nrun in the cloud",
+      "start": 19.152,
+      "duration": 2.002
+    },
+    {
+      "text": "must be built to\nhandle global reach.",
+      "start": 21.154,
+      "duration": 3.537
+    },
+    {
+      "text": "Your application should be\nresponsive and accessible",
+      "start": 24.691,
+      "duration": 3.07
+    },
+    {
+      "text": "to users across the world.",
+      "start": 27.761,
+      "duration": 2.969
+    },
+    {
+      "text": "Scalability and\nhigh availability--",
+      "start": 30.73,
+      "duration": 2.803
+    },
+    {
+      "text": "your application should be\nable to handle high traffic",
+      "start": 33.533,
+      "duration": 2.402
+    },
+    {
+      "text": "volumes reliably.",
+      "start": 35.935,
+      "duration": 1.869
+    },
+    {
+      "text": "The application architecture\nshould use the capabilities",
+      "start": 37.804,
+      "duration": 3.237
+    },
+    {
+      "text": "of the underlying cloud\nplatform to scale elastically",
+      "start": 41.041,
+      "duration": 3.47
+    },
+    {
+      "text": "in response to changes in load.",
+      "start": 44.511,
+      "duration": 2.669
+    },
+    {
+      "text": "Security-- your application and\nthe underlying infrastructure",
+      "start": 47.18,
+      "duration": 4.204
+    },
+    {
+      "text": "should implement\nsecurity best practices.",
+      "start": 51.384,
+      "duration": 3.27
+    },
+    {
+      "text": "Depending on the\nuse case, you might",
+      "start": 54.654,
+      "duration": 2.035
+    },
+    {
+      "text": "be required to\nisolate your user data",
+      "start": 56.689,
+      "duration": 2.336
+    },
+    {
+      "text": "in a specific region for\nsecurity and compliance reasons.",
+      "start": 59.025,
+      "duration": 4.505
+    },
+    {
+      "text": "Here are some best practices for\nmanaging your application code",
+      "start": 63.53,
+      "duration": 3.436
+    },
+    {
+      "text": "and environment.",
+      "start": 66.966,
+      "duration": 1.235
+    },
+    {
+      "text": "First, store your code in a code\nrepository in a version control",
+      "start": 68.201,
+      "duration": 4.705
+    },
+    {
+      "text": "system such as Git.",
+      "start": 72.906,
+      "duration": 2.202
+    },
+    {
+      "text": "Using a code\nrepository will enable",
+      "start": 75.108,
+      "duration": 2.235
+    },
+    {
+      "text": "you to track changes\nto your source code",
+      "start": 77.343,
+      "duration": 2.002
+    },
+    {
+      "text": "and set up systems for\ncontinuous integration",
+      "start": 79.345,
+      "duration": 2.903
+    },
+    {
+      "text": "and delivery.",
+      "start": 82.248,
+      "duration": 1.202
+    },
+    {
+      "text": "Second, do not store\nexternal dependencies",
+      "start": 83.45,
+      "duration": 3.069
+    },
+    {
+      "text": "such as JAR files\nor external packages",
+      "start": 86.519,
+      "duration": 2.836
+    },
+    {
+      "text": "in your code repository.",
+      "start": 89.355,
+      "duration": 2.002
+    },
+    {
+      "text": "Instead, depending on\nyour application platform,",
+      "start": 91.357,
+      "duration": 3.204
+    },
+    {
+      "text": "explicitly declare\nyour dependencies",
+      "start": 94.561,
+      "duration": 2.035
+    },
+    {
+      "text": "with their versions,\nand install them",
+      "start": 96.596,
+      "duration": 2.169
+    },
+    {
+      "text": "by using a dependency manager.",
+      "start": 98.765,
+      "duration": 3.17
+    },
+    {
+      "text": "For example, in a\nNode.js application,",
+      "start": 101.935,
+      "duration": 3.003
+    },
+    {
+      "text": "you can declare your application\ndependencies in a package.json",
+      "start": 104.938,
+      "duration": 3.837
+    },
+    {
+      "text": "file and later install them by\nusing the npm install command.",
+      "start": 108.775,
+      "duration": 4.705
+    },
+    {
+      "text": "Third, separate your\nconfiguration settings",
+      "start": 113.48,
+      "duration": 2.736
+    },
+    {
+      "text": "from your code.",
+      "start": 116.216,
+      "duration": 1.501
+    },
+    {
+      "text": "Do not store\nconfiguration settings",
+      "start": 117.717,
+      "duration": 1.835
+    },
+    {
+      "text": "as constants in\nyour source code.",
+      "start": 119.552,
+      "duration": 2.67
+    },
+    {
+      "text": "Instead, specify\nconfiguration settings",
+      "start": 122.222,
+      "duration": 2.469
+    },
+    {
+      "text": "as environment variables.",
+      "start": 124.691,
+      "duration": 2.035
+    },
+    {
+      "text": "Passing configuration by\nusing environment variables",
+      "start": 126.726,
+      "duration": 2.903
+    },
+    {
+      "text": "lets you modify settings\nbetween development, test,",
+      "start": 129.629,
+      "duration": 3.203
+    },
+    {
+      "text": "and production\nenvironments, which",
+      "start": 132.832,
+      "duration": 2.202
+    },
+    {
+      "text": "ensures that the tested\ncode is used in production.",
+      "start": 135.034,
+      "duration": 2.937
+    },
+    {
+      "text": "Instead of implementing\na monolithic application,",
+      "start": 138.838,
+      "duration": 2.903
+    },
+    {
+      "text": "consider implementing or\nrefactoring your application",
+      "start": 141.741,
+      "duration": 3.103
+    },
+    {
+      "text": "as a set of microservices.",
+      "start": 144.844,
+      "duration": 2.403
+    },
+    {
+      "text": "Most applications are changed\nsignificantly over time.",
+      "start": 147.247,
+      "duration": 3.403
+    },
+    {
+      "text": "In a monolithic application, the\ncode base might become bloated.",
+      "start": 150.65,
+      "duration": 3.937
+    },
+    {
+      "text": "It can be difficult to\ndetermine all code that",
+      "start": 154.587,
+      "duration": 2.536
+    },
+    {
+      "text": "needs to change when\nimplementing a new feature.",
+      "start": 157.123,
+      "duration": 3.57
+    },
+    {
+      "text": "Packages or components\nof the application",
+      "start": 160.693,
+      "duration": 2.069
+    },
+    {
+      "text": "can have tangled dependencies.",
+      "start": 162.762,
+      "duration": 2.369
+    },
+    {
+      "text": "The entire application must\nbe deployed and tested,",
+      "start": 165.131,
+      "duration": 3.303
+    },
+    {
+      "text": "even if a change is only made to\na small part of the code base.",
+      "start": 168.434,
+      "duration": 3.27
+    },
+    {
+      "text": "Monolithic applications\nincrease the effort and risk",
+      "start": 171.704,
+      "duration": 3.07
+    },
+    {
+      "text": "when feature changes\nand bug fixes are done.",
+      "start": 174.774,
+      "duration": 3.57
+    },
+    {
+      "text": "Microservices let you\nrestructure your application",
+      "start": 178.344,
+      "duration": 2.636
+    },
+    {
+      "text": "components in relation to\nyour business boundaries.",
+      "start": 180.98,
+      "duration": 3.437
+    },
+    {
+      "text": "Refactoring a monolithic\napplication into microservices",
+      "start": 184.417,
+      "duration": 3.337
+    },
+    {
+      "text": "may require significant\ntime and effort.",
+      "start": 187.754,
+      "duration": 2.469
+    },
+    {
+      "text": "But the benefits gained\ncan be worth the cost.",
+      "start": 190.223,
+      "duration": 2.602
+    },
+    {
+      "text": "The code base for each\nmicroservice is modular.",
+      "start": 192.825,
+      "duration": 3.037
+    },
+    {
+      "text": "It's easy to determine where\nthe code needs to be changed.",
+      "start": 195.862,
+      "duration": 4.071
+    },
+    {
+      "text": "Each service can\nbe updated, tested,",
+      "start": 199.933,
+      "duration": 2.569
+    },
+    {
+      "text": "and deployed independently\nwithout requiring its customers",
+      "start": 202.502,
+      "duration": 3.77
+    },
+    {
+      "text": "to change simultaneously.",
+      "start": 206.272,
+      "duration": 1.869
+    },
+    {
+      "text": "Each service can be\nscaled independently,",
+      "start": 208.141,
+      "duration": 2.102
+    },
+    {
+      "text": "depending on the load.",
+      "start": 210.243,
+      "duration": 1.868
+    },
+    {
+      "text": "Ensure that you evaluate the\ncosts and benefits of optimizing",
+      "start": 212.111,
+      "duration": 3.704
+    },
+    {
+      "text": "and converting a monolithic\napplication into one",
+      "start": 215.815,
+      "duration": 2.603
+    },
+    {
+      "text": "that uses a microservices\narchitecture.",
+      "start": 218.418,
+      "duration": 2.235
+    },
+    {
+      "text": "Remote operations can have\nunpredictable response times",
+      "start": 222.155,
+      "duration": 3.603
+    },
+    {
+      "text": "and can make your \napplications seem slow.",
+      "start": 225.758,
+      "duration": 2.102
+    },
+    {
+      "text": "Keep the operations that happen\nin the user thread at a minimum.",
+      "start": 229.062,
+      "duration": 3.87
+    },
+    {
+      "text": "Perform backend\noperations asynchronously.",
+      "start": 232.932,
+      "duration": 3.971
+    },
+    {
+      "text": "Use event-driven\nprocessing where possible.",
+      "start": 236.903,
+      "duration": 3.036
+    },
+    {
+      "text": "For example, if your application\nprocesses uploaded images,",
+      "start": 239.939,
+      "duration": 4.038
+    },
+    {
+      "text": "you can use a Cloud\nStorage bucket",
+      "start": 243.977,
+      "duration": 1.735
+    },
+    {
+      "text": "to store the uploaded images.",
+      "start": 245.712,
+      "duration": 2.168
+    },
+    {
+      "text": "You can then implement\na function or service",
+      "start": 247.88,
+      "duration": 2.069
+    },
+    {
+      "text": "in Cloud Run that is\ntriggered whenever",
+      "start": 249.949,
+      "duration": 2.136
+    },
+    {
+      "text": "a new image is uploaded.",
+      "start": 252.085,
+      "duration": 1.735
+    },
+    {
+      "text": "The function processes the\nimage and uploads the results",
+      "start": 254.821,
+      "duration": 3.069
+    },
+    {
+      "text": "to a different cloud\nstorage location.",
+      "start": 257.89,
+      "duration": 1.635
+    },
+    {
+      "text": "Design application components",
+      "start": 260.927,
+      "duration": 1.968
+    },
+    {
+      "text": "so that they are loosely\ncoupled at runtime.",
+      "start": 262.895,
+      "duration": 2.069
+    },
+    {
+      "text": "Tightly coupled components\ncan make an application",
+      "start": 265.365,
+      "duration": 2.269
+    },
+    {
+      "text": "less resilient to failures,\nspikes in traffic, ",
+      "start": 267.634,
+      "duration": 3.269
+    },
+    {
+      "text": "and changes to services.",
+      "start": 270.903,
+      "duration": 1.369
+    },
+    {
+      "text": "An event or message\nqueue can be used",
+      "start": 272.972,
+      "duration": 2.269
+    },
+    {
+      "text": "to implement loose coupling,\nperform asynchronous processing,",
+      "start": 275.241,
+      "duration": 3.937
+    },
+    {
+      "text": "and buffer requests\nif traffic spikes.",
+      "start": 279.178,
+      "duration": 2.87
+    },
+    {
+      "text": "You can use an Eventarc trigger\nas an event queue ",
+      "start": 282.048,
+      "duration": 3.203
+    },
+    {
+      "text": "or a Pub/Sub topic as \na message queue.",
+      "start": 285.251,
+      "duration": 2.202
+    },
+    {
+      "text": "The order and inventory\nservices are loosely coupled,",
+      "start": 287.92,
+      "duration": 3.404
+    },
+    {
+      "text": "which allows them to\noperate independently.",
+      "start": 291.324,
+      "duration": 1.969
+    },
+    {
+      "text": "In the context of HTTP API\npayloads, customers of HTTP APIs",
+      "start": 293.76,
+      "duration": 5.472
+    },
+    {
+      "text": "should bind loosely with\nthe publishers of the API.",
+      "start": 299.232,
+      "duration": 2.836
+    },
+    {
+      "text": "In the example,\nthe email service",
+      "start": 302.969,
+      "duration": 2.235
+    },
+    {
+      "text": "retrieves information\nabout each customer",
+      "start": 305.204,
+      "duration": 2.603
+    },
+    {
+      "text": "from the customer service.",
+      "start": 307.807,
+      "duration": 1.301
+    },
+    {
+      "text": "The customer service returns\nthe name, age, and email address",
+      "start": 309.809,
+      "duration": 3.67
+    },
+    {
+      "text": "of the customer in its payload.",
+      "start": 313.479,
+      "duration": 1.702
+    },
+    {
+      "text": "To send an email,\nthe email service",
+      "start": 315.915,
+      "duration": 2.469
+    },
+    {
+      "text": "should only reference the name\nand email fields in the payload.",
+      "start": 318.384,
+      "duration": 2.97
+    },
+    {
+      "text": "It should not attempt to bind\nwith all fields in the payload.",
+      "start": 321.988,
+      "duration": 3.003
+    },
+    {
+      "text": "This method of\nloosely binding fields",
+      "start": 325.892,
+      "duration": 2.335
+    },
+    {
+      "text": "allows the publisher\nto evolve the API",
+      "start": 328.227,
+      "duration": 2.603
+    },
+    {
+      "text": "and add fields to the payload\nin a backward-compatible manner.",
+      "start": 330.83,
+      "duration": 3.504
+    },
+    {
+      "text": "Implement application components\nso that they do not store state",
+      "start": 336.369,
+      "duration": 3.971
+    },
+    {
+      "text": "internally or share state.",
+      "start": 340.34,
+      "duration": 1.935
+    },
+    {
+      "text": "Accessing a shared state\nis a common bottleneck",
+      "start": 342.642,
+      "duration": 2.803
+    },
+    {
+      "text": "for scalability.",
+      "start": 345.445,
+      "duration": 0.867
+    },
+    {
+      "text": "Design each\napplication component",
+      "start": 346.679,
+      "duration": 2.336
+    },
+    {
+      "text": "so that it focuses on\ncompute tasks only.",
+      "start": 349.015,
+      "duration": 2.636
+    },
+    {
+      "text": "This approach allows you\nto use a worker pattern",
+      "start": 352.018,
+      "duration": 2.669
+    },
+    {
+      "text": "to add or remove additional\ninstances of the component",
+      "start": 354.687,
+      "duration": 3.771
+    },
+    {
+      "text": "for scalability.",
+      "start": 358.458,
+      "duration": 0.834
+    },
+    {
+      "text": "Application components\nshould start up quickly",
+      "start": 360.026,
+      "duration": 2.402
+    },
+    {
+      "text": "to enable efficient\nscaling and then shut",
+      "start": 362.428,
+      "duration": 2.403
+    },
+    {
+      "text": "down gracefully when they\nreceive a termination signal.",
+      "start": 364.831,
+      "duration": 2.969
+    },
+    {
+      "text": "For example, if traffic\nto your application",
+      "start": 368.835,
+      "duration": 2.936
+    },
+    {
+      "text": "can vary significantly,\nyou can use",
+      "start": 371.771,
+      "duration": 2.469
+    },
+    {
+      "text": "Cloud Run for your\napplication and scale capacity",
+      "start": 374.24,
+      "duration": 2.903
+    },
+    {
+      "text": "based on traffic.",
+      "start": 377.143,
+      "duration": 0.968
+    },
+    {
+      "text": "The Cloud Run services\nprocess the incoming requests",
+      "start": 379.011,
+      "duration": 3.371
+    },
+    {
+      "text": "but don't store or share state.",
+      "start": 382.382,
+      "duration": 1.634
+    },
+    {
+      "text": "So they can be shut down\neasily when traffic is reduced.",
+      "start": 384.283,
+      "duration": 3.037
+    },
+    {
+      "text": "Data should be persisted\nin a separate database,",
+      "start": 387.987,
+      "duration": 2.169
+    },
+    {
+      "text": "like Firestore.",
+      "start": 390.156,
+      "duration": 0.968
+    },
+    {
+      "text": "When accessing services and\nresources in a distributed system,",
+      "start": 391.524,
+      "duration": 3.77
+    },
+    {
+      "text": "applications need to\nbe resilient to temporary",
+      "start": 395.294,
+      "duration": 2.57
+    },
+    {
+      "text": "and long-lasting errors.",
+      "start": 397.864,
+      "duration": 1.468
+    },
+    {
+      "text": "Resources can sometimes\nbecome unavailable due",
+      "start": 399.732,
+      "duration": 2.703
+    },
+    {
+      "text": "to transient network errors.",
+      "start": 402.435,
+      "duration": 1.501
+    },
+    {
+      "text": "In this case, applications\nshould implement retry logic",
+      "start": 404.67,
+      "duration": 3.604
+    },
+    {
+      "text": "with exponential backoff\nand fail gracefully",
+      "start": 408.274,
+      "duration": 2.603
+    },
+    {
+      "text": "if the errors persist.",
+      "start": 410.877,
+      "duration": 1.401
+    },
+    {
+      "text": "Exponential backoff helps\nensure that applications",
+      "start": 413.079,
+      "duration": 3.07
+    },
+    {
+      "text": "don't make the problem worse\nby overloading the backend",
+      "start": 416.149,
+      "duration": 3.036
+    },
+    {
+      "text": "or network.",
+      "start": 419.185,
+      "duration": 0.734
+    },
+    {
+      "text": "The cloud client libraries retry\nfailed requests automatically.",
+      "start": 420.853,
+      "duration": 3.671
+    },
+    {
+      "text": "When services are down\nwith long-lasting errors,",
+      "start": 425.625,
+      "duration": 2.669
+    },
+    {
+      "text": "the application should\nnot generate traffic",
+      "start": 428.294,
+      "duration": 1.702
+    },
+    {
+      "text": "or waste CPU cycles attempting\nto retry the request.",
+      "start": 429.996,
+      "duration": 3.703
+    },
+    {
+      "text": "In this case,\napplications should",
+      "start": 434.4,
+      "duration": 1.769
+    },
+    {
+      "text": "implement a circuit breaker and\nhandle the failure gracefully.",
+      "start": 436.169,
+      "duration": 3.27
+    },
+    {
+      "text": "For errors that are\npropagated back to the user,",
+      "start": 439.839,
+      "duration": 2.603
+    },
+    {
+      "text": "consider degrading the\napplication gracefully",
+      "start": 442.442,
+      "duration": 2.202
+    },
+    {
+      "text": "instead of explicitly\ndisplaying the error message.",
+      "start": 444.644,
+      "duration": 2.769
+    },
+    {
+      "text": "For example, if the\nrecommendation engine is down,",
+      "start": 447.68,
+      "duration": 3.07
+    },
+    {
+      "text": "consider hiding the\nrecommendation section",
+      "start": 450.75,
+      "duration": 2.502
+    },
+    {
+      "text": "instead of displaying\nerror messages every time",
+      "start": 453.252,
+      "duration": 2.937
+    },
+    {
+      "text": "the page is displayed.",
+      "start": 456.189,
+      "duration": 1.301
+    }
+  ]
+}

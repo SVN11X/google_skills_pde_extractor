@@ -1,0 +1,323 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Hello there. My name is Omar Ismail, a solutions developer at Google Cloud.",
+      "start": 0.11,
+      "duration": 6.0
+    },
+    {
+      "text": "In this module, we talk about the different IAM roles, quotas and permissions required to run Dataflow.",
+      "start": 6.11,
+      "duration": 7.999999999999999
+    },
+    {
+      "text": "Google's batch and streaming analytics service based on Apache Beam.",
+      "start": 14.11,
+      "duration": 4.0
+    },
+    {
+      "text": "In this video, we learn how IAM provides access to the different Dataflow resources.",
+      "start": 18.11,
+      "duration": 7.0
+    },
+    {
+      "text": "You have your Beam Code and now you want to run it on Dataflow.",
+      "start": 25.11,
+      "duration": 4.0
+    },
+    {
+      "text": "Let us look at what happens when your Beam Code is submitted.",
+      "start": 29.11,
+      "duration": 4.0
+    },
+    {
+      "text": "When the pipeline is submitted, it is sent to two places.",
+      "start": 33.11,
+      "duration": 4.0
+    },
+    {
+      "text": "The SDK uploads your code to cloud storage and sends it to the Dataflow service.",
+      "start": 37.11,
+      "duration": 6.0
+    },
+    {
+      "text": "The Dataflow service does a few things.",
+      "start": 43.11,
+      "duration": 3.0
+    },
+    {
+      "text": "It validates and optimizes the pipeline.",
+      "start": 46.11,
+      "duration": 3.0
+    },
+    {
+      "text": "It creates the Compute Engine virtual machines in your project to run your code.",
+      "start": 49.11,
+      "duration": 5.0
+    },
+    {
+      "text": "It deploys the code to the VMs and it starts to gather monitoring information for display.",
+      "start": 54.11,
+      "duration": 6.0
+    },
+    {
+      "text": "When all that is done, the VMs will start running your code.",
+      "start": 60.11,
+      "duration": 5.0
+    },
+    {
+      "text": "At each of the stages we mentioned, user submission of code, Dataflow validating the pipeline and the VM running,",
+      "start": 65.11,
+      "duration": 7.0
+    },
+    {
+      "text": "IAM plays a role in determining whether to continue the process.",
+      "start": 72.11,
+      "duration": 5.0
+    },
+    {
+      "text": "We will briefly explain how IAM comes into play at each stage.",
+      "start": 77.11,
+      "duration": 5.0
+    },
+    {
+      "text": "Three credentials determine whether a Dataflow job can be launched.",
+      "start": 83.11,
+      "duration": 4.0
+    },
+    {
+      "text": "The first credential that is checked is the user role.",
+      "start": 87.11,
+      "duration": 4.0
+    },
+    {
+      "text": "When you submit a code, whether you are allowed to submit it is determined by the IAM role set to your account.",
+      "start": 91.11,
+      "duration": 7.0
+    },
+    {
+      "text": "On Google Cloud, your account is represented by your email address.",
+      "start": 98.11,
+      "duration": 4.0
+    },
+    {
+      "text": "For example, when I submit a Dataflow job, it is done via omar at mysuccessfulcompany.com.",
+      "start": 102.11,
+      "duration": 7.0
+    },
+    {
+      "text": "Three user roles can be assigned to each user or group.",
+      "start": 109.11,
+      "duration": 4.0
+    },
+    {
+      "text": "Each role is made up of a set of permissions that determine how much access each user or group has to the different Dataflow resources.",
+      "start": 113.11,
+      "duration": 10.0
+    },
+    {
+      "text": "The first role you can assign to a user or group is the Dataflow viewer role.",
+      "start": 123.11,
+      "duration": 5.000000000000014
+    },
+    {
+      "text": "If you want a user or group to be able to only view Dataflow jobs, assign them the Dataflow viewer role.",
+      "start": 128.11,
+      "duration": 8.0
+    },
+    {
+      "text": "This role prevents submitting, updating, and cancelling jobs.",
+      "start": 136.11,
+      "duration": 4.0
+    },
+    {
+      "text": "It allows users who have the role to only view Dataflow jobs either in the UI or by using the command line interface.",
+      "start": 140.11,
+      "duration": 9.0
+    },
+    {
+      "text": "The next role you can assign to a user or group is the Dataflow developer role.",
+      "start": 149.11,
+      "duration": 6.0
+    },
+    {
+      "text": "This role is ideal for a person who is responsible for managing pipelines that are running.",
+      "start": 155.11,
+      "duration": 5.0
+    },
+    {
+      "text": "For a job to run on Dataflow, the user must be able to submit the job to Dataflow,",
+      "start": 160.11,
+      "duration": 6.0
+    },
+    {
+      "text": "stage files to cloud storage, and view the available Compute Engine quota.",
+      "start": 166.11,
+      "duration": 6.0
+    },
+    {
+      "text": "If a user only has the Dataflow developer role, they can view and cancel jobs that are currently running,",
+      "start": 172.11,
+      "duration": 6.0
+    },
+    {
+      "text": "but they cannot create jobs because the role does not have permissions to stage the files and view the Compute Engine quota.",
+      "start": 178.11,
+      "duration": 8.0
+    },
+    {
+      "text": "You can use the Dataflow developer role as a building block to compose custom roles.",
+      "start": 186.11,
+      "duration": 5.0
+    },
+    {
+      "text": "For example, if you also want to be able to create pipelines, you can create a role that has the permissions from the Dataflow developer role",
+      "start": 191.11,
+      "duration": 9.0
+    },
+    {
+      "text": "plus the permissions required to stage files to a bucket and to view the Compute Engine quota.",
+      "start": 200.11,
+      "duration": 6.0
+    },
+    {
+      "text": "The last role you can assign to a user or group is the Dataflow admin role.",
+      "start": 206.11,
+      "duration": 5.0
+    },
+    {
+      "text": "You can use this role to provide a user or group with the minimum set of permissions that allow both creating and managing Dataflow jobs.",
+      "start": 211.11,
+      "duration": 9.0
+    },
+    {
+      "text": "The Dataflow admin role allows a user or group to interact with Dataflow and stage files in an existing cloud storage bucket",
+      "start": 220.11,
+      "duration": 9.0
+    },
+    {
+      "text": "and view the Compute Engine quota.",
+      "start": 229.11,
+      "duration": 3.0
+    },
+    {
+      "text": "The second credential Dataflow uses is the Dataflow service account.",
+      "start": 232.11,
+      "duration": 5.0
+    },
+    {
+      "text": "Dataflow uses the Dataflow service account to interact between your project and Dataflow.",
+      "start": 237.11,
+      "duration": 5.0
+    },
+    {
+      "text": "For example, to check project quota, to create worker instances on your behalf and to manage the job during job execution.",
+      "start": 242.11,
+      "duration": 9.0
+    },
+    {
+      "text": "When you run your pipeline on Dataflow, it uses the service account,",
+      "start": 251.11,
+      "duration": 5.0
+    },
+    {
+      "text": "service-projectnumber at DataflowServiceProducerProd.iam.gserviceaccount.com.",
+      "start": 256.11,
+      "duration": 8.0
+    },
+    {
+      "text": "This account is automatically created when the Dataflow API is enabled.",
+      "start": 264.11,
+      "duration": 5.0
+    },
+    {
+      "text": "It is assigned the Dataflow service agent role and has the necessary permissions to run a Dataflow job in your project.",
+      "start": 269.11,
+      "duration": 8.0
+    },
+    {
+      "text": "In our job overview diagram, the Dataflow service account is responsible for the interaction happening here between your project and Dataflow.",
+      "start": 277.11,
+      "duration": 10.0
+    },
+    {
+      "text": "The last credential used to run Dataflow jobs is the controller service account.",
+      "start": 287.11,
+      "duration": 6.0
+    },
+    {
+      "text": "The controller service account is assigned to the Compute Engine VMs to run your Dataflow pipeline.",
+      "start": 293.11,
+      "duration": 7.0
+    },
+    {
+      "text": "By default, workers use your project's Compute Engine default service account as the controller service account.",
+      "start": 300.11,
+      "duration": 7.0
+    },
+    {
+      "text": "This service account, project-number-computeatdeveloper.gservices.com,",
+      "start": 307.11,
+      "duration": 6.0
+    },
+    {
+      "text": "is automatically created when you enable the Compute Engine API for your project from the APIs page in the Google Cloud console.",
+      "start": 313.11,
+      "duration": 9.0
+    },
+    {
+      "text": "The Compute Engine default service account has broad access to your project's resources,",
+      "start": 322.11,
+      "duration": 6.0
+    },
+    {
+      "text": "which makes it easy to get started with Dataflow.",
+      "start": 328.11,
+      "duration": 3.0
+    },
+    {
+      "text": "However, for production workloads, we recommend that you create a new service account with only the roles and permissions that you need.",
+      "start": 331.11,
+      "duration": 8.0
+    },
+    {
+      "text": "At a minimum, your service account must have the Dataflow worker role",
+      "start": 339.11,
+      "duration": 4.0
+    },
+    {
+      "text": "and can be used by adding the service account email flag when launching a Dataflow pipeline.",
+      "start": 343.11,
+      "duration": 7.0
+    },
+    {
+      "text": "When using your own service account, you might also need to add additional roles to access different Google Cloud resources.",
+      "start": 350.11,
+      "duration": 7.0
+    },
+    {
+      "text": "For example, if your job reads from BigQuery, your service account must also have a role like the BigQuery data viewer role.",
+      "start": 357.11,
+      "duration": 9.0
+    },
+    {
+      "text": "Let us review.",
+      "start": 366.11,
+      "duration": 2.0
+    },
+    {
+      "text": "In our job overview diagram, where would the controller service account be?",
+      "start": 368.11,
+      "duration": 5.0
+    },
+    {
+      "text": "Here.",
+      "start": 373.11,
+      "duration": 2.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

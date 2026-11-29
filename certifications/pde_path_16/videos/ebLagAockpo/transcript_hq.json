@@ -1,0 +1,196 @@
+{
+  "language": "en",
+  "language_probability": 0.999945878982544,
+  "segments": [
+    {
+      "text": "The last security feature we look at is CMEK.",
+      "start": 0.05,
+      "duration": 3.26,
+      "avg_logprob": -0.1675,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "CMEK stands for Customer Managed Encryption Key.",
+      "start": 3.85,
+      "duration": 3.2,
+      "avg_logprob": -0.1675,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "During a Dataflow job's lifecycle, different storage locations are used to store data.",
+      "start": 7.99,
+      "duration": 5.24,
+      "avg_logprob": -0.1675,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "When a Dataflow job is created, a cloud storage bucket is used to store binary files containing pipeline code.",
+      "start": 13.97,
+      "duration": 6.5,
+      "avg_logprob": -0.1675,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "A cloud storage bucket is also used to temporarily store, export, or import data.",
+      "start": 20.73,
+      "duration": 6.06,
+      "avg_logprob": -0.1675,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "While the job is running, persistent disks attached to Dataflow workers are used for persistent disk-based shuffle and streaming state storage.",
+      "start": 27.77,
+      "duration": 9.04,
+      "avg_logprob": -0.1604,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "If a batch job is using Dataflow shuffle, the backend stores the batch pipeline state during execution.",
+      "start": 37.53,
+      "duration": 7.12,
+      "avg_logprob": -0.1604,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "If a job is using Dataflow streaming engine, the backend stores the streaming pipeline state during execution.",
+      "start": 44.65,
+      "duration": 7.68,
+      "avg_logprob": -0.1604,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "By default, when data is stored in any of these locations, a Google-managed key is used to encrypt the data.",
+      "start": 53.07,
+      "duration": 7.24,
+      "avg_logprob": -0.1593,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "CMEK allows you to encrypt data at rest using one of your symmetric keys stored in Google Cloud Key Management System.",
+      "start": 61.15,
+      "duration": 7.64,
+      "avg_logprob": -0.1593,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "This means that you can use CMEK in any of the data storage locations mentioned.",
+      "start": 69.13,
+      "duration": 5.18,
+      "avg_logprob": -0.1593,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "When your pipeline starts and the data is loaded into the worker memory, data keys used in key-based operations, such as windowing, grouping, and joining, will be decrypted using your CMEC keys.",
+      "start": 74.31,
+      "duration": 14.08,
+      "avg_logprob": -0.1538,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "For an additional layer of security, you can hash or transform the key.",
+      "start": 89.11,
+      "duration": 4.38,
+      "avg_logprob": -0.1538,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "Job metadata is encrypted with Google Encryption.",
+      "start": 94.45,
+      "duration": 2.88,
+      "avg_logprob": -0.1538,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "Job metadata includes the following.",
+      "start": 98.37,
+      "duration": 2.2,
+      "avg_logprob": -0.1538,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "user-supplied data such as job names, job parameter values, and pipeline graphs,",
+      "start": 100.57,
+      "duration": 5.46,
+      "avg_logprob": -0.1835,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "and system-generated data such as job IDs and IP addresses of workers.",
+      "start": 106.59,
+      "duration": 5.16,
+      "avg_logprob": -0.1835,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "Using CMEC requires both the Dataflow service account and the controller agent service account",
+      "start": 112.85,
+      "duration": 6.22,
+      "avg_logprob": -0.1835,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "to have the cloud KMS crypto key encryptor-decryptor role.",
+      "start": 119.07,
+      "duration": 5.16,
+      "avg_logprob": -0.1835,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "To use CMEC, two flags need to be specified.",
+      "start": 124.93,
+      "duration": 3.34,
+      "avg_logprob": -0.1835,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "First, specify the cloud storage path for Dataflow to stage temporary files created during the execution of the pipeline using the temp location flag.",
+      "start": 128.95,
+      "duration": 9.74,
+      "avg_logprob": -0.1329,
+      "no_speech_prob": 0.0156
+    },
+    {
+      "text": "Second, specify the location of the key in Google's key management service using the Dataflow KMS key flag.",
+      "start": 139.17,
+      "duration": 8.34,
+      "avg_logprob": -0.1329,
+      "no_speech_prob": 0.0156
+    },
+    {
+      "text": "When you launch a job that uses CMEC, the region for your key and the regional endpoint for your Dataflow job must be the same.",
+      "start": 148.03,
+      "duration": 8.46,
+      "avg_logprob": -0.1329,
+      "no_speech_prob": 0.0156
+    },
+    {
+      "text": "Global or multi-regional keys will not work.",
+      "start": 157.17,
+      "duration": 3.08,
+      "avg_logprob": -0.1258,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "The bucket selected to temporarily store data must also be in the same region as the key.",
+      "start": 160.53,
+      "duration": 6.64,
+      "avg_logprob": -0.1258,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "If you override the pipeline's worker region or zone to a different region than the region associated with your keys, regional keys will not work.",
+      "start": 167.91,
+      "duration": 8.86,
+      "avg_logprob": -0.1258,
+      "no_speech_prob": 0.0008
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

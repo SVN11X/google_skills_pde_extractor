@@ -1,0 +1,16 @@
+[0.0s] In this video, we look at the Dataflow Shuffle service.
+[3.8s] A Shuffle is a Dataflow-based operation behind transforms such as Group IKey,
+[8.2s] Co-Group IKey, and Combine. The Dataflow Shuffle operation partitions in groups
+[13.6s] Data by Key in a scalable, efficient, full-tolerant manner.
+[17.6s] Currently, Dataflow uses a Shuffle implementation that runs entirely on
+[21.5s] worker virtual machines and consumes worker CPU, memory and persistent disk storage.
+[27.5s] The service-based Dataflow Shuffle feature, available for batch pipelines only,
+[31.9s] moves the Shuffle operations out of the worker VMs and into the Dataflow service backend.
+[37.1s] With the Dataflow Shuffle service, you will have faster execution time of batch pipelines for the
+[42.3s] majority of the job types. The worker nodes will benefit from a reduction in consumed CPU,
+[48.4s] memory and persistent disk storage resources. And your pipelines will have better auto-scaling,
+[54.1s] because the worker nodes VMs no longer hold any Shuffle data and can therefore be scaled down earlier.
+[60.6s] Also, because of the service, you will get better full-tolerance.
+[64.4s] An unhealthy VM holding Dataflow Shuffle data will not cause the entire job to fail,
+[69.4s] which would happen without the feature. See the Dataflow official documentation to
+[74.6s] learn how to enable the Dataflow Shuffle service for your batch pipelines.

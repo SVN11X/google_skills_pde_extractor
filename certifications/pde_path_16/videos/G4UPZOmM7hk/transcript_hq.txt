@@ -1,0 +1,55 @@
+[0.0s] In the previous lesson, you learned how to use Gemini in BigQuery with SQL.
+[5.5s] In this lesson, Tate wants to demonstrate how to write Python to perform similar tasks.
+[11.5s] BigQuery integrates Colab Enterprise Notebooks, enabling developers to use Python directly within
+[17.6s] BigQuery without switching to a separate development environment. How do you decide
+[22.9s] between using SQL queries or Python notebooks besides personal preferences?
+[27.9s] Similarities
+[29.8s] Both methods can accomplish similar tasks in BigQuery.
+[34.2s] They both have the features offered by Google Cloud and BigQuery,
+[38.3s] such as code assistance with Gemini, autocomplete, and code management.
+[43.2s] Despite their similarities, each tool has its own unique advantages.
+[47.8s] Skillset
+[48.5s] SQL queries
+[50.1s] SQL-only users
+[51.7s] Python notebook
+[53.2s] Python users can also code in SQL with the imported BigQuery library.
+[59.1s] Flexibility
+[59.8s] Python offers greater flexibility with extensive libraries.
+[64.6s] Workflow automation
+[65.6s] Python has more control for end-to-end workflow automation.
+[70.8s] Performance
+[71.4s] SQL is highly optimized for large-scale data processing.
+[77.0s] Recommendation
+[78.0s] SQL for straightforward data analysis.
+[81.5s] Python for complex tasks and pipeline automation.
+[85.5s] Combine both in a Python notebook for data analysis and pipeline automation.
+[91.5s] Let's dive into the code.
+[93.5s] After installing the required packages, the first step is to import the Python libraries you use.
+[100.5s] From google.cloud, import BigQuery for querying data.
+[105.5s] from google.cloud import storage for uploading downloading and managing files in google cloud
+[111.9s] storage from vertexai.generative underscore models import generative model for interacting
+[119.3s] with gen ai models and import part for accessing a section of the input or output for a gen ai model
+[126.6s] import other libraries if needed like mathplotlib.pyplot as plt for data visualization
+[133.6s] You can use similar SQL code from the previous lab to build a dataset, create remote models, and analyze sentiment in the Python notebook.
+[143.7s] Tate wants to demonstrate a new task, audio analysis, by trying Gemini Flash, a new member of the Gemini family.
+[151.2s] First, create the model of Gemini Flash.
+[154.3s] Second, prompt to convert audio to scripts, summarize, decide sentiment, and generate a response.
+[161.1s] And yes, you can do all these in one prompt. Make sure to draft the prompt as specific, clear, and concise as possible.
+[170.0s] Finally, use the function mode.generateUnderscoreContent to get the results and save them in a JSON file.
+[177.5s] The result contains the transcript, summary, sentiment, and response as key value pairs in a JSON file.
+[185.2s] Recap time.
+[186.2s] In this course, you joined Diane, Tate, and Bea on their journey to solve a business challenge.
+[193.0s] They showed you how to manage customer relationships efficiently and at scale.
+[197.9s] They unlocked the secret workflow and chose Gemini Models and BigQuery on Google Cloud as their development tools.
+[205.3s] They followed a two-stage journey, model creation and model use, when they developed the AI application in BigQuery.
+[212.8s] To create a model, they use the SQL statement createModel.
+[218.2s] The specific syntax of this statement varies depending on the type of model being created,
+[223.2s] such as local, remote, or imported models.
+[226.9s] When it comes to using a generative AI model, they had several options,
+[231.3s] with ml.generate underscore text being the primary one.
+[235.4s] They specified the prompt and adjusted a few hyperparameters to tune the results as needed.
+[240.4s] It's time for an exciting Python adventure in BigQuery.
+[244.4s] Let's dive into a hands-on lab using the Gemini models
+[248.4s] to analyze customer reviews and gain valuable insights.
+[252.4s] We hope you enjoyed this course.
+[254.4s] Be sure to check out other Google Cloud courses for continued learning.

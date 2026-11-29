@@ -1,0 +1,27 @@
+[0.3s] We've explored the Dataflow UI and its monitoring capabilities.
+[4.0s] Let's look at how Cloud Monitoring Metrics Explorer can be used with Dataflow.
+[8.5s] Cloud Monitoring Metrics Explorer is the sync into which all the Dataflow metrics we've seen are exported.
+[15.6s] You can explore Dataflow metrics using the Metrics Explorer and build custom dashboards to view them.
+[21.1s] The available metrics range from plotting the job status to custom metrics that you create.
+[26.8s] Here is an example of a custom dashboard using Cloud Monitoring.
+[30.6s] This dashboard shows the data watermark lag across all pipelines that start with a specific name.
+[36.5s] What other metrics can be used?
+[38.5s] It depends on what you want to measure.
+[40.5s] Some metrics that can be used are shown on this page.
+[43.5s] For example, if you want to see if your job failed, set is failed to greater than zero and filter by job name.
+[50.0s] If you want to see if a dependency is failing, set up a counter to measure the number of times the dependency is called
+[56.0s] and plot the results using the user counter metric.
+[59.5s] You may have noticed that most of the graphs we looked at had a create alerting policy button.
+[65.2s] Cloud Monitoring gives you the ability to create alerts and be notified when a certain metric crosses a specific threshold.
+[72.6s] Where can this be useful?
+[74.1s] In streaming pipelines, if an element fails to get processed, it is retried indefinitely.
+[79.1s] Streaming pipelines have no concept of failure unless you specifically cancel or drain the job.
+[84.7s] You can catch indefinite retries by setting an alert if system latency increases over a predefined value.
+[91.2s] Every time an alert is triggered, an incident and a corresponding event are created.
+[95.8s] If you specified a notification mechanism in the alert, such as an email or SMS, you will also receive a notification.
+[103.3s] The alerting policies provided are on a per pipeline basis,
+[106.9s] but you can build your own custom alerting policy grouping more than one pipeline using Cloud Monitoring.
+[113.5s] This is the end of this module.
+[115.3s] You should now be able to navigate the Dataflow Job Details UI,
+[120.1s] interpret job metric graphs to diagnose pipeline regressions,
+[124.2s] and set up alerts on Dataflow jobs using Cloud Monitoring.

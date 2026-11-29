@@ -1,0 +1,77 @@
+[0.1s] The other page available on the Dataflow UI is the Job Metrics tab.
+[5.0s] This shows us time series data for our job.
+[9.1s] This page varies between batch and streaming.
+[12.1s] Let's look at the job metrics for the BigQuery to TensorFlow records batch pipeline we ran earlier.
+[19.1s] The first graph shows the number of workers that ran across the lifetime of the job with auto-scaling enabled.
+[25.1s] At certain points during the job, we can see that the Dataflow service decided that more workers were needed to increase the job throughput.
+[34.0s] The green line shows how many workers are needed, and the blue line shows the current number of workers.
+[40.0s] There will be a small time gap between the two as each new worker needs time to spin up and for work to be assigned to it.
+[48.0s] The second graph shows the throughput for each sub-step versus time.
+[54.0s] Recall that your beam steps are made up of sub-steps, and here we see the throughput of each one.
+[60.0s] In the Job Graph tab, we discussed how batch pipelines do not run all the steps concurrently.
+[66.0s] We can see that on this graph here.
+[69.0s] The first hump shows the records being read, and the second one shows the records being partitioned and saved to Google Cloud Storage.
+[77.0s] The third graph shows each CPU's utilization percentage.
+[82.0s] In our job run, we see that all workers reach near 100% CPU utilization.
+[88.0s] A healthy pipeline should have all the workers running at around the same CPU utilization rate.
+[94.0s] If you see that a couple of your workers are running at 100% and the rest of the workers have low utilization,
+[100.0s] your pipeline is likely unhealthy and suffering from an uneven distribution of workload.
+[106.0s] Some beam operations, like group by key, cannot be split across workers.
+[111.0s] Each worker will be assigned a range of keys to group.
+[114.0s] If your data is heavily skewed, one worker could end up doing all the work while the others do nothing.
+[121.0s] On the CPU utilization graph, we see this as a couple of workers having a high CPU utilization while the others have low CPU utilization.
+[131.0s] The last graph in batch pipelines is the worker error log count.
+[135.0s] As the name suggests, this shows the number of log entries from the workers that had a level of error.
+[141.0s] In batch jobs, if processing an element fails four times in a row, the whole batch pipeline fails.
+[148.0s] Let us now look at a streaming pipeline's job metrics page.
+[152.0s] This is for a pipeline, Iran, that reads from PubSub and syncs to BigQuery.
+[157.0s] Just like batch pipelines, there are graphs for autoscaling, throughput, CPU utilization, and worker error log count.
+[165.0s] In addition to these graphs, there are a few graphs for streaming jobs.
+[169.0s] Let us start with the first two, the data freshness and system latency graphs.
+[174.0s] These graphs are great to measure the health of a streaming pipeline.
+[179.0s] The data freshness graph shows the difference between real time and the output watermark.
+[185.0s] The output watermark is a timestamp where any timestamp prior to the watermark is nearly guaranteed to have been processed.
+[193.0s] For example, if the current time is 9.26 a.m. and the data freshness graph's value at that time is six minutes,
+[201.0s] that means that all elements with a timestamp of 9.20 a.m. or earlier have arrived and have been processed by the pipeline.
+[211.3s] The system latency graph shows how long it takes elements to go through the pipeline.
+[216.3s] If the pipeline is blocked at any stage, the latency will increase.
+[220.3s] For example, imagine our pipeline reads from PubSub, does some beam transformation on the elements, then syncs them into Spanner.
+[228.3s] Suddenly, Spanner goes down for five minutes.
+[231.3s] When this happens, PubSub won't receive confirmation from Dataflow that an element has been sunk into Spanner.
+[238.3s] This confirmation is needed for PubSub to delete that element.
+[242.3s] As there is no confirmation, the system latency and data freshness graphs will both rise to five minutes.
+[248.3s] Once the Spanner service comes back, all the elements will be written into Spanner and Dataflow will confirm that with PubSub,
+[256.3s] returning the system latency and data freshness graphs to normal.
+[261.3s] In addition to the data freshness and system latency graphs,
+[264.3s] streaming jobs can also have an input and output metrics at the bottom of the metrics page.
+[269.3s] Input metrics and output metrics are displayed if your streaming Dataflow job has read or written records using PubSub.
+[276.3s] In my case, I only had PubSub as an input, so I can only see input metrics.
+[283.3s] If I have more than one PubSub source or sync, I can view the metrics of any one of them by clicking on the dropdown
+[290.3s] and choosing the PubSub source or sync I want.
+[293.3s] In my case, I only have one PubSub source, and that is my subscription, named DataflowFun.
+[300.3s] The first graph we talk about is the request per second graph.
+[304.3s] Request per seconds is the rate of API requests to read or write data by the source or sync over time.
+[310.3s] If this rate drops to zero or decreases significantly for an extended period relative to your expected behavior,
+[317.3s] then the pipeline might be blocked performing certain operations, or there is no data to read.
+[323.3s] If this happens, you should review steps that have a high system watermark to see where the blockage is happening.
+[329.3s] Also, examine the worker logs for errors or indications that slow processing is occurring.
+[337.3s] The second graph is the response errors per seconds by error type graph.
+[342.3s] Response errors per second by type error is the rate of failed API requests to read or write data by the source or sync over time.
+[352.3s] If errors occur frequently and repeatedly, see what they are and cross-reference them to the specific error code documentation on PubSub error codes.
+[362.3s] For all pipelines, you can restrict the timeline for the graphs and logs using the time selector tool.
+[370.6s] Right now, I have a job that has been running for a few hours. How do I focus on a specific time interval?
+[376.6s] This is where the time selector tool comes in, and I'll show you how to use it.
+[380.6s] Open the time selector tool by pressing on the button showing the current time range selected.
+[386.6s] This will open a drop-down menu.
+[388.6s] You can select a time range for the charts and logs ranging from hours to the maximum lifetime of the pipeline.
+[395.6s] You can even choose a custom time range by setting the start and end time you want to view.
+[400.6s] Let's click the max time for the pipeline to see how the graphs change across the pipeline's entire time,
+[406.6s] and press apply to see the change. Keep an eye on the data freshness and system latency graphs.
+[412.6s] At the beginning of our run, the pipeline had a lot of data to read.
+[416.6s] If I bring the cursor near the peak of the data freshness graph,
+[420.6s] we can see the pipeline was approximately 16 hours behind wall time when it started.
+[425.6s] This is because I first sent data to a PubSub subscription for 16 hours before starting the pipeline.
+[431.6s] If I want to zoom into a specific time period from the graph,
+[434.6s] I press on the start point I am interested in and drag and hold to the end of the time period I am interested in.
+[441.6s] Once I release the pointer, all the graphs will be zoomed in to the time range highlighted.
+[446.6s] If I want to exit the zoomed view, I press on the reset zoom button at the top.

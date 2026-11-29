@@ -1,0 +1,805 @@
+{
+  "language": "en",
+  "language_probability": 0.8276808261871338,
+  "segments": [
+    {
+      "text": "With Windows, you decide where you put the message.",
+      "start": 0.48,
+      "duration": 3.52,
+      "avg_logprob": -0.1456,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "But you now need to make another additional decision.",
+      "start": 4.0,
+      "duration": 3.14,
+      "avg_logprob": -0.1456,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "When is the window going to emit the results?",
+      "start": 7.14,
+      "duration": 3.14,
+      "avg_logprob": -0.1456,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "At the first glance, you may decide just to emit the results when the window closes.",
+      "start": 10.28,
+      "duration": 4.36,
+      "avg_logprob": -0.1456,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "This is very intuitive if you have fixed windows.",
+      "start": 14.64,
+      "duration": 3.5,
+      "avg_logprob": -0.1456,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "But in other situations, like session windows, it might not be so obvious.",
+      "start": 18.14,
+      "duration": 4.88,
+      "avg_logprob": -0.1456,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "In addition to this, you will also receive late data, so you need to decide how to trigger",
+      "start": 23.02,
+      "duration": 4.7,
+      "avg_logprob": -0.1456,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "output in the case of late data. But how is late data defined? If you are windowing by event time,",
+      "start": 27.72,
+      "duration": 7.2,
+      "avg_logprob": -0.0722,
+      "no_speech_prob": 0.0065
+    },
+    {
+      "text": "your messages will be within the boundaries of the window. How do you decide if a message is late?",
+      "start": 34.92,
+      "duration": 5.84,
+      "avg_logprob": -0.0722,
+      "no_speech_prob": 0.0065
+    },
+    {
+      "text": "Or that you have waited long enough for late data? This is where the concept of a watermark",
+      "start": 40.76,
+      "duration": 6.48,
+      "avg_logprob": -0.0722,
+      "no_speech_prob": 0.0065
+    },
+    {
+      "text": "becomes useful. Let's focus on how windows work when there is no latency and no late data.",
+      "start": 47.24,
+      "duration": 6.56,
+      "avg_logprob": -0.0722,
+      "no_speech_prob": 0.0065
+    },
+    {
+      "text": "In an ideal world, if there were no latency and everything was instantaneous,",
+      "start": 54.36,
+      "duration": 4.72,
+      "avg_logprob": -0.0896,
+      "no_speech_prob": 0.0108
+    },
+    {
+      "text": "then these fixed time windows would just flash at the close of the window.",
+      "start": 59.08,
+      "duration": 4.16,
+      "avg_logprob": -0.0896,
+      "no_speech_prob": 0.0108
+    },
+    {
+      "text": "At the very microsecond that the time H2 begins, a one-minute window terminates",
+      "start": 63.24,
+      "duration": 7.12,
+      "avg_logprob": -0.0896,
+      "no_speech_prob": 0.0108
+    },
+    {
+      "text": "and flashes all the data. But this is only if there is no latency.",
+      "start": 70.36,
+      "duration": 4.32,
+      "avg_logprob": -0.0896,
+      "no_speech_prob": 0.0108
+    },
+    {
+      "text": "But in the real world, in streaming pipelines, the order of our data will be altered.",
+      "start": 75.56,
+      "duration": 5.6,
+      "avg_logprob": -0.0896,
+      "no_speech_prob": 0.0108
+    },
+    {
+      "text": "Even if you receive data in perfect order when it is processed in the pipeline in a distributed",
+      "start": 81.88,
+      "duration": 5.44,
+      "avg_logprob": -0.0919,
+      "no_speech_prob": 0.017
+    },
+    {
+      "text": "system, different messages will take different processing times, and that order will be lost.",
+      "start": 87.32,
+      "duration": 5.6,
+      "avg_logprob": -0.0919,
+      "no_speech_prob": 0.017
+    },
+    {
+      "text": "How can you decide that the window can be closed if the data is out of order?",
+      "start": 93.56,
+      "duration": 5.2,
+      "avg_logprob": -0.0919,
+      "no_speech_prob": 0.017
+    },
+    {
+      "text": "How can you be sure that no further and ordered messages will be received?",
+      "start": 98.76,
+      "duration": 3.76,
+      "avg_logprob": -0.0919,
+      "no_speech_prob": 0.017
+    },
+    {
+      "text": "In streaming pipelines, there are two dimensions of time. The relationship between the two",
+      "start": 104.04,
+      "duration": 5.12,
+      "avg_logprob": -0.0919,
+      "no_speech_prob": 0.017
+    },
+    {
+      "text": "defines what is called the watermark. The watermark is the relationship between the",
+      "start": 109.16,
+      "duration": 5.44,
+      "avg_logprob": -0.0731,
+      "no_speech_prob": 0.0327
+    },
+    {
+      "text": "processing timestamp and the event timestamp. The processing timestamp is the moment the message",
+      "start": 114.6,
+      "duration": 6.0,
+      "avg_logprob": -0.0731,
+      "no_speech_prob": 0.0327
+    },
+    {
+      "text": "arrives at the pipeline. Ideally, both should be the same with no delays. However,",
+      "start": 120.6,
+      "duration": 6.72,
+      "avg_logprob": -0.0731,
+      "no_speech_prob": 0.0327
+    },
+    {
+      "text": "this rarely happens. There are always delays, latencies and so on. Any message that arrives",
+      "start": 128.36,
+      "duration": 5.76,
+      "avg_logprob": -0.0731,
+      "no_speech_prob": 0.0327
+    },
+    {
+      "text": "before the watermark is said to be early. This happens too. If it arrives right after at the",
+      "start": 134.12,
+      "duration": 6.56,
+      "avg_logprob": -0.1146,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "watermark, it's said to be on time. And if it arrives later, then it is late data.",
+      "start": 140.68,
+      "duration": 6.48,
+      "avg_logprob": -0.1146,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "So the watermark is what defines whether a message is early or late.",
+      "start": 147.16,
+      "duration": 4.0,
+      "avg_logprob": -0.1146,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "The watermark cannot be calculated because it depends on messages we have not yet seen.",
+      "start": 151.72,
+      "duration": 4.8,
+      "avg_logprob": -0.1146,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "So Dataflow estimates the watermark as the oldest time stamp waiting to be processed.",
+      "start": 157.08,
+      "duration": 5.36,
+      "avg_logprob": -0.1146,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "This estimation is continuously updated with every new message that is received.",
+      "start": 163.32,
+      "duration": 4.56,
+      "avg_logprob": -0.0648,
+      "no_speech_prob": 0.0151
+    },
+    {
+      "text": "Now, why do you need to keep two dimensions of time and a watermark definition?",
+      "start": 168.84,
+      "duration": 4.88,
+      "avg_logprob": -0.0648,
+      "no_speech_prob": 0.0151
+    },
+    {
+      "text": "Let's see how watermarks help decide when a window is complete",
+      "start": 174.44,
+      "duration": 3.76,
+      "avg_logprob": -0.0648,
+      "no_speech_prob": 0.0151
+    },
+    {
+      "text": "and you can proceed with your calculations.",
+      "start": 178.2,
+      "duration": 2.8,
+      "avg_logprob": -0.0648,
+      "no_speech_prob": 0.0151
+    },
+    {
+      "text": "In a real-world setting, data will always arrive with some lag time.",
+      "start": 182.68,
+      "duration": 4.4,
+      "avg_logprob": -0.0648,
+      "no_speech_prob": 0.0151
+    },
+    {
+      "text": "This lag time is the difference between when the data was expected",
+      "start": 187.08,
+      "duration": 3.84,
+      "avg_logprob": -0.0648,
+      "no_speech_prob": 0.0151
+    },
+    {
+      "text": "and when the data is actually arriving. This deviation from the ideal expectation is what",
+      "start": 190.92,
+      "duration": 5.28,
+      "avg_logprob": -0.0946,
+      "no_speech_prob": 0.0128
+    },
+    {
+      "text": "we call the watermark. Data4 will keep track of the lag of every message, and will try to predict",
+      "start": 196.2,
+      "duration": 6.32,
+      "avg_logprob": -0.0946,
+      "no_speech_prob": 0.0128
+    },
+    {
+      "text": "the value of the watermark lag in the future. When the timestamp of the last message is after",
+      "start": 202.52,
+      "duration": 6.8,
+      "avg_logprob": -0.0946,
+      "no_speech_prob": 0.0128
+    },
+    {
+      "text": "or at the value of the watermark, then it means that the window can be considered complete.",
+      "start": 209.32,
+      "duration": 5.2,
+      "avg_logprob": -0.0946,
+      "no_speech_prob": 0.0128
+    },
+    {
+      "text": "Any message received after this moment will be considered late.",
+      "start": 215.32,
+      "duration": 4.08,
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.0179
+    },
+    {
+      "text": "In this example, data 1 is late, because it is arriving much later than",
+      "start": 220.2,
+      "duration": 5.12,
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.0179
+    },
+    {
+      "text": "when it was expected. That is, it is arriving much later than the watermark.",
+      "start": 225.32,
+      "duration": 4.0,
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.0179
+    },
+    {
+      "text": "So data is only late when it is compared to the watermark. It doesn't make sense to talk about",
+      "start": 230.6,
+      "duration": 4.56,
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.0179
+    },
+    {
+      "text": "late data unless we have a watermark. DataFlow will wait until the watermark is",
+      "start": 235.16,
+      "duration": 5.28,
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.0179
+    },
+    {
+      "text": "trespass to close the window. It actually waits for some additional time, as a form of buffer.",
+      "start": 240.44,
+      "duration": 5.2,
+      "avg_logprob": -0.1145,
+      "no_speech_prob": 0.0111
+    },
+    {
+      "text": "But after that, the window is flashed and the result is emitted.",
+      "start": 246.2,
+      "duration": 3.44,
+      "avg_logprob": -0.1145,
+      "no_speech_prob": 0.0111
+    },
+    {
+      "text": "Any message coming after this moment will be considered late.",
+      "start": 250.36,
+      "duration": 3.6,
+      "avg_logprob": -0.1145,
+      "no_speech_prob": 0.0111
+    },
+    {
+      "text": "You will need to make a decision about what to do with late data.",
+      "start": 254.84,
+      "duration": 3.2,
+      "avg_logprob": -0.1145,
+      "no_speech_prob": 0.0111
+    },
+    {
+      "text": "The default behavior is to drop late data. But as you will see in the triggers section,",
+      "start": 258.04,
+      "duration": 6.16,
+      "avg_logprob": -0.1145,
+      "no_speech_prob": 0.0111
+    },
+    {
+      "text": "you can choose to wait for late data and emit results again if there are any late messages.",
+      "start": 264.2,
+      "duration": 5.44,
+      "avg_logprob": -0.1145,
+      "no_speech_prob": 0.0111
+    },
+    {
+      "text": "When you run a streaming pipeline in Dataflow, the job metrics page in Dataflow contains some details about the watermark values.",
+      "start": 270.44,
+      "duration": 7.0,
+      "avg_logprob": -0.0875,
+      "no_speech_prob": 0.0369
+    },
+    {
+      "text": "The data freshness metric is actually related to the watermark of your input data.",
+      "start": 277.44,
+      "duration": 5.0,
+      "avg_logprob": -0.0875,
+      "no_speech_prob": 0.0369
+    },
+    {
+      "text": "When you are processing fresh data, the data freshness metric value decreases when the window is closed, and those messages are considered now fully processed.",
+      "start": 282.44,
+      "duration": 10.0,
+      "avg_logprob": -0.0875,
+      "no_speech_prob": 0.0369
+    },
+    {
+      "text": "Data has not waited until it starts being processed by Dataflow.",
+      "start": 292.44,
+      "duration": 5.0,
+      "avg_logprob": -0.0875,
+      "no_speech_prob": 0.0369
+    },
+    {
+      "text": "In these situations, the watermark will be close to real time.",
+      "start": 297.44,
+      "duration": 5.0,
+      "avg_logprob": -0.1051,
+      "no_speech_prob": 0.0222
+    },
+    {
+      "text": "Data freshness is the difference between real time and the timestamp of the oldest message waiting to be processed.",
+      "start": 302.44,
+      "duration": 6.0,
+      "avg_logprob": -0.1051,
+      "no_speech_prob": 0.0222
+    },
+    {
+      "text": "The watermark is actually the timestamp of the oldest message that has not been processed yet.",
+      "start": 308.44,
+      "duration": 5.0,
+      "avg_logprob": -0.1051,
+      "no_speech_prob": 0.0222
+    },
+    {
+      "text": "So data freshness is a measurement of how far the oldest message is far from the current moment.",
+      "start": 313.44,
+      "duration": 6.0,
+      "avg_logprob": -0.1051,
+      "no_speech_prob": 0.0222
+    },
+    {
+      "text": "When you see a monotonically increasing value, it means that data has to wait at the input for more time,",
+      "start": 319.44,
+      "duration": 7.0,
+      "avg_logprob": -0.1051,
+      "no_speech_prob": 0.0222
+    },
+    {
+      "text": "waiting to start to be processed.",
+      "start": 326.44,
+      "duration": 2.28,
+      "avg_logprob": -0.1303,
+      "no_speech_prob": 0.0257
+    },
+    {
+      "text": "There could be two reasons for the additional wait.",
+      "start": 329.76,
+      "duration": 2.2,
+      "avg_logprob": -0.1303,
+      "no_speech_prob": 0.0257
+    },
+    {
+      "text": "It could be because your pipeline",
+      "start": 331.96,
+      "duration": 1.3,
+      "avg_logprob": -0.1303,
+      "no_speech_prob": 0.0257
+    },
+    {
+      "text": "is busy processing messages,",
+      "start": 333.26,
+      "duration": 2.36,
+      "avg_logprob": -0.1303,
+      "no_speech_prob": 0.0257
+    },
+    {
+      "text": "or it could be because the input has increased very quickly",
+      "start": 335.62,
+      "duration": 3.28,
+      "avg_logprob": -0.1303,
+      "no_speech_prob": 0.0257
+    },
+    {
+      "text": "and data is accumulating at the input,",
+      "start": 338.9,
+      "duration": 2.2,
+      "avg_logprob": -0.1303,
+      "no_speech_prob": 0.0257
+    },
+    {
+      "text": "or it could be because of both.",
+      "start": 341.1,
+      "duration": 2.26,
+      "avg_logprob": -0.1303,
+      "no_speech_prob": 0.0257
+    },
+    {
+      "text": "How can we distinguish between both situations?",
+      "start": 343.36,
+      "duration": 2.86,
+      "avg_logprob": -0.1303,
+      "no_speech_prob": 0.0257
+    },
+    {
+      "text": "For that, system latency is a useful metric.",
+      "start": 346.22,
+      "duration": 3.36,
+      "avg_logprob": -0.1303,
+      "no_speech_prob": 0.0257
+    },
+    {
+      "text": "System latency measures the time it takes",
+      "start": 349.58,
+      "duration": 2.62,
+      "avg_logprob": -0.1303,
+      "no_speech_prob": 0.0257
+    },
+    {
+      "text": "to fully process a message.",
+      "start": 352.2,
+      "duration": 1.9,
+      "avg_logprob": -0.1303,
+      "no_speech_prob": 0.0257
+    },
+    {
+      "text": "This includes any waiting time in the input source.",
+      "start": 354.1,
+      "duration": 2.7,
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "If for some reason the pipeline needs more time",
+      "start": 356.8,
+      "duration": 2.8,
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "to process a message, then system latency will increase.",
+      "start": 359.6,
+      "duration": 4.08,
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "For instance, because the pipeline is busy",
+      "start": 363.68,
+      "duration": 2.04,
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "processing a complex message.",
+      "start": 365.72,
+      "duration": 2.44,
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "When system latency keeps increasing",
+      "start": 368.16,
+      "duration": 2.86,
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "and data freshness keeps increasing too,",
+      "start": 371.02,
+      "duration": 2.98,
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "it means that the pipeline cannot process more messages",
+      "start": 374.0,
+      "duration": 2.98,
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "until it does not finish processing the current messages.",
+      "start": 376.98,
+      "duration": 3.56,
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "You are not necessarily receiving a lot of more messages.",
+      "start": 380.54,
+      "duration": 3.16,
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "The pipeline is just taking longer to process the current messages.",
+      "start": 383.7,
+      "duration": 4.44,
+      "avg_logprob": -0.1819,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "But if system latency remains constant or reduces, and does not monotonically increase,",
+      "start": 388.14,
+      "duration": 6.9,
+      "avg_logprob": -0.1819,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "and data freshness value is monotonically increasing, that could be because there are",
+      "start": 395.04,
+      "duration": 5.32,
+      "avg_logprob": -0.1819,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "many more messages at the input.",
+      "start": 400.36,
+      "duration": 2.5,
+      "avg_logprob": -0.1819,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "For instance, we have received like a peak at the input.",
+      "start": 402.86,
+      "duration": 3.0,
+      "avg_logprob": -0.1819,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "The pipeline keeps processing data at the same pace, so latency doesn't increase system",
+      "start": 405.86,
+      "duration": 4.78,
+      "avg_logprob": -0.1819,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "latency, but unless Dataflow adds more workers to the pipeline, it will not be able to catch",
+      "start": 410.64,
+      "duration": 5.34,
+      "avg_logprob": -0.1194,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "up with the input peak, and data freshness increases.",
+      "start": 415.98,
+      "duration": 3.86,
+      "avg_logprob": -0.1194,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "If you are running without scaling, in this situation, Dataflow will spin up more workers",
+      "start": 419.84,
+      "duration": 4.2,
+      "avg_logprob": -0.1194,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "to process this additional data received at the input.",
+      "start": 424.04,
+      "duration": 4.78,
+      "avg_logprob": -0.1194,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "So although we don't get actual watermark values from Dataflow, with the freshness and",
+      "start": 428.82,
+      "duration": 5.18,
+      "avg_logprob": -0.1194,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "latency metrics, we can reason about the situation of our pipeline, and diagnose if we are getting",
+      "start": 434.0,
+      "duration": 5.86,
+      "avg_logprob": -0.1194,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "more input, or if the pipeline is busy doing more calculations.",
+      "start": 439.86,
+      "duration": 4.28,
+      "avg_logprob": -0.1494,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "Dataflow itself uses these metrics to decide when to upscale or downscale, to adapt the",
+      "start": 444.14,
+      "duration": 5.4,
+      "avg_logprob": -0.1494,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "amount of resource used to the actual demand of data processing.",
+      "start": 449.54,
+      "duration": 4.42,
+      "avg_logprob": -0.1494,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "The ideal situation for a streaming pipeline is to have both stable data freshness and",
+      "start": 453.96,
+      "duration": 4.28,
+      "avg_logprob": -0.1494,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "system latency values.",
+      "start": 458.24,
+      "duration": 1.94,
+      "avg_logprob": -0.1494,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "If data freshness monotonically increases and latency doesn't increase, that's evidence",
+      "start": 460.18,
+      "duration": 5.04,
+      "avg_logprob": -0.1494,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "that you are receiving more input data.",
+      "start": 465.22,
+      "duration": 2.76,
+      "avg_logprob": -0.1494,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "will spin up new workers because of the size of the backlog to be processed is increasing.",
+      "start": 467.98,
+      "duration": 5.96,
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "If latency increases and data freshness is stable, then messages are taking more time",
+      "start": 473.94,
+      "duration": 5.3,
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "in the pipeline to be processed.",
+      "start": 479.24,
+      "duration": 2.3,
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "CPU usage will probably increase, so data flow will spin up new workers, but you may",
+      "start": 481.54,
+      "duration": 5.5,
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "also see other situations that increase latency but no CPU usage.",
+      "start": 487.04,
+      "duration": 5.0,
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "For instance, if you are accessing an external service or API and the service may be overloaded",
+      "start": 492.04,
+      "duration": 5.56,
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "and taking a long time to respond. CPU usage will not be high, but the latency will increase.",
+      "start": 497.6,
+      "duration": 5.36,
+      "avg_logprob": -0.0717,
+      "no_speech_prob": 0.0071
+    },
+    {
+      "text": "In that situation, autoscaling would not create more workers.",
+      "start": 503.76,
+      "duration": 3.52,
+      "avg_logprob": -0.0717,
+      "no_speech_prob": 0.0071
+    },
+    {
+      "text": "They would be useless anyways to accelerate the pipeline in that situation.",
+      "start": 507.84,
+      "duration": 3.76,
+      "avg_logprob": -0.0717,
+      "no_speech_prob": 0.0071
+    },
+    {
+      "text": "And if both metrics monotonically increase, then your backlog is increasing and your",
+      "start": 512.48,
+      "duration": 6.16,
+      "avg_logprob": -0.0717,
+      "no_speech_prob": 0.0071
+    },
+    {
+      "text": "pipeline is also taking more time to process existing messages.",
+      "start": 518.64,
+      "duration": 4.4,
+      "avg_logprob": -0.0717,
+      "no_speech_prob": 0.0071
+    },
+    {
+      "text": "Autoscaling should create more workers to adapt to the increasing demand.",
+      "start": 523.6,
+      "duration": 3.52,
+      "avg_logprob": -0.0717,
+      "no_speech_prob": 0.0071
+    },
+    {
+      "text": "Thank you.",
+      "start": 527.6,
+      "duration": 29.98,
+      "avg_logprob": -0.4439,
+      "no_speech_prob": 0.8958
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

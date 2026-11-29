@@ -1,0 +1,420 @@
+{
+  "language": "en",
+  "language_probability": 0.9999287128448486,
+  "segments": [
+    {
+      "text": "First, we review IAM authorization.",
+      "start": 0.0,
+      "duration": 3.0,
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "IAM lets you manage access control by defining who, the principal,",
+      "start": 3.0,
+      "duration": 5.0,
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "has what access for which resource.",
+      "start": 8.0,
+      "duration": 3.0,
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "You can grant more granular access to Google Cloud resources",
+      "start": 11.0,
+      "duration": 4.0,
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "by using the security principle of least privilege,",
+      "start": 15.0,
+      "duration": 3.0,
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "which means that you should only grant access to resources that are necessary.",
+      "start": 18.0,
+      "duration": 4.0,
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "You can specify who has access to your resources with IAM principles.",
+      "start": 22.0,
+      "duration": 5.0,
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "A Google account represents a developer, an administrator, or any other person who interacts",
+      "start": 27.0,
+      "duration": 5.48,
+      "avg_logprob": -0.0869,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "with Google Cloud.",
+      "start": 32.48,
+      "duration": 1.2,
+      "avg_logprob": -0.0869,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "A service account is an account for an application or compute workload, instead of an individual",
+      "start": 33.68,
+      "duration": 5.32,
+      "avg_logprob": -0.0869,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "end user.",
+      "start": 39.0,
+      "duration": 1.26,
+      "avg_logprob": -0.0869,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "When you run code that's hosted on Google Cloud, the code runs as the account you specify.",
+      "start": 40.26,
+      "duration": 5.16,
+      "avg_logprob": -0.0869,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "You can create as many service accounts as needed to represent the different logical",
+      "start": 45.42,
+      "duration": 4.1,
+      "avg_logprob": -0.0869,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "components of your application.",
+      "start": 49.52,
+      "duration": 1.92,
+      "avg_logprob": -0.0869,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "A Google Group is a named collection of Google accounts and service accounts.",
+      "start": 51.44,
+      "duration": 4.64,
+      "avg_logprob": -0.0869,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "Every Google Group has a unique email address that's associated with the group.",
+      "start": 56.08,
+      "duration": 4.46,
+      "avg_logprob": -0.0795,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "Google Groups are a convenient way to apply access controls to a collection of users.",
+      "start": 60.54,
+      "duration": 4.86,
+      "avg_logprob": -0.0795,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "You can grant and change access controls for a whole group at once instead of one at a",
+      "start": 65.4,
+      "duration": 4.64,
+      "avg_logprob": -0.0795,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "time for individual users or service accounts.",
+      "start": 70.04,
+      "duration": 2.92,
+      "avg_logprob": -0.0795,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "Google Groups don't have login credentials, and you cannot use Google Groups to establish",
+      "start": 72.96,
+      "duration": 4.46,
+      "avg_logprob": -0.0795,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "identity to make a request to access a resource.",
+      "start": 77.42,
+      "duration": 3.18,
+      "avg_logprob": -0.0795,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "A Google Workspace account represents a virtual group of all Google accounts that it contains.",
+      "start": 80.6,
+      "duration": 5.62,
+      "avg_logprob": -0.1315,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "Google Workspace accounts are associated with your organization's Internet domain name,",
+      "start": 86.22,
+      "duration": 4.42,
+      "avg_logprob": -0.1315,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "such as example.com.",
+      "start": 90.64,
+      "duration": 1.88,
+      "avg_logprob": -0.1315,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "Like Google Groups, Google Workspace accounts cannot be used to establish identity, but",
+      "start": 92.52,
+      "duration": 4.44,
+      "avg_logprob": -0.1315,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "they enable convenient permission management.",
+      "start": 96.96,
+      "duration": 2.56,
+      "avg_logprob": -0.1315,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "A Cloud Identity domain is like a Google Workspace account because it represents a virtual group",
+      "start": 99.52,
+      "duration": 5.08,
+      "avg_logprob": -0.1315,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "of all Google accounts in an organization.",
+      "start": 104.6,
+      "duration": 2.8,
+      "avg_logprob": -0.1315,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "however cloud identity domain users don't have access to google workspace applications and",
+      "start": 107.4,
+      "duration": 4.8,
+      "avg_logprob": -0.0706,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "features like google workspace accounts a cloud identity domain cannot be used to establish",
+      "start": 112.2,
+      "duration": 5.36,
+      "avg_logprob": -0.0706,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "identity google groups google workspace accounts and cloud identity domains are convenient ways",
+      "start": 117.56,
+      "duration": 5.92,
+      "avg_logprob": -0.0706,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "to apply access policies to a collection of users you can grant access to principles for a google",
+      "start": 123.48,
+      "duration": 6.0,
+      "avg_logprob": -0.0706,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "cloud resource some examples of resources are projects compute engine instances cloud storage",
+      "start": 129.48,
+      "duration": 6.24,
+      "avg_logprob": -0.0706,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "buckets, or artifact registry repositories.",
+      "start": 135.72,
+      "duration": 4.6,
+      "avg_logprob": -0.1412,
+      "no_speech_prob": 0.0095
+    },
+    {
+      "text": "Permissions determine what operations are allowed on a resource.",
+      "start": 140.32,
+      "duration": 3.46,
+      "avg_logprob": -0.1412,
+      "no_speech_prob": 0.0095
+    },
+    {
+      "text": "In the IAM world, permissions are represented in the form of service.resource.verb.",
+      "start": 143.78,
+      "duration": 6.84,
+      "avg_logprob": -0.1412,
+      "no_speech_prob": 0.0095
+    },
+    {
+      "text": "For example, pubsub.subscriptions.consume.",
+      "start": 150.62,
+      "duration": 6.45,
+      "avg_logprob": -0.1412,
+      "no_speech_prob": 0.0095
+    },
+    {
+      "text": "You cannot assign a permission to a user directly.",
+      "start": 157.07,
+      "duration": 2.7,
+      "avg_logprob": -0.1412,
+      "no_speech_prob": 0.0095
+    },
+    {
+      "text": "Instead, you grant the user a role.",
+      "start": 159.77,
+      "duration": 2.96,
+      "avg_logprob": -0.1412,
+      "no_speech_prob": 0.0095
+    },
+    {
+      "text": "A role is a collection of permissions.",
+      "start": 162.73,
+      "duration": 2.38,
+      "avg_logprob": -0.1412,
+      "no_speech_prob": 0.0095
+    },
+    {
+      "text": "When you grant a role to a user, you grant them all the permissions that the role contains.",
+      "start": 165.11,
+      "duration": 4.94,
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "In this example, all users in the Google group named Staff are granted the Instanced Admin",
+      "start": 170.05,
+      "duration": 5.3,
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "role on Project A. Each user would have all permissions contained in the role.",
+      "start": 175.35,
+      "duration": 5.62,
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "IAM supports three different types of roles.",
+      "start": 180.97,
+      "duration": 2.88,
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "Basic roles are highly permissive roles with broad access.",
+      "start": 183.85,
+      "duration": 3.76,
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "For example, the Viewer role gets read-only access to all resources in a project.",
+      "start": 187.61,
+      "duration": 5.88,
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "Because basic roles are so broad, they are usually not recommended for production environments.",
+      "start": 193.49,
+      "duration": 5.88,
+      "avg_logprob": -0.0937,
+      "no_speech_prob": 0.0032
+    },
+    {
+      "text": "Predefined roles provide granular access to specific Google Cloud resources.",
+      "start": 199.37,
+      "duration": 5.74,
+      "avg_logprob": -0.0937,
+      "no_speech_prob": 0.0032
+    },
+    {
+      "text": "Predefined roles are created and maintained by Google.",
+      "start": 205.11,
+      "duration": 3.26,
+      "avg_logprob": -0.0937,
+      "no_speech_prob": 0.0032
+    },
+    {
+      "text": "An example role is run.invoker, which lets the user invoke Cloud Run services.",
+      "start": 208.37,
+      "duration": 6.44,
+      "avg_logprob": -0.0937,
+      "no_speech_prob": 0.0032
+    },
+    {
+      "text": "Custom roles are user-defined and typically maintained for specific needs.",
+      "start": 214.81,
+      "duration": 4.3,
+      "avg_logprob": -0.0937,
+      "no_speech_prob": 0.0032
+    },
+    {
+      "text": "You should create and use custom roles when existing predefined roles are too permissive",
+      "start": 219.11,
+      "duration": 4.6,
+      "avg_logprob": -0.0732,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "for your use case.",
+      "start": 223.71,
+      "duration": 1.74,
+      "avg_logprob": -0.0732,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "Because you have full control over the permissions given, custom roles can help enforce the principle",
+      "start": 225.45,
+      "duration": 4.84,
+      "avg_logprob": -0.0732,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "of least privilege.",
+      "start": 230.29,
+      "duration": 1.6,
+      "avg_logprob": -0.0732,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "The principle of least privilege says that you should provide each principle exactly",
+      "start": 231.89,
+      "duration": 3.94,
+      "avg_logprob": -0.0732,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "the permissions necessary for it to do its job.",
+      "start": 235.83,
+      "duration": 3.4,
+      "avg_logprob": -0.0732,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "You can grant multiple roles to the same user.",
+      "start": 239.23,
+      "duration": 2.5,
+      "avg_logprob": -0.2859,
+      "no_speech_prob": 0.0091
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

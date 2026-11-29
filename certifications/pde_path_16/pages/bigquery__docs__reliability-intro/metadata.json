@@ -1,0 +1,294 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/reliability-intro",
+  "title": "Understand reliability Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Learn about BigQuery reliability features, including availability, durability, consistency, disaster recovery, and error-handling best practices.",
+  "extracted_at": "2026-11-04T12:53:00+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/streaming-data-into-bigquery",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/bqml-introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference-patterns",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/sla",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/slots",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/docs/geography-and-regions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/data-replication",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/managed-disaster-recovery",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/locations",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/time-travel",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/table-snapshots-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/loading-data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/auditlogs/rest/Shared.Types/BigQueryAuditMetadata.WriteDisposition",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/write-api",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/streaming-data-into-bigquery",
+      "kind": "link",
+      "label": "streaming ingestion",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/bqml-introduction",
+      "kind": "link",
+      "label": "BigQuery ML",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference-patterns",
+      "kind": "link",
+      "label": "BigQuery reference patterns",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/sla",
+      "kind": "link",
+      "label": "99.99% availability SLA",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/slots",
+      "kind": "link",
+      "label": "Understand slots",
+      "tag": "a"
+    },
+    {
+      "url": "https://sre.google/workbook/implementing-slos/",
+      "kind": "link",
+      "label": "Implementing SLOs",
+      "tag": "a"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Binary_Reed%E2%80%93Solomon_encoding",
+      "kind": "link",
+      "label": "Reed-Solomon",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/docs/geography-and-regions",
+      "kind": "link",
+      "label": "zones",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/data-replication",
+      "kind": "link",
+      "label": "cross-region dataset replication",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/managed-disaster-recovery",
+      "kind": "link",
+      "label": "managed disaster recovery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/locations",
+      "kind": "link",
+      "label": "Multi-regions",
+      "tag": "a"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Multiversion_concurrency_control",
+      "kind": "link",
+      "label": "multiversion concurrency control",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/time-travel",
+      "kind": "link",
+      "label": "time travel",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/table-snapshots-intro",
+      "kind": "link",
+      "label": "table snapshots",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/loading-data",
+      "kind": "link",
+      "label": "data loading methods",
+      "tag": "a"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Exponential_backoff",
+      "kind": "link",
+      "label": "truncated exponential backoff",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/support/docs/customer-care-procedures",
+      "kind": "link",
+      "label": "support case priority",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/auditlogs/rest/Shared.Types/BigQueryAuditMetadata.WriteDisposition",
+      "kind": "link",
+      "label": "WriteDisposition",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/write-api",
+      "kind": "link",
+      "label": "BigQuery Storage Write API",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "text_length": 20154
+}

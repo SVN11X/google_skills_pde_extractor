@@ -1,0 +1,672 @@
+{
+  "language": "en",
+  "language_probability": 0.9981340765953064,
+  "segments": [
+    {
+      "text": "You've reached the end of the Developing Pipelines with Dataflow course.",
+      "start": 0.34,
+      "duration": 4.0,
+      "avg_logprob": -0.1515,
+      "no_speech_prob": 0.0075
+    },
+    {
+      "text": "Let's do a brief recap of what we've covered.",
+      "start": 4.34,
+      "duration": 3.0,
+      "avg_logprob": -0.1515,
+      "no_speech_prob": 0.0075
+    },
+    {
+      "text": "We started by reviewing core Apache Beam concepts, defining key terms like pipelines, P-collections, P-transforms, and runners.",
+      "start": 7.34,
+      "duration": 9.0,
+      "avg_logprob": -0.1515,
+      "no_speech_prob": 0.0075
+    },
+    {
+      "text": "We also covered utility transforms like par-do, grouped by key and flatten, and concluded with the breakdown of the lifecycle of a do-fun.",
+      "start": 16.34,
+      "duration": 9.0,
+      "avg_logprob": -0.1515,
+      "no_speech_prob": 0.0075
+    },
+    {
+      "text": "We can put these pieces together to build basic Beam pipelines.",
+      "start": 25.34,
+      "duration": 4.0,
+      "avg_logprob": -0.1515,
+      "no_speech_prob": 0.0075
+    },
+    {
+      "text": "We looked at how Windows, watermarks, and triggers work together to deal with streaming data.",
+      "start": 29.34,
+      "duration": 6.0,
+      "avg_logprob": -0.1466,
+      "no_speech_prob": 0.021
+    },
+    {
+      "text": "With the flexibility of the Beam model, you can decide how your pipeline emits results and manages late arriving data.",
+      "start": 35.34,
+      "duration": 7.0,
+      "avg_logprob": -0.1466,
+      "no_speech_prob": 0.021
+    },
+    {
+      "text": "These concepts can help you translate your business logic into a streaming pipeline that will deliver real-time insights for your applications and end users.",
+      "start": 42.34,
+      "duration": 9.0,
+      "avg_logprob": -0.1466,
+      "no_speech_prob": 0.021
+    },
+    {
+      "text": "Dataflow jobs read from sources and write to syncs.",
+      "start": 51.34,
+      "duration": 3.9,
+      "avg_logprob": -0.1881,
+      "no_speech_prob": 0.0099
+    },
+    {
+      "text": "And we covered a wide range of IOs",
+      "start": 55.24,
+      "duration": 1.78,
+      "avg_logprob": -0.1881,
+      "no_speech_prob": 0.0099
+    },
+    {
+      "text": "available to you through the Beam SDK,",
+      "start": 57.02,
+      "duration": 2.42,
+      "avg_logprob": -0.1881,
+      "no_speech_prob": 0.0099
+    },
+    {
+      "text": "from TextIO and FileIO for text and file sets",
+      "start": 59.44,
+      "duration": 3.58,
+      "avg_logprob": -0.1881,
+      "no_speech_prob": 0.0099
+    },
+    {
+      "text": "respectively to Google Cloud IOs like BigQuery, PubSub,",
+      "start": 63.02,
+      "duration": 5.0,
+      "avg_logprob": -0.1881,
+      "no_speech_prob": 0.0099
+    },
+    {
+      "text": "and Bigtable.",
+      "start": 68.02,
+      "duration": 1.98,
+      "avg_logprob": -0.1881,
+      "no_speech_prob": 0.0099
+    },
+    {
+      "text": "We also covered popular open source connectors",
+      "start": 70.0,
+      "duration": 2.26,
+      "avg_logprob": -0.1881,
+      "no_speech_prob": 0.0099
+    },
+    {
+      "text": "like KafkaIO and Avro.",
+      "start": 72.26,
+      "duration": 3.26,
+      "avg_logprob": -0.1881,
+      "no_speech_prob": 0.0099
+    },
+    {
+      "text": "These sources and syncs almost all have their own nuances.",
+      "start": 75.52,
+      "duration": 3.5,
+      "avg_logprob": -0.1881,
+      "no_speech_prob": 0.0099
+    },
+    {
+      "text": "So it's important to reference the documentation",
+      "start": 79.02,
+      "duration": 2.52,
+      "avg_logprob": -0.1227,
+      "no_speech_prob": 0.0084
+    },
+    {
+      "text": "to review what tuning parameters are available to you",
+      "start": 81.54,
+      "duration": 2.82,
+      "avg_logprob": -0.1227,
+      "no_speech_prob": 0.0084
+    },
+    {
+      "text": "for your use case.",
+      "start": 84.36,
+      "duration": 1.84,
+      "avg_logprob": -0.1227,
+      "no_speech_prob": 0.0084
+    },
+    {
+      "text": "Your organization might also need",
+      "start": 86.2,
+      "duration": 1.4,
+      "avg_logprob": -0.1227,
+      "no_speech_prob": 0.0084
+    },
+    {
+      "text": "to build their own connectors for proprietary IOs.",
+      "start": 87.6,
+      "duration": 3.32,
+      "avg_logprob": -0.1227,
+      "no_speech_prob": 0.0084
+    },
+    {
+      "text": "With splittable do funds, you can write your own source",
+      "start": 90.92,
+      "duration": 3.42,
+      "avg_logprob": -0.1227,
+      "no_speech_prob": 0.0084
+    },
+    {
+      "text": "that leverages the utilization benefits",
+      "start": 94.34,
+      "duration": 1.96,
+      "avg_logprob": -0.1227,
+      "no_speech_prob": 0.0084
+    },
+    {
+      "text": "of distributed processing to maximize throughput.",
+      "start": 96.3,
+      "duration": 4.08,
+      "avg_logprob": -0.1227,
+      "no_speech_prob": 0.0084
+    },
+    {
+      "text": "Schemas help express the structure of your data",
+      "start": 100.38,
+      "duration": 2.32,
+      "avg_logprob": -0.1227,
+      "no_speech_prob": 0.0084
+    },
+    {
+      "text": "in the language of Beam, making your code easier to manage",
+      "start": 102.7,
+      "duration": 3.82,
+      "avg_logprob": -0.1227,
+      "no_speech_prob": 0.0084
+    },
+    {
+      "text": "and more efficient to run.",
+      "start": 106.52,
+      "duration": 2.08,
+      "avg_logprob": -0.1227,
+      "no_speech_prob": 0.0084
+    },
+    {
+      "text": "State and timers provide a way for developers",
+      "start": 108.6,
+      "duration": 2.22,
+      "avg_logprob": -0.1223,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "to manage per-key state, which gives a more fine-grained",
+      "start": 110.82,
+      "duration": 3.38,
+      "avg_logprob": -0.1223,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "control over aggregations.",
+      "start": 114.2,
+      "duration": 2.46,
+      "avg_logprob": -0.1223,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "By manipulating the state of in-flight data",
+      "start": 116.66,
+      "duration": 2.5,
+      "avg_logprob": -0.1223,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "and controlling when data is processed using timers,",
+      "start": 119.16,
+      "duration": 3.44,
+      "avg_logprob": -0.1223,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "you can effectively enable any use case you can imagine,",
+      "start": 122.6,
+      "duration": 3.24,
+      "avg_logprob": -0.1223,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "no longer limited by the limitations of Pardue",
+      "start": 125.84,
+      "duration": 2.58,
+      "avg_logprob": -0.1223,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "and grouped by keys.",
+      "start": 128.42,
+      "duration": 2.26,
+      "avg_logprob": -0.1223,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "We combine all of these building blocks in the Beam SDK",
+      "start": 130.68,
+      "duration": 2.72,
+      "avg_logprob": -0.1223,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "to develop pipelines that are executed on the Dataflow",
+      "start": 133.4,
+      "duration": 2.5,
+      "avg_logprob": -0.1223,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "service.",
+      "start": 135.9,
+      "duration": 1.58,
+      "avg_logprob": -0.1223,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "We share a number of best practices",
+      "start": 137.48,
+      "duration": 1.82,
+      "avg_logprob": -0.0956,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "based on years of experience working with data engineers",
+      "start": 139.3,
+      "duration": 2.94,
+      "avg_logprob": -0.0956,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "across a wide range of use cases.",
+      "start": 142.24,
+      "duration": 2.86,
+      "avg_logprob": -0.0956,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "Some of the highlights include implementing a dead letter",
+      "start": 145.1,
+      "duration": 2.74,
+      "avg_logprob": -0.0956,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "queue, which can ensure that your pipeline does not",
+      "start": 147.84,
+      "duration": 2.66,
+      "avg_logprob": -0.0956,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "stall indefinitely if it encounters",
+      "start": 150.5,
+      "duration": 1.96,
+      "avg_logprob": -0.0956,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "corrupted input data, devising an error handling",
+      "start": 152.46,
+      "duration": 3.56,
+      "avg_logprob": -0.0956,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "strategy for your due funds, handle JSON data using",
+      "start": 156.02,
+      "duration": 3.88,
+      "avg_logprob": -0.0956,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "Beam's built-in JSON utility transforms,",
+      "start": 159.9,
+      "duration": 3.56,
+      "avg_logprob": -0.0956,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "batch calls to external APIs so you don't disrupt",
+      "start": 163.46,
+      "duration": 3.34,
+      "avg_logprob": -0.0956,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "external services, and employing various pipeline optimization",
+      "start": 166.8,
+      "duration": 4.68,
+      "avg_logprob": -0.0885,
+      "no_speech_prob": 0.0238
+    },
+    {
+      "text": "techniques that are discussed in more details in the module.",
+      "start": 171.48,
+      "duration": 4.32,
+      "avg_logprob": -0.0885,
+      "no_speech_prob": 0.0238
+    },
+    {
+      "text": "We explore an alternative way to launch Dataflow pipelines",
+      "start": 175.8,
+      "duration": 2.94,
+      "avg_logprob": -0.0885,
+      "no_speech_prob": 0.0238
+    },
+    {
+      "text": "using SQL.",
+      "start": 178.74,
+      "duration": 2.04,
+      "avg_logprob": -0.0885,
+      "no_speech_prob": 0.0238
+    },
+    {
+      "text": "Dataflow SQL provides an interface",
+      "start": 180.78,
+      "duration": 1.92,
+      "avg_logprob": -0.0885,
+      "no_speech_prob": 0.0238
+    },
+    {
+      "text": "integrated into the BigQuery UI to select your sources,",
+      "start": 182.7,
+      "duration": 4.02,
+      "avg_logprob": -0.0885,
+      "no_speech_prob": 0.0238
+    },
+    {
+      "text": "write a SQL statement with streaming extensions",
+      "start": 186.72,
+      "duration": 2.42,
+      "avg_logprob": -0.0885,
+      "no_speech_prob": 0.0238
+    },
+    {
+      "text": "that describe your windowing logic,",
+      "start": 189.14,
+      "duration": 1.88,
+      "avg_logprob": -0.0885,
+      "no_speech_prob": 0.0238
+    },
+    {
+      "text": "then write to a BigQuery table for further analysis.",
+      "start": 191.02,
+      "duration": 3.44,
+      "avg_logprob": -0.0885,
+      "no_speech_prob": 0.0238
+    },
+    {
+      "text": "However, if you want to invoke Dataflow jobs",
+      "start": 194.46,
+      "duration": 2.34,
+      "avg_logprob": -0.0885,
+      "no_speech_prob": 0.0238
+    },
+    {
+      "text": "via SQL programmatically, we also",
+      "start": 196.8,
+      "duration": 2.24,
+      "avg_logprob": -0.0902,
+      "no_speech_prob": 0.0205
+    },
+    {
+      "text": "offer a command line interface to do just that.",
+      "start": 199.04,
+      "duration": 3.1,
+      "avg_logprob": -0.0902,
+      "no_speech_prob": 0.0205
+    },
+    {
+      "text": "If you want to integrate SQL into your handcrafted Beam",
+      "start": 202.14,
+      "duration": 2.5,
+      "avg_logprob": -0.0902,
+      "no_speech_prob": 0.0205
+    },
+    {
+      "text": "pipeline, you can do that with Beam SQL.",
+      "start": 204.64,
+      "duration": 3.44,
+      "avg_logprob": -0.0902,
+      "no_speech_prob": 0.0205
+    },
+    {
+      "text": "We introduced Beam DataFrames, which",
+      "start": 208.08,
+      "duration": 2.28,
+      "avg_logprob": -0.0902,
+      "no_speech_prob": 0.0205
+    },
+    {
+      "text": "allows you to convert a P collection to a DataFrame",
+      "start": 210.36,
+      "duration": 3.5,
+      "avg_logprob": -0.0902,
+      "no_speech_prob": 0.0205
+    },
+    {
+      "text": "and interact with it using the standard methods available",
+      "start": 213.86,
+      "duration": 2.94,
+      "avg_logprob": -0.0902,
+      "no_speech_prob": 0.0205
+    },
+    {
+      "text": "in the popular Pandas DataFrame API.",
+      "start": 216.8,
+      "duration": 3.64,
+      "avg_logprob": -0.0902,
+      "no_speech_prob": 0.0205
+    },
+    {
+      "text": "If you are a Python developer or data scientist,",
+      "start": 220.44,
+      "duration": 2.56,
+      "avg_logprob": -0.0902,
+      "no_speech_prob": 0.0205
+    },
+    {
+      "text": "this API can offer a familiar entry point into Beam",
+      "start": 223.0,
+      "duration": 3.12,
+      "avg_logprob": -0.0902,
+      "no_speech_prob": 0.0205
+    },
+    {
+      "text": "In Dataflow, that looks like your existing toolkit.",
+      "start": 226.12,
+      "duration": 3.06,
+      "avg_logprob": -0.1133,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "We finished the course by covering Beam Notebooks,",
+      "start": 229.18,
+      "duration": 2.56,
+      "avg_logprob": -0.1133,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "which merges the Beam Python SDK with the JupyterLab interface,",
+      "start": 231.74,
+      "duration": 4.16,
+      "avg_logprob": -0.1133,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "enabling a completely different way of authoring Beam pipelines.",
+      "start": 235.9,
+      "duration": 4.14,
+      "avg_logprob": -0.1133,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "The interactive runner that is deployed on Beam Notebooks",
+      "start": 240.04,
+      "duration": 3.06,
+      "avg_logprob": -0.1133,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "allow you to inspect an intermediate P collection",
+      "start": 243.1,
+      "duration": 2.4,
+      "avg_logprob": -0.1133,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "so that you can validate your transformations",
+      "start": 245.5,
+      "duration": 2.34,
+      "avg_logprob": -0.1133,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "before you launch your pipeline onto the Dataflow service.",
+      "start": 247.84,
+      "duration": 3.76,
+      "avg_logprob": -0.1133,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "Beam Notebooks also contain source recording features",
+      "start": 251.6,
+      "duration": 3.76,
+      "avg_logprob": -0.1133,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "that allow developers to prototype streaming pipelines",
+      "start": 255.36,
+      "duration": 2.92,
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.0094
+    },
+    {
+      "text": "that read from unbounded data sources.",
+      "start": 258.28,
+      "duration": 2.68,
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.0094
+    },
+    {
+      "text": "A Beam Notebook VM can be launched directly",
+      "start": 260.96,
+      "duration": 1.96,
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.0094
+    },
+    {
+      "text": "from the console UI.",
+      "start": 262.92,
+      "duration": 1.26,
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.0094
+    },
+    {
+      "text": "If you're just starting with the Python SDK,",
+      "start": 265.34,
+      "duration": 2.34,
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.0094
+    },
+    {
+      "text": "the Beam Notebook is the place to start.",
+      "start": 267.68,
+      "duration": 2.68,
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.0094
+    },
+    {
+      "text": "It comes preloaded with several tutorials",
+      "start": 270.36,
+      "duration": 2.1,
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.0094
+    },
+    {
+      "text": "and walkthroughs of the SDK,",
+      "start": 272.46,
+      "duration": 1.78,
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.0094
+    },
+    {
+      "text": "offering a learning path that is available",
+      "start": 274.24,
+      "duration": 1.62,
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.0094
+    },
+    {
+      "text": "in no other SDK.",
+      "start": 275.86,
+      "duration": 1.32,
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.0094
+    },
+    {
+      "text": "In summary, Apache Beam and Dataflow",
+      "start": 278.44,
+      "duration": 2.9,
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.0094
+    },
+    {
+      "text": "offers a compelling platform",
+      "start": 281.34,
+      "duration": 1.32,
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.0094
+    },
+    {
+      "text": "for all your data processing needs",
+      "start": 282.66,
+      "duration": 2.04,
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.0094
+    },
+    {
+      "text": "and without the fear of vendor lock-in.",
+      "start": 284.7,
+      "duration": 2.82,
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "We're excited to see what applications you build",
+      "start": 287.52,
+      "duration": 2.64,
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "with the concepts from this course.",
+      "start": 290.16,
+      "duration": 1.74,
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.0028
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

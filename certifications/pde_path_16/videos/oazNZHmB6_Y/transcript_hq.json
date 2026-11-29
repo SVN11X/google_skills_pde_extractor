@@ -1,0 +1,126 @@
+{
+  "language": "en",
+  "language_probability": 0.9996242523193359,
+  "segments": [
+    {
+      "text": "In this video we'll look at container environments.",
+      "start": 0.32,
+      "duration": 2.48,
+      "avg_logprob": -0.1465,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "The Beam SDK runtime environment can be containerized with Docker to isolate it from",
+      "start": 3.52,
+      "duration": 4.88,
+      "avg_logprob": -0.1465,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "other runtime systems. Each user operation has an associated environment in which to execute.",
+      "start": 8.4,
+      "duration": 6.24,
+      "avg_logprob": -0.1465,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "Typically, supported SDKs provide a default environment that you can further customize.",
+      "start": 15.52,
+      "duration": 5.04,
+      "avg_logprob": -0.1465,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "Because of containerization you can benefit from ahead-of-time installation,",
+      "start": 21.44,
+      "duration": 4.32,
+      "avg_logprob": -0.1465,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "you can include arbitrary dependencies and even further customization is possible",
+      "start": 25.76,
+      "duration": 4.32,
+      "avg_logprob": -0.053,
+      "no_speech_prob": 0.0058
+    },
+    {
+      "text": "now let's see how you can run your pipeline with custom containers to use this feature you need",
+      "start": 30.96,
+      "duration": 6.16,
+      "avg_logprob": -0.053,
+      "no_speech_prob": 0.0058
+    },
+    {
+      "text": "to have the apache beam sdk version 2.25.0 or later installed if you want to test your pipeline",
+      "start": 37.12,
+      "duration": 7.28,
+      "avg_logprob": -0.053,
+      "no_speech_prob": 0.0058
+    },
+    {
+      "text": "locally you also need to have docker installed to create a custom container image create a docker",
+      "start": 44.4,
+      "duration": 6.0,
+      "avg_logprob": -0.053,
+      "no_speech_prob": 0.0058
+    },
+    {
+      "text": "file in which you specify the apache beam image as the parent image then add your own customizations",
+      "start": 50.4,
+      "duration": 6.8,
+      "avg_logprob": -0.0481,
+      "no_speech_prob": 0.0287
+    },
+    {
+      "text": "after creating your custom docker file you need to build the image and push it to a container",
+      "start": 58.16,
+      "duration": 4.72,
+      "avg_logprob": -0.0481,
+      "no_speech_prob": 0.0287
+    },
+    {
+      "text": "registry to do so you need to specify your project the name of the image repository the tag that you",
+      "start": 62.88,
+      "duration": 7.36,
+      "avg_logprob": -0.0481,
+      "no_speech_prob": 0.0287
+    },
+    {
+      "text": "want to associate with your image and the image registry host name then you can use either cloud",
+      "start": 70.24,
+      "duration": 6.48,
+      "avg_logprob": -0.0481,
+      "no_speech_prob": 0.0287
+    },
+    {
+      "text": "or Docker to build the image and push it to a container registry like gcr.io.",
+      "start": 76.72,
+      "duration": 6.0,
+      "avg_logprob": -0.1848,
+      "no_speech_prob": 0.0355
+    },
+    {
+      "text": "Finally, you can launch your Dataflow job by referencing the regular parameters",
+      "start": 82.72,
+      "duration": 4.0,
+      "avg_logprob": -0.1848,
+      "no_speech_prob": 0.0355
+    },
+    {
+      "text": "and the location of the custom container image.",
+      "start": 86.72,
+      "duration": 3.0,
+      "avg_logprob": -0.1848,
+      "no_speech_prob": 0.0355
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

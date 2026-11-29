@@ -1,0 +1,148 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Hi, my name is Ajay. I'm a strategic cloud engineer at Google.",
+      "start": 0.0,
+      "duration": 4.0
+    },
+    {
+      "text": "Till now, you have covered different building blocks of a Dataflow pipeline like",
+      "start": 4.0,
+      "duration": 6.0
+    },
+    {
+      "text": "Beam Basic Concepts, Windows, Watermarks and Triggers",
+      "start": 10.0,
+      "duration": 5.0
+    },
+    {
+      "text": "and their usage in creating data processing pipelines.",
+      "start": 15.0,
+      "duration": 4.0
+    },
+    {
+      "text": "Different sources and syncs supported in Dataflow.",
+      "start": 19.0,
+      "duration": 6.0
+    },
+    {
+      "text": "Beam Schemas for processing structured data, pipeline state and timers.",
+      "start": 25.0,
+      "duration": 6.0
+    },
+    {
+      "text": "In this chapter, we'll take a deep dive into some of the best practices involved in Dataflow.",
+      "start": 31.0,
+      "duration": 7.0
+    },
+    {
+      "text": "We will begin with introduction of Beam Schemas.",
+      "start": 38.0,
+      "duration": 4.0
+    },
+    {
+      "text": "We will explore how using Schemas we can process structured data more efficiently.",
+      "start": 42.0,
+      "duration": 7.0
+    },
+    {
+      "text": "Then we will explore best practices for handling unprocessable or erroneous records in a pipeline.",
+      "start": 49.0,
+      "duration": 7.0
+    },
+    {
+      "text": "We will also cover some best practices around error handling and generation of pojos,",
+      "start": 56.0,
+      "duration": 6.0
+    },
+    {
+      "text": "also known as plain old Java objects.",
+      "start": 62.0,
+      "duration": 4.0
+    },
+    {
+      "text": "We will wrap up this section with an overview of DAG optimization",
+      "start": 66.0,
+      "duration": 4.0
+    },
+    {
+      "text": "and ways to exploit the life cycle of Doofens to do batch processing.",
+      "start": 70.0,
+      "duration": 6.0
+    },
+    {
+      "text": "Let's start by looking into Beam Schemas.",
+      "start": 76.0,
+      "duration": 3.0
+    },
+    {
+      "text": "As we have discussed in previous chapters, a schema describes a type in terms of fields and values.",
+      "start": 79.0,
+      "duration": 7.0
+    },
+    {
+      "text": "Each field is named and has a type. Schemas can be nested arbitrarily",
+      "start": 86.0,
+      "duration": 6.0
+    },
+    {
+      "text": "and can contain repeated or complex fields as well.",
+      "start": 92.0,
+      "duration": 4.0
+    },
+    {
+      "text": "When you use Schemas in Dataflow jobs, you make your code more readable and easier to manage.",
+      "start": 96.0,
+      "duration": 8.0
+    },
+    {
+      "text": "Also, it allows the Dataflow service to make optimizations behind the scenes",
+      "start": 105.0,
+      "duration": 5.0
+    },
+    {
+      "text": "as it is aware of the type and structure of data being processed.",
+      "start": 110.0,
+      "duration": 5.0
+    },
+    {
+      "text": "For example, the Dataflow service optimizes the encoder and decoder",
+      "start": 115.0,
+      "duration": 5.0
+    },
+    {
+      "text": "required for serialization and deserialization of data,",
+      "start": 120.0,
+      "duration": 4.0
+    },
+    {
+      "text": "as it moves from one phase to another.",
+      "start": 124.0,
+      "duration": 3.0
+    },
+    {
+      "text": "Here is an example of using Schemas in Java and Python SDK.",
+      "start": 127.0,
+      "duration": 4.0
+    },
+    {
+      "text": "Each code snippet shows an example of a class with the name, purchase,",
+      "start": 131.0,
+      "duration": 5.0
+    },
+    {
+      "text": "and in Java and Python respectively.",
+      "start": 136.0,
+      "duration": 3.0
+    },
+    {
+      "text": "It has five fields, user ID, item ID, share shipping address, cost sense, and transactions.",
+      "start": 139.0,
+      "duration": 7.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

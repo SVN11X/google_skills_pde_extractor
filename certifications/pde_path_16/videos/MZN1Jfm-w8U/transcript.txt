@@ -1,0 +1,78 @@
+[0.0s] In the second section of this module, we look at the quotas to consider when running Dataflow.
+[5.4s] Let's get started.
+[6.9s] One of the quotas that Dataflow consumes is CPU.
+[10.7s] CPU Quota is the total number of virtual CPUs across all of your VM instances in a region or zone.
+[18.4s] Any Google Cloud product that creates a compute engine VM, such as Dataproc, GKE, or AI notebooks,
+[26.6s] consumes this quota.
+[28.5s] CPU Quota can be viewed in the UI on the IAM Quota page.
+[33.6s] For example, right now, I am consuming 219 CPUs in the North America, Northeast One region.
+[41.6s] Say you want to start a Dataflow job with 100 workers.
+[45.3s] If the VM size selected is N1 Standard 1, meaning 1 CPU core per VM, the CPU usage will be 100.
+[54.5s] If the VM size selected is N1 Standard 8, that would mean 800 CPUs are needed.
+[61.3s] If the limit is 600, the job will display an error because the CPU limit has been exceeded.
+[68.3s] Another quota to consider is the number of in-use IP addresses in each region.
+[74.0s] The in-use IP address quota limits the number of VMs that can be launched with an external
+[79.3s] IP address for each region in your project.
+[83.1s] Like the CPU quota, this quota is shared across all Google Cloud products that create VMs with
+[89.0s] an external IP address.
+[91.5s] When you launch a Dataflow job, the default setting is for the VM to launch with an external
+[96.4s] IP address.
+[98.8s] Jobs that access APIs and services outside Google Cloud require internet access.
+[104.5s] However, if your job does not need to access any external APIs or services, you can launch
+[110.8s] the Dataflow job using internal IPs only, which saves money and conserves the in-use IP address
+[117.4s] quota.
+[118.8s] In our next module, we will show you how to launch VMs with internal IPs only.
+[124.5s] Unlike the CPU quota, the in-use IP address quota is independent of the machine type.
+[130.8s] There is no difference between launching 150 N1 Standard 1s versus 150 N1 Standard 8s.
+[139.3s] In the slide image here, the in-use IP address limit for a few regions is 575.
+[145.9s] In the previous slide for CPU quota, the maximum number of CPUs per region was 600.
+[152.6s] When you launch a Dataflow job, the more restrictive quota takes precedence.
+[158.2s] Let us look at quotas for persistent disks.
+[161.3s] You can choose between two different types of persistent disks when running Dataflow
+[165.8s] jobs.
+[167.0s] You can launch jobs with either legacy hard disk drives or modern solid state drives.
+[174.0s] Each disk type has a limit per region that can be used.
+[177.6s] For example, in the image shown here, Google Cloud products in my project that use HDDs
+[183.9s] in North America Northeast One are consuming 23.5 terabytes of disk space out of the
+[190.2s] available 102.4 terabytes.
+[195.2s] To specify the disk type, set the worker disk type flag to the prefix shown in the image
+[201.4s] and end it with either PD-SSD or PD-STANDARD.
+[208.2s] Use PD-STANDARD for hard disk drives and PD-SSD for solid state drives.
+[214.6s] In the slide example, we set the disk type to SSD using both Python and Java.
+[222.7s] When you launch a batch pipeline, the ratio of VMs to PDs is one to one.
+[228.0s] For each VM, only one persistent disk is attached.
+[232.7s] For jobs running shuffle on worker VMs, the default size of each persistent disk is 250
+[239.5s] gigabytes.
+[241.2s] If the batch job is running using shuffle service, the default persistent disk size
+[246.3s] is 25 gigabytes.
+[248.9s] Recall that Dataflow Shuffle moves the shuffle operation out of the worker VMs and into the
+[254.4s] Dataflow service back end, which is why the default persistent disk size attached to the
+[260.0s] VM is smaller.
+[262.4s] Note that you can use the disk size GB flag to override the default persistent
+[267.8s] disk size for batch pipelines using either shuffle on VM or Dataflow shuffle.
+[274.6s] Streaming pipelines, however, are deployed with a fixed pool of persistent disks.
+[279.6s] Each worker must have at least one persistent disk attached to it, while the maximum is 15
+[285.8s] persistent disks per worker instance.
+[288.5s] As with batch jobs, streaming jobs can be run either on the worker VMs or on the Dataflow
+[295.4s] back end.
+[297.0s] When you run a job using the Dataflow back end, the feature that is used is Dataflow's
+[301.6s] streaming engine.
+[303.5s] Streaming engine moves pipeline execution out of the worker VMs and into the Dataflow service
+[309.3s] back end.
+[310.9s] For jobs launched to execute in the worker VMs, the default persistent disk size is 400
+[316.7s] gigabytes.
+[318.3s] Jobs launched using streaming engine have a persistent disk size of 30 gigabytes.
+[324.2s] Just like with batch pipelines, these default persistent disk limits can be overridden
+[329.2s] using the disk size GB flag.
+[333.1s] It is important to note that the amount of disk allocated in a streaming pipeline is
+[338.3s] equal to the max num workers flag.
+[341.3s] For example, if you launch a job with three workers initially and set the maximum
+[346.2s] number of workers to 25, 25 disks will count against your quota and not three.
+[353.3s] To set the maximum number of workers that a pipeline can use, use the max num
+[358.1s] workers flag.
+[360.0s] This cannot be above 1000.
+[362.8s] When you launch a streaming job that does not use streaming engine, the flag max
+[367.6s] num workers is required.
+[370.4s] For streaming jobs that do not use streaming engine, the max num workers
+[374.4s] flag is optional.
+[376.0s] The default is 100.

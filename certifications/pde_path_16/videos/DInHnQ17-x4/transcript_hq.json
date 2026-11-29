@@ -1,0 +1,315 @@
+{
+  "language": "en",
+  "language_probability": 0.9996603727340698,
+  "segments": [
+    {
+      "text": "Classic templates have couple of challenges, value provider support for Beam IOTransforms",
+      "start": 0.11,
+      "duration": 6.36,
+      "avg_logprob": -0.198,
+      "no_speech_prob": 0.0083
+    },
+    {
+      "text": "and lack of support for dynamic DAC.",
+      "start": 6.47,
+      "duration": 3.66,
+      "avg_logprob": -0.198,
+      "no_speech_prob": 0.0083
+    },
+    {
+      "text": "Let us check each of them in detail.",
+      "start": 10.13,
+      "duration": 2.64,
+      "avg_logprob": -0.198,
+      "no_speech_prob": 0.0083
+    },
+    {
+      "text": "Pipeline options or compile time parameters.",
+      "start": 12.77,
+      "duration": 2.72,
+      "avg_logprob": -0.198,
+      "no_speech_prob": 0.0083
+    },
+    {
+      "text": "To make these options available to users while launching templates, pipeline options have",
+      "start": 15.49,
+      "duration": 5.22,
+      "avg_logprob": -0.198,
+      "no_speech_prob": 0.0083
+    },
+    {
+      "text": "to be converted to runtime parameters.",
+      "start": 20.71,
+      "duration": 2.96,
+      "avg_logprob": -0.198,
+      "no_speech_prob": 0.0083
+    },
+    {
+      "text": "The value provider interface allows the templates to accept runtime parameter values provided",
+      "start": 23.67,
+      "duration": 5.66,
+      "avg_logprob": -0.198,
+      "no_speech_prob": 0.0083
+    },
+    {
+      "text": "by end users.",
+      "start": 29.33,
+      "duration": 2.24,
+      "avg_logprob": -0.1573,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "Value provided interface support has been added for several Google and non-Google IOs.",
+      "start": 31.57,
+      "duration": 6.64,
+      "avg_logprob": -0.1573,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "But there are few open source IOs that lack value provided support, which means that pipelines",
+      "start": 38.21,
+      "duration": 6.92,
+      "avg_logprob": -0.1573,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "developed using these IOs cannot be converted to classic templates.",
+      "start": 45.13,
+      "duration": 5.66,
+      "avg_logprob": -0.1573,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "In classic templates, the pipeline graph gets built when the developer converts the pipeline",
+      "start": 50.79,
+      "duration": 5.66,
+      "avg_logprob": -0.1573,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "into a template.",
+      "start": 56.45,
+      "duration": 1.46,
+      "avg_logprob": -0.1573,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "Due to this, the shape of the graph",
+      "start": 57.91,
+      "duration": 1.96,
+      "avg_logprob": -0.1401,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "cannot be changed based on user-provided options.",
+      "start": 59.87,
+      "duration": 3.62,
+      "avg_logprob": -0.1401,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "An example would be if you developed a pipeline that",
+      "start": 63.49,
+      "duration": 3.04,
+      "avg_logprob": -0.1401,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "consumes events from PubServe and would",
+      "start": 66.53,
+      "duration": 2.42,
+      "avg_logprob": -0.1401,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "like to load these events either to BigQuery or Cloud Storage,",
+      "start": 68.95,
+      "duration": 3.88,
+      "avg_logprob": -0.1401,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "depending on the user's choice at runtime.",
+      "start": 72.83,
+      "duration": 2.86,
+      "avg_logprob": -0.1401,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "With classic templates, since the dynamic selection",
+      "start": 75.69,
+      "duration": 2.82,
+      "avg_logprob": -0.1401,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "of sync node at template launch time is not possible,",
+      "start": 78.51,
+      "duration": 3.98,
+      "avg_logprob": -0.1401,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "you need to create two separate variations of this template,",
+      "start": 82.49,
+      "duration": 3.66,
+      "avg_logprob": -0.1401,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "one for writing to BigQuery and the other for Cloud Storage.",
+      "start": 86.15,
+      "duration": 4.2,
+      "avg_logprob": -0.1091,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "To address these challenges, Google",
+      "start": 90.35,
+      "duration": 2.22,
+      "avg_logprob": -0.1091,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "has built the next generation of templates",
+      "start": 92.57,
+      "duration": 2.62,
+      "avg_logprob": -0.1091,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "referred to as Flex Templates.",
+      "start": 95.19,
+      "duration": 2.54,
+      "avg_logprob": -0.1091,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "With Flex Templates, the pipeline developer",
+      "start": 97.73,
+      "duration": 2.62,
+      "avg_logprob": -0.1091,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "packages the pipeline artifacts into Docker image",
+      "start": 100.35,
+      "duration": 3.2,
+      "avg_logprob": -0.1091,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "and stages the image on Google Container Registry.",
+      "start": 103.55,
+      "duration": 3.98,
+      "avg_logprob": -0.1091,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "In addition, the developer creates a metadata specification",
+      "start": 107.53,
+      "duration": 3.58,
+      "avg_logprob": -0.1091,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "file on Cloud Storage.",
+      "start": 111.11,
+      "duration": 2.14,
+      "avg_logprob": -0.1091,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "Users can launch a template referring",
+      "start": 113.25,
+      "duration": 2.12,
+      "avg_logprob": -0.1091,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "to a metadata spec file stored on cloud storage",
+      "start": 115.37,
+      "duration": 2.78,
+      "avg_logprob": -0.1358,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "by passing appropriate parameter values.",
+      "start": 118.15,
+      "duration": 3.32,
+      "avg_logprob": -0.1358,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "Behind the scenes, the template launcher service",
+      "start": 121.47,
+      "duration": 2.6,
+      "avg_logprob": -0.1358,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "reads the metadata spec file, downloads the Docker image,",
+      "start": 124.07,
+      "duration": 3.22,
+      "avg_logprob": -0.1358,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "and invokes the pipeline using user-supplied values.",
+      "start": 127.29,
+      "duration": 3.62,
+      "avg_logprob": -0.1358,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "It's important to note that with Flex Templates,",
+      "start": 130.91,
+      "duration": 2.68,
+      "avg_logprob": -0.1358,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "the job graph is generated",
+      "start": 133.59,
+      "duration": 1.94,
+      "avg_logprob": -0.1358,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "when the end user launches the templates,",
+      "start": 135.53,
+      "duration": 2.5,
+      "avg_logprob": -0.1358,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "whereas with classic templates,",
+      "start": 138.03,
+      "duration": 1.88,
+      "avg_logprob": -0.1358,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "the graph is generated when the templates are created.",
+      "start": 139.91,
+      "duration": 3.58,
+      "avg_logprob": -0.1358,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "This distinction makes flex templates more flexible than classic templates.",
+      "start": 143.49,
+      "duration": 4.76,
+      "avg_logprob": -0.2505,
+      "no_speech_prob": 0.0003
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

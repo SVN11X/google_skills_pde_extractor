@@ -1,0 +1,515 @@
+{
+  "url": "https://www.skills.google/paths/16/course_templates/54",
+  "title": "Build Data Lakes and Data Warehouses on Google Cloud",
+  "description": "&lt;p&gt;While the traditional approaches of using data lakes and data warehouses can be effective, they have shortcomings, particularly in large enterprise environments. This course introduces the concept of a data lakehouse and the Google Cloud products used to create one. A lakehouse architecture uses open-standard data sources and combines the best features of data lakes and data warehouses, which addresses many of their shortcomings.&lt;/p&gt;",
+  "extracted_at": "2026-11-04T01:07:27+00:00",
+  "activities": [
+    {
+      "title": "Course Introduction",
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631438",
+      "description": "",
+      "is_locked": false,
+      "id": "631438"
+    },
+    {
+      "title": "Module 1: Introduction to modern data engineering on Google Cloud",
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631439",
+      "description": "",
+      "is_locked": false,
+      "id": "631439"
+    },
+    {
+      "title": "The classics: Data lakes and data warehouses",
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631440",
+      "description": "",
+      "is_locked": false,
+      "id": "631440"
+    },
+    {
+      "title": "The modern approach: Data lakehouse",
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631441",
+      "description": "",
+      "is_locked": false,
+      "id": "631441"
+    },
+    {
+      "title": "Choosing the right architecture",
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631442",
+      "description": "",
+      "is_locked": false,
+      "id": "631442"
+    },
+    {
+      "title": "Data warehouses, lakes, and lakehouses concepts",
+      "url": "https://www.skills.google/paths/16/course_templates/54/quizzes/631443",
+      "description": "",
+      "is_locked": false,
+      "id": "631443"
+    },
+    {
+      "title": "Module 2: Building a data lakehouse with Cloud Storage, open formats, and BigQuery",
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631444",
+      "description": "",
+      "is_locked": false,
+      "id": "631444"
+    },
+    {
+      "title": "Building a data lake foundation",
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631445",
+      "description": "",
+      "is_locked": false,
+      "id": "631445"
+    },
+    {
+      "title": "Introduction to Apache Iceberg open table format",
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631446",
+      "description": "",
+      "is_locked": false,
+      "id": "631446"
+    },
+    {
+      "title": "BigQuery as the central processing engine",
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631447",
+      "description": "",
+      "is_locked": false,
+      "id": "631447"
+    },
+    {
+      "title": "Combining operational data in AlloyDB",
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631448",
+      "description": "",
+      "is_locked": false,
+      "id": "631448"
+    },
+    {
+      "title": "Combining operational and analytical data with federated queries",
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631449",
+      "description": "",
+      "is_locked": false,
+      "id": "631449"
+    },
+    {
+      "title": "Real world use case",
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631450",
+      "description": "",
+      "is_locked": false,
+      "id": "631450"
+    },
+    {
+      "title": "Data lakehouse features and benefits",
+      "url": "https://www.skills.google/paths/16/course_templates/54/quizzes/631451",
+      "description": "",
+      "is_locked": false,
+      "id": "631451"
+    },
+    {
+      "title": "Federated query with BigQuery",
+      "url": "https://www.skills.google/paths/16/course_templates/54/labs/631452",
+      "description": "In this lab you will create a connection and run a federated query from BigQuery combining data in AlloyDB.",
+      "is_locked": false,
+      "id": "631452"
+    },
+    {
+      "title": "Module 3: Modernizing data warehouses with BigQuery and Lakehouse",
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631453",
+      "description": "",
+      "is_locked": false,
+      "id": "631453"
+    },
+    {
+      "title": "BigQuery fundamentals",
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631454",
+      "description": "",
+      "is_locked": false,
+      "id": "631454"
+    },
+    {
+      "title": "Partitioning and clustering in BigQuery",
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631455",
+      "description": "",
+      "is_locked": false,
+      "id": "631455"
+    },
+    {
+      "title": "Introducing Lakehouse and external tables",
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631456",
+      "description": "",
+      "is_locked": false,
+      "id": "631456"
+    },
+    {
+      "title": "Querying external data and Iceberg tables",
+      "url": "https://www.skills.google/paths/16/course_templates/54/labs/631457",
+      "description": "In this lab you will set up an external BigQuery table and query an Iceberg table in Cloud Storage.",
+      "is_locked": false,
+      "id": "631457"
+    },
+    {
+      "title": "BigQuery and Lakehouse",
+      "url": "https://www.skills.google/paths/16/course_templates/54/quizzes/631458",
+      "description": "",
+      "is_locked": false,
+      "id": "631458"
+    },
+    {
+      "title": "Module 4: Advanced lakehouse patterns and data governance",
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631459",
+      "description": "",
+      "is_locked": false,
+      "id": "631459"
+    },
+    {
+      "title": "Data governance and security in a unified platform",
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631460",
+      "description": "",
+      "is_locked": false,
+      "id": "631460"
+    },
+    {
+      "title": "Demo: Data Loss Prevention",
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631461",
+      "description": "",
+      "is_locked": false,
+      "id": "631461"
+    },
+    {
+      "title": "Analytics and machine learning on the lakehouse",
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631462",
+      "description": "",
+      "is_locked": false,
+      "id": "631462"
+    },
+    {
+      "title": "Real-world lakehouse architectures and migration strategies",
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631463",
+      "description": "",
+      "is_locked": false,
+      "id": "631463"
+    },
+    {
+      "title": "Security and ML in the lakehouse",
+      "url": "https://www.skills.google/paths/16/course_templates/54/quizzes/631464",
+      "description": "",
+      "is_locked": false,
+      "id": "631464"
+    },
+    {
+      "title": "Module 5: Labs and best practices",
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631465",
+      "description": "",
+      "is_locked": false,
+      "id": "631465"
+    },
+    {
+      "title": "Getting Started with BigQuery ML",
+      "url": "https://www.skills.google/paths/16/course_templates/54/labs/631466",
+      "description": "In this lab, you learn how to use BigQuery to create a machine learning model that predicts whether a visitor will make a transaction.",
+      "is_locked": false,
+      "id": "631466"
+    },
+    {
+      "title": "Vector search with BigQuery",
+      "url": "https://www.skills.google/paths/16/course_templates/54/labs/631467",
+      "description": "In this lab, you create embeddings and query them using the VECTOR_SEARCH function in BigQuery.",
+      "is_locked": false,
+      "id": "631467"
+    },
+    {
+      "title": "Review and best practices",
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631468",
+      "description": "",
+      "is_locked": false,
+      "id": "631468"
+    },
+    {
+      "title": "Summary and next steps",
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631469",
+      "description": "",
+      "is_locked": false,
+      "id": "631469"
+    },
+    {
+      "title": "",
+      "url": "https://www.skills.google/paths/16/course_templates/54/enroll",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://cdn.qwiklabs.com/assets/courses/shapes-activities-chip-7672170a090f2a4d334f3d0d47468e520e8534c7.svg",
+      "kind": "image",
+      "label": "Course Path Icon",
+      "tag": "img"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/assets/courses/shapes-activities-5b6ad5d706a5803056d637d8cbe25cdd6f33fa88.svg",
+      "kind": "image",
+      "label": "Course Path Shape",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/54/enroll",
+      "kind": "link",
+      "label": "Start",
+      "tag": "ql-button"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631438",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631439",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631440",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631441",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631442",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/54/quizzes/631443",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631444",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631445",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631446",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631447",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631448",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631449",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631450",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/54/quizzes/631451",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/54/labs/631452",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631453",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631454",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631455",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631456",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/54/labs/631457",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/54/quizzes/631458",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631459",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631460",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631461",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631462",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631463",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/54/quizzes/631464",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631465",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/54/labs/631466",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/54/labs/631467",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631468",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/54/documents/631469",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/lesson-activity-shape-chip_050825e3771494686db1e8326ac8b9ca94edabc89f440f2805e9b6ad52436924.svg",
+      "kind": "image",
+      "label": "link icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/check-activity-shape-chip_eae0844309819f43f41843b9b1de510916323b96d254a03b7b11e2d52e9f5116.svg",
+      "kind": "image",
+      "label": "quiz icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/lab-activity-shape-chip_6497bf2298bff35931b545cbd8eb1c38f584c64ca69c06f8a94b4fa1ad0b7ffe.svg",
+      "kind": "image",
+      "label": "lab icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/learn",
+      "kind": "structured-link",
+      "label": "",
+      "tag": "json"
+    },
+    {
+      "url": "https://www.skills.google/",
+      "kind": "structured-link",
+      "label": "",
+      "tag": "json"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cdn.qwiklabs.com/assets/courses/shapes-activities-chip-7672170a090f2a4d334f3d0d47468e520e8534c7.svg",
+      "kind": "image",
+      "label": "Course Path Icon",
+      "tag": "img"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/assets/courses/shapes-activities-5b6ad5d706a5803056d637d8cbe25cdd6f33fa88.svg",
+      "kind": "image",
+      "label": "Course Path Shape",
+      "tag": "img"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/lesson-activity-shape-chip_050825e3771494686db1e8326ac8b9ca94edabc89f440f2805e9b6ad52436924.svg",
+      "kind": "image",
+      "label": "link icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/check-activity-shape-chip_eae0844309819f43f41843b9b1de510916323b96d254a03b7b11e2d52e9f5116.svg",
+      "kind": "image",
+      "label": "quiz icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/lab-activity-shape-chip_6497bf2298bff35931b545cbd8eb1c38f584c64ca69c06f8a94b4fa1ad0b7ffe.svg",
+      "kind": "image",
+      "label": "lab icon",
+      "tag": "shadow-dom"
+    }
+  ],
+  "videos": [],
+  "text_length": 565
+}

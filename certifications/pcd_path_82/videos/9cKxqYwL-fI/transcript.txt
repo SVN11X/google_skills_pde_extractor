@@ -1,0 +1,33 @@
+[0.2s] One challenging aspect of using a microservices architecture is coordinating the communication between microservices.
+[7.2s] When you use a microservices architecture, you benefit from scalability, reusability, and ease of change.
+[14.2s] Each microservice is smaller and simpler to design than a monolithic application,
+[19.2s] but some complexity is shifted from the service to inter-service communications.
+[24.2s] Multiple microservices are often combined to form business processes.
+[29.2s] The coordination of the communication becomes a key aspect of the design of your application.
+[34.9s] There are two basic approaches to coordination in an event-driven architecture – service
+[39.9s] choreography and service orchestration.
+[43.7s] Service choreography has similarities to the choreography of a dance performance.
+[48.2s] When a dance is choreographed, the dancers are instructed how to perform the dance, but
+[52.8s] dancers are fully responsible for performing their parts during the performance.
+[57.8s] With service choreography, each service works independently.
+[61.8s] Each service is responsible for receiving and sending events asynchronously, typically
+[67.0s] following defined rules of interaction between services.
+[70.6s] The event structures that are exchanged between services are specified, and each service must
+[76.0s] generate and expect services in the correct formats.
+[79.9s] With choreography, services are loosely coupled, and can be created, changed, and scaled separately.
+[86.9s] One choreography challenge is that the business logic is distributed.
+[91.5s] A distributed application can be harder to understand because there is no central source
+[95.8s] of truth.
+[97.9s] Service orchestration is similar to an orchestra performance.
+[101.6s] Each musician in the orchestra knows how to play their instrument, but the conductor takes
+[105.8s] an active role during the performance to ensure that the musicians are synchronized.
+[111.5s] With service orchestration, each service performs its own tasks, but the central orchestrator
+[117.4s] controls all interactions between the services.
+[120.9s] Services do not need to know about or communicate with other services in the orchestration.
+[126.3s] As with service choreography, the services are loosely coupled, and can be created, changed,
+[132.2s] and scaled separately.
+[133.9s] Another benefit of orchestration is that it provides a high-level view of business processes
+[139.0s] which helps with understanding the application, tracking execution, and troubleshooting issues.
+[144.7s] Unlike the fully distributed services in the service choreography pattern, service orchestration
+[149.9s] has a single point of failure.
+[151.9s] If the orchestrator is not operable, the orchestrated processes cannot run.

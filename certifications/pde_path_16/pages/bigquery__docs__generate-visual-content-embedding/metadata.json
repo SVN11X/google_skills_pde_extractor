@@ -1,0 +1,507 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/generate-visual-content-embedding",
+  "title": "Generate image embeddings by using the AI. GENERATE_ EMBEDDING function Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Learn how to generate image embeddings using BigQuery ML and Agent Platform models with the AI.GENERATE_EMBEDDING function.",
+  "extracted_at": "2026-11-04T13:17:55+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-remote-model",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-generate-embedding",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/object-table-introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/default-connections",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/bq-cli-reference",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/locations",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/create-cloud-resource-connection",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-definition-language",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/running-queries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/quickstarts/quickstart-client-libraries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/authentication",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/working-with-connections",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/lexical",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/system-procedures",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/generate-multimodal-embeddings",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/vector-index-text-search-tutorial",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-remote-model",
+      "kind": "link",
+      "label": "Locations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/gemini-enterprise-agent-platform/models/google-models",
+      "kind": "link",
+      "label": "Gemini Enterprise Agent Platform embedding model",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-generate-embedding",
+      "kind": "link",
+      "label": "AI.GENERATE_EMBEDDING function",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/object-table-introduction",
+      "kind": "link",
+      "label": "Metadata caching for performance",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/default-connections",
+      "kind": "link",
+      "label": "default connection",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/creating-custom-roles",
+      "kind": "link",
+      "label": "custom roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-overview",
+      "kind": "link",
+      "label": "predefined roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/granting-changing-revoking-access",
+      "kind": "link",
+      "label": "Learn how to grant roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/projectselector2/home/dashboard",
+      "kind": "link",
+      "label": "Go to project selector",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/billing/docs/how-to/verify-billing-enabled",
+      "kind": "link",
+      "label": "Verify that billing is enabled for your Google Cloud project",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/apis/enableflow?apiid=bigquery.googleapis.com,bigqueryconnection.googleapis.com,storage.googleapis.com,aiplatform.googleapis.com",
+      "kind": "link",
+      "label": "Enable the APIs",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery",
+      "kind": "link",
+      "label": "Go to BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/explorer-tab.png",
+      "kind": "image",
+      "label": "Highlighted button for the Explorer pane.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/bq-cli-reference",
+      "kind": "link",
+      "label": "bq mk command",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/locations",
+      "kind": "link",
+      "label": "region or multi-region",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/create-cloud-resource-connection",
+      "kind": "link",
+      "label": "Cloud resource connection",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-definition-language",
+      "kind": "link",
+      "label": "CREATE EXTERNAL TABLE statement",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/running-queries",
+      "kind": "link",
+      "label": "Run an interactive query",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/docs/quickstart",
+      "kind": "link",
+      "label": "update the Google Cloud SDK",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/quickstarts/quickstart-client-libraries",
+      "kind": "link",
+      "label": "BigQuery quickstart using\n            client libraries",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/python/docs/reference/bigquery/latest",
+      "kind": "link",
+      "label": "BigQuery Python API\n    reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/authentication",
+      "kind": "link",
+      "label": "Set up authentication for client libraries",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigqueryconnection/latest",
+      "kind": "link",
+      "label": "bigquery_connection_v1",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigqueryconnection/latest/google.cloud.bigquery_connection_v1.services.connection_service.ConnectionServiceClient.html",
+      "kind": "link",
+      "label": "create_connection",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigqueryconnection/latest/google.cloud.bigquery_connection_v1.types.Connection.html",
+      "kind": "link",
+      "label": "Connection",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigqueryconnection/latest/google.cloud.bigquery_connection_v1.types.CloudResourceProperties.html",
+      "kind": "link",
+      "label": "CloudResourceProperties",
+      "tag": "a"
+    },
+    {
+      "url": "https://googleapis.dev/nodejs/bigquery/latest/index.html",
+      "kind": "link",
+      "label": "BigQuery Node.js API\n    reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/nodejs/docs/reference/bigquery-connection/latest/overview.html",
+      "kind": "link",
+      "label": "ConnectionServiceClient",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/overview",
+      "kind": "link",
+      "label": "BigQuery Java API\n    reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/gax/latest/com.google.api.gax.rpc.AlreadyExistsException.html",
+      "kind": "link",
+      "label": "AlreadyExistsException",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/gax/latest/com.google.api.gax.rpc.ApiException.html",
+      "kind": "link",
+      "label": "ApiException",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigqueryconnection/latest/com.google.cloud.bigquery.connection.v1.CloudResourceProperties.html",
+      "kind": "link",
+      "label": "CloudResourceProperties",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigqueryconnection/latest/com.google.cloud.bigquery.connection.v1.Connection.html",
+      "kind": "link",
+      "label": "getCloudResource",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigqueryconnection/latest/com.google.cloud.bigquery.connection.v1.CreateConnectionRequest.html",
+      "kind": "link",
+      "label": "CreateConnectionRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigqueryconnection/latest/com.google.cloud.bigquery.connection.v1.LocationName.html",
+      "kind": "link",
+      "label": "toString",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigqueryconnection/latest/com.google.cloud.bigqueryconnection.v1.ConnectionServiceClient.html",
+      "kind": "link",
+      "label": "ConnectionServiceClient",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigqueryconnection/latest/com.google.cloud.bigquery.connection.v1.Connection.Builder.html",
+      "kind": "link",
+      "label": "setCloudResource",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigqueryconnection/latest/com.google.cloud.bigquery.connection.v1.CreateConnectionRequest.Builder.html",
+      "kind": "link",
+      "label": "setConnectionId",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/gax/latest/com.google.api.gax.rpc.ErrorDetails.html",
+      "kind": "link",
+      "label": "getMessage",
+      "tag": "a"
+    },
+    {
+      "url": "https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/bigquery_connection",
+      "kind": "link",
+      "label": "google_bigquery_connection",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/resource-manager/reference/rest",
+      "kind": "link",
+      "label": "Cloud Resource Manager API",
+      "tag": "a"
+    },
+    {
+      "url": "https://shell.cloud.google.com/",
+      "kind": "link",
+      "label": "Cloud Shell",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/",
+      "kind": "link",
+      "label": "Open your Google Cloud project",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/project/_/iam-admin",
+      "kind": "link",
+      "label": "Go to IAM & Admin",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/projects/add-iam-policy-binding",
+      "kind": "link",
+      "label": "gcloud projects add-iam-policy-binding command",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/working-with-connections",
+      "kind": "link",
+      "label": "view the connection details",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/access-control/using-iam-permissions",
+      "kind": "link",
+      "label": "grant the Storage Admin role at the bucket level",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/lexical",
+      "kind": "link",
+      "label": "interval literal",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/system-procedures",
+      "kind": "link",
+      "label": "BQ.REFRESH_EXTERNAL_METADATA_CACHE system procedure",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/generate-multimodal-embeddings",
+      "kind": "link",
+      "label": "use text and image embeddings to perform a text-to-image semantic search",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/vector-index-text-search-tutorial",
+      "kind": "link",
+      "label": "use text embeddings for semantic search and retrieval-augmented generation (RAG)",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/explorer-tab.png",
+      "kind": "image",
+      "label": "Highlighted button for the Explorer pane.",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 29453
+}

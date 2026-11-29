@@ -1,0 +1,672 @@
+{
+  "language": "en",
+  "language_probability": 0.990337610244751,
+  "segments": [
+    {
+      "text": "Hi again!",
+      "start": 0.32,
+      "duration": 1.0,
+      "avg_logprob": -0.1583,
+      "no_speech_prob": 0.0218
+    },
+    {
+      "text": "My name is David Sabat at Inter, and I work as outbound product manager for data analytics",
+      "start": 1.32,
+      "duration": 4.28,
+      "avg_logprob": -0.1583,
+      "no_speech_prob": 0.0218
+    },
+    {
+      "text": "at Google Cloud.",
+      "start": 5.6,
+      "duration": 1.64,
+      "avg_logprob": -0.1583,
+      "no_speech_prob": 0.0218
+    },
+    {
+      "text": "This module is part of the Dataflow Developing Pipelines course, and we are going to introduce",
+      "start": 7.24,
+      "duration": 4.84,
+      "avg_logprob": -0.1583,
+      "no_speech_prob": 0.0218
+    },
+    {
+      "text": "two new APIs to represent your business logic in Veeam, SQL and DataFrames.",
+      "start": 12.08,
+      "duration": 7.4,
+      "avg_logprob": -0.1583,
+      "no_speech_prob": 0.0218
+    },
+    {
+      "text": "Let's start with SQL, available in our Dataflow runner and also within the Veeam SDK.",
+      "start": 19.48,
+      "duration": 5.4,
+      "avg_logprob": -0.1583,
+      "no_speech_prob": 0.0218
+    },
+    {
+      "text": "You might remember this slide from the schema section, where one of the key takeaways was",
+      "start": 24.88,
+      "duration": 4.54,
+      "avg_logprob": -0.1583,
+      "no_speech_prob": 0.0218
+    },
+    {
+      "text": "that by understanding the structure of pipelines records, we can provide much more concise",
+      "start": 29.42,
+      "duration": 5.76,
+      "avg_logprob": -0.1105,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "APIs for data processing. Do you remember what API is used by database folks since the 70s?",
+      "start": 35.18,
+      "duration": 6.64,
+      "avg_logprob": -0.1105,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "SQL, that's right. Have you ever wondered why? Let's discuss briefly. SQL reduces boilerplate",
+      "start": 42.94,
+      "duration": 7.36,
+      "avg_logprob": -0.1105,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "code and is easy to understand by implementing simple SQL statements describing your",
+      "start": 50.3,
+      "duration": 5.68,
+      "avg_logprob": -0.1105,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "transformations. It can also automatically optimize the pipeline execution. SQL planners",
+      "start": 55.98,
+      "duration": 6.64,
+      "avg_logprob": -0.1094,
+      "no_speech_prob": 0.0064
+    },
+    {
+      "text": "can actually optimize on every execution, probably more so than our handwritten code.",
+      "start": 62.62,
+      "duration": 5.28,
+      "avg_logprob": -0.1094,
+      "no_speech_prob": 0.0064
+    },
+    {
+      "text": "And workers are also able to perform further optimizations.",
+      "start": 68.46,
+      "duration": 3.6,
+      "avg_logprob": -0.1094,
+      "no_speech_prob": 0.0064
+    },
+    {
+      "text": "SQL is a domain-specific language used in programming and designed for managing data",
+      "start": 72.06,
+      "duration": 5.76,
+      "avg_logprob": -0.1094,
+      "no_speech_prob": 0.0064
+    },
+    {
+      "text": "held in a relational database management system. Or more relevant here, for stream processing in",
+      "start": 77.82,
+      "duration": 6.32,
+      "avg_logprob": -0.1094,
+      "no_speech_prob": 0.0064
+    },
+    {
+      "text": "a relational data stream management system. The data is accessed through relational algebra,",
+      "start": 84.14,
+      "duration": 6.08,
+      "avg_logprob": -0.0837,
+      "no_speech_prob": 0.01
+    },
+    {
+      "text": "where, for example, projections are used to pick a subset of the columns to query,",
+      "start": 90.22,
+      "duration": 5.28,
+      "avg_logprob": -0.0837,
+      "no_speech_prob": 0.01
+    },
+    {
+      "text": "filters to apply certain conditions to the rows being returned, and finally, apply aggregation",
+      "start": 96.22,
+      "duration": 6.48,
+      "avg_logprob": -0.0837,
+      "no_speech_prob": 0.01
+    },
+    {
+      "text": "via the group by clause. It includes also syntax to operate on nested structures.",
+      "start": 102.7,
+      "duration": 5.52,
+      "avg_logprob": -0.0837,
+      "no_speech_prob": 0.01
+    },
+    {
+      "text": "Okay, don't worry about reading the code here. This is just to show you how verbose it can be",
+      "start": 109.18,
+      "duration": 6.8,
+      "avg_logprob": -0.0976,
+      "no_speech_prob": 0.0194
+    },
+    {
+      "text": "to write a join in the Java SDK. You might remember the example that was used to introduce",
+      "start": 115.98,
+      "duration": 6.56,
+      "avg_logprob": -0.0976,
+      "no_speech_prob": 0.0194
+    },
+    {
+      "text": "schemas in the other section. The important part is to understand what a join is. Fundamentally,",
+      "start": 122.54,
+      "duration": 6.4,
+      "avg_logprob": -0.0976,
+      "no_speech_prob": 0.0194
+    },
+    {
+      "text": "this is joining two datasets to obtain one output dataset.",
+      "start": 128.94,
+      "duration": 3.52,
+      "avg_logprob": -0.0976,
+      "no_speech_prob": 0.0194
+    },
+    {
+      "text": "Let's now show why Dataflow SQL can help you to implement your data processing pipelines. Again,",
+      "start": 133.42,
+      "duration": 6.24,
+      "avg_logprob": -0.1158,
+      "no_speech_prob": 0.0145
+    },
+    {
+      "text": "see the amount of lines of code required to implement a join in the Java SDK",
+      "start": 139.66,
+      "duration": 4.16,
+      "avg_logprob": -0.1158,
+      "no_speech_prob": 0.0145
+    },
+    {
+      "text": "without using schemas and SQL. Most of the extra code is required to annotate types,",
+      "start": 144.46,
+      "duration": 5.76,
+      "avg_logprob": -0.1158,
+      "no_speech_prob": 0.0145
+    },
+    {
+      "text": "mapping key values, and so on. If we use instead the Scala SDK with SCIO, developed by Spotify and",
+      "start": 150.22,
+      "duration": 7.36,
+      "avg_logprob": -0.1158,
+      "no_speech_prob": 0.0145
+    },
+    {
+      "text": "available as open source apache license we can reduce the code verbosity significantly",
+      "start": 157.58,
+      "duration": 5.76,
+      "avg_logprob": -0.1112,
+      "no_speech_prob": 0.021
+    },
+    {
+      "text": "thanks to lambdas and type inference features from scala with sql we are providing the ability",
+      "start": 163.98,
+      "duration": 7.36,
+      "avg_logprob": -0.1112,
+      "no_speech_prob": 0.021
+    },
+    {
+      "text": "to translate the business logic written in sql back to apache being primitives to be executed",
+      "start": 171.34,
+      "duration": 6.08,
+      "avg_logprob": -0.1112,
+      "no_speech_prob": 0.021
+    },
+    {
+      "text": "in our data flow serverless service in a scalable and overall concise way what are we trying to do",
+      "start": 177.42,
+      "duration": 5.92,
+      "avg_logprob": -0.1112,
+      "no_speech_prob": 0.021
+    },
+    {
+      "text": "here. We can see in this slide how these primitives are derived and chained together",
+      "start": 183.34,
+      "duration": 6.0,
+      "avg_logprob": -0.076,
+      "no_speech_prob": 0.0059
+    },
+    {
+      "text": "in a directed acyclic graph to execute our logic. Before we go into detail about Dataflow SQL,",
+      "start": 189.34,
+      "duration": 6.56,
+      "avg_logprob": -0.076,
+      "no_speech_prob": 0.0059
+    },
+    {
+      "text": "let's first distinguish some important components associated with the personas and their user",
+      "start": 196.54,
+      "duration": 5.2,
+      "avg_logprob": -0.076,
+      "no_speech_prob": 0.0059
+    },
+    {
+      "text": "journeys or how they interact with the service. First, a data analyst will typically start",
+      "start": 201.74,
+      "duration": 5.2,
+      "avg_logprob": -0.076,
+      "no_speech_prob": 0.0059
+    },
+    {
+      "text": "interacting with historical data in the BigQuery UI, running SQL statements on historical data",
+      "start": 206.94,
+      "duration": 6.16,
+      "avg_logprob": -0.076,
+      "no_speech_prob": 0.0059
+    },
+    {
+      "text": "to test their hypothesis about what happened right from the past typically reference referred as",
+      "start": 213.1,
+      "duration": 6.16,
+      "avg_logprob": -0.0994,
+      "no_speech_prob": 0.0071
+    },
+    {
+      "text": "batch data after testing on historical data they will ideally want to test the same business logic",
+      "start": 219.26,
+      "duration": 6.0,
+      "avg_logprob": -0.0994,
+      "no_speech_prob": 0.0071
+    },
+    {
+      "text": "in the form of sql statements over real time this time switching to the data flow sql ui to test the",
+      "start": 225.26,
+      "duration": 6.88,
+      "avg_logprob": -0.0994,
+      "no_speech_prob": 0.0071
+    },
+    {
+      "text": "same logic over real time data involves very few changes nice lastly once the data analysis is",
+      "start": 232.14,
+      "duration": 6.8,
+      "avg_logprob": -0.0994,
+      "no_speech_prob": 0.0071
+    },
+    {
+      "text": "happy with the logic, they will be able to pass those SQL statements to the data engineer,",
+      "start": 238.94,
+      "duration": 5.2,
+      "avg_logprob": -0.0987,
+      "no_speech_prob": 0.0235
+    },
+    {
+      "text": "who will be able to implement them with little change in the form of SQL transforms",
+      "start": 244.14,
+      "duration": 5.44,
+      "avg_logprob": -0.0987,
+      "no_speech_prob": 0.0235
+    },
+    {
+      "text": "inside the Beam Java SDK. Please note that Beam SQL and Dataflow SQL are effectively identical,",
+      "start": 249.58,
+      "duration": 9.52,
+      "avg_logprob": -0.0987,
+      "no_speech_prob": 0.0235
+    },
+    {
+      "text": "but while Beam SQL offers a programmatic interface, Dataflow SQL also offers a UI interface.",
+      "start": 259.1,
+      "duration": 6.32,
+      "avg_logprob": -0.0987,
+      "no_speech_prob": 0.0235
+    },
+    {
+      "text": "Let's work through this journey together.",
+      "start": 266.38,
+      "duration": 2.16,
+      "avg_logprob": -0.1043,
+      "no_speech_prob": 0.0345
+    },
+    {
+      "text": "First, we begin with the common denominator, which is BIM SQL.",
+      "start": 268.54,
+      "duration": 3.36,
+      "avg_logprob": -0.1043,
+      "no_speech_prob": 0.0345
+    },
+    {
+      "text": "It allows a BIM user to query bounded and unbounded P collections with SQL statements,",
+      "start": 272.7,
+      "duration": 5.92,
+      "avg_logprob": -0.1043,
+      "no_speech_prob": 0.0345
+    },
+    {
+      "text": "also referred to as querying data in batch and streaming mode.",
+      "start": 279.5,
+      "duration": 3.68,
+      "avg_logprob": -0.1043,
+      "no_speech_prob": 0.0345
+    },
+    {
+      "text": "Your SQL query is embedded using SQL transforms,",
+      "start": 283.18,
+      "duration": 3.6,
+      "avg_logprob": -0.1043,
+      "no_speech_prob": 0.0345
+    },
+    {
+      "text": "an encapsulation segment of a BIM pipeline similar to P transforms.",
+      "start": 286.78,
+      "duration": 3.92,
+      "avg_logprob": -0.1043,
+      "no_speech_prob": 0.0345
+    },
+    {
+      "text": "You can freely mix SQL transforms and other p-transforms in your pipeline if needed, so that's quite handy.",
+      "start": 290.7,
+      "duration": 6.34,
+      "avg_logprob": -0.1616,
+      "no_speech_prob": 0.0261
+    },
+    {
+      "text": "It also supports UDF or user-defined functions.",
+      "start": 297.9,
+      "duration": 2.96,
+      "avg_logprob": -0.1616,
+      "no_speech_prob": 0.0261
+    },
+    {
+      "text": "Beam SQL includes the following dialects to interpret SQL statements, which we will cover later.",
+      "start": 301.78,
+      "duration": 6.66,
+      "avg_logprob": -0.1616,
+      "no_speech_prob": 0.0261
+    },
+    {
+      "text": "Apache Calcite SQL and Google Zeta SQL.",
+      "start": 309.06,
+      "duration": 2.94,
+      "avg_logprob": -0.1616,
+      "no_speech_prob": 0.0261
+    },
+    {
+      "text": "Finally, it integrates schema p-collections and also supports windowing when aggregating unbounded data.",
+      "start": 312.56,
+      "duration": 6.68,
+      "avg_logprob": -0.1616,
+      "no_speech_prob": 0.0261
+    },
+    {
+      "text": "As mentioned earlier, Beam SQL supports two dialects to understand the relational algebra.",
+      "start": 319.24,
+      "duration": 5.42,
+      "avg_logprob": -0.1293,
+      "no_speech_prob": 0.0131
+    },
+    {
+      "text": "The Beam Calcite SQL is a variant of Apache Calcite, a dialect widespread in big data processing, compatible with Apache Flink SQL, for example.",
+      "start": 325.74,
+      "duration": 10.22,
+      "avg_logprob": -0.1293,
+      "no_speech_prob": 0.0131
+    },
+    {
+      "text": "Beam Calcite SQL is the default Beam SQL dialect and supports Java UDFs, among other mature features.",
+      "start": 337.0,
+      "duration": 6.9,
+      "avg_logprob": -0.1293,
+      "no_speech_prob": 0.0131
+    },
+    {
+      "text": "Beam's Zeta SQL is more compatible with BigQuery, so it's especially useful in pipelines that write",
+      "start": 344.86,
+      "duration": 6.72,
+      "avg_logprob": -0.1357,
+      "no_speech_prob": 0.022
+    },
+    {
+      "text": "to or read from BigQuery tables, for example when using the Dataflow SQL UI writing to BigQuery.",
+      "start": 351.58,
+      "duration": 6.8,
+      "avg_logprob": -0.1357,
+      "no_speech_prob": 0.022
+    },
+    {
+      "text": "Now, let's talk about Dataflow SQL. Dataflow SQL integrates with Apache Beam SQL",
+      "start": 359.02,
+      "duration": 7.04,
+      "avg_logprob": -0.1357,
+      "no_speech_prob": 0.022
+    },
+    {
+      "text": "and supports a variant of the Zeta SQL query syntax, using SQL transforms in a Dataflow",
+      "start": 366.06,
+      "duration": 6.0,
+      "avg_logprob": -0.1357,
+      "no_speech_prob": 0.022
+    },
+    {
+      "text": "Flex template, but all transparent to you, the user. You can actually write your SQL logic",
+      "start": 372.06,
+      "duration": 6.08,
+      "avg_logprob": -0.1296,
+      "no_speech_prob": 0.015
+    },
+    {
+      "text": "through the UI or gcloud client command line. Zeta SQL provides the same dialect as BigQuery",
+      "start": 378.14,
+      "duration": 6.64,
+      "avg_logprob": -0.1296,
+      "no_speech_prob": 0.015
+    },
+    {
+      "text": "standard SQL. And lastly, it can optionally be used as a long-running batch engine.",
+      "start": 384.78,
+      "duration": 7.2,
+      "avg_logprob": -0.1296,
+      "no_speech_prob": 0.015
+    },
+    {
+      "text": "As you might remember from the personas we described, one of the core use cases for",
+      "start": 392.7,
+      "duration": 4.4,
+      "avg_logprob": -0.1296,
+      "no_speech_prob": 0.015
+    },
+    {
+      "text": "DataFlow SQL is to help data analysts query streaming data using a common language, SQL.",
+      "start": 397.1,
+      "duration": 6.0,
+      "avg_logprob": -0.1123,
+      "no_speech_prob": 0.0236
+    },
+    {
+      "text": "A typical use case will select from PubSub, join with the batch data,",
+      "start": 403.74,
+      "duration": 6.48,
+      "avg_logprob": -0.1123,
+      "no_speech_prob": 0.0236
+    },
+    {
+      "text": "aggregate some metrics over a particular window, and finally publish to BigQuery or PubSub topic.",
+      "start": 411.26,
+      "duration": 6.4,
+      "avg_logprob": -0.1123,
+      "no_speech_prob": 0.0236
+    },
+    {
+      "text": "It's also worth mentioning that the DataFlow SQL is not only restricted to GCP",
+      "start": 417.66,
+      "duration": 5.12,
+      "avg_logprob": -0.1123,
+      "no_speech_prob": 0.0236
+    },
+    {
+      "text": "native services like BigQuery or PubSub. We are also planning to integrate with many others like",
+      "start": 422.78,
+      "duration": 5.92,
+      "avg_logprob": -0.0878,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "Kafka and Bigtable or HBase. As we described earlier, data analysts can use their existing",
+      "start": 428.7,
+      "duration": 6.8,
+      "avg_logprob": -0.0878,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "SQL skills to develop and run streaming pipelines from the BigQuery web UI. You don't need to set up",
+      "start": 435.5,
+      "duration": 7.6,
+      "avg_logprob": -0.0878,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "an SDK environment or know how to program in Java or Python. By using the familiar BigQuery UI,",
+      "start": 443.1,
+      "duration": 8.16,
+      "avg_logprob": -0.0878,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "one could easily join streams such as PubSub with snapshot datasets.",
+      "start": 451.26,
+      "duration": 5.36,
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "BigQuery tables are an example, but Kafka and Bigtable are also coming soon as already mentioned.",
+      "start": 457.5,
+      "duration": 6.08,
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "You can query your streams at static datasets with SQL by associating schemas with objects",
+      "start": 465.1,
+      "duration": 6.48,
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "such as tables, files, and cloud PubSub topics. You create a job and specify the output location,",
+      "start": 471.58,
+      "duration": 8.08,
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "For example, writing your results into BigQuery tables for analysis and dashboarding.",
+      "start": 479.66,
+      "duration": 5.36,
+      "avg_logprob": -0.0946,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "This is just as simple as selecting Dataflow as the execution engine for SQL statements,",
+      "start": 485.98,
+      "duration": 5.68,
+      "avg_logprob": -0.0946,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "using the BigQuery web UI and your destination dataset and table.",
+      "start": 492.54,
+      "duration": 4.72,
+      "avg_logprob": -0.0946,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "Remember always to ensure the original endpoint, sources,",
+      "start": 498.22,
+      "duration": 3.6,
+      "avg_logprob": -0.0946,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "and destination are within the same region if possible.",
+      "start": 501.82,
+      "duration": 3.04,
+      "avg_logprob": -0.0946,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "You can directly access the Dataflow UI to monitor the underlying Dataflow job running your query.",
+      "start": 505.58,
+      "duration": 6.48,
+      "avg_logprob": -0.0883,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "In case you want to launch Dataflow SQL jobs programmatically, instead of relying on the UI,",
+      "start": 512.06,
+      "duration": 5.92,
+      "avg_logprob": -0.0883,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "there is also an option to use the gcloud command tool for authoring jobs through the Dataflow SQL",
+      "start": 517.98,
+      "duration": 5.6,
+      "avg_logprob": -0.0883,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "client. The Dataflow SQL interface is integrated with gcloud to give you that capability",
+      "start": 523.58,
+      "duration": 6.72,
+      "avg_logprob": -0.0883,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "through your command line interface. Finally, as described in the user journeys,",
+      "start": 530.3,
+      "duration": 4.72,
+      "avg_logprob": -0.0957,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "the data engineer will be able to apply the SQL logic implemented by the data analyst within",
+      "start": 535.02,
+      "duration": 5.52,
+      "avg_logprob": -0.0957,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "existing pipelines. In this case, note the use of pcollection as a table name.",
+      "start": 540.54,
+      "duration": 5.36,
+      "avg_logprob": -0.0957,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "Named tuples can also be accessed by name. And before closing this section, you can see here",
+      "start": 546.7,
+      "duration": 5.2,
+      "avg_logprob": -0.0957,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "a simplified version of the Dataflow template being submitted when using the Dataflow SQL UI.",
+      "start": 551.9,
+      "duration": 5.76,
+      "avg_logprob": -0.0957,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "Actually, data engineers are free to actually implement a similar template to be able to encapsulate all that logic from the data analyst in a more programmatic and scalable way.",
+      "start": 557.66,
+      "duration": 13.0,
+      "avg_logprob": -0.179,
+      "no_speech_prob": 0.0405
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

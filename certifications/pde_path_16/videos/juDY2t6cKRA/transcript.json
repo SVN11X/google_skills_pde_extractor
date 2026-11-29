@@ -1,0 +1,223 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "text": "Uno de los principales features de Apache Bin es la advertencia de posibilidades que puedes implementar",
+      "start": 0.0,
+      "duration": 5.52
+    },
+    {
+      "text": "en una Pardoo y una Do Function. Pardoo parece como una mapa simple o filtro, pero es actualmente",
+      "start": 5.52,
+      "duration": 7.440000000000001
+    },
+    {
+      "text": "una transformación muy poderosa y versátil. No necesitaremos toda esta poder y versatilidad,",
+      "start": 12.96,
+      "duration": 6.800000000000001
+    },
+    {
+      "text": "que ofrece algunas versiones convenientes de Pardoo transformadas por estas situaciones. Si necesitas",
+      "start": 19.76,
+      "duration": 6.559999999999999
+    },
+    {
+      "text": "filtrar o simplemente maplar o maplar los elementos de la colección de API o adquíceso o extraquíceso o",
+      "start": 26.32,
+      "duration": 6.079999999999998
+    },
+    {
+      "text": "valores, puedes usar este nivel superior más conveniente de transformación. No olvides que",
+      "start": 32.4,
+      "duration": 6.719999999999999
+    },
+    {
+      "text": "Do Functions ofrece muchas posibilidades muy poderosas. Veamos los dos más en detalle.",
+      "start": 39.12,
+      "duration": 6.080000000000005
+    },
+    {
+      "text": "Elementos en la colección de API están procesados en bundles. La división de la colección de bundles",
+      "start": 46.48,
+      "duration": 5.68
+    },
+    {
+      "text": "es arbitraria y seleccionada por el runner. Esto permite al runner a elegir un apropiado",
+      "start": 52.16,
+      "duration": 6.560000000000002
+    },
+    {
+      "text": "medio del grado entre los resultados persistentes después de cada elemento y tener que retrasar todo",
+      "start": 58.72,
+      "duration": 6.400000000000006
+    },
+    {
+      "text": "si hay un falso. Por ejemplo, un runner de streaming puede preferir procesar y cometer",
+      "start": 65.12,
+      "duration": 6.239999999999995
+    },
+    {
+      "text": "pequeños bundles y un runner de batch puede preferir procesar más grandes bundles. Cuando procesar",
+      "start": 71.36,
+      "duration": 6.480000000000004
+    },
+    {
+      "text": "clases y valores, un bundle de single may contain several different keys. A Do Functions tiene several",
+      "start": 77.92,
+      "duration": 7.280000000000001
+    },
+    {
+      "text": "methods que pueden ser sobrecribidas para controlar cómo tu codo interactúa con cada bundle de datos.",
+      "start": 85.2,
+      "duration": 5.920000000000002
+    },
+    {
+      "text": "El principal método es procesar, donde cada uno de los elementos se transforma. Pero hay otras",
+      "start": 91.84,
+      "duration": 6.640000000000001
+    },
+    {
+      "text": "métodas que están llamadas en diferentes momentos durante el ciclo de la colección de Do Functions.",
+      "start": 98.48,
+      "duration": 4.560000000000002
+    },
+    {
+      "text": "Estos métodos permiten controlar cómo los bundles de datos están procesados en Do Functions.",
+      "start": 104.0,
+      "duration": 6.719999999999999
+    },
+    {
+      "text": "En combinación con los input y output de la cidad, esto abre una media posibilidad de posibilidades",
+      "start": 110.72,
+      "duration": 5.760000000000005
+    },
+    {
+      "text": "para escribir los Do Functions. Vamos a ver cómo estos métodos funcionan.",
+      "start": 116.48,
+      "duration": 4.159999999999997
+    },
+    {
+      "text": "Cuando un worker comienza, crea un instante de Do Functions. Después de crear ese instante,",
+      "start": 121.76,
+      "duration": 7.839999999999989
+    },
+    {
+      "text": "se llama el método Setup. Este método es solo llamar once per worker. Esto es un buen lugar",
+      "start": 129.6,
+      "duration": 6.640000000000015
+    },
+    {
+      "text": "para empezar objetos, como conexiones database, conexiones web, o cualquier otro tipo de",
+      "start": 136.24,
+      "duration": 5.739999999999981
+    },
+    {
+      "text": "proceso de ayuda que será usado con todos los bundles de datos. Cada vez que un Do Function recibe",
+      "start": 141.98,
+      "duration": 6.100000000000023
+    },
+    {
+      "text": "un nuevo bundle de datos, el runner se llama el método Start Bundle de Do Functions. Esto es un buen",
+      "start": 148.08,
+      "duration": 6.47999999999999
+    },
+    {
+      "text": "lugar para empezar a traquear tu bundle de datos si necesitas. Por ejemplo, para instantes variables o",
+      "start": 155.04,
+      "duration": 4.8799999999999955
+    },
+    {
+      "text": "métodos de métodos. Después de empezar el bundle, para cada elemento, el runner",
+      "start": 159.92,
+      "duration": 6.0800000000000125
+    },
+    {
+      "text": "se llama el método Proces de Do Functions. Esto es donde el método transforma. Para ese",
+      "start": 166.0,
+      "duration": 5.400000000000006
+    },
+    {
+      "text": "método transformar, tu método Proces puede leer los objetos de estado o recibir los input de la cidad.",
+      "start": 171.4,
+      "duration": 4.039999999999992
+    },
+    {
+      "text": "De la método Proces, puedes también updates el estado y esto será mostrado en las secciones",
+      "start": 176.0,
+      "duration": 5.280000000000001
+    },
+    {
+      "text": "de estado y timers después en este curso. Si defines timers, esto puede llamar más que",
+      "start": 181.28,
+      "duration": 6.719999999999999
+    },
+    {
+      "text": "once por bundle, dependiendo de la valor de el timer. Las secciones de estado y timers",
+      "start": 188.0,
+      "duration": 4.960000000000008
+    },
+    {
+      "text": "cubren esto en más detalle. Cuando el Do Function transforma el último elemento de un bundle,",
+      "start": 192.96,
+      "duration": 7.359999999999985
+    },
+    {
+      "text": "el runner llama el método Finish Bundle. Este método es un buen lugar para hacer",
+      "start": 200.32,
+      "duration": 4.719999999999999
+    },
+    {
+      "text": "calles de batch. Por ejemplo, si estás aplicando un sistema externo, si el Do Function es un sync.",
+      "start": 205.36,
+      "duration": 5.839999999999975
+    },
+    {
+      "text": "Finalmente, cuando todos los bundles de datos están procesados y el trabajador no necesita nada más,",
+      "start": 212.8,
+      "duration": 5.359999999999985
+    },
+    {
+      "text": "el runner llama el método Teardown. Si empezas cualquier conexión en tu método de",
+      "start": 218.16,
+      "duration": 5.1200000000000045
+    },
+    {
+      "text": "setup, este es el método donde deberías cerrar esas conexiones. Cuentra cuando mutate el estado",
+      "start": 223.28,
+      "duration": 7.1200000000000045
+    },
+    {
+      "text": "en tu Do Function. Como una regla genética, siempre mutate el estado usando variables de estado,",
+      "start": 230.48,
+      "duration": 5.280000000000001
+    },
+    {
+      "text": "más que clases. El runner puede reciclar tu Do Function o procesar el mismo bundle en diferentes",
+      "start": 235.76,
+      "duration": 6.0800000000000125
+    },
+    {
+      "text": "trabajadores para la redundancia. No mutate el estado externo de tu método de procesamiento",
+      "start": 241.84,
+      "duration": 5.359999999999985
+    },
+    {
+      "text": "y asegura que cualquier variable de estado esté claramente en el método de doble bundle,",
+      "start": 247.2,
+      "duration": 4.960000000000008
+    },
+    {
+      "text": "por lo que podrían contener un estado de doble bundle anterior. Y recuerda, un bundle puede",
+      "start": 252.16,
+      "duration": 5.359999999999985
+    },
+    {
+      "text": "contener varias clases, así que instala un estado en mapas basados en esa clases.",
+      "start": 257.52,
+      "duration": 5.600000000000023
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

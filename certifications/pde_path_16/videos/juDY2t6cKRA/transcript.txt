@@ -1,0 +1,43 @@
+[0.0s] Uno de los principales features de Apache Bin es la advertencia de posibilidades que puedes implementar
+[5.5s] en una Pardoo y una Do Function. Pardoo parece como una mapa simple o filtro, pero es actualmente
+[13.0s] una transformación muy poderosa y versátil. No necesitaremos toda esta poder y versatilidad,
+[19.8s] que ofrece algunas versiones convenientes de Pardoo transformadas por estas situaciones. Si necesitas
+[26.3s] filtrar o simplemente maplar o maplar los elementos de la colección de API o adquíceso o extraquíceso o
+[32.4s] valores, puedes usar este nivel superior más conveniente de transformación. No olvides que
+[39.1s] Do Functions ofrece muchas posibilidades muy poderosas. Veamos los dos más en detalle.
+[46.5s] Elementos en la colección de API están procesados en bundles. La división de la colección de bundles
+[52.2s] es arbitraria y seleccionada por el runner. Esto permite al runner a elegir un apropiado
+[58.7s] medio del grado entre los resultados persistentes después de cada elemento y tener que retrasar todo
+[65.1s] si hay un falso. Por ejemplo, un runner de streaming puede preferir procesar y cometer
+[71.4s] pequeños bundles y un runner de batch puede preferir procesar más grandes bundles. Cuando procesar
+[77.9s] clases y valores, un bundle de single may contain several different keys. A Do Functions tiene several
+[85.2s] methods que pueden ser sobrecribidas para controlar cómo tu codo interactúa con cada bundle de datos.
+[91.8s] El principal método es procesar, donde cada uno de los elementos se transforma. Pero hay otras
+[98.5s] métodas que están llamadas en diferentes momentos durante el ciclo de la colección de Do Functions.
+[104.0s] Estos métodos permiten controlar cómo los bundles de datos están procesados en Do Functions.
+[110.7s] En combinación con los input y output de la cidad, esto abre una media posibilidad de posibilidades
+[116.5s] para escribir los Do Functions. Vamos a ver cómo estos métodos funcionan.
+[121.8s] Cuando un worker comienza, crea un instante de Do Functions. Después de crear ese instante,
+[129.6s] se llama el método Setup. Este método es solo llamar once per worker. Esto es un buen lugar
+[136.2s] para empezar objetos, como conexiones database, conexiones web, o cualquier otro tipo de
+[142.0s] proceso de ayuda que será usado con todos los bundles de datos. Cada vez que un Do Function recibe
+[148.1s] un nuevo bundle de datos, el runner se llama el método Start Bundle de Do Functions. Esto es un buen
+[155.0s] lugar para empezar a traquear tu bundle de datos si necesitas. Por ejemplo, para instantes variables o
+[159.9s] métodos de métodos. Después de empezar el bundle, para cada elemento, el runner
+[166.0s] se llama el método Proces de Do Functions. Esto es donde el método transforma. Para ese
+[171.4s] método transformar, tu método Proces puede leer los objetos de estado o recibir los input de la cidad.
+[176.0s] De la método Proces, puedes también updates el estado y esto será mostrado en las secciones
+[181.3s] de estado y timers después en este curso. Si defines timers, esto puede llamar más que
+[188.0s] once por bundle, dependiendo de la valor de el timer. Las secciones de estado y timers
+[193.0s] cubren esto en más detalle. Cuando el Do Function transforma el último elemento de un bundle,
+[200.3s] el runner llama el método Finish Bundle. Este método es un buen lugar para hacer
+[205.4s] calles de batch. Por ejemplo, si estás aplicando un sistema externo, si el Do Function es un sync.
+[212.8s] Finalmente, cuando todos los bundles de datos están procesados y el trabajador no necesita nada más,
+[218.2s] el runner llama el método Teardown. Si empezas cualquier conexión en tu método de
+[223.3s] setup, este es el método donde deberías cerrar esas conexiones. Cuentra cuando mutate el estado
+[230.5s] en tu Do Function. Como una regla genética, siempre mutate el estado usando variables de estado,
+[235.8s] más que clases. El runner puede reciclar tu Do Function o procesar el mismo bundle en diferentes
+[241.8s] trabajadores para la redundancia. No mutate el estado externo de tu método de procesamiento
+[247.2s] y asegura que cualquier variable de estado esté claramente en el método de doble bundle,
+[252.2s] por lo que podrían contener un estado de doble bundle anterior. Y recuerda, un bundle puede
+[257.5s] contener varias clases, así que instala un estado en mapas basados en esa clases.

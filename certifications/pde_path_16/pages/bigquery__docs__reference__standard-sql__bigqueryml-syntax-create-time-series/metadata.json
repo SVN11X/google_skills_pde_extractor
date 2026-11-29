@@ -1,0 +1,491 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-time-series",
+  "title": "The CREATE MODEL statement for ARIMA_ PLUS models Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Use the CREATE MODEL statement for creating univariate time series models in BigQuery.",
+  "extracted_at": "2026-11-04T13:11:33+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/quotas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/create-machine-learning-model-console",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/forecasting-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-forecast",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-explain-forecast",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-detect-anomalies",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/anomaly-detection-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/timesfm-model",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-forecast",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/e2e-journey-forecast",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/slots",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/multi-statement-queries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/arima-speed-up-tutorial",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-time-series",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-arima-evaluate",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/schemas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/arima-time-series-forecasting-with-hierarchical-time-series",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/locations",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/arima-single-time-series-forecasting-tutorial",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/arima-multiple-time-series-forecasting-tutorial",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/time-series-forecasting-holidays-tutorial",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/arima-time-series-forecasting-with-limits-tutorial",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/quotas",
+      "kind": "link",
+      "label": "Reference",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/create-machine-learning-model-console",
+      "kind": "link",
+      "label": "create a model by using a UI",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/products",
+      "kind": "link",
+      "label": "Preview",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/forecasting-overview",
+      "kind": "link",
+      "label": "forecast",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-forecast",
+      "kind": "link",
+      "label": "ML.FORECAST function",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-explain-forecast",
+      "kind": "link",
+      "label": "ML.EXPLAIN_FORECAST",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-detect-anomalies",
+      "kind": "link",
+      "label": "ML.DETECT_ANOMALIES function",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/anomaly-detection-overview",
+      "kind": "link",
+      "label": "anomaly detection",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/timesfm-model",
+      "kind": "link",
+      "label": "TimesFM time series model",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-forecast",
+      "kind": "link",
+      "label": "AI.FORECAST function",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/e2e-journey-forecast",
+      "kind": "link",
+      "label": "End-to-end user journeys for time series forecasting models",
+      "tag": "a"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Autoregressive_integrated_moving_average",
+      "kind": "link",
+      "label": "ARIMA",
+      "tag": "a"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.24452",
+      "kind": "link",
+      "label": "ARIMA_PLUS: Large-scale, Accurate, Automatic and Interpretable In-Database Time Series Forecasting and Anomaly Detection in Google BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/BQ_ARIMA_diagram.png",
+      "kind": "image",
+      "label": "SINGLE_TIME_SERIES_DIAGRAM",
+      "tag": "img"
+    },
+    {
+      "url": "https://otexts.com/fpp2/stl.html",
+      "kind": "link",
+      "label": "Seasonal and Trend decomposition using Loess (STL)",
+      "tag": "a"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Exponential_smoothing",
+      "kind": "link",
+      "label": "double exponential smoothing (ETS)",
+      "tag": "a"
+    },
+    {
+      "url": "https://otexts.com/fpp2/arima-r.html",
+      "kind": "link",
+      "label": "auto.ARIMA",
+      "tag": "a"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Akaike_information_criterion",
+      "kind": "link",
+      "label": "Akaike information criterion (AIC)",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/slots",
+      "kind": "link",
+      "label": "slots",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/BQ_Multiple_ARIMA_diagram.png",
+      "kind": "image",
+      "label": "MULTIPLE_TIME_SERIES_DIAGRAM",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/multi-statement-queries",
+      "kind": "link",
+      "label": "multi-statement queries",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/arima-speed-up-tutorial",
+      "kind": "link",
+      "label": "Scalable forecasting with millions of time series in BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-time-series",
+      "kind": "link",
+      "label": "DECOMPOSE_TIME_SERIES option",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-arima-evaluate",
+      "kind": "link",
+      "label": "ML.ARIMA_EVALUATE function",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "kind": "link",
+      "label": "BigQuery ML pricing",
+      "tag": "a"
+    },
+    {
+      "url": "https://otexts.com/fpp2/limits.html",
+      "kind": "link",
+      "label": "forecasts stay within limits",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/kms/docs/cmek",
+      "kind": "link",
+      "label": "customer-managed encryption key (CMEK)",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax",
+      "kind": "link",
+      "label": "GoogleSQL query syntax",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/schemas",
+      "kind": "link",
+      "label": "Column names",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create",
+      "kind": "link",
+      "label": "TRANSFORM clause",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/arima-time-series-forecasting-with-hierarchical-example.png",
+      "kind": "image",
+      "label": "Hierarchical Time Series.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/arima-time-series-forecasting-with-hierarchical-time-series",
+      "kind": "link",
+      "label": "Hierarchical time series forecasting",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/locations",
+      "kind": "link",
+      "label": "Locations for non-remote models",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/arima-single-time-series-forecasting-tutorial",
+      "kind": "link",
+      "label": "Perform single time series forecasting from Google Analytics data",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/arima-multiple-time-series-forecasting-tutorial",
+      "kind": "link",
+      "label": "Perform multiple time series forecasting with a single query from NYC Citi Bike trips data",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/time-series-forecasting-holidays-tutorial",
+      "kind": "link",
+      "label": "Use custom holidays in a time series forecasting model",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/arima-time-series-forecasting-with-limits-tutorial",
+      "kind": "link",
+      "label": "Limit forecasted values for a time series model",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/analytics-componentized-patterns/tree/master/retail/time-series/bqml-demand-forecasting",
+      "kind": "link",
+      "label": "Explore a notebook solution that helps you build a time series demand forecasting model",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/BQ_ARIMA_diagram.png",
+      "kind": "image",
+      "label": "SINGLE_TIME_SERIES_DIAGRAM",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/BQ_Multiple_ARIMA_diagram.png",
+      "kind": "image",
+      "label": "MULTIPLE_TIME_SERIES_DIAGRAM",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/arima-time-series-forecasting-with-hierarchical-example.png",
+      "kind": "image",
+      "label": "Hierarchical Time Series.",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 47136
+}

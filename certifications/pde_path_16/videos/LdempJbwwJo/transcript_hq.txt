@@ -1,0 +1,50 @@
+[0.2s] In the last but not least part of this module, let's discover how we can also leverage another
+[5.6s] API used widely, DataFrames. The Apache Beam Python SDK provides a DataFrame API for working
+[12.7s] with Pandas-like DataFrame objects. The feature lets you convert a P collection to a DataFrame
+[19.2s] and then interact with the DataFrame using the standard methods available on the Pandas
+[23.5s] DataFrame API, like the example in the slides adding up total prices grouped by recipe.
+[30.0s] The DataFrame API is built on top of the Pandas implementation,
+[34.6s] and Pandas DataFrame methods are invoked on subsets of the datasets in parallel.
+[39.9s] The big difference between Beam DataFrames and Pandas DataFrames
+[43.9s] is that operations are deferred by the Beam API to support the Beam parallel processing model.
+[50.3s] You can think of Beam DataFrames as a domain-specific language for Beam pipelines,
+[55.9s] similar to beam sql dataframes is a dsl built into the beam python sdk using this dsl you can
+[64.8s] create pipelines without referring standard beam constructs like produce and combine per keys
+[71.9s] the beam dataframe api is intended to provide access to a familiar programming interface
+[78.1s] within a beam pipeline in some cases the dataframe api can also improve pipeline efficiency
+[85.4s] by deferring to the highly efficient vectorized Pandas implementation.
+[90.1s] Let's introduce the first primitive, groupby. The more primitive groupby-key,
+[95.7s] combine-per-key, and tuple-combine-fn are significantly more verbose and less intuitive.
+[103.2s] You've already seen some examples of this when we cover schemas with the Java SDK.
+[107.8s] A group-by operation involves some combination of splitting the object, applying a function,
+[118.3s] and combining the results.
+[120.9s] These can be used to group large amounts of data and compute operations on these groups
+[126.2s] using an arbitrary expression like the example above, producing the expected results.
+[131.5s] It's also possible to use the DataFrame API by passing a function to DataFrameTransform.
+[138.6s] DataFrameTransform is similar to SQLTransform from the Beam SQL DSL that we introduced before.
+[145.7s] Where SQLTransform translates a SQL query to a PTransform, a DataFrameTransform is a
+[151.0s] PTransform that applies a function that takes and returns DataFrames.
+[155.5s] A DataFrameTransform can be particularly useful if you have a standalone function that can
+[160.8s] be called both on BIM and on ordinary Pandas data frames.
+[166.5s] DataFrameTransform can accept and return multiple P-collections by name and by keyword, as shown
+[173.5s] in the following examples.
+[176.1s] This last slide demonstrates how simple it is to convert P-collections to BIM data frames
+[182.8s] and vice versa.
+[185.0s] data frames are deferred, like the rest of the BIM API, as a result, there are some limitations
+[191.4s] on what you can do with BIM data frames, compared to the standard Pandas implementation.
+[197.1s] Again, because all operations are deferred, the result of a given operation might not be
+[202.0s] available for control flow or interactive visualizations. For example, you can compute
+[207.8s] some but you can't branch on the result result columns must be computable without access to data
+[216.4s] for example you can't use transpose also p collections in beam are inherently unordered
+[223.7s] so pandas operations that are sensitive to the ordering of rows are unsupported for example
+[230.1s] order-sensitive operations such as shift, commmax, commune, head, and tail are not supported.
+[239.0s] With BIM data frames, computation doesn't take place until the pipeline runs.
+[244.3s] Before that, only the shape or schema of the result is known, meaning that you can work with
+[250.4s] the names and types of the columns, but not the result data itself. Here we can see the hello world
+[257.2s] example in data processing, counting words. We first need to map the source data to a schema
+[264.4s] to be able to see these more expressive APIs. We then need to convert to DataFrame before we
+[271.4s] can apply a groupBy function to aggregate the sum by word to obtain the word count.
+[277.4s] And lastly, like in Pandas DataFrame, we can directly save the results with
+[282.0s] with the toCSB method.
+[285.3s] Finally, data frames can also be converted back
+[288.8s] to schema P collections.

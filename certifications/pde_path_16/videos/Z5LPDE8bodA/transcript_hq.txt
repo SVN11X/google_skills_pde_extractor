@@ -1,0 +1,108 @@
+[0.7s] To get ready for creating an AI project, let's join Diane and Tate for an enlightening
+[6.0s] conceptual exploration.
+[8.9s] They first wonder what specific AI tasks can be solved with BigQuery.
+[14.5s] As mentioned in the previous lesson, BigQuery enables AI capabilities through a built-in
+[19.5s] feature called BigQuery ML.
+[22.1s] It allows you to create and run AI models by using either structured query language
+[26.7s] SQL queries, or Python code. It supports predictive AI tasks like sales
+[33.7s] forecasting and product classification, Gen AI tasks like feedback generation
+[39.0s] and marketing campaign automation, and a hybrid approach that combines both.
+[44.1s] Depending on the tasks, you can choose from various models. For prediction AI
+[49.4s] tasks, regression model for housing price prediction, classification model for spam
+[55.5s] or non-spam email, clustering models for customer segmentation, time series model
+[62.2s] like ARIMA Plus for sales or stock market forecasting, for generative AI
+[67.3s] tasks, Gemini for various content generation tasks, article summarization,
+[72.9s] text and image analysis, and translation. Note that Gemini is Google's most
+[78.7s] advanced GenAI model. It's a family of models that can handle multimodal data
+[83.6s] including text image audio video and code cloud AI services like natural
+[91.2s] language API for specific language understanding and translation API for
+[96.6s] machine translation that sounds exciting it appears the major issues encountered
+[102.3s] by Diane and Tate could be solved by combining forces with BigQuery ML and
+[106.6s] Gemini the next significant question is how the workflow to build AI and
+[113.5s] ML models in BigQuery can be split into two primary stages create and use model
+[120.4s] creation construct an AI ML model according to specific tasks model use
+[126.5s] serve the model to solve tasks to create a model you can use the sequel
+[133.4s] statement create model this stage comprises three iterative steps data
+[139.8s] Data preparation, perform feature preprocessing, including both structured data like those
+[145.2s] in tables and unstructured data like texts and images.
+[150.8s] Model creation, either train a BigQuery built-in ML model or refer to remote GenAI models.
+[159.0s] Model evaluation, assesses how the model performs by using the function ML.evaluate.
+[165.7s] When the evaluation falls below expectation, you can retrain or tune the model with new
+[170.5s] training data, thus restarting the iterative process.
+[175.2s] In terms of deployment, BigQuery ML supports three main types of models based on their
+[180.1s] hosting location.
+[182.2s] Local models reside within BigQuery and can be trained either internally in BigQuery or
+[187.8s] externally in Agent Platform.
+[191.1s] These built-in models mainly focus on predictive AI tasks.
+[195.5s] These include classification, like a logistic regression model, regression like a linear
+[200.6s] regression model, and time series forecasting, like an ARIMAplus model.
+[206.1s] You are recommended to start with simple options, such as logistic regression and linear regression,
+[211.9s] and use the results as a benchmark to compare against more complex models, such as deep
+[216.9s] neural networks , which take more time and computing resources to train and deploy.
+[223.8s] models, hosted an agent platform, and referenced by BigQuery. These include pre-trained GenAI
+[230.4s] models like Gemini and CloudAI services like natural language APIs. Imported models, trained
+[237.5s] anywhere and imported into BigQuery from cloud storage. For example, Open Neural Network Exchange,
+[244.5s] ONNX, TensorFlow, and XGBoost. Depending on the model type, the create model statement differs
+[251.9s] slightly local models specify the model type such as linear underscore reg in the options section
+[260.0s] remote models pre-trained gen ai foundation models set up the connection refer to the endpoint
+[268.1s] an endpoint is a way to interact with a deployed ml model it's essentially a url or api that allows
+[275.3s] you to send input data for example text images numerical features to the model and receive
+[282.8s] predictions or results in return remote models cloud ai apis similarly you need to establish a
+[290.9s] connection to agent platform specify the service type such as cloud ai vision imported models in
+[298.5s] addition to describing the model type like tensorflow you must provide the path where the
+[303.0s] the model is stored on Cloud Storage.
+[305.9s] You'll explore the coding examples
+[307.6s] to create a remote model using both SQL and Python
+[310.8s] in the following labs.
+[312.7s] Once the model is created, it's time to unleash its potential.
+[316.6s] The use stage unfolds in three iterative steps,
+[320.3s] model serving, model explanation, optional,
+[324.6s] and model monitoring.
+[327.6s] Get ready for the thrilling climax, model serving.
+[331.3s] Simply run a BigQuery ML function against different models,
+[335.1s] and you're all set.
+[336.5s] For predictive AI tasks, like prediction, classification,
+[340.2s] and clustering, use the ml.predict function.
+[344.1s] For time series forecasting, use ml.forecast.
+[348.4s] For generative AI tasks, like content generation,
+[351.9s] summarization, and rephrasing, use ml.generate__text.
+[357.4s] ml.understand__text is available for language
+[361.2s] analysis, and ml.translate handles machine translation.
+[367.5s] Next is model explanation, which aims
+[370.1s] to understand how each feature contributes
+[372.4s] to the predicted result. It's optional and only applicable
+[376.4s] to predictive AI models.
+[378.6s] You can use ml.explanation underscore predict
+[382.4s] for non-time series models, particularly supervised models
+[386.3s] such as regression models and DNN.
+[390.3s] while ml.explanation underscore forecast is for time series
+[394.1s] models.
+[395.8s] Finally is model monitoring.
+[398.1s] Model monitoring in BigQuery ML focuses on data
+[401.2s] to monitor model performance.
+[403.8s] This involves comparing a model's serving data
+[406.7s] with its training data to prevent data skew
+[410.0s] and comparing new serving data with previously used serving
+[413.6s] data to prevent data drift.
+[416.1s] Commonly used functions for data monitoring
+[418.4s] include ml.describe__data, ml.validate__data__skew,
+[425.6s] and ml.validate__data__drift.
+[430.7s] Link the dots.
+[431.9s] Now you have a full workflow to create and use an AI model
+[435.5s] with BigQuery ML.
+[438.9s] Quiz time.
+[440.0s] Let's put your knowledge to the test
+[441.7s] before diving into the code.
+[444.4s] In terms of deployment, what are the major AI and ML model
+[448.3s] types in BigQuery, you can choose more than one.
+[451.8s] Local models, remote models, imported models,
+[456.7s] exported models.
+[460.9s] A, B, and C are correct.
+[464.0s] Did you get it?
+[465.5s] Take a moment to consider the difference between the models
+[468.6s] and how the SQL statement, create model,
+[471.3s] can be used to create them differently.
+[474.6s] All right, buckle up and get ready.
+[477.1s] Next, Diane and Tate will showcase their skills
+[480.2s] to build a customer relationship management application
+[483.1s] using BigQuery and Gemini.

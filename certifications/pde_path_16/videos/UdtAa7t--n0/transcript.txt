@@ -1,0 +1,13 @@
+[0.6s] Cloud Run functions allow you to execute code in response to various Google Cloud events.
+[8.4s] These events can originate from sources like HTTP requests, pub sub messages,
+[14.1s] cloud storage changes, Firestore updates, or custom events through EventArc.
+[19.8s] When triggered, a Cloud Run function provides a serverless execution environment
+[24.5s] where your code runs, supporting multiple programming languages for flexibility.
+[31.0s] Cloud Run functions easily automate routine tasks on Google Cloud.
+[35.8s] In the example code, a managed service for Apache Spark workflow template
+[40.1s] is triggered after a file is uploaded to cloud storage.
+[43.7s] A Cloud Run function is used to capture the cloud storage new file event
+[47.8s] and call the Dataproc API.
+[50.2s] The Dataproc API then executes the specified workflow template
+[54.1s] using the uploaded file as an input parameter.
+[57.2s] The final result of the workflow execution is stored in cloud storage.

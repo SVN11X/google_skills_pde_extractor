@@ -1,0 +1,403 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Hi, I'm Ajay.",
+      "start": 0.5,
+      "duration": 1.92
+    },
+    {
+      "text": "I'm a strategic cloud engineer at Google.",
+      "start": 2.42,
+      "duration": 4.38
+    },
+    {
+      "text": "In this module, we'll discuss performance considerations",
+      "start": 6.8,
+      "duration": 4.160000000000001
+    },
+    {
+      "text": "we should be aware of while developing batch and streaming",
+      "start": 10.96,
+      "duration": 4.0
+    },
+    {
+      "text": "pipelines in Dataflow.",
+      "start": 14.96,
+      "duration": 3.710000000000001
+    },
+    {
+      "text": "We will begin with some general pipeline design",
+      "start": 18.67,
+      "duration": 2.799999999999997
+    },
+    {
+      "text": "considerations.",
+      "start": 21.47,
+      "duration": 1.4800000000000004
+    },
+    {
+      "text": "Then we will discuss effects of data",
+      "start": 22.95,
+      "duration": 2.400000000000002
+    },
+    {
+      "text": "shape on performance of a pipeline.",
+      "start": 25.35,
+      "duration": 2.2399999999999984
+    },
+    {
+      "text": "Next, we'll see impact of external systems",
+      "start": 27.59,
+      "duration": 2.6400000000000006
+    },
+    {
+      "text": "on a Dataflow pipeline.",
+      "start": 30.23,
+      "duration": 2.360000000000003
+    },
+    {
+      "text": "In the end, we'll wrap up this section",
+      "start": 32.59,
+      "duration": 2.1999999999999957
+    },
+    {
+      "text": "with insights of Dataflow-specific performance",
+      "start": 34.79,
+      "duration": 2.8400000000000034
+    },
+    {
+      "text": "optimization options.",
+      "start": 37.63,
+      "duration": 4.390000000000001
+    },
+    {
+      "text": "Let's begin with overview of pipeline design decisions,",
+      "start": 42.02,
+      "duration": 3.1199999999999974
+    },
+    {
+      "text": "which impacts performance of a pipeline.",
+      "start": 45.14,
+      "duration": 3.519999999999996
+    },
+    {
+      "text": "We might sometime underestimate simple considerations that",
+      "start": 48.66,
+      "duration": 3.0400000000000063
+    },
+    {
+      "text": "are critical to a pipeline's performance.",
+      "start": 51.7,
+      "duration": 2.759999999999998
+    },
+    {
+      "text": "Filtering data early might be considered one such option.",
+      "start": 54.46,
+      "duration": 4.0
+    },
+    {
+      "text": "It is recommended to place transformations",
+      "start": 58.46,
+      "duration": 2.1599999999999966
+    },
+    {
+      "text": "that reduce the volume of data as high up",
+      "start": 60.62,
+      "duration": 2.760000000000005
+    },
+    {
+      "text": "on the graph as possible.",
+      "start": 63.38,
+      "duration": 2.8399999999999963
+    },
+    {
+      "text": "This includes placing them above window operations,",
+      "start": 66.22,
+      "duration": 3.719999999999999
+    },
+    {
+      "text": "even though the window transformation itself",
+      "start": 69.94,
+      "duration": 2.760000000000005
+    },
+    {
+      "text": "does nothing more than tag element",
+      "start": 72.7,
+      "duration": 2.280000000000001
+    },
+    {
+      "text": "in preparation for the next aggregation step in the DAG.",
+      "start": 74.98,
+      "duration": 5.799999999999997
+    },
+    {
+      "text": "Choose coders that provide good performance.",
+      "start": 80.78,
+      "duration": 2.8400000000000034
+    },
+    {
+      "text": "For example, in the Java SDK, do not use serializable coder.",
+      "start": 83.62,
+      "duration": 4.560000000000002
+    },
+    {
+      "text": "Choose a more efficient coder.",
+      "start": 88.18,
+      "duration": 1.9599999999999937
+    },
+    {
+      "text": "For example, protocoder or schemas.",
+      "start": 90.14,
+      "duration": 4.439999999999998
+    },
+    {
+      "text": "Protip and coding and decoding are a large source of overhead",
+      "start": 94.58,
+      "duration": 5.0
+    },
+    {
+      "text": "in a pipeline.",
+      "start": 99.58,
+      "duration": 1.1599999999999966
+    },
+    {
+      "text": "Thus, if you have large blob, but only need to read part of it,",
+      "start": 100.74,
+      "duration": 4.719999999999999
+    },
+    {
+      "text": "you could selectively decode just that part.",
+      "start": 105.46,
+      "duration": 2.480000000000004
+    },
+    {
+      "text": "For example, using protobufs field mass type may be an option",
+      "start": 107.94,
+      "duration": 4.8799999999999955
+    },
+    {
+      "text": "to just do that.",
+      "start": 112.82,
+      "duration": 2.4000000000000057
+    },
+    {
+      "text": "So instead of parsing full blob to proto",
+      "start": 115.22,
+      "duration": 3.0
+    },
+    {
+      "text": "and then extracting a key to group buy,",
+      "start": 118.22,
+      "duration": 2.4399999999999977
+    },
+    {
+      "text": "you could just read the key.",
+      "start": 120.66,
+      "duration": 4.6200000000000045
+    },
+    {
+      "text": "If your pipeline has large window aggregating large volume",
+      "start": 125.28,
+      "duration": 3.8000000000000114
+    },
+    {
+      "text": "of data, you can create window plus combine",
+      "start": 129.08,
+      "duration": 3.1999999999999886
+    },
+    {
+      "text": "before the main sliding window to reduce the volume of elements",
+      "start": 132.28,
+      "duration": 4.0
+    },
+    {
+      "text": "to be processed by the main window.",
+      "start": 136.28,
+      "duration": 4.180000000000007
+    },
+    {
+      "text": "Runners may support fusion as part of graph optimization.",
+      "start": 140.46,
+      "duration": 4.759999999999991
+    },
+    {
+      "text": "Such optimizations can include fusing multiple steps",
+      "start": 145.22,
+      "duration": 4.280000000000001
+    },
+    {
+      "text": "or transforms in your pipeline's execution graph",
+      "start": 149.5,
+      "duration": 3.1599999999999966
+    },
+    {
+      "text": "into a single phase.",
+      "start": 152.66,
+      "duration": 2.039999999999992
+    },
+    {
+      "text": "There are a few cases in your pipeline",
+      "start": 154.74,
+      "duration": 2.1599999999999966
+    },
+    {
+      "text": "where you may want to prevent the data flow service",
+      "start": 156.9,
+      "duration": 3.1200000000000045
+    },
+    {
+      "text": "for performing fusion optimizations.",
+      "start": 160.02,
+      "duration": 4.039999999999992
+    },
+    {
+      "text": "Before we discuss graph optimizations further,",
+      "start": 164.06,
+      "duration": 3.1599999999999966
+    },
+    {
+      "text": "let's first understand what a fan out transformation is.",
+      "start": 167.22,
+      "duration": 4.0
+    },
+    {
+      "text": "In a fan out transformation, a single element",
+      "start": 171.22,
+      "duration": 2.8000000000000114
+    },
+    {
+      "text": "can output hundreds or thousands of times as many elements.",
+      "start": 174.02,
+      "duration": 4.9599999999999795
+    },
+    {
+      "text": "For example, in this diagram, a single input element",
+      "start": 178.98,
+      "duration": 3.5200000000000102
+    },
+    {
+      "text": "given and value one outputs multiple output elements.",
+      "start": 182.5,
+      "duration": 4.759999999999991
+    },
+    {
+      "text": "The primary example where fusion is not desirable",
+      "start": 187.26,
+      "duration": 3.4399999999999977
+    },
+    {
+      "text": "is in large fan out transforms, where a single element",
+      "start": 190.7,
+      "duration": 4.480000000000018
+    },
+    {
+      "text": "can output hundreds or thousands of times as many elements.",
+      "start": 195.18,
+      "duration": 4.639999999999986
+    },
+    {
+      "text": "You can insert a reshuffle after your first",
+      "start": 199.82,
+      "duration": 3.480000000000018
+    },
+    {
+      "text": "Pardoo data flow service never fuses Pardoo operation",
+      "start": 203.3,
+      "duration": 4.079999999999984
+    },
+    {
+      "text": "across an aggregation.",
+      "start": 207.38,
+      "duration": 2.3600000000000136
+    },
+    {
+      "text": "Alternatively, you can pass your intermediate P collection",
+      "start": 209.78,
+      "duration": 4.0
+    },
+    {
+      "text": "as a side input to another Pardoo.",
+      "start": 213.78,
+      "duration": 2.8000000000000114
+    },
+    {
+      "text": "The data flow service always materializes side inputs.",
+      "start": 216.58,
+      "duration": 3.4399999999999977
+    },
+    {
+      "text": "This will also prevent fusion.",
+      "start": 220.02,
+      "duration": 3.1599999999999966
+    },
+    {
+      "text": "One of the common service ticket resolutions",
+      "start": 223.18,
+      "duration": 3.0
+    },
+    {
+      "text": "for performance comes from that old favorite too much logging.",
+      "start": 226.18,
+      "duration": 5.639999999999986
+    },
+    {
+      "text": "In the data flow runner, logs are sent from all workers",
+      "start": 231.82,
+      "duration": 3.7600000000000193
+    },
+    {
+      "text": "to a central location in Stackdriver.",
+      "start": 235.58,
+      "duration": 3.079999999999984
+    },
+    {
+      "text": "Thousands of machines all pushing hundreds of logs per second",
+      "start": 238.66,
+      "duration": 3.5999999999999943
+    },
+    {
+      "text": "can cause massive back pressure.",
+      "start": 242.26,
+      "duration": 3.1200000000000045
+    },
+    {
+      "text": "Logged out info should be almost always",
+      "start": 245.38,
+      "duration": 2.8000000000000114
+    },
+    {
+      "text": "be avoided against P collection element granularity.",
+      "start": 248.18,
+      "duration": 4.239999999999981
+    },
+    {
+      "text": "This will rarely be useful in logs.",
+      "start": 252.42,
+      "duration": 3.5200000000000102
+    },
+    {
+      "text": "Logged out error should also be carefully considered.",
+      "start": 255.94,
+      "duration": 4.160000000000025
+    },
+    {
+      "text": "Using a dead letter pattern followed by a count per window",
+      "start": 260.1,
+      "duration": 3.519999999999982
+    },
+    {
+      "text": "of five minutes may be better suited",
+      "start": 263.62,
+      "duration": 2.480000000000018
+    },
+    {
+      "text": "for reporting data errors.",
+      "start": 266.1,
+      "duration": 1.7999999999999545
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

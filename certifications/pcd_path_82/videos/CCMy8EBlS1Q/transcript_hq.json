@@ -1,0 +1,133 @@
+{
+  "language": "en",
+  "language_probability": 0.9995245933532715,
+  "segments": [
+    {
+      "text": "We began this discussion by looking at the machine learning services, tools, and pre-trained",
+      "start": 0.42,
+      "duration": 4.48,
+      "avg_logprob": -0.1079,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "models that help you add intelligence to your applications.",
+      "start": 4.9,
+      "duration": 4.22,
+      "avg_logprob": -0.1079,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "Google Cloud provides pre-trained models for vision, speech, video intelligence, and natural",
+      "start": 9.12,
+      "duration": 5.1,
+      "avg_logprob": -0.1079,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "language processing.",
+      "start": 14.22,
+      "duration": 2.0,
+      "avg_logprob": -0.1079,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "You can use these pre-trained models, or train your own models, without being a machine learning",
+      "start": 16.22,
+      "duration": 4.28,
+      "avg_logprob": -0.1079,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "expert.",
+      "start": 20.5,
+      "duration": 1.0,
+      "avg_logprob": -0.1079,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "You can then use these models to build exciting features in your applications.",
+      "start": 21.5,
+      "duration": 4.32,
+      "avg_logprob": -0.1079,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "Google Cloud also provides tools like Gemini",
+      "start": 25.82,
+      "duration": 2.76,
+      "avg_logprob": -0.0963,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "that can help you use your own data",
+      "start": 28.58,
+      "duration": 2.1,
+      "avg_logprob": -0.0963,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "to build customized models.",
+      "start": 30.68,
+      "duration": 2.26,
+      "avg_logprob": -0.0963,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "Using these models in your apps",
+      "start": 32.94,
+      "duration": 1.58,
+      "avg_logprob": -0.0963,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "is as simple as making API calls.",
+      "start": 34.52,
+      "duration": 2.22,
+      "avg_logprob": -0.0963,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "We also discussed generative AI",
+      "start": 38.04,
+      "duration": 1.92,
+      "avg_logprob": -0.0963,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "and how it differs from traditional programming.",
+      "start": 39.96,
+      "duration": 2.64,
+      "avg_logprob": -0.0963,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "You learned about large language models",
+      "start": 42.6,
+      "duration": 1.98,
+      "avg_logprob": -0.0963,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "and we discussed generative AI use cases",
+      "start": 44.58,
+      "duration": 2.38,
+      "avg_logprob": -0.0963,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "for applications and application development.",
+      "start": 46.96,
+      "duration": 2.64,
+      "avg_logprob": -0.0963,
+      "no_speech_prob": 0.0001
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

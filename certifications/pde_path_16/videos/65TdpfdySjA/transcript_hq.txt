@@ -1,0 +1,74 @@
+[1.0s] Let's move on to the different types of troubles seen in Dataflow pipelines.
+[6.1s] Typically, a failed or problematic Apache Beam pipeline run can be attributed to one
+[10.9s] of the following causes.
+[12.9s] 1.
+[13.6s] Graph or pipeline construction errors when building the job graph.
+[17.5s] 2.
+[18.3s] Errors in job validation by the Dataflow service.
+[21.8s] 3.
+[22.4s] Exceptions during pipeline execution.
+[25.1s] And finally, slow running pipelines or lack of output that affect the performance of the
+[30.1s] pipeline.
+[31.0s] Let's start by looking at the first type of trouble.
+[35.4s] These types of errors occur while Apache Beam is building your Dataflow pipeline and validating
+[40.2s] the Beam aspects as well as the input-output specifications of your pipeline.
+[45.5s] These errors can typically be reproduced using the direct runner and can be tested against
+[49.8s] using unit tests.
+[51.6s] Keep in mind that no job will be created on the Dataflow service if there is an error
+[56.2s] while building the pipeline.
+[58.6s] The example shown here depicts an error where the pipeline code is performing an illegal
+[62.8s] operation that is checked and caught while building the code on the Beam side.
+[67.7s] This message should be visible in the console or terminal window where you ran your Apache
+[72.4s] Beam pipeline.
+[74.8s] Let's move on to the second type of job troubles.
+[78.3s] Once the Dataflow service has received your pipeline's graph, the service will attempt
+[82.3s] to validate your job.
+[84.0s] This validation includes the following, making sure the service can access your job's associated
+[89.3s] cloud storage buckets for file staging and temporary output, checking the required permissions
+[94.9s] in your Google Cloud project, making sure the service can access input and output sources
+[100.5s] such as files.
+[102.1s] If your job fails the validation process, you'll see an error message in the data flow
+[106.5s] monitoring interface, as well as in your console or terminal window if you are using blocking
+[112.2s] execution. The error displayed is an example of a situation in which the pipeline code passed
+[118.4s] its validation, but the pipeline was rejected by Dataflow due to lack of permissions in the
+[123.7s] project where the job was tried to run. These errors cannot be reproduced with the direct
+[128.9s] runner. They require the Dataflow runner and potentially the Dataflow service. To iterate
+[134.4s] quickly and protect against regression, build a small test that runs your pipeline or a fragment
+[139.4s] of it. Since the error does not depend on scale, running on a tiny amount of data so it isn't
+[145.5s] costly. Let's move on to the third type of job troubles. While your job is running, you may
+[152.3s] encounter errors or exceptions in your worker code. These errors generally mean that the do
+[158.0s] functions in your pipeline code have generated unhandled exceptions, which result in failed
+[163.7s] tasks in your Dataflow job. Exceptions in your user code are reported in the Dataflow monitoring
+[170.1s] interface. You can investigate these exceptions using the general troubleshooting workflow
+[176.1s] described in the beginning of this module. The above screenshot shows that using cloud
+[180.5s] logging to see the error from the Dataflow interface gives us a more detailed stack
+[185.3s] trace on the exception. Consider guarding against errors in your code by adding exception handlers.
+[191.9s] For example, if you'd like to drop elements that fail some custom input validation done in a Pardew,
+[198.2s] handle the exception within your DoFn and drop the elements or return it separately.
+[203.4s] More details on this can be found in the Best Practices module of the Developing Pipelines
+[208.5s] with Dataflow course. You can also track failing elements in a few different ways.
+[214.1s] You can log the failing elements and check the output using cloud logging.
+[217.8s] You can check the Dataflow worker and worker startup logs for warnings or errors related to work item failures.
+[224.8s] And finally, you can have your PAR do write the failing elements to an additional output for later inspection.
+[230.9s] It is important to note that batch and streaming pipelines have different behaviors and handle exceptions differently.
+[236.9s] In batch pipelines, the Dataflow service retries failed tasks up to four times.
+[242.0s] In streaming pipelines, your failed job may stall indefinitely.
+[245.2s] You will need to use other signals to troubleshoot your job.
+[249.7s] High data freshness, job logs, cloud monitoring, metrics for pipeline progress, and error counts.
+[256.2s] Let's move on to the final type of job troubles.
+[259.4s] Multiple factors such as pipeline design, data shape, interactions with sources,
+[264.1s] sinks, and external systems can affect the performance of a pipeline.
+[269.0s] These will be covered in further detail in the performance module of this course.
+[273.7s] The user interface provides useful information to debug performance problems at a step level.
+[279.7s] Use the user interface to identify expensive steps.
+[283.6s] The step info section can provide useful information including
+[287.8s] wall time, input elements, input bytes, output elements, and output bytes.
+[293.3s] Wall time for a step provides the total approximate time spent
+[296.9s] across all threads in all workers on the following actions.
+[300.7s] initializing the step, processing data, shuffling data, and ending the step.
+[306.4s] The input element count is the approximate number of elements that the step received,
+[311.3s] and the estimated size provides the total volume of data that was received.
+[316.4s] Similarly, the output element count is the approximate number of elements produced by
+[321.0s] the step, and the estimated size provides the total volume of data that was produced.
+[325.7s] This is the end of this module. You should now be able to use the structured approach
+[331.7s] to debug data flow pipelines and examine common causes for pipeline failures.

@@ -1,0 +1,161 @@
+{
+  "language": "en",
+  "language_probability": 0.9998372793197632,
+  "segments": [
+    {
+      "text": "The replicate and migrate stage of a data pipeline focuses on the tools and options",
+      "start": 1.9,
+      "duration": 4.52,
+      "avg_logprob": -0.1123,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "to bring data from external or internal systems into Google Cloud for further refinement.",
+      "start": 6.42,
+      "duration": 5.4,
+      "avg_logprob": -0.1123,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "Google Cloud provides a comprehensive suite of tools to migrate and replicate your data.",
+      "start": 11.82,
+      "duration": 5.2,
+      "avg_logprob": -0.1123,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "Start replicating and migrating data by using tools like the gcloud storage command, transfer",
+      "start": 17.02,
+      "duration": 4.96,
+      "avg_logprob": -0.1123,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "appliance, storage transfer service, or data stream.",
+      "start": 21.98,
+      "duration": 3.8,
+      "avg_logprob": -0.1123,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "You can then transform the data as needed before finally storing it within Google Cloud.",
+      "start": 25.78,
+      "duration": 5.92,
+      "avg_logprob": -0.1123,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "Data can originate from on-premises or multi-cloud environments, including file systems, object",
+      "start": 31.7,
+      "duration": 5.62,
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "stores, HDFS, and relational databases.",
+      "start": 37.32,
+      "duration": 4.06,
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "Google Cloud offers options for one-off transfers, scheduled replications, and change data capture,",
+      "start": 41.38,
+      "duration": 5.56,
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "ultimately landing data in cloud storage or BigQuery.",
+      "start": 46.94,
+      "duration": 4.44,
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "Google Cloud provides additional workload migration with options for various database",
+      "start": 51.38,
+      "duration": 4.22,
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "types.",
+      "start": 55.6,
+      "duration": 1.48,
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "database migration service for seamless transitions from Oracle, MySQL, PostgreSQL, and SQL Server.",
+      "start": 57.08,
+      "duration": 7.52,
+      "avg_logprob": -0.0808,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "For other data formats or complex migrations, use ETL tools like Dataflow with a wide range",
+      "start": 64.6,
+      "duration": 5.38,
+      "avg_logprob": -0.0808,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "of templates that handle NoSQL or non-relational databases.",
+      "start": 69.98,
+      "duration": 4.66,
+      "avg_logprob": -0.0808,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "Your target destination can be Cloud SQL, AlloyDB, or BigQuery depending on your needs.",
+      "start": 74.64,
+      "duration": 6.06,
+      "avg_logprob": -0.0808,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "The ease of migrating data depends heavily on data size and network bandwidth.",
+      "start": 80.7,
+      "duration": 4.5,
+      "avg_logprob": -0.0808,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "With one terabyte of data, a 100 gigabits per second network takes about two minutes",
+      "start": 85.2,
+      "duration": 4.56,
+      "avg_logprob": -0.1324,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "to transfer, while the same size on a 100 megabits per second network takes 30 hours.",
+      "start": 89.76,
+      "duration": 6.06,
+      "avg_logprob": -0.1324,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "The G-Cloud Storage Command or Storage Transfer Service are suitable for smaller datasets.",
+      "start": 95.82,
+      "duration": 5.46,
+      "avg_logprob": -0.1324,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "For larger datasets, consider Transfer Appliance for faster offline transfer.",
+      "start": 101.28,
+      "duration": 4.22,
+      "avg_logprob": -0.1324,
+      "no_speech_prob": 0.0014
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

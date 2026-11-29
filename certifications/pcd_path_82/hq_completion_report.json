@@ -1,0 +1,37 @@
+{
+  "updated_at": "2026-11-29T11:17:35+00:00",
+  "model": "large-v3",
+  "total_videos": 81,
+  "hq_complete": 78,
+  "hq_pending": 3,
+  "hq_pending_ids": [
+    "s2TIWIzCftM",
+    "yNIHL5XXD4I",
+    "6UqHPhiI-wA"
+  ],
+  "original_transcripts_available": 81,
+  "status": "partial",
+  "media_recovery": [
+    {
+      "id": "s2TIWIzCftM",
+      "status": "missing_media",
+      "reason": "descarga desactivada"
+    },
+    {
+      "id": "yNIHL5XXD4I",
+      "status": "missing_media",
+      "reason": "descarga desactivada"
+    },
+    {
+      "id": "SUvgmESQ0CM",
+      "media": "local",
+      "status": "ready"
+    },
+    {
+      "id": "6UqHPhiI-wA",
+      "status": "missing_media",
+      "reason": "descarga desactivada"
+    }
+  ],
+  "note": "HQ pendiente no significa transcripción original ausente; no se inventan resultados HQ."
+}

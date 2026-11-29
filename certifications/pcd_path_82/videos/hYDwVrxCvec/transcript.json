@@ -1,0 +1,182 @@
+{
+  "language": "en",
+  "language_probability": 0.9997920393943787,
+  "segments": [
+    {
+      "text": "The microservices architecture is a common architecture for new enterprise applications",
+      "start": 0.0,
+      "duration": 5.12,
+      "avg_logprob": -0.0613,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "being developed today. However, microservices architectures also provide significant challenges.",
+      "start": 5.12,
+      "duration": 6.24,
+      "avg_logprob": -0.0613,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "In a microservices architecture, each microservice tends to be simpler and easier to understand",
+      "start": 12.4,
+      "duration": 5.52,
+      "avg_logprob": -0.0613,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "than the monolithic application. Each service can be developed, deployed, and tested separately.",
+      "start": 17.92,
+      "duration": 6.8,
+      "avg_logprob": -0.0613,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "However, having more deployable entities creates a greater operational burden for an organization.",
+      "start": 24.72,
+      "duration": 7.0,
+      "avg_logprob": -0.0961,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "The operations team must manage tens, hundreds, or thousands of microservices.",
+      "start": 31.72,
+      "duration": 6.0,
+      "avg_logprob": -0.0961,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "Automated builds, testing, and deployments are crucial to maintaining the health and efficiency of your applications and your operational team.",
+      "start": 37.72,
+      "duration": 10.0,
+      "avg_logprob": -0.0961,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "With so many services, it's also important to maintain consistent logging, reporting, security, and authorization for your services.",
+      "start": 47.72,
+      "duration": 10.0,
+      "avg_logprob": -0.0762,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "A microservices architecture includes the communication between microservices, which can be complex.",
+      "start": 57.72,
+      "duration": 7.0,
+      "avg_logprob": -0.0762,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "If you do not design your systems well, it can be difficult to understand the spider web of communication between microservices.",
+      "start": 64.72,
+      "duration": 8.0,
+      "avg_logprob": -0.0762,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "Microservices can also introduce communication latency.",
+      "start": 72.72,
+      "duration": 5.0,
+      "avg_logprob": -0.0811,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "For a monolith, calls between components are typically in the same process, running on the same hardware.",
+      "start": 77.72,
+      "duration": 7.0,
+      "avg_logprob": -0.0811,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "With microservices, calls between services happen across the network, which can be thousands of times slower.",
+      "start": 84.72,
+      "duration": 7.0,
+      "avg_logprob": -0.0811,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "When a business operation requires many microservice calls, the latency can be significant.",
+      "start": 91.72,
+      "duration": 6.0,
+      "avg_logprob": -0.0811,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "While unit testing for each microservice can be straightforward,",
+      "start": 97.72,
+      "duration": 4.0,
+      "avg_logprob": -0.0811,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "Integration testing is typically more challenging.",
+      "start": 101.72,
+      "duration": 3.8,
+      "avg_logprob": -0.0944,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "The distributed nature of microservices often means that testing the entire system requires",
+      "start": 105.52,
+      "duration": 5.34,
+      "avg_logprob": -0.0944,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "modeling the entire production deployment.",
+      "start": 110.86,
+      "duration": 3.16,
+      "avg_logprob": -0.0944,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "Debugging a microservices architecture can also be difficult.",
+      "start": 114.02,
+      "duration": 4.0,
+      "avg_logprob": -0.0944,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "If an application consists of many microservices, and each microservice creates its own logs,",
+      "start": 118.02,
+      "duration": 6.12,
+      "avg_logprob": -0.0944,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "tracing calls that span many microservices can be challenging.",
+      "start": 124.14,
+      "duration": 4.28,
+      "avg_logprob": -0.0944,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "Microsofting microservices requires a commitment to automation and operational excellence.",
+      "start": 128.42,
+      "duration": 5.52,
+      "avg_logprob": -0.1433,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "The benefits of microservices generally outweigh the challenges, and we will see how service",
+      "start": 133.94,
+      "duration": 5.46,
+      "avg_logprob": -0.1433,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "orchestration and choreography can reduce the complexity of microservice-based applications.",
+      "start": 139.4,
+      "duration": 6.16,
+      "avg_logprob": -0.1433,
+      "no_speech_prob": 0.0013
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": false,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

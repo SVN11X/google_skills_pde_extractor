@@ -1,0 +1,603 @@
+{
+  "url": "https://cloud.google.com/dataflow/docs/guides/using-monitoring-intf",
+  "title": "Dataflow job metrics Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "",
+  "extracted_at": "2026-11-04T13:02:06+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/concepts/security-and-permissions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/access-control",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/horizontal-autoscaling",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/autoscaling-metrics",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/common-errors",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/troubleshoot-slow-streaming-jobs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/profiling-a-pipeline",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/using-monitoring-intf",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/input-and-output-error-codes",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/error-codes",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/using-cloud-monitoring",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/streaming-engine",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/portable-runner",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/troubleshoot-slow-batch-jobs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/tune-horizontal-autoscaling",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/optimize-costs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "kind": "link",
+      "label": "Cloud Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/overview",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/dataflow/jobs",
+      "kind": "link",
+      "label": "Go to Jobs",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/monitoring/api/metrics_gcp_d_h",
+      "kind": "link",
+      "label": "job/oldest_active_message_age",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/concepts/security-and-permissions",
+      "kind": "link",
+      "label": "user-managed service account",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/access-control",
+      "kind": "link",
+      "label": "Dataflow worker role",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/horizontal-autoscaling",
+      "kind": "link",
+      "label": "autoscaling for custom unbounded sources",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/autoscaling-chart.png",
+      "kind": "image",
+      "label": "A data visualization showing number of workers in a pipeline.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/autoscaling-table.png",
+      "kind": "image",
+      "label": "Table showing history of the worker history of a pipeline.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/autoscaling-metrics",
+      "kind": "link",
+      "label": "Monitor Dataflow autoscaling",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/common-errors",
+      "kind": "link",
+      "label": "list of common Dataflow errors",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/documentation/programming-guide/",
+      "kind": "link",
+      "label": "state and\ntimers",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/data-freshness.png",
+      "kind": "image",
+      "label": "A data visualization showing data freshness in a streaming pipeline.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/troubleshoot-slow-streaming-jobs",
+      "kind": "link",
+      "label": "Troubleshoot slow or stuck streaming jobs",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/system-latency.png",
+      "kind": "image",
+      "label": "A data visualization showing system latency in a\nstreaming pipeline.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/per-step-throughput-2.png",
+      "kind": "image",
+      "label": "A data visualization showing throughput of four steps in a\npipeline.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/worker-error-log-count.png",
+      "kind": "image",
+      "label": "A summary of each logged error and the number of times it occurred.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/backlog-seconds.png",
+      "kind": "image",
+      "label": "A data visualization showing the backlog seconds chart in a\nstreaming pipeline.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/backlog-bytes.png",
+      "kind": "image",
+      "label": "A data visualization showing the backlog bytes chart in a\nstreaming pipeline.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/user-processing.png",
+      "kind": "image",
+      "label": "A data visualization showing the user processing latencies heatmap chart for a\nstreaming pipeline.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/profiling-a-pipeline",
+      "kind": "link",
+      "label": "Cloud Profiler",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/user-processing-stage.png",
+      "kind": "image",
+      "label": "A data visualization showing the user processing latencies by stage chart for a\nstreaming pipeline.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/using-monitoring-intf",
+      "kind": "link",
+      "label": "DoFn metrics",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/parallel-processing.png",
+      "kind": "image",
+      "label": "A data visualization showing the parallel processing chart in a\nstreaming pipeline.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/storage-write.png",
+      "kind": "image",
+      "label": "A data visualization showing the storage write chart for a\nstreaming pipeline.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/duplicates.png",
+      "kind": "image",
+      "label": "A data visualization showing the duplicates chart in a\nstreaming pipeline.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/timers-pending.png",
+      "kind": "image",
+      "label": "A data visualization showing the number of timers pending in a particular stage.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/timers-processed.png",
+      "kind": "image",
+      "label": "A data visualization showing the number of timers already processed in a particular stage.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/cpu-utilization.gif",
+      "kind": "image",
+      "label": "An animated data visualization showing CPU utilization for one Dataflow\nworker.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/job-metrics-io-section.png",
+      "kind": "image",
+      "label": "An example image which shows the separate input and output sections for a Dataflow job.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/job-metrics-io-expanded.png",
+      "kind": "image",
+      "label": "A series of charts showing input and output metrics for a Dataflow job.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/job-metrics-io-requests-per-second.png",
+      "kind": "image",
+      "label": "A chart showing the number of API requests to read or write data by the source or sink over time.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/input-and-output-error-codes",
+      "kind": "link",
+      "label": "Input and output error codes",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/error-codes",
+      "kind": "link",
+      "label": "Pub/Sub error codes",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/job-metrics-io-response-errors-per-sec-by-type.png",
+      "kind": "image",
+      "label": "A chart showing the rate of failed API requests to read or write data by the source or sink over time.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/using-cloud-monitoring",
+      "kind": "link",
+      "label": "Use Cloud Monitoring for Dataflow pipelines",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/monitoring/access-control",
+      "kind": "link",
+      "label": "Monitoring permissions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/monitoring/charts/metrics-explorer",
+      "kind": "link",
+      "label": "Metrics Explorer",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/releases/javadoc/current/org/apache/beam/sdk/io/gcp/pubsub/PubsubIO.Write.html",
+      "kind": "link",
+      "label": "PubsubIO.Write",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/releases/javadoc/current/org/apache/beam/sdk/io/gcp/pubsub/PubsubIO.Read.html",
+      "kind": "link",
+      "label": "PubsubIO.Read",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/releases/javadoc/2.27.0/org/apache/beam/sdk/io/gcp/bigquery/BigQueryIO.Write.html",
+      "kind": "link",
+      "label": "BigQueryIO.Write",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/apache/beam/blob/master/sdks/python/apache_beam/io/gcp/bigquery.py",
+      "kind": "link",
+      "label": "WriteToBigQuery transform",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/monitoring/api/metrics_gcp_a_b",
+      "kind": "link",
+      "label": "BigQuery Storage API metrics",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/streaming-engine",
+      "kind": "link",
+      "label": "Streaming Engine",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/portable-runner",
+      "kind": "link",
+      "label": "Portable Runner",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/oldest-active-message-age.png",
+      "kind": "image",
+      "label": "A chart showing a DoFn with an outlier for the oldest active message.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/troubleshoot-slow-batch-jobs",
+      "kind": "link",
+      "label": "Troubleshoot slow or stuck batch jobs",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/tune-horizontal-autoscaling",
+      "kind": "link",
+      "label": "Tune Horizontal Autoscaling for streaming pipelines",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/optimize-costs",
+      "kind": "link",
+      "label": "Optimize costs",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/autoscaling-chart.png",
+      "kind": "image",
+      "label": "A data visualization showing number of workers in a pipeline.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/autoscaling-table.png",
+      "kind": "image",
+      "label": "Table showing history of the worker history of a pipeline.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/data-freshness.png",
+      "kind": "image",
+      "label": "A data visualization showing data freshness in a streaming pipeline.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/system-latency.png",
+      "kind": "image",
+      "label": "A data visualization showing system latency in a\nstreaming pipeline.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/per-step-throughput-2.png",
+      "kind": "image",
+      "label": "A data visualization showing throughput of four steps in a\npipeline.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/worker-error-log-count.png",
+      "kind": "image",
+      "label": "A summary of each logged error and the number of times it occurred.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/backlog-seconds.png",
+      "kind": "image",
+      "label": "A data visualization showing the backlog seconds chart in a\nstreaming pipeline.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/backlog-bytes.png",
+      "kind": "image",
+      "label": "A data visualization showing the backlog bytes chart in a\nstreaming pipeline.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/user-processing.png",
+      "kind": "image",
+      "label": "A data visualization showing the user processing latencies heatmap chart for a\nstreaming pipeline.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/user-processing-stage.png",
+      "kind": "image",
+      "label": "A data visualization showing the user processing latencies by stage chart for a\nstreaming pipeline.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/parallel-processing.png",
+      "kind": "image",
+      "label": "A data visualization showing the parallel processing chart in a\nstreaming pipeline.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/storage-write.png",
+      "kind": "image",
+      "label": "A data visualization showing the storage write chart for a\nstreaming pipeline.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/duplicates.png",
+      "kind": "image",
+      "label": "A data visualization showing the duplicates chart in a\nstreaming pipeline.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/timers-pending.png",
+      "kind": "image",
+      "label": "A data visualization showing the number of timers pending in a particular stage.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/timers-processed.png",
+      "kind": "image",
+      "label": "A data visualization showing the number of timers already processed in a particular stage.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/cpu-utilization.gif",
+      "kind": "image",
+      "label": "An animated data visualization showing CPU utilization for one Dataflow\nworker.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/job-metrics-io-section.png",
+      "kind": "image",
+      "label": "An example image which shows the separate input and output sections for a Dataflow job.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/job-metrics-io-expanded.png",
+      "kind": "image",
+      "label": "A series of charts showing input and output metrics for a Dataflow job.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/job-metrics-io-requests-per-second.png",
+      "kind": "image",
+      "label": "A chart showing the number of API requests to read or write data by the source or sink over time.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/job-metrics-io-response-errors-per-sec-by-type.png",
+      "kind": "image",
+      "label": "A chart showing the rate of failed API requests to read or write data by the source or sink over time.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/oldest-active-message-age.png",
+      "kind": "image",
+      "label": "A chart showing a DoFn with an outlier for the oldest active message.",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 23050
+}

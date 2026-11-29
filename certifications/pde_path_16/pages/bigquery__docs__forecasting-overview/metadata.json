@@ -1,0 +1,305 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/forecasting-overview",
+  "title": "Forecasting overview Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Understand the forecasting use case, and the BigQuery ML options for performing forecasting.",
+  "extracted_at": "2026-11-04T13:10:09+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-forecast",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/timesfm-model",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-forecast",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-time-series",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-multivariate-time-series",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/anomaly-detection-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/time-series-anomaly-detection-tutorial",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-explain-forecast",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-arima-evaluate",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-evaluate",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-seasonality",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-trend",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-detect-change-points",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Time_series",
+      "kind": "link",
+      "label": "time series",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-forecast",
+      "kind": "link",
+      "label": "AI.FORECAST function",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/timesfm-model",
+      "kind": "link",
+      "label": "TimesFM model",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-forecast",
+      "kind": "link",
+      "label": "ML.FORECAST function",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-time-series",
+      "kind": "link",
+      "label": "CREATE MODEL statement",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-multivariate-time-series",
+      "kind": "link",
+      "label": "ARIMA_PLUS_XREG model",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/anomaly-detection-overview",
+      "kind": "link",
+      "label": "Anomaly detection overview",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/time-series-anomaly-detection-tutorial",
+      "kind": "link",
+      "label": "Perform anomaly detection with a multivariate time-series forecasting model",
+      "tag": "a"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.24452",
+      "kind": "link",
+      "label": "ARIMA_PLUS: Large-scale, Accurate, Automatic and Interpretable In-Database Time Series Forecasting and Anomaly Detection in BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2310.10688",
+      "kind": "link",
+      "label": "A Decoder-only Foundation Model for Time-series Forecasting",
+      "tag": "a"
+    },
+    {
+      "url": "https://research.google/blog/timesfm-3-a-zero-shot-foundation-model-for-multivariate-forecasting/",
+      "kind": "link",
+      "label": "TimesFM-3: A zero-shot foundation model for multivariate time-series forecasting",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/products",
+      "kind": "link",
+      "label": "Preview",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-explain-forecast",
+      "kind": "link",
+      "label": "ML.EXPLAIN_FORECAST function",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-arima-evaluate",
+      "kind": "link",
+      "label": "ML.ARIMA_EVALUATE function",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-evaluate",
+      "kind": "link",
+      "label": "AI.EVALUATE function",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-seasonality",
+      "kind": "link",
+      "label": "ML.SEASONALITY",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-trend",
+      "kind": "link",
+      "label": "ML.TREND",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-detect-change-points",
+      "kind": "link",
+      "label": "ML.DETECT_CHANGE_POINTS",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/crash-course",
+      "kind": "link",
+      "label": "Machine Learning Crash Course",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+      "kind": "link",
+      "label": "Intro to Machine Learning",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.kaggle.com/learn/intermediate-machine-learning",
+      "kind": "link",
+      "label": "Intermediate Machine Learning",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.kaggle.com/learn/time-series",
+      "kind": "link",
+      "label": "Time Series",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "text_length": 5714
+}

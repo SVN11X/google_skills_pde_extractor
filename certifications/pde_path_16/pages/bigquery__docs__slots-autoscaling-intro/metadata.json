@@ -1,0 +1,405 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/slots-autoscaling-intro",
+  "title": "Understand slots Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Learn about BigQuery slots and the difference between on-demand pricing and capacity-based pricing. Explains how BigQuery chooses how many slots to allocate when executing queries.",
+  "extracted_at": "2026-11-04T12:52:30+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/managing-jobs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/quotas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/admin-resource-charts",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reservations-workload-management",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/gcp/separation-of-compute-and-state-in-google-bigquery-and-cloud-dataflow-and-why-it-matters",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/bigquery/in-memory-query-execution-in-google-bigquery",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/gcp/no-shard-left-behind-dynamic-work-rebalancing-in-google-cloud-dataflow",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reservations-monitoring",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/slots",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reservations-tasks",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/editions-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/information-schema-jobs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/managed-disaster-recovery",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/slot-recommender",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reservations-commitments",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/managing-jobs",
+      "kind": "link",
+      "label": "job types",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "kind": "link",
+      "label": "pay as you go\nrate",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/quotas",
+      "kind": "link",
+      "label": "Requesting a quota increase",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/admin-resource-charts",
+      "kind": "link",
+      "label": "Monitor autoscaling",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reservations-workload-management",
+      "kind": "link",
+      "label": "admin\nproject",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/gcp/separation-of-compute-and-state-in-google-bigquery-and-cloud-dataflow-and-why-it-matters",
+      "kind": "link",
+      "label": "distributed shuffle architecture",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/bigquery/in-memory-query-execution-in-google-bigquery",
+      "kind": "link",
+      "label": "Google Cloud blog post",
+      "tag": "a"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Instruction_pipelining",
+      "kind": "link",
+      "label": "concurrently",
+      "tag": "a"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Speculative_execution",
+      "kind": "link",
+      "label": "speculative execution",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/gcp/no-shard-left-behind-dynamic-work-rebalancing-in-google-cloud-dataflow",
+      "kind": "link",
+      "label": "dynamically repartition",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/slots-scheduling.svg",
+      "kind": "image",
+      "label": "BigQuery slots being queued when demand exceeds availability.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/slots-scheduling-multiple-queries.svg",
+      "kind": "image",
+      "label": "Fair scheduling of BigQuery slots between multiple queries.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reservations-monitoring",
+      "kind": "link",
+      "label": "Monitor\nautoscaling with information schema",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/slots",
+      "kind": "link",
+      "label": "Reservation-based fairness",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reservations-tasks",
+      "kind": "link",
+      "label": "Manage workload reservations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/editions-intro",
+      "kind": "link",
+      "label": "editions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/project-fairness-idle-slots.svg",
+      "kind": "image",
+      "label": "Idle slots are shared across projects.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/reservation-fairness-idle-slots.svg",
+      "kind": "image",
+      "label": "Idle slots are shared across reservations.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/information-schema-jobs",
+      "kind": "link",
+      "label": "jobs information schema",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/managed-disaster-recovery",
+      "kind": "link",
+      "label": "managed disaster recovery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/autoscaling-example-no-commitment.png",
+      "kind": "image",
+      "label": "Autoscaling example with no commitments.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/autoscaling-example.png",
+      "kind": "image",
+      "label": "Autoscaling reservations with capacity commitments.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/baseline-exceed-commitments.svg",
+      "kind": "image",
+      "label": "Baseline slots exceed the number of committed slots.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/max-available-slots-calculation.png",
+      "kind": "image",
+      "label": "How to calculate the maximum available slots in a reservation.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/slot-recommender",
+      "kind": "link",
+      "label": "View edition slot recommendations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/support",
+      "kind": "link",
+      "label": "the BigQuery team",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reservations-commitments",
+      "kind": "link",
+      "label": "capacity commitment",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/slots-scheduling.svg",
+      "kind": "image",
+      "label": "BigQuery slots being queued when demand exceeds availability.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/slots-scheduling-multiple-queries.svg",
+      "kind": "image",
+      "label": "Fair scheduling of BigQuery slots between multiple queries.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/project-fairness-idle-slots.svg",
+      "kind": "image",
+      "label": "Idle slots are shared across projects.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/reservation-fairness-idle-slots.svg",
+      "kind": "image",
+      "label": "Idle slots are shared across reservations.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/autoscaling-example-no-commitment.png",
+      "kind": "image",
+      "label": "Autoscaling example with no commitments.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/autoscaling-example.png",
+      "kind": "image",
+      "label": "Autoscaling reservations with capacity commitments.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/baseline-exceed-commitments.svg",
+      "kind": "image",
+      "label": "Baseline slots exceed the number of committed slots.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/max-available-slots-calculation.png",
+      "kind": "image",
+      "label": "How to calculate the maximum available slots in a reservation.",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 31895
+}

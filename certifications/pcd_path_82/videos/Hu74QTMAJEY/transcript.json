@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "language_probability": 0.9990636706352234,
+  "segments": [
+    {
+      "text": "Welcome to Module 2 of Service Orchestration and Choreography on Google Cloud, Event-Driven Applications.",
+      "start": 0.0,
+      "duration": 6.2,
+      "avg_logprob": -0.1387,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "In this module, you learn about event-driven architecture, a useful pattern for communication when using microservices.",
+      "start": 6.88,
+      "duration": 7.3,
+      "avg_logprob": -0.1387,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "You also learn about the benefits of using event-driven architecture for your applications.",
+      "start": 15.24,
+      "duration": 4.94,
+      "avg_logprob": -0.1387,
+      "no_speech_prob": 0.0046
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": false,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

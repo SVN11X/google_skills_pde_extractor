@@ -1,0 +1,606 @@
+{
+  "url": "https://cloud.google.com/bigquery/streaming-data-into-bigquery",
+  "title": "Use the Storage Write API (REST) Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Shows how to stream data into non-partitioned and time-partitioned BigQuery tables using the tabledata.insertAll method, de-duplicate data, and create tables using templates. Includes examples in C#, Go, Java, Node.js, PHP, Python, and Ruby.",
+  "extracted_at": "2026-11-04T02:06:03+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/v2/tabledata/insertAll",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/write-api",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/write-api-streaming",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/quotas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/access-control",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/quickstarts/quickstart-client-libraries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/authentication",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reservations-workload-management",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/querying-partitioned-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/introduction-sql",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/tables/get",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/managing-partitioned-table-data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/bq-cli-reference",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/partitioned-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/clustered-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/write-api-rest",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/troubleshoot-quotas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/tabledata/insertAll",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/supported-data-types",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/streaming-data-into-bigquery",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/information-schema-streaming",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/docs/quotas/help/request_increase",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/v2/tabledata/insertAll",
+      "kind": "link",
+      "label": "BigQuery Storage Write API (REST)",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/write-api",
+      "kind": "link",
+      "label": "Storage Write API",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/write-api-streaming",
+      "kind": "link",
+      "label": "default stream",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/quotas",
+      "kind": "link",
+      "label": "Streaming inserts",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/billing/docs/how-to/verify-billing-enabled",
+      "kind": "link",
+      "label": "Verify that billing is enabled for your Google Cloud project",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "kind": "link",
+      "label": "free tier",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/access-control",
+      "kind": "link",
+      "label": "Predefined roles and permissions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/quickstarts/quickstart-client-libraries",
+      "kind": "link",
+      "label": "BigQuery quickstart using\n            client libraries",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dotnet/docs/reference/Google.Cloud.BigQuery.V2/latest",
+      "kind": "link",
+      "label": "BigQuery C# API\n    reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/authentication",
+      "kind": "link",
+      "label": "Set up authentication for client libraries",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.BigQuery.V2/latest/Google.Cloud.BigQuery.V2.html",
+      "kind": "link",
+      "label": "Google.Cloud.BigQuery.V2",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.BigQuery.V2/latest/Google.Cloud.BigQuery.V2.BigQueryClient.html",
+      "kind": "link",
+      "label": "InsertRows",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.BigQuery.V2/latest/Google.Cloud.BigQuery.V2.BigQueryInsertRow.html",
+      "kind": "link",
+      "label": "BigQueryInsertRow",
+      "tag": "a"
+    },
+    {
+      "url": "https://godoc.org/cloud.google.com/go/bigquery",
+      "kind": "link",
+      "label": "BigQuery Go API\n    reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/go/docs/reference/cloud.google.com/go/bigquery/latest/index.html",
+      "kind": "link",
+      "label": "Put",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/overview",
+      "kind": "link",
+      "label": "BigQuery Java API\n    reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.BigQuery.html",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.BigQueryError.html",
+      "kind": "link",
+      "label": "BigQueryError",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.BigQueryException.html",
+      "kind": "link",
+      "label": "BigQueryException",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.BigQueryOptions.html",
+      "kind": "link",
+      "label": "BigQueryOptions",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.InsertAllRequest.html",
+      "kind": "link",
+      "label": "InsertAllRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.InsertAllResponse.html",
+      "kind": "link",
+      "label": "InsertAllResponse",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.TableId.html",
+      "kind": "link",
+      "label": "TableId",
+      "tag": "a"
+    },
+    {
+      "url": "https://googleapis.dev/nodejs/bigquery/latest/index.html",
+      "kind": "link",
+      "label": "BigQuery Node.js API\n    reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/nodejs/docs/reference/bigquery/latest/overview.html",
+      "kind": "link",
+      "label": "@google-cloud/bigquery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/nodejs/docs/reference/bigquery/latest/bigquery/bigquery.html",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/php/docs/reference/cloud-bigquery/latest/BigQueryClient",
+      "kind": "link",
+      "label": "BigQuery PHP API\n    reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/python/docs/reference/bigquery/latest",
+      "kind": "link",
+      "label": "BigQuery Python API\n    reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquery/latest",
+      "kind": "link",
+      "label": "bigquery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquery/latest/google.cloud.bigquery.client.Client.html",
+      "kind": "link",
+      "label": "insert_rows_json",
+      "tag": "a"
+    },
+    {
+      "url": "https://googleapis.dev/ruby/google-cloud-bigquery/latest/Google/Cloud/Bigquery.html",
+      "kind": "link",
+      "label": "BigQuery Ruby API\n    reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/ruby/docs/reference/google-cloud-bigquery-migration/latest/Google-Cloud-Bigquery.html",
+      "kind": "link",
+      "label": "Bigquery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/ruby/docs/reference/google-cloud-bigquery/latest/Google-Cloud-Bigquery.html",
+      "kind": "link",
+      "label": "new",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql",
+      "kind": "link",
+      "label": "GoogleSQL",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reservations-workload-management",
+      "kind": "link",
+      "label": "reservations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/querying-partitioned-tables",
+      "kind": "link",
+      "label": "_PARTITIONTIME or _PARTITIONDATE",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/tables",
+      "kind": "link",
+      "label": "streamingBuffer",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/datastore",
+      "kind": "link",
+      "label": "Google Cloud Datastore",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/datastore/docs/concepts/transactions",
+      "kind": "link",
+      "label": "transactions",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/documentation/io/built-in/google-bigquery",
+      "kind": "link",
+      "label": "BigQuery I/O connector",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/releases/javadoc/current/org/apache/beam/sdk/io/gcp/bigquery/BigQueryIO.Write.html",
+      "kind": "link",
+      "label": "ignoreInsertIds() method",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax",
+      "kind": "link",
+      "label": "SELECT * EXCEPT",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/introduction-sql",
+      "kind": "link",
+      "label": "enables",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/tables/get",
+      "kind": "link",
+      "label": "tables.get",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/managing-partitioned-table-data",
+      "kind": "link",
+      "label": "Appending to and overwriting partitioned table data",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/bq-cli-reference",
+      "kind": "link",
+      "label": "bq insert",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/partitioned-tables",
+      "kind": "link",
+      "label": "Partitioned tables",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/clustered-tables",
+      "kind": "link",
+      "label": "clustered tables",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/write-api-rest",
+      "kind": "link",
+      "label": "stream data into BigQuery using the\nStorage Write API (REST)",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/troubleshoot-quotas",
+      "kind": "link",
+      "label": "Streaming insert quota\nerrors",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/tabledata/insertAll",
+      "kind": "link",
+      "label": "success HTTP response\ncode",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/supported-data-types",
+      "kind": "link",
+      "label": "Supported protocol buffer and Arrow data\ntypes",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/streaming-data-into-bigquery",
+      "kind": "link",
+      "label": "Manually removing duplicates",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/information-schema-streaming",
+      "kind": "link",
+      "label": "STREAMING_TIMELINE_BY_*",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/documentation/io/built-in/google-bigquery/",
+      "kind": "link",
+      "label": "Setting the insertion\nmethod",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/documentation/patterns/custom-io/",
+      "kind": "link",
+      "label": "Custom\nI/O patterns",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/docs/quotas/help/request_increase",
+      "kind": "link",
+      "label": "Request a quota adjustment",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "text_length": 38037
+}

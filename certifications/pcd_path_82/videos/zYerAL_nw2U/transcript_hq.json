@@ -1,0 +1,672 @@
+{
+  "language": "en",
+  "language_probability": 0.9989349246025085,
+  "segments": [
+    {
+      "text": "Welcome to Developing Applications with Google Cloud Foundations, Module 1, Best Practices for Cloud Application Development.",
+      "start": 0.3,
+      "duration": 8.32,
+      "avg_logprob": -0.1634,
+      "no_speech_prob": 0.0166
+    },
+    {
+      "text": "Before we discuss the details of Google Cloud Application Development, we look at some best practices for application development in the cloud.",
+      "start": 9.18,
+      "duration": 7.96,
+      "avg_logprob": -0.1634,
+      "no_speech_prob": 0.0166
+    },
+    {
+      "text": "Applications that run in the cloud must be built to handle global reach.",
+      "start": 19.22,
+      "duration": 4.98,
+      "avg_logprob": -0.1634,
+      "no_speech_prob": 0.0166
+    },
+    {
+      "text": "Your application should be responsive and accessible to users across the world.",
+      "start": 24.76,
+      "duration": 4.72,
+      "avg_logprob": -0.1634,
+      "no_speech_prob": 0.0166
+    },
+    {
+      "text": "Scalability and High Availability",
+      "start": 29.48,
+      "duration": 3.3,
+      "avg_logprob": -0.1669,
+      "no_speech_prob": 0.0081
+    },
+    {
+      "text": "Your application should be able to handle high traffic volumes reliably.",
+      "start": 32.78,
+      "duration": 3.98,
+      "avg_logprob": -0.1669,
+      "no_speech_prob": 0.0081
+    },
+    {
+      "text": "The application architecture should use the capabilities of the underlying cloud platform",
+      "start": 37.94,
+      "duration": 4.66,
+      "avg_logprob": -0.1669,
+      "no_speech_prob": 0.0081
+    },
+    {
+      "text": "to scale elastically in response to changes in load.",
+      "start": 42.6,
+      "duration": 3.7,
+      "avg_logprob": -0.1669,
+      "no_speech_prob": 0.0081
+    },
+    {
+      "text": "Security",
+      "start": 47.18,
+      "duration": 0.46,
+      "avg_logprob": -0.1669,
+      "no_speech_prob": 0.0081
+    },
+    {
+      "text": "Your application and the underlying infrastructure should implement security best practices.",
+      "start": 47.64,
+      "duration": 5.92,
+      "avg_logprob": -0.1669,
+      "no_speech_prob": 0.0081
+    },
+    {
+      "text": "Depending on the use case, you might be required to isolate your user data",
+      "start": 54.26,
+      "duration": 4.5,
+      "avg_logprob": -0.1669,
+      "no_speech_prob": 0.0081
+    },
+    {
+      "text": "in a specific region for security and compliance reasons.",
+      "start": 58.76,
+      "duration": 4.0,
+      "avg_logprob": -0.1049,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "Here are some best practices for managing your application code and environment.",
+      "start": 62.76,
+      "duration": 5.0,
+      "avg_logprob": -0.1049,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "First, store your code in a code repository in a version control system such as Git.",
+      "start": 67.76,
+      "duration": 7.0,
+      "avg_logprob": -0.1049,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "Using a code repository will enable you to track changes to your source code",
+      "start": 74.76,
+      "duration": 4.0,
+      "avg_logprob": -0.1049,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "and set up systems for continuous integration and delivery.",
+      "start": 78.76,
+      "duration": 4.0,
+      "avg_logprob": -0.1049,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "Second, do not store external dependencies such as JAR files or external packages in your code",
+      "start": 83.56,
+      "duration": 6.32,
+      "avg_logprob": -0.0895,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "repository. Instead, depending on your application platform, explicitly declare your dependencies",
+      "start": 89.88,
+      "duration": 6.56,
+      "avg_logprob": -0.0895,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "with their versions and install them by using a dependency manager. For example, in a Node.js",
+      "start": 96.44,
+      "duration": 7.44,
+      "avg_logprob": -0.0895,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "application, you can declare your application dependencies in a package.json file and later",
+      "start": 103.88,
+      "duration": 6.08,
+      "avg_logprob": -0.0895,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "reinstall them by using the npm install command. Third, separate your configuration settings from",
+      "start": 109.96,
+      "duration": 6.32,
+      "avg_logprob": -0.0992,
+      "no_speech_prob": 0.0052
+    },
+    {
+      "text": "your code. Do not store configuration settings as constants in your source code.",
+      "start": 116.28,
+      "duration": 4.88,
+      "avg_logprob": -0.0992,
+      "no_speech_prob": 0.0052
+    },
+    {
+      "text": "Instead, specify configuration settings as environment variables. Passing configuration",
+      "start": 122.2,
+      "duration": 5.6,
+      "avg_logprob": -0.0992,
+      "no_speech_prob": 0.0052
+    },
+    {
+      "text": "by using environment variables lets you modify settings between development, test,",
+      "start": 127.8,
+      "duration": 5.04,
+      "avg_logprob": -0.0992,
+      "no_speech_prob": 0.0052
+    },
+    {
+      "text": "and production environments, which ensures that the tested code is used in production.",
+      "start": 132.84,
+      "duration": 4.88,
+      "avg_logprob": -0.0992,
+      "no_speech_prob": 0.0052
+    },
+    {
+      "text": "application. Instead of implementing a monolithic application, consider implementing or refactoring",
+      "start": 137.72,
+      "duration": 6.08,
+      "avg_logprob": -0.0933,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "your application as a set of microservices. Most applications are changed significantly",
+      "start": 143.8,
+      "duration": 5.74,
+      "avg_logprob": -0.0933,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "over time. In a monolithic application, the codebase might become bloated. It can be difficult",
+      "start": 149.54,
+      "duration": 6.06,
+      "avg_logprob": -0.0933,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "to determine all code that needs to change when implementing a new feature. Packages",
+      "start": 155.6,
+      "duration": 5.54,
+      "avg_logprob": -0.0933,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "or components of the application can have tangled dependencies. The entire application",
+      "start": 161.14,
+      "duration": 5.36,
+      "avg_logprob": -0.0933,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "must be deployed and tested, even if a change is only made to a small part of the codebase.",
+      "start": 166.5,
+      "duration": 5.82,
+      "avg_logprob": -0.1004,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "Monolithic applications increase the effort and risk when feature changes and bug fixes",
+      "start": 172.32,
+      "duration": 4.64,
+      "avg_logprob": -0.1004,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "are done.",
+      "start": 176.96,
+      "duration": 2.3,
+      "avg_logprob": -0.1004,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "Microservices let you restructure your application components in relation to your business boundaries.",
+      "start": 179.26,
+      "duration": 5.46,
+      "avg_logprob": -0.1004,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "Refactoring a monolithic application into microservices may require significant time",
+      "start": 184.72,
+      "duration": 4.64,
+      "avg_logprob": -0.1004,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "and effort, but the benefits gained can be worth the cost.",
+      "start": 189.36,
+      "duration": 3.7,
+      "avg_logprob": -0.1004,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "The codebase for each microservice is modular.",
+      "start": 193.06,
+      "duration": 3.08,
+      "avg_logprob": -0.1004,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "It's easy to determine where the code needs to be changed.",
+      "start": 196.14,
+      "duration": 4.02,
+      "avg_logprob": -0.0934,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "Each service can be updated, tested, and deployed independently, without requiring its customers",
+      "start": 200.16,
+      "duration": 6.14,
+      "avg_logprob": -0.0934,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "to change simultaneously.",
+      "start": 206.3,
+      "duration": 2.12,
+      "avg_logprob": -0.0934,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "Each service can be scaled independently, depending on the load.",
+      "start": 208.42,
+      "duration": 3.88,
+      "avg_logprob": -0.0934,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "Ensure that you evaluate the costs and benefits of optimizing and converting a monolithic",
+      "start": 212.3,
+      "duration": 4.78,
+      "avg_logprob": -0.0934,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "application into one that uses a microservices architecture.",
+      "start": 217.08,
+      "duration": 5.46,
+      "avg_logprob": -0.0934,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "Cloud operations can have unpredictable response times and can make your application seem slow.",
+      "start": 222.54,
+      "duration": 6.48,
+      "avg_logprob": -0.1134,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "Keep the operations that happen in the user thread at a minimum.",
+      "start": 229.02,
+      "duration": 4.08,
+      "avg_logprob": -0.1134,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "Perform back-end operations asynchronously.",
+      "start": 233.1,
+      "duration": 4.0,
+      "avg_logprob": -0.1134,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "Use event-driven processing where possible.",
+      "start": 237.1,
+      "duration": 2.92,
+      "avg_logprob": -0.1134,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "For example, if your application processes uploaded images, you can use a cloud storage",
+      "start": 240.02,
+      "duration": 5.26,
+      "avg_logprob": -0.1134,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "bucket to store the uploaded images.",
+      "start": 245.28,
+      "duration": 2.8,
+      "avg_logprob": -0.1134,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "You can then implement a function or service in Cloud Run that is triggered whenever a",
+      "start": 248.08,
+      "duration": 3.96,
+      "avg_logprob": -0.1134,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "new image is uploaded. The function processes the image and uploads the results to a different cloud",
+      "start": 252.04,
+      "duration": 6.56,
+      "avg_logprob": -0.0754,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "storage location. Design application components so that they are loosely coupled at runtime.",
+      "start": 258.6,
+      "duration": 6.64,
+      "avg_logprob": -0.0754,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "Tightly coupled components can make an application less resilient to failures,",
+      "start": 265.24,
+      "duration": 3.76,
+      "avg_logprob": -0.0754,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "spikes in traffic, and changes to services. An event or message queue can be used to implement",
+      "start": 269.56,
+      "duration": 6.16,
+      "avg_logprob": -0.0754,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "loose coupling, perform asynchronous processing, and buffer requests if traffic spikes.",
+      "start": 275.72,
+      "duration": 5.6,
+      "avg_logprob": -0.0754,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "You can use an event arc trigger as an event queue or a PubSub topic as a message queue.",
+      "start": 281.32,
+      "duration": 6.0,
+      "avg_logprob": -0.0773,
+      "no_speech_prob": 0.0057
+    },
+    {
+      "text": "The order and inventory services are loosely coupled, which allows them to operate independently.",
+      "start": 287.32,
+      "duration": 6.0,
+      "avg_logprob": -0.0773,
+      "no_speech_prob": 0.0057
+    },
+    {
+      "text": "In the context of HTTP API payloads, customers of HTTP APIs should bind loosely with the publishers of the API.",
+      "start": 293.32,
+      "duration": 9.0,
+      "avg_logprob": -0.0773,
+      "no_speech_prob": 0.0057
+    },
+    {
+      "text": "In the example, the email service retrieves information about each customer from the customer service.",
+      "start": 302.32,
+      "duration": 7.0,
+      "avg_logprob": -0.0773,
+      "no_speech_prob": 0.0057
+    },
+    {
+      "text": "The customer service returns the name, age, and email address to the customer in its payload.",
+      "start": 309.32,
+      "duration": 5.44,
+      "avg_logprob": -0.1575,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "To send an email, the email service should only reference the name and email fields in the payload.",
+      "start": 315.76,
+      "duration": 5.22,
+      "avg_logprob": -0.1575,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "It should not attempt to bind with all fields in the payload.",
+      "start": 321.7,
+      "duration": 2.92,
+      "avg_logprob": -0.1575,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "This method of loosely binding fields allows the publisher to evolve the API and add fields to the payload in a backward-compatible manner.",
+      "start": 325.5,
+      "duration": 8.62,
+      "avg_logprob": -0.1575,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "Implement application components so that they do not store state internally or share state.",
+      "start": 336.42,
+      "duration": 5.66,
+      "avg_logprob": -0.1722,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "Accessing a shared state is a common bottleneck for scalability.",
+      "start": 342.72,
+      "duration": 3.28,
+      "avg_logprob": -0.1722,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "Design each application component so that it focuses on compute tasks only.",
+      "start": 346.72,
+      "duration": 4.62,
+      "avg_logprob": -0.1722,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "This approach allows you to use a worker pattern to add or remove additional instances of the component for scalability.",
+      "start": 351.44,
+      "duration": 7.6,
+      "avg_logprob": -0.1722,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "Application components should start up quickly to enable efficient scaling and then shut down",
+      "start": 359.92,
+      "duration": 5.04,
+      "avg_logprob": -0.1026,
+      "no_speech_prob": 0.0067
+    },
+    {
+      "text": "gracefully when they receive a termination signal. For example, if traffic to your application can",
+      "start": 364.96,
+      "duration": 6.96,
+      "avg_logprob": -0.1026,
+      "no_speech_prob": 0.0067
+    },
+    {
+      "text": "vary significantly, you can use Cloud Run for your application and scale capacity based on traffic.",
+      "start": 371.92,
+      "duration": 5.92,
+      "avg_logprob": -0.1026,
+      "no_speech_prob": 0.0067
+    },
+    {
+      "text": "The Cloud Run services process the incoming requests but don't store or share state,",
+      "start": 378.88,
+      "duration": 5.28,
+      "avg_logprob": -0.1026,
+      "no_speech_prob": 0.0067
+    },
+    {
+      "text": "so they can be shut down easily when traffic is reduced.",
+      "start": 384.16,
+      "duration": 2.8,
+      "avg_logprob": -0.1026,
+      "no_speech_prob": 0.0067
+    },
+    {
+      "text": "Data should be persisted in a separate database like Firestore.",
+      "start": 386.96,
+      "duration": 4.0,
+      "avg_logprob": -0.0834,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "When accessing services and resources in a distributed system,",
+      "start": 390.96,
+      "duration": 4.0,
+      "avg_logprob": -0.0834,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "applications need to be resilient to temporary and long-lasting errors.",
+      "start": 394.96,
+      "duration": 4.0,
+      "avg_logprob": -0.0834,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "Resources can sometimes become unavailable due to transient",
+      "start": 398.96,
+      "duration": 4.0,
+      "avg_logprob": -0.0834,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "network errors. In this case, applications should implement",
+      "start": 402.96,
+      "duration": 4.0,
+      "avg_logprob": -0.0834,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "retry logic with exponential backoff and fail gracefully",
+      "start": 406.96,
+      "duration": 4.0,
+      "avg_logprob": -0.0834,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "if the errors persist. Exponential backoff helps ensure that",
+      "start": 410.96,
+      "duration": 4.0,
+      "avg_logprob": -0.0834,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "that applications don't make the problem worse",
+      "start": 414.96,
+      "duration": 2.9,
+      "avg_logprob": -0.1279,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "by overloading the back end or network.",
+      "start": 417.86,
+      "duration": 3.1,
+      "avg_logprob": -0.1279,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "The cloud client libraries retry failed requests automatically.",
+      "start": 420.96,
+      "duration": 4.74,
+      "avg_logprob": -0.1279,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "When services are down with long-lasting errors,",
+      "start": 425.7,
+      "duration": 2.58,
+      "avg_logprob": -0.1279,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "the application should not generate traffic or waste CPU",
+      "start": 428.28,
+      "duration": 2.72,
+      "avg_logprob": -0.1279,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "cycles attempting to retry their request.",
+      "start": 431.0,
+      "duration": 3.5,
+      "avg_logprob": -0.1279,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "In this case, applications should implement a circuit breaker",
+      "start": 434.5,
+      "duration": 3.34,
+      "avg_logprob": -0.1279,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "and handle the failure gracefully.",
+      "start": 437.84,
+      "duration": 2.12,
+      "avg_logprob": -0.1279,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "For errors that are propagated back to the user,",
+      "start": 439.96,
+      "duration": 2.48,
+      "avg_logprob": -0.1279,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "consider degrading the application gracefully",
+      "start": 442.44,
+      "duration": 2.28,
+      "avg_logprob": -0.1279,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "instead of explicitly displaying the error message.",
+      "start": 444.72,
+      "duration": 2.92,
+      "avg_logprob": -0.1436,
+      "no_speech_prob": 0.0135
+    },
+    {
+      "text": "For example, if the recommendation engine is down,",
+      "start": 447.64,
+      "duration": 3.1,
+      "avg_logprob": -0.1436,
+      "no_speech_prob": 0.0135
+    },
+    {
+      "text": "consider hiding the recommendation section",
+      "start": 450.74,
+      "duration": 2.54,
+      "avg_logprob": -0.1436,
+      "no_speech_prob": 0.0135
+    },
+    {
+      "text": "instead of displaying error messages",
+      "start": 453.28,
+      "duration": 2.22,
+      "avg_logprob": -0.1436,
+      "no_speech_prob": 0.0135
+    },
+    {
+      "text": "every time the page is displayed.",
+      "start": 455.5,
+      "duration": 2.16,
+      "avg_logprob": -0.1436,
+      "no_speech_prob": 0.0135
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

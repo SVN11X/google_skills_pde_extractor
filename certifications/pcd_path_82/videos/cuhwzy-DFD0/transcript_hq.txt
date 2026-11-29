@@ -1,0 +1,28 @@
+[0.1s] There are several benefits of event-driven applications.
+[4.1s] A centralized event service can simplify the auditing and control for a distributed application.
+[10.1s] A log of immutable events can be used for auditing purposes.
+[15.1s] Events can provide a timed, ordered record of every change to the state of an application.
+[21.1s] A centralized event service can also help you control access to particular services and data.
+[28.5s] By requiring authentication and authorization at the event service, you can limit access to each of your event-based services.
+[37.5s] When using an event intermediary, the producer and consumer of an event are decoupled.
+[43.5s] Services can create an event without having to send direct requests to any services that consume the event.
+[51.5s] Services can also consume an event without knowing anything about the service that generated the event.
+[58.4s] This decoupling means that there's no point-to-point spiderweb of communication.
+[63.6s] Each event travels through the event intermediary, which routes the event to the correct consumer or consumers.
+[70.5s] A producer or consumer is only required to know the format of a specific event.
+[75.3s] An extra benefit of this decoupling is that new event consumers can be added to your application
+[82.0s] without modifying any existing services. Microservices applications are sometimes
+[87.8s] designed to use synchronous request-response calls. The health of a service is affected by
+[94.2s] the health of the services that it calls, directly or indirectly. When a single service fails,
+[100.9s] it can bring down your entire application. With an event based architecture, events are
+[108.2s] generated asynchronously and events are created without waiting for a response. An architecture
+[114.3s] can be designed to survive the temporary loss of a service. Events sent to the unhealthy service
+[121.0s] can be replayed or re-delivered when the service comes back up. This asynchronous handling of
+[127.4s] events leads to more resilient applications. When services are
+[132.0s] asynchronous, push-based messaging allows clients to receive updates without
+[136.8s] needing to continuously pull remote services. When using a polling model,
+[141.0s] consumers must continuously pull to determine when there's work to be done.
+[145.4s] Pulling typically leads to increased network I.O. and unnecessary delays in
+[150.3s] processing. A push-based model allows consumers to automatically be notified
+[155.8s] when there are events to be consumed.
+[157.8s] Events are efficiently routed to consumers.

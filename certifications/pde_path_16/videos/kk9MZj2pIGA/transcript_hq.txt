@@ -1,0 +1,12 @@
+[1.9s] Extract, load, and transform centers around data being loaded into BigQuery first.
+[7.5s] Once data is loaded, there are multiple ways to transform it.
+[11.0s] Procedural languages like SQL can be used to transform data.
+[14.7s] Scheduled queries can be used to transform data on a regular basis.
+[18.7s] Scripting and programming languages like Python can be used to transform data.
+[23.5s] And a tool like Dataform simplifies transformation beyond basic programming options.
+[28.9s] In an extract, load, and transform pattern pipeline, structured data is first loaded
+[33.8s] into BigQuery staging tables.
+[37.0s] Transformations are then applied within BigQuery itself using SQL scripts or tools like Dataform
+[41.7s] with SQL workflows.
+[43.8s] The transformed data is finally moved to production tables in BigQuery, ready for use.
+[49.2s] This approach leverages BigQuery's processing power for efficient data transformation.

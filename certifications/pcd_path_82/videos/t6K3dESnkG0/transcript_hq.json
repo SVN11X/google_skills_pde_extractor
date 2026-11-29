@@ -1,0 +1,126 @@
+{
+  "language": "en",
+  "language_probability": 0.9998549222946167,
+  "segments": [
+    {
+      "text": "We began the discussion by reviewing authorization with Identity and Access Management, or IAM.",
+      "start": 0.08,
+      "duration": 5.68,
+      "avg_logprob": -0.0981,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "IAM lets you manage access control by defining who has what access for which resource.",
+      "start": 6.72,
+      "duration": 6.4,
+      "avg_logprob": -0.0981,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "Application access to Google Cloud APIs may be controlled using service accounts.",
+      "start": 13.12,
+      "duration": 4.24,
+      "avg_logprob": -0.0981,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "Your application assumes the identity of the service account to invoke Google Cloud APIs.",
+      "start": 18.24,
+      "duration": 4.64,
+      "avg_logprob": -0.0981,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "You can create one or more service accounts to restrict access to different resources in",
+      "start": 24.0,
+      "duration": 3.68,
+      "avg_logprob": -0.0981,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "in your application.",
+      "start": 27.68,
+      "duration": 1.8,
+      "avg_logprob": -0.1388,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "You also learned about risks associated with service account keys.",
+      "start": 29.48,
+      "duration": 3.06,
+      "avg_logprob": -0.1388,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "A diagram helped explain how to decide which authentication method is best for your application.",
+      "start": 32.54,
+      "duration": 6.34,
+      "avg_logprob": -0.1388,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "Identity-Aware Proxy, or IAP for short, lets you control access to your application.",
+      "start": 38.88,
+      "duration": 5.3,
+      "avg_logprob": -0.1388,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "It verifies the user's identity and checks whether that user should be allowed to access",
+      "start": 44.18,
+      "duration": 4.24,
+      "avg_logprob": -0.1388,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "the application.",
+      "start": 48.42,
+      "duration": 1.5,
+      "avg_logprob": -0.1388,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "End users simply use an internet accessible URL to access IAP-secured applications.",
+      "start": 49.92,
+      "duration": 6.7,
+      "avg_logprob": -0.1388,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "VPN is required. Firebase authentication and identity platform let you add",
+      "start": 56.62,
+      "duration": 4.68,
+      "avg_logprob": -0.2187,
+      "no_speech_prob": 0.0054
+    },
+    {
+      "text": "application users and we discuss the differences between them. Finally, we",
+      "start": 61.3,
+      "duration": 4.42,
+      "avg_logprob": -0.2187,
+      "no_speech_prob": 0.0054
+    },
+    {
+      "text": "looked at secret manager which can help you securely store sensitive information",
+      "start": 65.72,
+      "duration": 3.9,
+      "avg_logprob": -0.2187,
+      "no_speech_prob": 0.0054
+    },
+    {
+      "text": "for use in your applications.",
+      "start": 69.62,
+      "duration": 3.4,
+      "avg_logprob": -0.2187,
+      "no_speech_prob": 0.0054
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

@@ -1,0 +1,778 @@
+{
+  "url": "https://www.skills.google/paths/16/course_templates/1157/video/650811",
+  "title": "The Extract, Transform, and Load Data Pipeline Pattern - Lab Intro: Creating a Streaming Data Pipeline for a Real-Time Dashboard with Dataflow | Google Skills",
+  "description": "Learn and earn with Google Skills, a platform that provides  free training and certifications for Google Cloud partners and beginners. Explore now.",
+  "extracted_at": "2026-11-04T01:15:47+00:00",
+  "activities": [
+    {
+      "title": "Course Introduction",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650769",
+      "description": "",
+      "is_locked": false,
+      "id": "650769"
+    },
+    {
+      "title": "Module Introduction",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650770",
+      "description": "",
+      "is_locked": false,
+      "id": "650770"
+    },
+    {
+      "title": "The Role of a Data Engineer",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650771",
+      "description": "",
+      "is_locked": false,
+      "id": "650771"
+    },
+    {
+      "title": "Data Sources Versus Data Sinks",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650772",
+      "description": "",
+      "is_locked": false,
+      "id": "650772"
+    },
+    {
+      "title": "Data Formats",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650773",
+      "description": "",
+      "is_locked": false,
+      "id": "650773"
+    },
+    {
+      "title": "Storage Solution Options on Google Cloud",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650774",
+      "description": "",
+      "is_locked": false,
+      "id": "650774"
+    },
+    {
+      "title": "Metadata Management Options on Google Cloud",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650775",
+      "description": "",
+      "is_locked": false,
+      "id": "650775"
+    },
+    {
+      "title": "Sharing Datasets using Analytics Hub",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650776",
+      "description": "",
+      "is_locked": false,
+      "id": "650776"
+    },
+    {
+      "title": "Lab Intro: Loading Data into BigQuery",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650777",
+      "description": "",
+      "is_locked": false,
+      "id": "650777"
+    },
+    {
+      "title": "Loading data into BigQuery",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/labs/650778",
+      "description": "This lab focuses on how to ingest data into tables inside of BigQuery.",
+      "is_locked": false,
+      "id": "650778"
+    },
+    {
+      "title": "Quiz",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/quizzes/650779",
+      "description": "",
+      "is_locked": false,
+      "id": "650779"
+    },
+    {
+      "title": "Module Introduction",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650780",
+      "description": "",
+      "is_locked": false,
+      "id": "650780"
+    },
+    {
+      "title": "Replication and Migration Architecture",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650781",
+      "description": "",
+      "is_locked": false,
+      "id": "650781"
+    },
+    {
+      "title": "The gcloud Command Line Tool",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650782",
+      "description": "",
+      "is_locked": false,
+      "id": "650782"
+    },
+    {
+      "title": "Moving Datasets",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650783",
+      "description": "",
+      "is_locked": false,
+      "id": "650783"
+    },
+    {
+      "title": "Datastream",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650784",
+      "description": "",
+      "is_locked": false,
+      "id": "650784"
+    },
+    {
+      "title": "Lab Intro: Datastream: PostgreSQL Replication to BigQuery",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650785",
+      "description": "",
+      "is_locked": false,
+      "id": "650785"
+    },
+    {
+      "title": "Datastream: PostgreSQL Replication to BigQuery",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/labs/650786",
+      "description": "In this lab you will replicate data from a PostgreSQL database to BigQuery.",
+      "is_locked": false,
+      "id": "650786"
+    },
+    {
+      "title": "Quiz",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/quizzes/650787",
+      "description": "",
+      "is_locked": false,
+      "id": "650787"
+    },
+    {
+      "title": "Module Introduction",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650788",
+      "description": "",
+      "is_locked": false,
+      "id": "650788"
+    },
+    {
+      "title": "Extract and Load Architecture",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650789",
+      "description": "",
+      "is_locked": false,
+      "id": "650789"
+    },
+    {
+      "title": "The bq Command Line Tool",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650790",
+      "description": "",
+      "is_locked": false,
+      "id": "650790"
+    },
+    {
+      "title": "BigQuery Data Transfer Service",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650791",
+      "description": "",
+      "is_locked": false,
+      "id": "650791"
+    },
+    {
+      "title": "Lakehouse for Apache Iceberg",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650792",
+      "description": "",
+      "is_locked": false,
+      "id": "650792"
+    },
+    {
+      "title": "Lab Intro: Lakehouse: Qwik Start",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650793",
+      "description": "",
+      "is_locked": false,
+      "id": "650793"
+    },
+    {
+      "title": "Lakehouse: Qwik Start",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/labs/650794",
+      "description": "In this lab, you will learn how to implement Lakehouse tables.",
+      "is_locked": false,
+      "id": "650794"
+    },
+    {
+      "title": "Quiz",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/quizzes/650795",
+      "description": "",
+      "is_locked": false,
+      "id": "650795"
+    },
+    {
+      "title": "Module Introduction",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650796",
+      "description": "",
+      "is_locked": false,
+      "id": "650796"
+    },
+    {
+      "title": "Extract, Load, and Transform (ELT) Architecture",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650797",
+      "description": "",
+      "is_locked": false,
+      "id": "650797"
+    },
+    {
+      "title": "SQL Scripting and Scheduling with BigQuery",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650798",
+      "description": "",
+      "is_locked": false,
+      "id": "650798"
+    },
+    {
+      "title": "Dataform",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650799",
+      "description": "",
+      "is_locked": false,
+      "id": "650799"
+    },
+    {
+      "title": "Lab Intro: Create and Execute a SQL Workflow in Dataform",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650800",
+      "description": "",
+      "is_locked": false,
+      "id": "650800"
+    },
+    {
+      "title": "Create and execute a SQL workflow in Dataform",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/labs/650801",
+      "description": "This lab walks you through the process to create and execute a SQL workflow in Dataform to load data in BigQuery.",
+      "is_locked": false,
+      "id": "650801"
+    },
+    {
+      "title": "Quiz",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/quizzes/650802",
+      "description": "",
+      "is_locked": false,
+      "id": "650802"
+    },
+    {
+      "title": "Module Introduction",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650803",
+      "description": "",
+      "is_locked": false,
+      "id": "650803"
+    },
+    {
+      "title": "Extract, Transform, and Load (ETL) Architecture",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650804",
+      "description": "",
+      "is_locked": false,
+      "id": "650804"
+    },
+    {
+      "title": "Google Cloud GUI Tools for ETL Data Pipelines",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650805",
+      "description": "",
+      "is_locked": false,
+      "id": "650805"
+    },
+    {
+      "title": "Batch Data Processing Using Managed Service for Apache Spark",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650806",
+      "description": "",
+      "is_locked": false,
+      "id": "650806"
+    },
+    {
+      "title": "Lab Intro: Use Serverless for Apache Spark to Load BigQuery",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650807",
+      "description": "",
+      "is_locked": false,
+      "id": "650807"
+    },
+    {
+      "title": "Use Serverless for Apache Spark to Load BigQuery",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/labs/650808",
+      "description": "This hands-on lab shows you how to use Serverless for Apache Spark templates to load BigQuery.",
+      "is_locked": false,
+      "id": "650808"
+    },
+    {
+      "title": "Streaming Data Processing Options",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650809",
+      "description": "",
+      "is_locked": false,
+      "id": "650809"
+    },
+    {
+      "title": "Bigtable and Data Pipelines",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650810",
+      "description": "",
+      "is_locked": false,
+      "id": "650810"
+    },
+    {
+      "title": "Lab Intro: Creating a Streaming Data Pipeline for a Real-Time Dashboard with Dataflow",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650811",
+      "description": "",
+      "is_locked": false,
+      "id": "650811"
+    },
+    {
+      "title": "Creating a Streaming Data Pipeline for a Real-Time Dashboard with Dataflow",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/labs/650812",
+      "description": "Want to build streaming data pipelines that feed management dashboards? In this lab you will build a pipeline that streams large volumes of records into BigQuery for analysis and visualization.",
+      "is_locked": false,
+      "id": "650812"
+    },
+    {
+      "title": "Quiz",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/quizzes/650813",
+      "description": "",
+      "is_locked": false,
+      "id": "650813"
+    },
+    {
+      "title": "Module Introduction",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650814",
+      "description": "",
+      "is_locked": false,
+      "id": "650814"
+    },
+    {
+      "title": "Automation Patterns and Options for Pipelines",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650815",
+      "description": "",
+      "is_locked": false,
+      "id": "650815"
+    },
+    {
+      "title": "Cloud Scheduler and Workflows",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650816",
+      "description": "",
+      "is_locked": false,
+      "id": "650816"
+    },
+    {
+      "title": "Managed Service for Apache Airflow",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650817",
+      "description": "",
+      "is_locked": false,
+      "id": "650817"
+    },
+    {
+      "title": "Cloud Run Functions",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650818",
+      "description": "",
+      "is_locked": false,
+      "id": "650818"
+    },
+    {
+      "title": "Eventarc",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650819",
+      "description": "",
+      "is_locked": false,
+      "id": "650819"
+    },
+    {
+      "title": "Lab Intro: Use Cloud Run Functions to Load BigQuery",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650820",
+      "description": "",
+      "is_locked": false,
+      "id": "650820"
+    },
+    {
+      "title": "Use Cloud Run Functions to Load BigQuery",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/labs/650821",
+      "description": "This hands-on lab shows you how to use Cloud Run functions to load data into BigQuery.",
+      "is_locked": false,
+      "id": "650821"
+    },
+    {
+      "title": "Quiz",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/quizzes/650822",
+      "description": "",
+      "is_locked": false,
+      "id": "650822"
+    },
+    {
+      "title": "Course Summary",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650823",
+      "description": "",
+      "is_locked": false,
+      "id": "650823"
+    },
+    {
+      "title": "Course Resources",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/documents/650824",
+      "description": "",
+      "is_locked": false,
+      "id": "650824"
+    },
+    {
+      "title": "",
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650811/complete_button",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://www.skills.google/paths/16/course_templates/1157",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650810",
+      "kind": "link",
+      "label": "Previous",
+      "tag": "ql-button"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650811/complete_button",
+      "kind": "link",
+      "label": "Mark as completed",
+      "tag": "ql-button"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/labs/650812",
+      "kind": "link",
+      "label": "Next",
+      "tag": "ql-button"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650769",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650770",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650771",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650772",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650773",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650774",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650775",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650776",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650777",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/labs/650778",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/quizzes/650779",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650780",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650781",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650782",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650783",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650784",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650785",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/labs/650786",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/quizzes/650787",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650788",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650789",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650790",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650791",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650792",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650793",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/labs/650794",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/quizzes/650795",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650796",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650797",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650798",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650799",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650800",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/labs/650801",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/quizzes/650802",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650803",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650804",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650805",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650806",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650807",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/labs/650808",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650809",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650811",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/quizzes/650813",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650814",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650815",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650816",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650817",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650818",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650819",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650820",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/labs/650821",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/quizzes/650822",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/video/650823",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157/documents/650824",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.youtube.com/embed/rrVvGpU0WTc?playsinline=1&controls=2&modestbranding=1&iv_load_policy=3&rel=0&enablejsapi=1&autoplay=0&origin=https%3A%2F%2Fwww.skills.google&widgetid=1&forigin=https%3A%2F%2Fwww.skills.google%2Fpaths%2F16%2Fcourse_templates%2F1157%2Fvideo%2F650811&aoriginsup=1&vf=6",
+      "kind": "media",
+      "label": "",
+      "tag": "shadow-dom"
+    }
+  ],
+  "images": [],
+  "videos": [
+    {
+      "id": "rrVvGpU0WTc",
+      "url": "https://www.youtube.com/watch?v=rrVvGpU0WTc"
+    }
+  ],
+  "text_length": 31
+}

@@ -1,0 +1,293 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Now that we've gotten the overview of the life cycle, let's take a look at unit testing in some detail.",
+      "start": 0.21,
+      "duration": 5.0
+    },
+    {
+      "text": "Unit tests are fundamental to all software development and Beam is no exception.",
+      "start": 6.21,
+      "duration": 4.000000000000001
+    },
+    {
+      "text": "We use unit tests in Beam to assert behavior of one small testable piece of your production pipeline.",
+      "start": 10.21,
+      "duration": 6.0
+    },
+    {
+      "text": "These small portions are usually either individual do-funds or P-transforms.",
+      "start": 17.21,
+      "duration": 5.0
+    },
+    {
+      "text": "These tests should complete quickly and they should run locally with no dependencies on external systems.",
+      "start": 23.21,
+      "duration": 6.0
+    },
+    {
+      "text": "To get started with unit testing in Beam Java Pipelines, we need a few dependencies.",
+      "start": 30.21,
+      "duration": 5.0
+    },
+    {
+      "text": "Beam uses JUnit4 for unit testing and here you can see an example of the dependency section of a Maven POM for a Beam pipeline.",
+      "start": 35.21,
+      "duration": 8.0
+    },
+    {
+      "text": "In a regular Beam pipeline, the pipeline object represents your pipeline.",
+      "start": 44.21,
+      "duration": 4.0
+    },
+    {
+      "text": "Test pipeline is a class included in the Beam SDK specifically for testing transforms.",
+      "start": 48.21,
+      "duration": 6.0
+    },
+    {
+      "text": "So when writing tests, use test pipeline in place of pipeline where you would create a pipeline object.",
+      "start": 54.21,
+      "duration": 6.0
+    },
+    {
+      "text": "Unlike pipeline.create, test pipeline.create handles setting pipeline options internally.",
+      "start": 61.21,
+      "duration": 5.999999999999993
+    },
+    {
+      "text": "P-Assert is another class provided as part of Beam that lets you check the output of your transforms.",
+      "start": 67.21,
+      "duration": 7.470000000000013
+    },
+    {
+      "text": "Assertions on the contents of a P collection are incorporated into the pipeline.",
+      "start": 75.68,
+      "duration": 4.0
+    },
+    {
+      "text": "These assertions can be checked no matter what kind of pipeline runner is used.",
+      "start": 79.68,
+      "duration": 5.0
+    },
+    {
+      "text": "P-Assert becomes part of your pipeline alongside the transforms.",
+      "start": 84.68,
+      "duration": 4.0
+    },
+    {
+      "text": "P-Assert works on both local and production runners.",
+      "start": 88.68,
+      "duration": 4.0
+    },
+    {
+      "text": "Putting this all together, unit tests help you ensure the correct functioning of your pipeline.",
+      "start": 93.68,
+      "duration": 5.0
+    },
+    {
+      "text": "Your pipeline is made up of do-fund subclasses and composite transforms, which might combine multiple do-funds.",
+      "start": 98.68,
+      "duration": 7.0
+    },
+    {
+      "text": "Unit tests let you provide known input to your do-funds and composite transforms,",
+      "start": 105.68,
+      "duration": 5.0
+    },
+    {
+      "text": "then compare the output of those transforms with a verified set of expected outputs.",
+      "start": 110.68,
+      "duration": 5.0
+    },
+    {
+      "text": "The Apache Beam SDK provides a JUnit rule called TestPipeline for unit testing individual transforms like your do-fund subclasses,",
+      "start": 115.68,
+      "duration": 8.0
+    },
+    {
+      "text": "composite transforms like your P-Transform subclasses, and entire pipelines.",
+      "start": 123.68,
+      "duration": 6.0
+    },
+    {
+      "text": "You can use TestPipeline on a Beam pipeline runner such as the DirectRunner or the DataflowRunner",
+      "start": 129.68,
+      "duration": 5.0
+    },
+    {
+      "text": "to apply assertions on the contents of P collection objects using P-Assert as shown in the code snippet here.",
+      "start": 134.68,
+      "duration": 7.0
+    },
+    {
+      "text": "In this minimal example, we instantiate a test pipeline, then create a TestP collection containing some data.",
+      "start": 141.68,
+      "duration": 7.0
+    },
+    {
+      "text": "Then we assert that the P collection contains the data we expect in any order.",
+      "start": 148.68,
+      "duration": 5.0
+    },
+    {
+      "text": "One thing to keep in mind when you're developing your pipeline is that it's an anti-pattern to design your pipeline too much around anonymous subclasses of do-fund.",
+      "start": 153.68,
+      "duration": 9.0
+    },
+    {
+      "text": "Anonymous subclasses make it impossible to test the correctness of the transform without duplicating the code in the test,",
+      "start": 162.68,
+      "duration": 7.0
+    },
+    {
+      "text": "which will quickly become a challenge to maintain.",
+      "start": 169.68,
+      "duration": 3.0
+    },
+    {
+      "text": "Anonymous classes are also not as reusable as named subclasses would be.",
+      "start": 172.68,
+      "duration": 5.0
+    },
+    {
+      "text": "So prefer named subclasses to anonymous ones.",
+      "start": 177.68,
+      "duration": 4.0
+    },
+    {
+      "text": "When we compare the right-hand code block to the anti-pattern in the left block,",
+      "start": 181.68,
+      "duration": 4.0
+    },
+    {
+      "text": "we see that the do-funds are now named subclasses.",
+      "start": 185.68,
+      "duration": 3.0
+    },
+    {
+      "text": "In other words, rather than putting the do-fund code in line in our Pardoo, we create an instance of the transform.",
+      "start": 188.68,
+      "duration": 8.5
+    },
+    {
+      "text": "Named subclasses are easily testable, so we can validate their behavior independently without having to execute the entire pipeline.",
+      "start": 197.18,
+      "duration": 8.0
+    },
+    {
+      "text": "In addition to the functionality of our transforms, we can and should test our assumptions about how windowed transforms will behave.",
+      "start": 205.18,
+      "duration": 7.0
+    },
+    {
+      "text": "BEAM provides a create.timestamped method which can be used to create timestamped elements in a testing P collection.",
+      "start": 212.18,
+      "duration": 7.0
+    },
+    {
+      "text": "You can manipulate the timestamped directly as we do in this example by adding the window duration to the timestamp of the last element.",
+      "start": 219.18,
+      "duration": 8.0
+    },
+    {
+      "text": "Then, in the right-hand code block, you can see that we apply fixed windows of window duration and perform a count on the windowed elements.",
+      "start": 227.18,
+      "duration": 9.0
+    },
+    {
+      "text": "We can then assert that the resulting P collection contains the windowed calculations we expect.",
+      "start": 236.18,
+      "duration": 5.0
+    },
+    {
+      "text": "Note that windowing takes place in both batch and streaming pipelines.",
+      "start": 241.18,
+      "duration": 4.0
+    },
+    {
+      "text": "Testing how your windowed transforms behave is useful in both types of pipelines.",
+      "start": 245.18,
+      "duration": 5.0
+    },
+    {
+      "text": "Speaking of streaming pipelines, let's talk about how to test those.",
+      "start": 250.18,
+      "duration": 5.319999999999993
+    },
+    {
+      "text": "Teststream is a testing input that generates an unbounded P collection of elements, advancing the watermark and processing time as elements are emitted.",
+      "start": 255.5,
+      "duration": 8.0
+    },
+    {
+      "text": "After all of the specified elements are emitted, Teststream stops producing output.",
+      "start": 263.5,
+      "duration": 5.0
+    },
+    {
+      "text": "Each call to a teststream.builder method will only be reflected in the state of the pipeline after each method before it has completed and no more progress can be made by the pipeline.",
+      "start": 268.5,
+      "duration": 11.0
+    },
+    {
+      "text": "A pipeline runner must ensure that no more progress can be made in the pipeline before advancing the state of the teststream.",
+      "start": 279.5,
+      "duration": 7.0
+    },
+    {
+      "text": "For streaming pipeline tests, we'll use Teststream to create a pipeline object that enables you to model the effect of element timings.",
+      "start": 286.5,
+      "duration": 8.0
+    },
+    {
+      "text": "Let's take a look at what this looks like in code.",
+      "start": 294.5,
+      "duration": 3.0
+    },
+    {
+      "text": "To use Teststream, you first create a Teststream instance.",
+      "start": 297.5,
+      "duration": 4.0
+    },
+    {
+      "text": "Then you add timestamped elements to it.",
+      "start": 301.5,
+      "duration": 4.0
+    },
+    {
+      "text": "You can manipulate the timestamps in the Teststream by adjusting the timestamp object and manipulate the position of the watermark using an instant object.",
+      "start": 305.5,
+      "duration": 10.0
+    },
+    {
+      "text": "Advancing the watermark to infinity closes all windows so that you can perform your windowed calculation and assert on the result.",
+      "start": 315.5,
+      "duration": 9.0
+    },
+    {
+      "text": "Teststream is supported by the Direct Runner and the Dataflow Runner. Use both to carry out your streaming pipeline tests.",
+      "start": 324.5,
+      "duration": 8.0
+    },
+    {
+      "text": "We can also test more complex streaming interactions.",
+      "start": 332.5,
+      "duration": 4.0
+    },
+    {
+      "text": "In this example, we're asserting on the presence of certain elements in particular panes of a window.",
+      "start": 336.5,
+      "duration": 6.0
+    },
+    {
+      "text": "We also ensure that for all the panes, none have less than three elements or more than five.",
+      "start": 342.5,
+      "duration": 6.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

@@ -1,0 +1,91 @@
+{
+  "language": "en",
+  "language_probability": 0.998369038105011,
+  "segments": [
+    {
+      "text": "Kafka.io is an unbounded source and is generally used for streaming.",
+      "start": 0.16,
+      "duration": 4.88,
+      "avg_logprob": -0.0999,
+      "no_speech_prob": 0.0204
+    },
+    {
+      "text": "You are able to use checkpoints with Kafka to bookmark your read so you can resume where you",
+      "start": 6.08,
+      "duration": 5.44,
+      "avg_logprob": -0.0999,
+      "no_speech_prob": 0.0204
+    },
+    {
+      "text": "left off. Kafka topics are where streams of records are stored. You can choose which topics",
+      "start": 11.52,
+      "duration": 7.44,
+      "avg_logprob": -0.0999,
+      "no_speech_prob": 0.0204
+    },
+    {
+      "text": "to subscribe to with Kafka.io by submitting the parameter with topics and a list of topics of",
+      "start": 18.96,
+      "duration": 6.56,
+      "avg_logprob": -0.0999,
+      "no_speech_prob": 0.0204
+    },
+    {
+      "text": "interest. Alternatively, you can use with topic to submit a read for a single topic.",
+      "start": 25.52,
+      "duration": 6.56,
+      "avg_logprob": -0.1075,
+      "no_speech_prob": 0.0306
+    },
+    {
+      "text": "Kafka.io is built in Java, but Beam has a concept of cross-language transforms.",
+      "start": 33.2,
+      "duration": 5.6,
+      "avg_logprob": -0.1075,
+      "no_speech_prob": 0.0306
+    },
+    {
+      "text": "Python's Kafka.io module uses the cross-language transform to enable Kafka.io on Python.",
+      "start": 40.0,
+      "duration": 6.0,
+      "avg_logprob": -0.1075,
+      "no_speech_prob": 0.0306
+    },
+    {
+      "text": "The cross-language transformation enables transforms like sources and syncs",
+      "start": 46.96,
+      "duration": 4.72,
+      "avg_logprob": -0.1075,
+      "no_speech_prob": 0.0306
+    },
+    {
+      "text": "across multiple software development kits or SDKs.",
+      "start": 51.68,
+      "duration": 4.46,
+      "avg_logprob": -0.1892,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "You can see in this example that the call uses a Python function from a library that",
+      "start": 56.14,
+      "duration": 4.82,
+      "avg_logprob": -0.1892,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "implements the external calls.",
+      "start": 60.96,
+      "duration": 1.72,
+      "avg_logprob": -0.3598,
+      "no_speech_prob": 0.021
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

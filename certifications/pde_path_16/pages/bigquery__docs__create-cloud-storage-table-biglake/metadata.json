@@ -1,0 +1,601 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/create-cloud-storage-table-biglake",
+  "title": "Create Cloud Storage Big Lake tables Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "",
+  "extracted_at": "2026-11-04T12:47:02+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/biglake-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/datasets",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/create-cloud-resource-connection",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/default-connections",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/access-control",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/external-data-cloud-storage",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/schema-detect",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/schemas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/writing-results",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-definition-language",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/working-with-connections",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/lexical",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/system-procedures",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/running-queries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/bq-cli-reference",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/external-table-definition",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-types",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/tables/insert",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/authentication",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/batch-loading-data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/hive-partitioned-queries-gcs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/hive-partitioned-loads-gcs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/external-table-definition",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/column-level-security",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/column-data-masking",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/managing-row-level-security",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/query-cloud-storage-using-biglake",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/monitoring",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/omni-aws-introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/omni-azure-introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/biglake-intro",
+      "kind": "link",
+      "label": "BigLake",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/granting-changing-revoking-access",
+      "kind": "link",
+      "label": "Learn how to grant roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/projectselector2/home/dashboard",
+      "kind": "link",
+      "label": "Go to project selector",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/billing/docs/how-to/verify-billing-enabled",
+      "kind": "link",
+      "label": "Verify that billing is enabled for your Google Cloud project",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/apis/enableflow?apiid=bigqueryconnection.googleapis.com",
+      "kind": "link",
+      "label": "Enable the API",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/apis/library/bigquerystorage.googleapis.com",
+      "kind": "link",
+      "label": "BigQuery Storage Read API",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/?cloudshell=true",
+      "kind": "link",
+      "label": "Activate Cloud Shell",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/datasets",
+      "kind": "link",
+      "label": "dataset",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/docs/quickstart",
+      "kind": "link",
+      "label": "update the Google Cloud SDK",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/hashicorp/terraform-provider-google/releases",
+      "kind": "link",
+      "label": "GitHub",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.terraform.io/downloads",
+      "kind": "link",
+      "label": "HashiCorp Terraform downloads",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/create-cloud-resource-connection",
+      "kind": "link",
+      "label": "access Cloud Storage",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/default-connections",
+      "kind": "link",
+      "label": "default connection",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/access-control",
+      "kind": "link",
+      "label": "Predefined roles and\npermissions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/locations",
+      "kind": "link",
+      "label": "dual-region",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery",
+      "kind": "link",
+      "label": "Go to BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/explorer-tab.png",
+      "kind": "image",
+      "label": "Highlighted button for the Explorer pane.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/external-data-cloud-storage",
+      "kind": "link",
+      "label": "Cloud Storage resource path",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/schema-detect",
+      "kind": "link",
+      "label": "schema auto-detection",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/schemas",
+      "kind": "link",
+      "label": "JSON schema file",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/writing-results",
+      "kind": "link",
+      "label": "export the results",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-definition-language",
+      "kind": "link",
+      "label": "CREATE OR REPLACE EXTERNAL TABLE DDL statement",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/working-with-connections",
+      "kind": "link",
+      "label": "view the connection details",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/lexical",
+      "kind": "link",
+      "label": "interval literal",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/system-procedures",
+      "kind": "link",
+      "label": "BQ.REFRESH_EXTERNAL_METADATA_CACHE system procedure",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/running-queries",
+      "kind": "link",
+      "label": "Run an interactive query",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/bq-cli-reference",
+      "kind": "link",
+      "label": "bq update",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/external-table-definition",
+      "kind": "link",
+      "label": "table definition file",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-types",
+      "kind": "link",
+      "label": "INTERVAL data type",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/tables/insert",
+      "kind": "link",
+      "label": "tables.insert method",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/tables",
+      "kind": "link",
+      "label": "ExternalDataConfiguration",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/authentication",
+      "kind": "link",
+      "label": "Set up authentication for client libraries",
+      "tag": "a"
+    },
+    {
+      "url": "https://shell.cloud.google.com/",
+      "kind": "link",
+      "label": "Cloud Shell",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/",
+      "kind": "link",
+      "label": "Open your Google Cloud project",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/batch-loading-data",
+      "kind": "link",
+      "label": "wildcards",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/hive-partitioned-queries-gcs",
+      "kind": "link",
+      "label": "Requiring predicate filters on partition keys in queries",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/hive-partitioned-loads-gcs",
+      "kind": "link",
+      "label": "Provide a custom partition key schema",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/external-table-definition",
+      "kind": "link",
+      "label": "external table definition",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/column-level-security",
+      "kind": "link",
+      "label": "column-level security guide",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/column-data-masking",
+      "kind": "link",
+      "label": "data masking guide",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/managing-row-level-security",
+      "kind": "link",
+      "label": "row-level security guide",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/query-cloud-storage-using-biglake",
+      "kind": "link",
+      "label": "Query Cloud Storage data in BigLake tables",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/tables",
+      "kind": "link",
+      "label": "Get table information",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/monitoring",
+      "kind": "link",
+      "label": "Introduction to\nBigQuery monitoring",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/logging/docs",
+      "kind": "link",
+      "label": "Cloud Logging",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/introduction",
+      "kind": "link",
+      "label": "Cloud Storage",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/omni-aws-introduction",
+      "kind": "link",
+      "label": "querying Amazon Web Services (AWS) data",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/omni-azure-introduction",
+      "kind": "link",
+      "label": "querying Microsoft Azure data",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/explorer-tab.png",
+      "kind": "image",
+      "label": "Highlighted button for the Explorer pane.",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 51107
+}

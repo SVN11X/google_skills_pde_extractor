@@ -1,0 +1,51 @@
+[0.1s] Now that you've learned how choreography and orchestration work in Google Cloud,
+[4.0s] which pattern is better, choreography or orchestration?
+[8.1s] Like many application architecture decisions, the answer is
+[12.1s] it depends. The better question is, when should I use
+[16.1s] choreography, and when should I use orchestration? When you use
+[20.1s] event-based choreography, you rely on the receiving service to control the communication.
+[24.1s] When Service A completes some work and sends an event,
+[28.1s] Service A has no idea whether any other service will act on that event.
+[32.9s] It is not the responsibility of Service A to know whether any downstream service or services
+[37.8s] are consuming the event. Using EventArc, most Google Cloud or custom services can act as an
+[44.0s] event producer. A receiver of an event, though, must understand the details of the event to be
+[49.8s] consumed. In the example shown here, Service B consumes the event that was sent by Service A.
+[55.6s] Service B understands the formatting of the event and how to act on the event.
+[59.6s] Service B might also know that the event was sent by Service A, but it is not directly coupled to Service A.
+[66.6s] It is possible to implement the product ordering flow using choreography.
+[70.6s] Each service would send an event to indicate readiness for the next step in the process.
+[75.6s] The out-of-stock decision points could be implemented by specific services, deciding whether to send the in-stock or out-of-stock events.
+[83.6s] stock events. However, an enterprise order system requires visibility, error
+[88.9s] handling, and retries. Implementing these features in an event-based solution can
+[93.5s] be difficult. How would you troubleshoot issues with an event-based system? What
+[97.8s] happens if the process somehow aborts between locking the inventory in the
+[101.3s] database and updating the inventory in order? How do you make sure that requests
+[105.8s] are successfully sent to suppliers? With orchestration, each workflow execution is
+[111.0s] tracked separately the ordering process logic which may be built using many
+[115.1s] services or functions is defined in a single location retries and error
+[119.9s] handling can provide a reliable order handling flow sometimes your
+[124.2s] architecture requires decentralized control which cannot be provided by a
+[127.8s] single orchestrated workflow with orchestration if these services are
+[132.6s] built and managed by different teams or organizations shared management of the
+[136.9s] central orchestration process can be difficult.
+[140.0s] Choreography provides decentralized control,
+[142.9s] where each of the services or applications
+[144.8s] connects to the others using events.
+[147.4s] Each service can be separately managed
+[149.1s] by a different team or organization.
+[151.9s] Orchestration is a strong pattern
+[153.6s] when you want to control a complex process that you
+[155.9s] can manage centrally.
+[157.6s] Choreography is more appropriate when
+[159.2s] combining separate, decentralized services
+[161.6s] and applications using events, or when
+[164.3s] you want to leverage events from Google Cloud Services.
+[167.6s] You may find that using workflows and orchestration
+[170.0s] provides a visibility, air handling, and reliability
+[173.5s] required to create your complex services.
+[176.3s] You can use Event Arc to send events between the services.
+[179.9s] In the example shown here, the order, fulfillment,
+[182.9s] and marketing services are implemented using workflows.
+[186.7s] Event triggers between the services
+[188.7s] and the detection of new order files being uploaded
+[191.4s] into a cloud storage bucket are implemented using Event Arc.

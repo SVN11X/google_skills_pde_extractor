@@ -1,0 +1,433 @@
+{
+  "at": "2026-11-29T11:17:35.070100+00:00",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "workers": 1,
+  "cpu_threads": 4,
+  "total": 81,
+  "upgraded": 1,
+  "already_hq": 77,
+  "missing_local_media": 3,
+  "failed": 0,
+  "deferred": 0,
+  "interrupted": false,
+  "worker_exit_code": 0,
+  "hq_complete": 78,
+  "hq_pending": 3,
+  "hq_completion_status": "partial",
+  "hq_pending_ids": [
+    "s2TIWIzCftM",
+    "yNIHL5XXD4I",
+    "6UqHPhiI-wA"
+  ],
+  "details": [
+    {
+      "id": "s2TIWIzCftM",
+      "status": "missing_local_media",
+      "model": "large-v3"
+    },
+    {
+      "id": "504saFlnklM",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "Ukdc-6BkE6o",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "GvA597Fdlws",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "ZNSJPWGqLY4",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "hYDwVrxCvec",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "ikTWV8QzYHY",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "Hu74QTMAJEY",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "D5i8Oct0umA",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "cuhwzy-DFD0",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "Rtnc71kfo0k",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "-IRrZnZH9_E",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "9cKxqYwL-fI",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "YwHUxFJTaoI",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "EKgqZ2nV1Kc",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "xX-zP8FxDqg",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "U7RRh9Lo2K0",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "V3ioGnghsww",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "DXjMtaAzX6k",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "OXa1wRW-5TM",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "7vbjfXBm45c",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "cTjrRvdwi74",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "yNIHL5XXD4I",
+      "status": "missing_local_media",
+      "model": "large-v3"
+    },
+    {
+      "id": "IcIrrlcDICo",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "hDMkLSFo52A",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "VMjHWjj9i5I",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "C3-HeJgyCb0",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "SUvgmESQ0CM",
+      "status": "upgraded",
+      "model": "large-v3"
+    },
+    {
+      "id": "wg5TIZv7k74",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "4yELoBdZnsQ",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "jztPfU2Dgm0",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "E_2c2q0aT9k",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "y0DLEzwh2Ew",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "mNfxF4l4k84",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "8UDYBYB7R3c",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "JKWws1dMZSg",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "5jNspsfCJLA",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "rdA8UvM2iwI",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "5DM37qJcZe4",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "zYerAL_nw2U",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "474lGaf7BN8",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "lfcdy2CI8iw",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "JUDuV1gUlHY",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "gesXRyOUwsI",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "CTBZ7xiCdsQ",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "uHDJwxtIB1g",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "3JGqkGi6am8",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "KpuPqefnlRY",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "OxXu8C9PM7M",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "7rN7tRJTSZQ",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "Tvmq2U2nOKI",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "lQzJcydNmsY",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "8YKUj_BxliA",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "Hd7jBA4iIFU",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "3N8tjv7Lk18",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "QSWYO-ihZHk",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "_drPdKykE-c",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "5mcb-pYLWZc",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "t6K3dESnkG0",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "X6LSp3X9CUE",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "VlWEBy6Krxs",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "vzSvs9OZhRc",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "Ni-v8XndA_k",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "CCMy8EBlS1Q",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "_W4r4w4PoZ4",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "UREnP5aBw7w",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "d2TiVv2D20Q",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "Qq_g-M5KGTo",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "k4tG4WnGq54",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "OMx1PIMEfdg",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "6UqHPhiI-wA",
+      "status": "missing_local_media",
+      "model": "large-v3"
+    },
+    {
+      "id": "fHH99k-0-Xg",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "UFun824R7i0",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "pExnB1VF3kw",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "uDIuztiOJC4",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "mGEE-TwVE1M",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "cIO3p7LD-jA",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "SBwL8pCgDHM",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "8RLZ9BzashQ",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "TovE-3zZPt8",
+      "status": "already_hq",
+      "model": "large-v3"
+    },
+    {
+      "id": "4vEhStsM77s",
+      "status": "already_hq",
+      "model": "large-v3"
+    }
+  ],
+  "note": "Las transcripciones HQ son automaticas y pueden tener errores."
+}

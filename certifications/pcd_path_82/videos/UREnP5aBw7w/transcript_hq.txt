@@ -1,0 +1,50 @@
+[0.2s] A continuous integration and continuous delivery pipeline provides a stable, repeatable process
+[6.4s] for building and deploying your applications.
+[10.5s] Continuous integration occurs when developers commit their changes into a feature branch
+[14.7s] in a code repository, and a build service like Cloud Build is automatically triggered.
+[20.6s] Rules that you have established guide the generation of your application containers
+[24.2s] and executables.
+[26.1s] The application's artifacts are then stored in a repository, like Artifact Registry.
+[31.4s] Continuous delivery is triggered when changes are pushed to the main branch in the repository.
+[37.2s] The build system builds the code and creates application images.
+[41.8s] The deployment system, like Cloud Deploy, then deploys application images to Cloud Run
+[47.3s] or GKE in the staging environment to automatically run integration and performance tests.
+[52.9s] If all tests pass, the build is tagged as a release candidate build.
+[57.5s] You can manually approve a release candidate build.
+[60.3s] This approval can trigger deployment to production environments as a canary or blue-green release.
+[65.8s] You can monitor the performance of your application in the production environment by using cloud
+[70.6s] monitoring.
+[72.0s] If the new deployment functions optimally, you can switch over all of your traffic to
+[76.3s] this new release.
+[78.0s] But if you discover problems, you can also quickly roll back to the last stable release.
+[83.7s] The continuous deployment workflow varies slightly in that there is no manual approval
+[87.9s] process.
+[89.1s] The deployment system automatically deploys release candidates to the production environment.
+[94.7s] When you first get started, this diagram shows a simple CI-CD pipeline that you might build.
+[100.5s] This type of pipeline provides an efficient and consistent build and deploy process.
+[105.5s] However, it's very important to consider security throughout the continuous integration and delivery process.
+[112.5s] Google Cloud provides several services that will help secure your builds and deployments.
+[118.5s] Google Cloud provides a comprehensive and modular set of capabilities and tools that you can use to improve the security for your software supply chain.
+[126.5s] The Assured Open Source Software Service lets you incorporate open Java and Python source packages that have been verified and tested by Google.
+[135.5s] These packages are built using Google's secure pipelines, and the packages are regularly scanned, analyzed, and tested for vulnerabilities.
+[144.5s] Google actively finds and fixes vulnerabilities in these packages.
+[148.5s] Cloud Build can import your source code and verified open source packages and execute your build on Google Cloud Infrastructure.
+[155.5s] Cloud Build maintains verifiable metadata about the build, helping you to verify that a built artifact was created from trusted sources by a trusted build system.
+[166.5s] Artifact Registry lets you store, secure, and manage your build artifacts.
+[172.5s] And Artifact Analysis proactively detects vulnerabilities for artifacts in Artifact Registry.
+[179.5s] Artifact Analysis provides integrated on-demand and automated scanning for base container images and Maven and Go packages and containers.
+[188.5s] When you push a Java project to Artifact Registry, Artifact Analysis scans for vulnerabilities within the open source dependencies used by your Maven artifacts.
+[198.5s] After the initial scan, Artifact Analysis continually monitors the metadata for scanned images in Artifact Registry for new vulnerabilities.
+[209.5s] Cloud Deploy automates delivery of your applications to a series of target environments in a defined sequence.
+[216.3s] It supports continuous delivery directly to Cloud Run and GKE with one-click approvals and rollbacks.
+[222.3s] It also displays security insights for deployed applications.
+[225.5s] Binary Authorization helps establish, maintain, and verify a chain of trust along your software supply chain.
+[233.5s] Binary Authorization collects attestations, which are digital documents that certify that an image was built by successfully executing a specific, required process.
+[244.5s] Binary Authorization ensures that an image is deployed only when the attestations meet your organization's policy,
+[251.5s] policy and it alerts you when policy violations are found. GKE and Cloud Run
+[258.5s] also contribute to your pipeline security. GKE can assess your container
+[263.0s] security and give active guidance around cluster settings, workload configuration,
+[267.7s] and vulnerabilities. It can evaluate your GKE clusters and workloads and provide
+[273.5s] you with actionable recommendations to improve security. Cloud Run also contains
+[279.2s] security panel that displays security insights about your builds and vulnerabilities in running
+[285.0s] services. Software supply chain security helps you fully secure your CI CD pipeline.

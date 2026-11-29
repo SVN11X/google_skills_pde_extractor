@@ -1,0 +1,30 @@
+[0.0s] Welcome to Developing Applications with Google Cloud Foundations, Module 7, Compute Options for Your Application.
+[7.9s] Google Cloud has a range of compute options that you can use to run your applications.
+[12.3s] You can choose a platform that matches the needs of your application, including the level of control that you need for the infrastructure.
+[19.6s] Having more control over the infrastructure usually leads to a greater operational burden.
+[24.0s] If you use cloud client libraries in your application to work with Google Cloud Services,
+[29.5s] you can usually move to another platform without reworking your application.
+[36.1s] In this module, you learn about which use cases are most appropriate for each compute option
+[40.7s] and how to decide between them.
+[44.0s] Google Cloud provides a range of platforms to run your applications.
+[48.6s] Compute Engine lets you create virtual machines, or VMs,
+[52.1s] that mimic the servers you may have used in a traditional data center.
+[57.5s] Virtual machines are highly flexible.
+[60.3s] They let you run the same wide range of applications you can run on physical hardware,
+[64.3s] but now on Google's infrastructure.
+[67.5s] Google Kubernetes Engine, or GKE,
+[70.6s] is Google Cloud's managed service for running containers
+[73.6s] and managing the virtual machines used to run them.
+[76.5s] With GKE, a cluster of virtual machines is created for running your containerized
+[82.1s] applications. When you deploy containerized applications to the cluster, GKE manages the
+[88.3s] scaling and security for the cluster and applications, reducing the operational costs
+[93.6s] of running your applications. Cloud Run is a fully managed serverless platform that also
+[100.7s] runs containerized applications. Unlike with GKE, all infrastructure management for Cloud
+[106.1s] Cloud Run is abstracted away.
+[108.4s] Cloud Run automatically scales up and down from zero almost instantaneously, depending
+[113.3s] on traffic.
+[115.1s] You only pay when your code is running.
+[117.8s] You can also have Cloud Run create and manage the containers, so you only need to supply
+[122.5s] the source code.
+[125.1s] So which Compute Engine should you use to run your applications?
+[128.3s] Well, it depends.

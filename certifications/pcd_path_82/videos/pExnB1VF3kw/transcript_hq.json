@@ -1,0 +1,56 @@
+{
+  "language": "en",
+  "language_probability": 0.9994345307350159,
+  "segments": [
+    {
+      "text": "Google Cloud offers a range of compute options depending on your application needs and the",
+      "start": 0.21,
+      "duration": 5.12,
+      "avg_logprob": -0.1275,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "level of operational control that you require.",
+      "start": 5.33,
+      "duration": 3.5,
+      "avg_logprob": -0.1275,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "We compared the benefits of Compute Engine, GKE, and Cloud Run.",
+      "start": 8.83,
+      "duration": 5.66,
+      "avg_logprob": -0.1275,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "Cloud Client Libraries are the recommended way to programmatically interact with Google",
+      "start": 14.49,
+      "duration": 3.52,
+      "avg_logprob": -0.1275,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "Cloud Services.",
+      "start": 18.01,
+      "duration": 1.82,
+      "avg_logprob": -0.1275,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "With this approach, you can move your application to a different platform when your needs change.",
+      "start": 19.83,
+      "duration": 4.44,
+      "avg_logprob": -0.1275,
+      "no_speech_prob": 0.0017
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

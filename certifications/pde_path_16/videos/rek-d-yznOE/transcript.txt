@@ -1,0 +1,97 @@
+[0.8s] SPEAKER: Let's discuss
+different streaming data
+[3.2s] processing options.
+[6.4s] Batch processing
+involves analyzing
+[8.9s] a fixed set of stored data,
+suitable for tasks like payroll
+[12.9s] or billing systems.
+[14.4s] On the other hand,
+streaming data processing
+[17.1s] handles a continuous flow of
+data from various sources,
+[20.8s] making it ideal for
+real-time applications,
+[23.3s] like fraud or
+intrusion detection.
+[27.4s] Streaming ETL workloads
+on Google Cloud
+[30.1s] involve the continuous
+ingestion of event data,
+[33.2s] often through Pub/Sub.
+[34.8s] This data is often
+processed in real time
+[37.2s] using Dataflow, allowing for
+transformations and enrichment.
+[41.3s] Finally, the processed
+data is loaded
+[43.3s] into various destinations,
+like BigQuery for analytics,
+[46.9s] enabling near
+real-time insights,
+[49.1s] or Bigtable for NoSQL storage.
+[53.4s] Pub/Sub can efficiently manage
+high volumes of event data.
+[57.6s] Pub/Sub acts as a central
+hub, receiving events
+[60.4s] like new employee or new
+contractor from various sources.
+[65.0s] Pub/Sub then
+distributes these events
+[66.6s] to relevant systems like
+badge activation, facilities,
+[69.9s] and account provisioning,
+ensuring reliable delivery
+[73.1s] and enabling
+decoupled asynchronous
+[75.3s] communication between systems.
+[79.0s] Dataflow leverages the Apache
+Beam programming framework
+[82.6s] to efficiently process both
+batch and streaming data.
+[86.5s] This unified approach
+simplifies development,
+[89.5s] allowing you to use languages
+like Java, Python, or Go.
+[93.5s] Dataflow seamlessly integrates
+with other Google Cloud services
+[97.3s] and offers features
+like a pipeline runner,
+[99.7s] serverless execution,
+templates, and notebooks
+[102.7s] for a streamlined experience.
+[106.8s] This code example
+demonstrates how
+[108.7s] to use Apache Beam to stream
+messages from Pub/Sub,
+[112.5s] transform them using
+a parsing function,
+[115.1s] and then write the
+results into BigQuery.
+[117.7s] The ReadFromPubSub function
+retrieves messages,
+[121.1s] beam.Map applies the
+parsing transformation,
+[124.3s] and WriteToBigQuery loads
+the transformed data
+[127.3s] into a specified BigQuery table,
+creating the table if necessary,
+[131.4s] and appending new data to it.
+[134.9s] Dataflow templates allow you
+to create reusable pipelines
+[138.6s] for recurring tasks.
+[140.4s] You can separate the pipeline
+design from its deployment,
+[143.7s] making it easier to
+manage and update.
+[146.4s] By using parameters,
+you can customize
+[148.9s] the pipeline for
+different inputs,
+[150.9s] increasing its versatility.
+[152.9s] These templated pipelines
+can be easily deployed
+[155.7s] through various
+methods, and Google
+[157.7s] provides prebuilt templates
+for common scenarios.

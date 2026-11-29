@@ -1,0 +1,84 @@
+{
+  "language": "en",
+  "language_probability": 0.9998396635055542,
+  "segments": [
+    {
+      "text": "Cloud Scheduler empowers you to automate tasks by invoking your workloads at specified, recurring intervals.",
+      "start": 0.72,
+      "duration": 7.0,
+      "avg_logprob": -0.1145,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "It grants you the flexibility to define both the frequency and precise time of day for job execution.",
+      "start": 7.72,
+      "duration": 8.31,
+      "avg_logprob": -0.1145,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "Triggers can be based on HTTPS calls, App Engine HTTP calls, PubSub messages, or workflows.",
+      "start": 16.03,
+      "duration": 9.31,
+      "avg_logprob": -0.1145,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "Cloud Scheduler can be used to trigger a dataform SQL workflow.",
+      "start": 25.34,
+      "duration": 4.0,
+      "avg_logprob": -0.1145,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "workflow.",
+      "start": 29.34,
+      "duration": 1.0,
+      "avg_logprob": -0.1408,
+      "no_speech_prob": 0.0053
+    },
+    {
+      "text": "In the example code, a scheduled job in Cloud Scheduler initiates the process, defined in",
+      "start": 30.34,
+      "duration": 5.04,
+      "avg_logprob": -0.1408,
+      "no_speech_prob": 0.0053
+    },
+    {
+      "text": "a YAML config file.",
+      "start": 35.38,
+      "duration": 2.04,
+      "avg_logprob": -0.1408,
+      "no_speech_prob": 0.0053
+    },
+    {
+      "text": "The workflow involves two main steps, creating a compilation result from your dataform code,",
+      "start": 37.42,
+      "duration": 5.7,
+      "avg_logprob": -0.1408,
+      "no_speech_prob": 0.0053
+    },
+    {
+      "text": "and then triggering a workflow invocation using that result, ensuring only specific",
+      "start": 43.12,
+      "duration": 4.7,
+      "avg_logprob": -0.1408,
+      "no_speech_prob": 0.0053
+    },
+    {
+      "text": "parts of your Dataform project execute based on included tags.",
+      "start": 47.82,
+      "duration": 3.68,
+      "avg_logprob": -0.2872,
+      "no_speech_prob": 0.0158
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

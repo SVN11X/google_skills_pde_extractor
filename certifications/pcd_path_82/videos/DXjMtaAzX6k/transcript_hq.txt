@@ -1,0 +1,25 @@
+[0.3s] Workflows, EventArc, Cloud Tasks, and Cloud Scheduler provide a powerful set of features
+[5.8s] that can be used to create exciting applications when using a microservices architecture.
+[11.3s] In this lab, you use these four services to implement a series of steps that occur when
+[16.3s] an image is added to a cloud storage bucket.
+[19.1s] You create an EventArc trigger that detects when an image file is uploaded to a cloud
+[23.3s] storage bucket.
+[24.7s] The trigger starts a workflow to analyze the image and create a thumbnail.
+[29.1s] Another EventArc trigger will run a delete image service
+[31.9s] in Cloud Run when an image file is deleted from the bucket.
+[36.3s] You create a workflow that receives the file creation
+[39.2s] event from EventArc.
+[41.6s] This workflow calls the Cloud Vision API
+[44.4s] to analyze the photo, and then the workflow
+[47.0s] extracts metadata from the Cloud Vision response.
+[50.7s] If the image content is safe, the image metadata
+[53.7s] is stored in Firestore, and a cloud task
+[56.6s] is queued to create an image thumbnail.
+[59.8s] The Cloud Task starts a Cloud Run service
+[61.8s] that creates a thumbnail of the uploaded image.
+[64.5s] Finally, Cloud Scheduler starts a Cloud Run service
+[67.4s] every minute to create a collage of the latest image
+[70.6s] thumbnails.
+[72.0s] This lab shows how easy it is to build compelling applications
+[75.2s] in Google Cloud using Event Arc, Workflows, Cloud Tasks,
+[79.3s] and Cloud Scheduler.

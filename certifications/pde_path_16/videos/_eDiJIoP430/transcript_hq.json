@@ -1,0 +1,140 @@
+{
+  "language": "en",
+  "language_probability": 0.9996966123580933,
+  "segments": [
+    {
+      "text": "Let's start by discussing the role of a data engineer.",
+      "start": 0.0,
+      "duration": 4.0,
+      "avg_logprob": -0.0591,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "What does a data engineer do?",
+      "start": 4.0,
+      "duration": 2.0,
+      "avg_logprob": -0.0591,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "At a basic level, a data engineer builds data pipelines.",
+      "start": 6.0,
+      "duration": 4.0,
+      "avg_logprob": -0.0591,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "Why does the data engineer build data pipelines?",
+      "start": 10.0,
+      "duration": 3.0,
+      "avg_logprob": -0.0591,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "Because they want to get their data into a place,",
+      "start": 13.0,
+      "duration": 3.0,
+      "avg_logprob": -0.0591,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "such as a dashboard or report or machine learning model,",
+      "start": 16.0,
+      "duration": 4.0,
+      "avg_logprob": -0.0591,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "from where the business can make data-driven decisions.",
+      "start": 20.0,
+      "duration": 3.0,
+      "avg_logprob": -0.0591,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "The data has to be in a usable condition",
+      "start": 23.0,
+      "duration": 3.0,
+      "avg_logprob": -0.0591,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "so that someone can use this data to make decisions.",
+      "start": 26.0,
+      "duration": 3.0,
+      "avg_logprob": -0.0591,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "Many times, the raw data is, by itself, not very useful.",
+      "start": 29.0,
+      "duration": 4.54,
+      "avg_logprob": -0.1227,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "Once data becomes useful, the data engineer will often apply updates or transformations to add new value to the data.",
+      "start": 34.5,
+      "duration": 6.82,
+      "avg_logprob": -0.1227,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "Of course, new data environments require data management practices to ensure currency and accuracy.",
+      "start": 41.96,
+      "duration": 6.16,
+      "avg_logprob": -0.1227,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "Finally, data engineers create processes and operations to move data usage into production settings.",
+      "start": 49.1,
+      "duration": 6.32,
+      "avg_logprob": -0.1227,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "In the most basic sense, a data engineer moves data from data sources to data sinks in four",
+      "start": 57.5,
+      "duration": 5.92,
+      "avg_logprob": -0.0992,
+      "no_speech_prob": 0.0092
+    },
+    {
+      "text": "stages, replicate and migrate, ingest, transform, and store. The replicate and migrate stage of a",
+      "start": 63.42,
+      "duration": 8.88,
+      "avg_logprob": -0.0992,
+      "no_speech_prob": 0.0092
+    },
+    {
+      "text": "data pipeline focuses on the tools and options to bring data from external or internal systems into",
+      "start": 72.3,
+      "duration": 5.92,
+      "avg_logprob": -0.0992,
+      "no_speech_prob": 0.0092
+    },
+    {
+      "text": "Google Cloud for further refinement. There are a wide variety of tools and options at your disposal.",
+      "start": 78.22,
+      "duration": 6.8,
+      "avg_logprob": -0.0992,
+      "no_speech_prob": 0.0092
+    },
+    {
+      "text": "They will be covered in more detail throughout this course.",
+      "start": 85.02,
+      "duration": 2.8,
+      "avg_logprob": -0.3249,
+      "no_speech_prob": 0.0152
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

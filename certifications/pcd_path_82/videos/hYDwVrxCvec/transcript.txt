@@ -1,0 +1,24 @@
+[0.0s] The microservices architecture is a common architecture for new enterprise applications
+[5.1s] being developed today. However, microservices architectures also provide significant challenges.
+[12.4s] In a microservices architecture, each microservice tends to be simpler and easier to understand
+[17.9s] than the monolithic application. Each service can be developed, deployed, and tested separately.
+[24.7s] However, having more deployable entities creates a greater operational burden for an organization.
+[31.7s] The operations team must manage tens, hundreds, or thousands of microservices.
+[37.7s] Automated builds, testing, and deployments are crucial to maintaining the health and efficiency of your applications and your operational team.
+[47.7s] With so many services, it's also important to maintain consistent logging, reporting, security, and authorization for your services.
+[57.7s] A microservices architecture includes the communication between microservices, which can be complex.
+[64.7s] If you do not design your systems well, it can be difficult to understand the spider web of communication between microservices.
+[72.7s] Microservices can also introduce communication latency.
+[77.7s] For a monolith, calls between components are typically in the same process, running on the same hardware.
+[84.7s] With microservices, calls between services happen across the network, which can be thousands of times slower.
+[91.7s] When a business operation requires many microservice calls, the latency can be significant.
+[97.7s] While unit testing for each microservice can be straightforward,
+[101.7s] Integration testing is typically more challenging.
+[105.5s] The distributed nature of microservices often means that testing the entire system requires
+[110.9s] modeling the entire production deployment.
+[114.0s] Debugging a microservices architecture can also be difficult.
+[118.0s] If an application consists of many microservices, and each microservice creates its own logs,
+[124.1s] tracing calls that span many microservices can be challenging.
+[128.4s] Microsofting microservices requires a commitment to automation and operational excellence.
+[133.9s] The benefits of microservices generally outweigh the challenges, and we will see how service
+[139.4s] orchestration and choreography can reduce the complexity of microservice-based applications.

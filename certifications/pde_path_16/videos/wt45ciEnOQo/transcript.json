@@ -1,0 +1,101 @@
+{
+  "video_id": "wt45ciEnOQo",
+  "language": "en",
+  "segments": [
+    {
+      "text": "SPEAKER: Let's start with\nautomation patterns and options",
+      "start": 0.0,
+      "duration": 3.2
+    },
+    {
+      "text": "for pipelines.",
+      "start": 3.2,
+      "duration": 2.8
+    },
+    {
+      "text": "On Google Cloud, ELT\nand ETL workloads",
+      "start": 6.0,
+      "duration": 3.64
+    },
+    {
+      "text": "can be automated for\nrecurring execution.",
+      "start": 9.64,
+      "duration": 2.72
+    },
+    {
+      "text": "For example, in a scheduled\nELT, a defined schedule",
+      "start": 12.36,
+      "duration": 3.719
+    },
+    {
+      "text": "triggers data extraction\nfrom BigQuery,",
+      "start": 16.079,
+      "duration": 2.321
+    },
+    {
+      "text": "transformation via Dataform,\nand loading back into BigQuery.",
+      "start": 18.4,
+      "duration": 4.2
+    },
+    {
+      "text": "Meanwhile, in the example\nshown for an event-driven ETL,",
+      "start": 22.6,
+      "duration": 3.64
+    },
+    {
+      "text": "a file upload to Cloud Storage\ninitiates a batch process",
+      "start": 26.24,
+      "duration": 3.2
+    },
+    {
+      "text": "using Managed Service\nfor Apache Spark,",
+      "start": 29.44,
+      "duration": 2.4
+    },
+    {
+      "text": "culminating in data\nlanding in Cloud Storage.",
+      "start": 31.84,
+      "duration": 4.28
+    },
+    {
+      "text": "Google Cloud offers\na suite of services",
+      "start": 36.12,
+      "duration": 2.6
+    },
+    {
+      "text": "to automate and\norchestrate your workloads.",
+      "start": 38.72,
+      "duration": 2.76
+    },
+    {
+      "text": "For scheduled tasks\nor one-off jobs,",
+      "start": 41.48,
+      "duration": 2.76
+    },
+    {
+      "text": "you can leverage Cloud\nScheduler and Managed Airflow.",
+      "start": 44.24,
+      "duration": 3.44
+    },
+    {
+      "text": "If your workflows\nrequire orchestration,",
+      "start": 47.68,
+      "duration": 2.44
+    },
+    {
+      "text": "Managed Airflow is\nthe ideal choice.",
+      "start": 50.12,
+      "duration": 3.04
+    },
+    {
+      "text": "To trigger actions\nbased on events,",
+      "start": 53.16,
+      "duration": 2.18
+    },
+    {
+      "text": "consider using Cloud Run\nfunctions or Eventarc.",
+      "start": 55.34,
+      "duration": 3.89
+    }
+  ]
+}

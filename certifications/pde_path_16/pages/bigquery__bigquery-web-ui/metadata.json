@@ -1,0 +1,731 @@
+{
+  "url": "https://cloud.google.com/bigquery/bigquery-web-ui",
+  "title": "Explore BigQuery in the Google Cloud console Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Shows how to use the Google Cloud console to work with BigQuery projects, display resources (such as datasets and tables), compose and run SQL queries, and view query and job histories.",
+  "extracted_at": "2026-11-04T13:23:02+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/sandbox",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/dts-introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/orchestrate-workloads",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/scheduling-queries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/analytics-hub-manage-exchanges",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/data-clean-rooms",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/security-center-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/automatic-discovery",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/admin-resource-charts",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/admin-jobs-explorer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reservations-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/managed-disaster-recovery",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/recommendations-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/migration/migration-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/bigquery-ready-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/release-notes",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/query-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/images/bq-studio-ui.png",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/managing-jobs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/external-data-sources",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/connections-api-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/load-data-third-party",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/write-to-bigquery",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/loading-data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/code-asset-folders",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/repository-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/running-queries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/public-data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/workspaces",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/images/overview-filter.png",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/search-resources",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/create-conversations",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/create-data-agents",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/conversational-analytics",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/quickstarts/load-data-console",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/freetrial",
+      "kind": "link",
+      "label": "create an account",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/granting-changing-revoking-access",
+      "kind": "link",
+      "label": "Learn how to grant roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/projectselector2/home/dashboard",
+      "kind": "link",
+      "label": "Go to project selector",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/apis/enableflow?apiid=bigquery",
+      "kind": "link",
+      "label": "Enable the API",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/billing/docs/how-to/modify-project",
+      "kind": "link",
+      "label": "disable billing for your project",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/sandbox",
+      "kind": "link",
+      "label": "Try BigQuery using the\nsandbox",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/",
+      "kind": "link",
+      "label": "Go to the console",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/bigquery-nav-menu-icon.png",
+      "kind": "image",
+      "label": "BigQuery navigation menu icon.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/products",
+      "kind": "link",
+      "label": "Preview",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/dts-introduction",
+      "kind": "link",
+      "label": "data transfer",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/orchestrate-workloads",
+      "kind": "link",
+      "label": "scheduled resources",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/scheduling-queries",
+      "kind": "link",
+      "label": "scheduled queries",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/analytics-hub-manage-exchanges",
+      "kind": "link",
+      "label": "data exchanges",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/data-clean-rooms",
+      "kind": "link",
+      "label": "data clean rooms",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/security-center-overview",
+      "kind": "link",
+      "label": "Security center",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/automatic-discovery",
+      "kind": "link",
+      "label": "curate metadata",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/admin-resource-charts",
+      "kind": "link",
+      "label": "monitoring",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/admin-jobs-explorer",
+      "kind": "link",
+      "label": "jobs",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reservations-intro",
+      "kind": "link",
+      "label": "managing capacity",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/managed-disaster-recovery",
+      "kind": "link",
+      "label": "disaster recovery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/recommendations-intro",
+      "kind": "link",
+      "label": "recommendations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/migration/migration-overview",
+      "kind": "link",
+      "label": "migrating your data\nwarehouse",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/bigquery-ready-overview",
+      "kind": "link",
+      "label": "partners",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/release-notes",
+      "kind": "link",
+      "label": "product updates and\nannouncements",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/query-overview",
+      "kind": "link",
+      "label": "Studio",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/images/bq-studio-ui.png",
+      "kind": "image",
+      "label": "The components of BigQuery Studio.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/managing-jobs",
+      "kind": "link",
+      "label": "job history",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/external-data-sources",
+      "kind": "link",
+      "label": "create a table to access\nexternal data",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/connections-api-intro",
+      "kind": "link",
+      "label": "create a\nconnection to an external source",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/load-data-third-party",
+      "kind": "link",
+      "label": "partner solutions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/datastream/docs/overview",
+      "kind": "link",
+      "label": "datastream",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/write-to-bigquery",
+      "kind": "link",
+      "label": "Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/overview",
+      "kind": "link",
+      "label": "Pub/Sub",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/loading-data",
+      "kind": "link",
+      "label": "Introduction to loading data",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/code-asset-folders",
+      "kind": "link",
+      "label": "Organize code assets\nwith folders",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/products/",
+      "kind": "link",
+      "label": "Preview",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/repository-intro",
+      "kind": "link",
+      "label": "Introduction to repositories",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/running-queries",
+      "kind": "link",
+      "label": "run an interactive\nquery",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery",
+      "kind": "link",
+      "label": "Go to Studio",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/public-data",
+      "kind": "link",
+      "label": "public datasets",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/breadcrumbs-console.png",
+      "kind": "image",
+      "label": "Breadcrumbs in the details pane.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/web-ui-personal-and-project-history.png",
+      "kind": "image",
+      "label": "Tabs for personal history and project history and saved queries.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/workspaces",
+      "kind": "link",
+      "label": "workspace",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/web-query-split.png",
+      "kind": "image",
+      "label": "Options to query a table in a new or split tab.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/web-table-field-split-tab.png",
+      "kind": "image",
+      "label": "Add the field name to the query in a split tab.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/console-tabs.png",
+      "kind": "image",
+      "label": "Details pane with two open tabs.",
+      "tag": "img"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery/overview",
+      "kind": "link",
+      "label": "Go to Overview",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/images/overview-filter.png",
+      "kind": "image",
+      "label": "The filter bar on the Overview page.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/search-resources",
+      "kind": "link",
+      "label": "Search for resources",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/create-conversations",
+      "kind": "link",
+      "label": "conversations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/create-data-agents",
+      "kind": "link",
+      "label": "Create data agents",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/conversational-analytics",
+      "kind": "link",
+      "label": "Conversational analytics in BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vpc-service-controls/docs/supported-products",
+      "kind": "link",
+      "label": "Virtual Private Cloud",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vpc/docs/private-service-connect",
+      "kind": "link",
+      "label": "Private Service Connect",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/support/docs/troubleshoot-console-page-loading",
+      "kind": "link",
+      "label": "Troubleshoot Google Cloud console page loading issues",
+      "tag": "a"
+    },
+    {
+      "url": "https://status.cloud.google.com/",
+      "kind": "link",
+      "label": "Google Cloud Service Health dashboard",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/support",
+      "kind": "link",
+      "label": "Cloud Customer Care",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/quickstarts/load-data-console",
+      "kind": "link",
+      "label": "Load and query data",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/bigquery-nav-menu-icon.png",
+      "kind": "image",
+      "label": "BigQuery navigation menu icon.",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/images/bq-studio-ui.png",
+      "kind": "image",
+      "label": "The components of BigQuery Studio.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/breadcrumbs-console.png",
+      "kind": "image",
+      "label": "Breadcrumbs in the details pane.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/web-ui-personal-and-project-history.png",
+      "kind": "image",
+      "label": "Tabs for personal history and project history and saved queries.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/web-query-split.png",
+      "kind": "image",
+      "label": "Options to query a table in a new or split tab.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/web-table-field-split-tab.png",
+      "kind": "image",
+      "label": "Add the field name to the query in a split tab.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/console-tabs.png",
+      "kind": "image",
+      "label": "Details pane with two open tabs.",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/images/overview-filter.png",
+      "kind": "image",
+      "label": "The filter bar on the Overview page.",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 21901
+}

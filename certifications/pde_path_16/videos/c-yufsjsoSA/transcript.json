@@ -1,0 +1,393 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "The other page available on the Dataflow UI is the Job Metrics tab.",
+      "start": 0.05,
+      "duration": 5.0
+    },
+    {
+      "text": "This shows us time series data for our job.",
+      "start": 5.05,
+      "duration": 4.000000000000001
+    },
+    {
+      "text": "This page varies between batch and streaming.",
+      "start": 9.05,
+      "duration": 3.0
+    },
+    {
+      "text": "Let's look at the job metrics for the BigQuery to TensorFlow records batch pipeline we ran earlier.",
+      "start": 12.05,
+      "duration": 7.0
+    },
+    {
+      "text": "The first graph shows the number of workers that ran across the lifetime of the job with auto-scaling enabled.",
+      "start": 19.05,
+      "duration": 6.0
+    },
+    {
+      "text": "At certain points during the job, we can see that the Dataflow service decided that more workers were needed to increase the job throughput.",
+      "start": 25.05,
+      "duration": 8.999999999999996
+    },
+    {
+      "text": "The green line shows how many workers are needed, and the blue line shows the current number of workers.",
+      "start": 34.05,
+      "duration": 6.0
+    },
+    {
+      "text": "There will be a small time gap between the two as each new worker needs time to spin up and for work to be assigned to it.",
+      "start": 40.05,
+      "duration": 8.0
+    },
+    {
+      "text": "The second graph shows the throughput for each sub-step versus time.",
+      "start": 48.05,
+      "duration": 5.980000000000004
+    },
+    {
+      "text": "Recall that your beam steps are made up of sub-steps, and here we see the throughput of each one.",
+      "start": 54.03,
+      "duration": 6.0
+    },
+    {
+      "text": "In the Job Graph tab, we discussed how batch pipelines do not run all the steps concurrently.",
+      "start": 60.03,
+      "duration": 6.0
+    },
+    {
+      "text": "We can see that on this graph here.",
+      "start": 66.03,
+      "duration": 3.0
+    },
+    {
+      "text": "The first hump shows the records being read, and the second one shows the records being partitioned and saved to Google Cloud Storage.",
+      "start": 69.03,
+      "duration": 8.0
+    },
+    {
+      "text": "The third graph shows each CPU's utilization percentage.",
+      "start": 77.03,
+      "duration": 4.0
+    },
+    {
+      "text": "In our job run, we see that all workers reach near 100% CPU utilization.",
+      "start": 82.03,
+      "duration": 6.0
+    },
+    {
+      "text": "A healthy pipeline should have all the workers running at around the same CPU utilization rate.",
+      "start": 88.03,
+      "duration": 6.0
+    },
+    {
+      "text": "If you see that a couple of your workers are running at 100% and the rest of the workers have low utilization,",
+      "start": 94.03,
+      "duration": 6.0
+    },
+    {
+      "text": "your pipeline is likely unhealthy and suffering from an uneven distribution of workload.",
+      "start": 100.03,
+      "duration": 6.0
+    },
+    {
+      "text": "Some beam operations, like group by key, cannot be split across workers.",
+      "start": 106.03,
+      "duration": 5.0
+    },
+    {
+      "text": "Each worker will be assigned a range of keys to group.",
+      "start": 111.03,
+      "duration": 3.0
+    },
+    {
+      "text": "If your data is heavily skewed, one worker could end up doing all the work while the others do nothing.",
+      "start": 114.03,
+      "duration": 7.0
+    },
+    {
+      "text": "On the CPU utilization graph, we see this as a couple of workers having a high CPU utilization while the others have low CPU utilization.",
+      "start": 121.03,
+      "duration": 10.0
+    },
+    {
+      "text": "The last graph in batch pipelines is the worker error log count.",
+      "start": 131.03,
+      "duration": 4.0
+    },
+    {
+      "text": "As the name suggests, this shows the number of log entries from the workers that had a level of error.",
+      "start": 135.03,
+      "duration": 6.0
+    },
+    {
+      "text": "In batch jobs, if processing an element fails four times in a row, the whole batch pipeline fails.",
+      "start": 141.03,
+      "duration": 7.0
+    },
+    {
+      "text": "Let us now look at a streaming pipeline's job metrics page.",
+      "start": 148.03,
+      "duration": 4.0
+    },
+    {
+      "text": "This is for a pipeline, Iran, that reads from PubSub and syncs to BigQuery.",
+      "start": 152.03,
+      "duration": 5.0
+    },
+    {
+      "text": "Just like batch pipelines, there are graphs for autoscaling, throughput, CPU utilization, and worker error log count.",
+      "start": 157.03,
+      "duration": 8.0
+    },
+    {
+      "text": "In addition to these graphs, there are a few graphs for streaming jobs.",
+      "start": 165.03,
+      "duration": 4.0
+    },
+    {
+      "text": "Let us start with the first two, the data freshness and system latency graphs.",
+      "start": 169.03,
+      "duration": 5.0
+    },
+    {
+      "text": "These graphs are great to measure the health of a streaming pipeline.",
+      "start": 174.03,
+      "duration": 5.0
+    },
+    {
+      "text": "The data freshness graph shows the difference between real time and the output watermark.",
+      "start": 179.03,
+      "duration": 6.0
+    },
+    {
+      "text": "The output watermark is a timestamp where any timestamp prior to the watermark is nearly guaranteed to have been processed.",
+      "start": 185.03,
+      "duration": 8.0
+    },
+    {
+      "text": "For example, if the current time is 9.26 a.m. and the data freshness graph's value at that time is six minutes,",
+      "start": 193.03,
+      "duration": 8.0
+    },
+    {
+      "text": "that means that all elements with a timestamp of 9.20 a.m. or earlier have arrived and have been processed by the pipeline.",
+      "start": 201.03,
+      "duration": 10.310000000000002
+    },
+    {
+      "text": "The system latency graph shows how long it takes elements to go through the pipeline.",
+      "start": 211.34,
+      "duration": 5.0
+    },
+    {
+      "text": "If the pipeline is blocked at any stage, the latency will increase.",
+      "start": 216.34,
+      "duration": 4.0
+    },
+    {
+      "text": "For example, imagine our pipeline reads from PubSub, does some beam transformation on the elements, then syncs them into Spanner.",
+      "start": 220.34,
+      "duration": 8.0
+    },
+    {
+      "text": "Suddenly, Spanner goes down for five minutes.",
+      "start": 228.34,
+      "duration": 3.0
+    },
+    {
+      "text": "When this happens, PubSub won't receive confirmation from Dataflow that an element has been sunk into Spanner.",
+      "start": 231.34,
+      "duration": 7.0
+    },
+    {
+      "text": "This confirmation is needed for PubSub to delete that element.",
+      "start": 238.34,
+      "duration": 4.0
+    },
+    {
+      "text": "As there is no confirmation, the system latency and data freshness graphs will both rise to five minutes.",
+      "start": 242.34,
+      "duration": 6.0
+    },
+    {
+      "text": "Once the Spanner service comes back, all the elements will be written into Spanner and Dataflow will confirm that with PubSub,",
+      "start": 248.34,
+      "duration": 7.999999999999972
+    },
+    {
+      "text": "returning the system latency and data freshness graphs to normal.",
+      "start": 256.34,
+      "duration": 4.0
+    },
+    {
+      "text": "In addition to the data freshness and system latency graphs,",
+      "start": 261.34,
+      "duration": 3.0
+    },
+    {
+      "text": "streaming jobs can also have an input and output metrics at the bottom of the metrics page.",
+      "start": 264.34,
+      "duration": 5.0
+    },
+    {
+      "text": "Input metrics and output metrics are displayed if your streaming Dataflow job has read or written records using PubSub.",
+      "start": 269.34,
+      "duration": 7.0
+    },
+    {
+      "text": "In my case, I only had PubSub as an input, so I can only see input metrics.",
+      "start": 276.34,
+      "duration": 7.0
+    },
+    {
+      "text": "If I have more than one PubSub source or sync, I can view the metrics of any one of them by clicking on the dropdown",
+      "start": 283.34,
+      "duration": 7.0
+    },
+    {
+      "text": "and choosing the PubSub source or sync I want.",
+      "start": 290.34,
+      "duration": 3.0
+    },
+    {
+      "text": "In my case, I only have one PubSub source, and that is my subscription, named DataflowFun.",
+      "start": 293.34,
+      "duration": 7.0
+    },
+    {
+      "text": "The first graph we talk about is the request per second graph.",
+      "start": 300.34,
+      "duration": 4.0
+    },
+    {
+      "text": "Request per seconds is the rate of API requests to read or write data by the source or sync over time.",
+      "start": 304.34,
+      "duration": 6.0
+    },
+    {
+      "text": "If this rate drops to zero or decreases significantly for an extended period relative to your expected behavior,",
+      "start": 310.34,
+      "duration": 7.0
+    },
+    {
+      "text": "then the pipeline might be blocked performing certain operations, or there is no data to read.",
+      "start": 317.34,
+      "duration": 6.0
+    },
+    {
+      "text": "If this happens, you should review steps that have a high system watermark to see where the blockage is happening.",
+      "start": 323.34,
+      "duration": 6.0
+    },
+    {
+      "text": "Also, examine the worker logs for errors or indications that slow processing is occurring.",
+      "start": 329.34,
+      "duration": 7.0
+    },
+    {
+      "text": "The second graph is the response errors per seconds by error type graph.",
+      "start": 337.34,
+      "duration": 5.0
+    },
+    {
+      "text": "Response errors per second by type error is the rate of failed API requests to read or write data by the source or sync over time.",
+      "start": 342.34,
+      "duration": 10.0
+    },
+    {
+      "text": "If errors occur frequently and repeatedly, see what they are and cross-reference them to the specific error code documentation on PubSub error codes.",
+      "start": 352.34,
+      "duration": 10.0
+    },
+    {
+      "text": "For all pipelines, you can restrict the timeline for the graphs and logs using the time selector tool.",
+      "start": 362.34,
+      "duration": 8.28000000000003
+    },
+    {
+      "text": "Right now, I have a job that has been running for a few hours. How do I focus on a specific time interval?",
+      "start": 370.62,
+      "duration": 6.0
+    },
+    {
+      "text": "This is where the time selector tool comes in, and I'll show you how to use it.",
+      "start": 376.62,
+      "duration": 4.0
+    },
+    {
+      "text": "Open the time selector tool by pressing on the button showing the current time range selected.",
+      "start": 380.62,
+      "duration": 6.0
+    },
+    {
+      "text": "This will open a drop-down menu.",
+      "start": 386.62,
+      "duration": 2.0
+    },
+    {
+      "text": "You can select a time range for the charts and logs ranging from hours to the maximum lifetime of the pipeline.",
+      "start": 388.62,
+      "duration": 7.0
+    },
+    {
+      "text": "You can even choose a custom time range by setting the start and end time you want to view.",
+      "start": 395.62,
+      "duration": 5.0
+    },
+    {
+      "text": "Let's click the max time for the pipeline to see how the graphs change across the pipeline's entire time,",
+      "start": 400.62,
+      "duration": 6.0
+    },
+    {
+      "text": "and press apply to see the change. Keep an eye on the data freshness and system latency graphs.",
+      "start": 406.62,
+      "duration": 6.0
+    },
+    {
+      "text": "At the beginning of our run, the pipeline had a lot of data to read.",
+      "start": 412.62,
+      "duration": 4.0
+    },
+    {
+      "text": "If I bring the cursor near the peak of the data freshness graph,",
+      "start": 416.62,
+      "duration": 4.0
+    },
+    {
+      "text": "we can see the pipeline was approximately 16 hours behind wall time when it started.",
+      "start": 420.62,
+      "duration": 5.0
+    },
+    {
+      "text": "This is because I first sent data to a PubSub subscription for 16 hours before starting the pipeline.",
+      "start": 425.62,
+      "duration": 6.0
+    },
+    {
+      "text": "If I want to zoom into a specific time period from the graph,",
+      "start": 431.62,
+      "duration": 3.0
+    },
+    {
+      "text": "I press on the start point I am interested in and drag and hold to the end of the time period I am interested in.",
+      "start": 434.62,
+      "duration": 7.0
+    },
+    {
+      "text": "Once I release the pointer, all the graphs will be zoomed in to the time range highlighted.",
+      "start": 441.62,
+      "duration": 5.0
+    },
+    {
+      "text": "If I want to exit the zoomed view, I press on the reset zoom button at the top.",
+      "start": 446.62,
+      "duration": 6.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

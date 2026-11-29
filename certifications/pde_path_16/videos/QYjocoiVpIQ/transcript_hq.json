@@ -1,0 +1,329 @@
+{
+  "language": "en",
+  "language_probability": 0.7198809385299683,
+  "segments": [
+    {
+      "text": "In the previous videos, you have learned about how you can use state and timers to implement stateful transformations.",
+      "start": 0.0,
+      "duration": 6.7,
+      "avg_logprob": -0.2119,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "Remember, there are two types of timers available in Apache Bean.",
+      "start": 6.7,
+      "duration": 4.5,
+      "avg_logprob": -0.2119,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "ProcessingTimeTimers are good for implementing timeouts.",
+      "start": 11.2,
+      "duration": 3.8,
+      "avg_logprob": -0.2119,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "And EventTimeTimers are good for output based on data completeness.",
+      "start": 15.0,
+      "duration": 5.3,
+      "avg_logprob": -0.2119,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "The time in ProcessingTime is relative to the previous messages.",
+      "start": 20.3,
+      "duration": 4.8,
+      "avg_logprob": -0.2119,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "And you will have periodic outputs based on that relative time.",
+      "start": 25.1,
+      "duration": 4.5,
+      "avg_logprob": -0.2119,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "Event timers are based on the timestamps of the messages being processed.",
+      "start": 29.6,
+      "duration": 4.9,
+      "avg_logprob": -0.1671,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "If you want to make sure that you are emitting output when data is complete",
+      "start": 34.5,
+      "duration": 5.0,
+      "avg_logprob": -0.1671,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "and you don't expect more data, then use event timers.",
+      "start": 39.5,
+      "duration": 4.0,
+      "avg_logprob": -0.1671,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "A word of warning with event timers.",
+      "start": 43.5,
+      "duration": 2.5,
+      "avg_logprob": -0.1671,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "Always make sure to clear the state after emitting the output.",
+      "start": 46.0,
+      "duration": 5.5,
+      "avg_logprob": -0.1671,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "If you leave the state behind, the do function will keep waiting for new data",
+      "start": 51.5,
+      "duration": 5.2,
+      "avg_logprob": -0.1671,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "and that will consume resources in your pipeline.",
+      "start": 56.7,
+      "duration": 3.0,
+      "avg_logprob": -0.1524,
+      "no_speech_prob": 0.0106
+    },
+    {
+      "text": "In summary, for short and predictable latencies with maybe incomplete results, use processing time.",
+      "start": 59.7,
+      "duration": 8.0,
+      "avg_logprob": -0.1524,
+      "no_speech_prob": 0.0106
+    },
+    {
+      "text": "For complete outputs, with possible high latency, use event timers.",
+      "start": 67.7,
+      "duration": 6.0,
+      "avg_logprob": -0.1524,
+      "no_speech_prob": 0.0106
+    },
+    {
+      "text": "Depending on the kind of state that you want to accumulate, you can use a different type of state variables.",
+      "start": 73.7,
+      "duration": 7.0,
+      "avg_logprob": -0.1524,
+      "no_speech_prob": 0.0106
+    },
+    {
+      "text": "Value state is generic. It can hold any kind of value of any type.",
+      "start": 80.7,
+      "duration": 5.64,
+      "avg_logprob": -0.1971,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "If you want to add several elements, use a back state for a more efficient pipeline.",
+      "start": 86.34,
+      "duration": 6.04,
+      "avg_logprob": -0.1971,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "A back will return the objects that were added previously but with no guarantee of order.",
+      "start": 92.38,
+      "duration": 5.52,
+      "avg_logprob": -0.1971,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "Appending objects to a back is very fast.",
+      "start": 97.9,
+      "duration": 3.32,
+      "avg_logprob": -0.1971,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "For any kind of aggregation that is associative and commutative, it is better to use the combining state.",
+      "start": 101.22,
+      "duration": 6.68,
+      "avg_logprob": -0.1971,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "And, if you are going to maintain a set of key values, a dictionary, a map, use mapState.",
+      "start": 107.9,
+      "duration": 6.04,
+      "avg_logprob": -0.1949,
+      "no_speech_prob": 0.0057
+    },
+    {
+      "text": "With a map, you have random access given a key.",
+      "start": 113.94,
+      "duration": 2.96,
+      "avg_logprob": -0.1949,
+      "no_speech_prob": 0.0057
+    },
+    {
+      "text": "MapState is more efficient than other state variables for retrieving specific keys.",
+      "start": 116.9,
+      "duration": 4.82,
+      "avg_logprob": -0.1949,
+      "no_speech_prob": 0.0057
+    },
+    {
+      "text": "Finally, the setState.",
+      "start": 121.72,
+      "duration": 2.94,
+      "avg_logprob": -0.1949,
+      "no_speech_prob": 0.0057
+    },
+    {
+      "text": "Available in the Apache Beam programming model, but not supported in Dataflow.",
+      "start": 124.66,
+      "duration": 4.08,
+      "avg_logprob": -0.1949,
+      "no_speech_prob": 0.0057
+    },
+    {
+      "text": "You may use the backState for similar purposes instead.",
+      "start": 128.74,
+      "duration": 5.31,
+      "avg_logprob": -0.1949,
+      "no_speech_prob": 0.0057
+    },
+    {
+      "text": "In summary, state and timers open a lot of new possibilities for your due functions.",
+      "start": 134.05,
+      "duration": 5.12,
+      "avg_logprob": -0.1483,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "You could implement domain-specific triggering of results, not only based on time, but based",
+      "start": 139.17,
+      "duration": 4.92,
+      "avg_logprob": -0.1483,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "on anything you may think of.",
+      "start": 144.09,
+      "duration": 2.08,
+      "avg_logprob": -0.1483,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "There are also applications for slowly changing dimensions, when you keep a dimension table",
+      "start": 146.17,
+      "duration": 5.16,
+      "avg_logprob": -0.1483,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "and only a reference to every dimension in a large collection of data.",
+      "start": 151.33,
+      "duration": 3.96,
+      "avg_logprob": -0.1483,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "How do you update your large collection of data when the dimension changes?",
+      "start": 155.29,
+      "duration": 3.92,
+      "avg_logprob": -0.1483,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "Yes, with state and timers.",
+      "start": 159.21,
+      "duration": 2.8,
+      "avg_logprob": -0.1483,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "Coins in streaming or joining all the elements of a graph with all the elements of another",
+      "start": 162.01,
+      "duration": 4.36,
+      "avg_logprob": -0.1314,
+      "no_speech_prob": 0.0235
+    },
+    {
+      "text": "graph .",
+      "start": 166.37,
+      "duration": 3.06,
+      "avg_logprob": -0.1314,
+      "no_speech_prob": 0.0235
+    },
+    {
+      "text": "You can also apply state and timers to implement such a join logic.",
+      "start": 169.43,
+      "duration": 3.72,
+      "avg_logprob": -0.1314,
+      "no_speech_prob": 0.0235
+    },
+    {
+      "text": "In any situation where you need fine control on how the aggregation of the elements is",
+      "start": 173.15,
+      "duration": 4.76,
+      "avg_logprob": -0.1314,
+      "no_speech_prob": 0.0235
+    },
+    {
+      "text": "done, state and timers allow you to implement precise and complex logic.",
+      "start": 177.91,
+      "duration": 5.76,
+      "avg_logprob": -0.1314,
+      "no_speech_prob": 0.0235
+    },
+    {
+      "text": "In general, any workflow that should be applied per key can be expressed as state and timers.",
+      "start": 183.67,
+      "duration": 7.84,
+      "avg_logprob": -0.1314,
+      "no_speech_prob": 0.0235
+    },
+    {
+      "text": "State and timers are a very powerful feature of Apache Beam.",
+      "start": 191.51,
+      "duration": 4.02,
+      "avg_logprob": -0.1485,
+      "no_speech_prob": 0.0191
+    },
+    {
+      "text": "You can implement the complex logic in the do function and do much more than just map",
+      "start": 195.53,
+      "duration": 4.74,
+      "avg_logprob": -0.1485,
+      "no_speech_prob": 0.0191
+    },
+    {
+      "text": "and filters.",
+      "start": 200.27,
+      "duration": 1.6,
+      "avg_logprob": -0.1485,
+      "no_speech_prob": 0.0191
+    },
+    {
+      "text": "We could almost say that the limit of the different things you can do with state and",
+      "start": 201.87,
+      "duration": 3.72,
+      "avg_logprob": -0.1485,
+      "no_speech_prob": 0.0191
+    },
+    {
+      "text": "And timers is imagination.",
+      "start": 205.59,
+      "duration": 1.44,
+      "avg_logprob": -0.6337,
+      "no_speech_prob": 0.0349
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

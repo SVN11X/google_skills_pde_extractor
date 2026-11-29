@@ -1,0 +1,525 @@
+{
+  "language": "en",
+  "language_probability": 0.9988464117050171,
+  "segments": [
+    {
+      "text": "BigQuery's data access capabilities extend beyond its own storage.",
+      "start": 0.0,
+      "duration": 7.01,
+      "avg_logprob": -0.2091,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "BigQuery allows you to query data residing in sources like Cloud Storage, Google Sheets, and Bigtable using external tables.",
+      "start": 7.01,
+      "duration": 9.0,
+      "avg_logprob": -0.2091,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "Additionally, lakehouse tables provide a way to query data across cloud storage and even other cloud object stores,",
+      "start": 16.01,
+      "duration": 7.24,
+      "avg_logprob": -0.2091,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "expanding BigQuery's reach and flexibility for data analysis.",
+      "start": 23.25,
+      "duration": 5.0,
+      "avg_logprob": -0.2091,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "BigQuery offers flexibility in analyzing structured data.",
+      "start": 28.25,
+      "duration": 5.34,
+      "avg_logprob": -0.1205,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "You can load data into permanent BigQuery tables",
+      "start": 33.59,
+      "duration": 3.0,
+      "avg_logprob": -0.1205,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "for high-performance analytics, but with data movement",
+      "start": 36.59,
+      "duration": 3.08,
+      "avg_logprob": -0.1205,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "involved.",
+      "start": 39.67,
+      "duration": 1.7,
+      "avg_logprob": -0.1205,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "External tables allow you to query data directly",
+      "start": 41.37,
+      "duration": 3.18,
+      "avg_logprob": -0.1205,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "in Cloud Storage without loading it",
+      "start": 44.55,
+      "duration": 1.88,
+      "avg_logprob": -0.1205,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "into BigQuery, which is suitable for less frequent access.",
+      "start": 46.43,
+      "duration": 4.18,
+      "avg_logprob": -0.1205,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "Lakehouse tables provide the best of both worlds,",
+      "start": 50.61,
+      "duration": 3.48,
+      "avg_logprob": -0.1205,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "high-performance analytics on data in Cloud Storage",
+      "start": 54.09,
+      "duration": 3.34,
+      "avg_logprob": -0.1205,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "without the need to load it into BigQuery",
+      "start": 57.43,
+      "duration": 2.52,
+      "avg_logprob": -0.0964,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "and without data movement.",
+      "start": 59.95,
+      "duration": 3.67,
+      "avg_logprob": -0.0964,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "BigQuery external tables bridge the gap",
+      "start": 63.62,
+      "duration": 2.78,
+      "avg_logprob": -0.0964,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "between Google Sheets and BigQuery,",
+      "start": 66.4,
+      "duration": 2.34,
+      "avg_logprob": -0.0964,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "enabling direct querying of Sheets data within BigQuery.",
+      "start": 68.74,
+      "duration": 3.88,
+      "avg_logprob": -0.0964,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "By specifying the Google Sheets URL and format,",
+      "start": 72.62,
+      "duration": 3.3,
+      "avg_logprob": -0.0964,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "users can treat the sheet as a table in BigQuery,",
+      "start": 75.92,
+      "duration": 3.1,
+      "avg_logprob": -0.0964,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "simplifying data analysis across platforms.",
+      "start": 79.02,
+      "duration": 3.3,
+      "avg_logprob": -0.0964,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "However, be aware that querying external tables",
+      "start": 82.32,
+      "duration": 3.02,
+      "avg_logprob": -0.0964,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "may have limitations, like slower performance",
+      "start": 85.34,
+      "duration": 2.98,
+      "avg_logprob": -0.0964,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "and the unavailability of cost estimation, table preview,",
+      "start": 88.32,
+      "duration": 3.72,
+      "avg_logprob": -0.0786,
+      "no_speech_prob": 0.0199
+    },
+    {
+      "text": "and query caching.",
+      "start": 92.04,
+      "duration": 3.09,
+      "avg_logprob": -0.0786,
+      "no_speech_prob": 0.0199
+    },
+    {
+      "text": "Lakehouse extends BigQuery's capabilities,",
+      "start": 95.13,
+      "duration": 2.98,
+      "avg_logprob": -0.0786,
+      "no_speech_prob": 0.0199
+    },
+    {
+      "text": "providing a unified interface to query data directly",
+      "start": 98.11,
+      "duration": 3.32,
+      "avg_logprob": -0.0786,
+      "no_speech_prob": 0.0199
+    },
+    {
+      "text": "from your data lake and other sources",
+      "start": 101.43,
+      "duration": 2.1,
+      "avg_logprob": -0.0786,
+      "no_speech_prob": 0.0199
+    },
+    {
+      "text": "without moving or copying it.",
+      "start": 103.53,
+      "duration": 2.46,
+      "avg_logprob": -0.0786,
+      "no_speech_prob": 0.0199
+    },
+    {
+      "text": "Lakehouse leverages Apache Arrow for efficient data handling",
+      "start": 105.99,
+      "duration": 3.74,
+      "avg_logprob": -0.0786,
+      "no_speech_prob": 0.0199
+    },
+    {
+      "text": "and offers fine-grained security and metadata caching.",
+      "start": 109.73,
+      "duration": 3.68,
+      "avg_logprob": -0.0786,
+      "no_speech_prob": 0.0199
+    },
+    {
+      "text": "With Lakehouse, you can seamlessly",
+      "start": 113.41,
+      "duration": 2.0,
+      "avg_logprob": -0.0786,
+      "no_speech_prob": 0.0199
+    },
+    {
+      "text": "access data across data lakes and data warehouses",
+      "start": 115.41,
+      "duration": 3.36,
+      "avg_logprob": -0.0786,
+      "no_speech_prob": 0.0199
+    },
+    {
+      "text": "using familiar BigQuery tools.",
+      "start": 118.77,
+      "duration": 3.92,
+      "avg_logprob": -0.1005,
+      "no_speech_prob": 0.0202
+    },
+    {
+      "text": "Lakehouse Tables provide a seamless querying experience,",
+      "start": 122.69,
+      "duration": 3.88,
+      "avg_logprob": -0.1005,
+      "no_speech_prob": 0.0202
+    },
+    {
+      "text": "allowing you to interact with data stored",
+      "start": 126.57,
+      "duration": 1.98,
+      "avg_logprob": -0.1005,
+      "no_speech_prob": 0.0202
+    },
+    {
+      "text": "in external sources, like cloud storage,",
+      "start": 128.55,
+      "duration": 2.6,
+      "avg_logprob": -0.1005,
+      "no_speech_prob": 0.0202
+    },
+    {
+      "text": "just like you would with data in native BigQuery tables.",
+      "start": 131.15,
+      "duration": 3.7,
+      "avg_logprob": -0.1005,
+      "no_speech_prob": 0.0202
+    },
+    {
+      "text": "You can use standard SQL queries to access and analyze",
+      "start": 134.85,
+      "duration": 3.38,
+      "avg_logprob": -0.1005,
+      "no_speech_prob": 0.0202
+    },
+    {
+      "text": "the data within Lakehouse Tables,",
+      "start": 138.23,
+      "duration": 2.04,
+      "avg_logprob": -0.1005,
+      "no_speech_prob": 0.0202
+    },
+    {
+      "text": "including select statements and joins.",
+      "start": 140.27,
+      "duration": 2.82,
+      "avg_logprob": -0.1005,
+      "no_speech_prob": 0.0202
+    },
+    {
+      "text": "Behind the scenes, Lakehouse leverages metadata caching",
+      "start": 143.09,
+      "duration": 3.2,
+      "avg_logprob": -0.1005,
+      "no_speech_prob": 0.0202
+    },
+    {
+      "text": "to enhance query performance, even though the data",
+      "start": 146.29,
+      "duration": 2.48,
+      "avg_logprob": -0.1005,
+      "no_speech_prob": 0.0202
+    },
+    {
+      "text": "data physically resides outside BigQuery.",
+      "start": 148.77,
+      "duration": 3.18,
+      "avg_logprob": -0.0983,
+      "no_speech_prob": 0.0682
+    },
+    {
+      "text": "However, some features, like query cost estimation and table",
+      "start": 151.95,
+      "duration": 3.76,
+      "avg_logprob": -0.0983,
+      "no_speech_prob": 0.0682
+    },
+    {
+      "text": "preview, are not available for Lakehouse tables",
+      "start": 155.71,
+      "duration": 2.76,
+      "avg_logprob": -0.0983,
+      "no_speech_prob": 0.0682
+    },
+    {
+      "text": "due to the external nature of the data.",
+      "start": 158.47,
+      "duration": 3.95,
+      "avg_logprob": -0.0983,
+      "no_speech_prob": 0.0682
+    },
+    {
+      "text": "Lakehouse maintains a metadata cache.",
+      "start": 162.42,
+      "duration": 2.94,
+      "avg_logprob": -0.0983,
+      "no_speech_prob": 0.0682
+    },
+    {
+      "text": "The cache stores details about external data.",
+      "start": 165.36,
+      "duration": 3.1,
+      "avg_logprob": -0.0983,
+      "no_speech_prob": 0.0682
+    },
+    {
+      "text": "For example, it can contain details",
+      "start": 168.46,
+      "duration": 1.94,
+      "avg_logprob": -0.0983,
+      "no_speech_prob": 0.0682
+    },
+    {
+      "text": "about Parquet files stored in Cloud Storage,",
+      "start": 170.4,
+      "duration": 2.94,
+      "avg_logprob": -0.0983,
+      "no_speech_prob": 0.0682
+    },
+    {
+      "text": "such as file size, row count, and column statistics,",
+      "start": 173.34,
+      "duration": 3.52,
+      "avg_logprob": -0.0983,
+      "no_speech_prob": 0.0682
+    },
+    {
+      "text": "like minimum, maximum values.",
+      "start": 176.86,
+      "duration": 2.64,
+      "avg_logprob": -0.0983,
+      "no_speech_prob": 0.0682
+    },
+    {
+      "text": "This cache allows querying via BigQuery to skip listing all objects, prune files and",
+      "start": 179.5,
+      "duration": 5.76,
+      "avg_logprob": -0.0905,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "partitions faster, and enable dynamic predicate pushdown, resulting in improved query performance.",
+      "start": 185.26,
+      "duration": 6.78,
+      "avg_logprob": -0.0905,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "The cache allows querying by Spark to access metadata statistics that the Spark BigQuery",
+      "start": 192.04,
+      "duration": 4.82,
+      "avg_logprob": -0.0905,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "connector can leverage to speed up queries.",
+      "start": 196.86,
+      "duration": 3.34,
+      "avg_logprob": -0.0905,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "The metadata cache has configurable staleness, from 30 minutes to 7 days, and it can be refreshed",
+      "start": 200.2,
+      "duration": 5.54,
+      "avg_logprob": -0.0905,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "automatically or manually.",
+      "start": 205.74,
+      "duration": 4.16,
+      "avg_logprob": -0.0905,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "External tables in BigQuery require users to have separate permissions for both the",
+      "start": 209.9,
+      "duration": 4.04,
+      "avg_logprob": -0.067,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "table itself and the underlying data source.",
+      "start": 213.94,
+      "duration": 3.38,
+      "avg_logprob": -0.067,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "This can lead to more complex access management.",
+      "start": 217.32,
+      "duration": 3.64,
+      "avg_logprob": -0.067,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "Lakehouse tables offer a streamlined approach.",
+      "start": 220.96,
+      "duration": 3.0,
+      "avg_logprob": -0.067,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "Access is delegated through a service account, decoupling table access from the data source.",
+      "start": 223.96,
+      "duration": 5.24,
+      "avg_logprob": -0.067,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "This simplifies permission management and enhances security.",
+      "start": 229.2,
+      "duration": 5.08,
+      "avg_logprob": -0.067,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "In summary, both external and lakehouse tables enable querying data residing outside of BigQuery,",
+      "start": 234.28,
+      "duration": 7.18,
+      "avg_logprob": -0.0952,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "but lakehouse offers broader capabilities.",
+      "start": 241.46,
+      "duration": 3.46,
+      "avg_logprob": -0.0952,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "Lakehouse supports a wider range of data formats and storage locations, including object stores",
+      "start": 244.92,
+      "duration": 5.06,
+      "avg_logprob": -0.0952,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "across multiple cloud providers, and provides advanced security features, like column-level",
+      "start": 249.98,
+      "duration": 5.46,
+      "avg_logprob": -0.0952,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "and row-level security.",
+      "start": 255.44,
+      "duration": 2.66,
+      "avg_logprob": -0.0952,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "External tables are simpler to set up, but lack fine-grained security controls.",
+      "start": 258.1,
+      "duration": 5.24,
+      "avg_logprob": -0.0952,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "Those tables offer enhanced performance, security, and flexibility for querying external data,",
+      "start": 263.34,
+      "duration": 5.98,
+      "avg_logprob": -0.1414,
+      "no_speech_prob": 0.0182
+    },
+    {
+      "text": "making them suitable for enterprise data lake use cases.",
+      "start": 269.32,
+      "duration": 2.74,
+      "avg_logprob": -0.1414,
+      "no_speech_prob": 0.0182
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

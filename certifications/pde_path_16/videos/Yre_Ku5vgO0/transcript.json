@@ -1,0 +1,296 @@
+{
+  "video_id": "Yre_Ku5vgO0",
+  "language": "en",
+  "segments": [
+    {
+      "text": "Datastream enables continuous\nreplication of your on-premises or",
+      "start": 2.183,
+      "duration": 4.561
+    },
+    {
+      "text": "multi-cloud relational databases\nsuch as Oracle, MySQL,",
+      "start": 6.744,
+      "duration": 4.089
+    },
+    {
+      "text": "PostgresSQ,L or\nSQL Server into Google Cloud.",
+      "start": 10.833,
+      "duration": 3.077
+    },
+    {
+      "text": "Datastream offers change data capture\noptions for historical backfill or",
+      "start": 13.91,
+      "duration": 4.319
+    },
+    {
+      "text": "allows you to just propagate new changes\nwith data landing in Cloud Storage or",
+      "start": 18.229,
+      "duration": 4.454
+    },
+    {
+      "text": "BigqQuery for analytics.",
+      "start": 22.683,
+      "duration": 1.59
+    },
+    {
+      "text": "You have flexibility in\nconnectivity options and",
+      "start": 24.273,
+      "duration": 3.008
+    },
+    {
+      "text": "can selectively replicate data at\nthe schema, table, or column level.",
+      "start": 27.281,
+      "duration": 4.446
+    },
+    {
+      "text": "Datastream enables real-time data\nreplication from source systems for",
+      "start": 31.727,
+      "duration": 4.576
+    },
+    {
+      "text": "various use cases.",
+      "start": 36.303,
+      "duration": 1.261
+    },
+    {
+      "text": "It supports direct replication\ninto BigQuery for analytics,",
+      "start": 37.564,
+      "duration": 3.648
+    },
+    {
+      "text": "allows custom data processing in Dataflow\nbefore loading into BigQuery, and",
+      "start": 41.212,
+      "duration": 4.542
+    },
+    {
+      "text": "facilitates event-driven architectures.",
+      "start": 45.754,
+      "duration": 2.702
+    },
+    {
+      "text": "Additionally, Datastream can be\nused with Dataflow templates for",
+      "start": 48.456,
+      "duration": 3.933
+    },
+    {
+      "text": "seamless database replication and\nmigration tasks,",
+      "start": 52.389,
+      "duration": 3.174
+    },
+    {
+      "text": "making it a versatile tool for\nintegrating data into Google Cloud.",
+      "start": 55.563,
+      "duration": 3.938
+    },
+    {
+      "text": "Datastream taps into the source\ndatabase's write-ahead log (WAL) to capture ",
+      "start": 59.501,
+      "duration": 4.125
+    },
+    {
+      "text": "and process changes for\npropagation downstream.",
+      "start": 63.626,
+      "duration": 2.713
+    },
+    {
+      "text": "Datastream supports reading\nthe logging mechanisms for",
+      "start": 66.339,
+      "duration": 3.655
+    },
+    {
+      "text": "the specific source database such as\nLogMiner for Oracle, binary log for",
+      "start": 69.994,
+      "duration": 4.718
+    },
+    {
+      "text": "MySQL, PostgreSQL's logical decoding, and\ntransaction logs from SQL Server.",
+      "start": 74.712,
+      "duration": 4.97
+    },
+    {
+      "text": "These change events such as inserts,\nupdates, and deletes are then processed by",
+      "start": 79.682,
+      "duration": 4.815
+    },
+    {
+      "text": "Datastream and transformed into structured\nformats like Avro or JSON, ready for",
+      "start": 84.497,
+      "duration": 4.678
+    },
+    {
+      "text": "storage in Google Cloud,",
+      "start": 89.175,
+      "duration": 1.557
+    },
+    {
+      "text": "typically in BigQuery tables, enabling\nnear real-time data replication for",
+      "start": 90.732,
+      "duration": 5.7
+    },
+    {
+      "text": "analytics and other use cases.",
+      "start": 96.432,
+      "duration": 2.302
+    },
+    {
+      "text": "Datastream event messages contain two main\nsections: generic metadata and payload.",
+      "start": 98.734,
+      "duration": 5.772
+    },
+    {
+      "text": "Metadata provides context about the data,\nlike source table, timestamps, and",
+      "start": 104.506,
+      "duration": 4.78
+    },
+    {
+      "text": "related information.",
+      "start": 109.286,
+      "duration": 1.438
+    },
+    {
+      "text": "Payload contains the actual data changes\nin a key-value format, reflecting column",
+      "start": 110.724,
+      "duration": 4.806
+    },
+    {
+      "text": "names and their corresponding values.",
+      "start": 115.53,
+      "duration": 2.415
+    },
+    {
+      "text": "This structure allows for efficient and",
+      "start": 117.945,
+      "duration": 2.765
+    },
+    {
+      "text": "organized data replication and\ntracking of changes.",
+      "start": 120.71,
+      "duration": 3.744
+    },
+    {
+      "text": "Datastream event messages also include\nsource-specific metadata in addition to",
+      "start": 124.454,
+      "duration": 4.874
+    },
+    {
+      "text": "generic metadata and payload.",
+      "start": 129.328,
+      "duration": 1.891
+    },
+    {
+      "text": "This metadata provides context about the\ndata's origin within the source system,",
+      "start": 131.219,
+      "duration": 4.949
+    },
+    {
+      "text": "including details like the database name,\nschema,",
+      "start": 136.168,
+      "duration": 3.137
+    },
+    {
+      "text": "table, change type (such as INSERT), and\nother system-specific identifiers.",
+      "start": 139.305,
+      "duration": 4.619
+    },
+    {
+      "text": "This additional information\nhelps track data lineage and",
+      "start": 143.924,
+      "duration": 3.79
+    },
+    {
+      "text": "understand the context of changes\nreplicated from the source database.",
+      "start": 147.714,
+      "duration": 4.802
+    },
+    {
+      "text": "Datastream simplifies data replication by\nusing unified data types to map between",
+      "start": 152.516,
+      "duration": 4.912
+    },
+    {
+      "text": "different source and\ndestination databases.",
+      "start": 157.428,
+      "duration": 2.817
+    },
+    {
+      "text": "This means that regardless of whether\nyour source data is in Oracle as number,",
+      "start": 160.245,
+      "duration": 4.752
+    },
+    {
+      "text": "MySQL as decimal, PostgreSQL,\nas numeric, or SQL Server as decimal,",
+      "start": 164.997,
+      "duration": 4.392
+    },
+    {
+      "text": "Datastream will consistently represent\nit as decimal during replication.",
+      "start": 169.389,
+      "duration": 4.682
+    },
+    {
+      "text": "When this data lands in Google Cloud,\nit can be further transformed into",
+      "start": 174.071,
+      "duration": 4.485
+    },
+    {
+      "text": "format-specific data types in different\nfile types or destinations, such as Avro",
+      "start": 178.556,
+      "duration": 5.075
+    },
+    {
+      "text": "as decimal, JSON as number, or stored\nnatively in BigQuery tables as numeric.",
+      "start": 183.631,
+      "duration": 5.015
+    },
+    {
+      "text": "This ensures data type consistency and\ncompatibility across different database",
+      "start": 188.646,
+      "duration": 4.404
+    },
+    {
+      "text": "systems, streamlining\nthe data replication process.",
+      "start": 193.05,
+      "duration": 3.073
+    },
+    {
+      "text": "In summary, Google Cloud offers several\ndata migration and replication options.",
+      "start": 198.275,
+      "duration": 4.923
+    },
+    {
+      "text": "The 'gcloud storage' command is suitable for\nsmaller online transfers.",
+      "start": 203.198,
+      "duration": 4.722
+    },
+    {
+      "text": "Storage Transfer Service handles\nlarger online transfers efficiently.",
+      "start": 207.92,
+      "duration": 4.396
+    },
+    {
+      "text": "Transfer Appliance is ideal for\nmassive offline data migrations,",
+      "start": 212.316,
+      "duration": 3.808
+    },
+    {
+      "text": "and Datastream provides continuous\nonline replication of structured data,",
+      "start": 216.124,
+      "duration": 4.408
+    },
+    {
+      "text": "supporting both batch and\nstreaming velocities.",
+      "start": 220.532,
+      "duration": 2.889
+    },
+    {
+      "text": "Choose the option that best fits\nyour data size, transfer type, and",
+      "start": 223.421,
+      "duration": 3.375
+    },
+    {
+      "text": "data availability requirements.",
+      "start": 226.796,
+      "duration": 1.754
+    }
+  ]
+}

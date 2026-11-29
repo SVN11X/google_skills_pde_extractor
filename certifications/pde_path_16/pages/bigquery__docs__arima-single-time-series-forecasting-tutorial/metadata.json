@@ -1,0 +1,516 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/arima-single-time-series-forecasting-tutorial",
+  "title": "Forecast a single time series with an ARIMA_ PLUS univariate model Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "",
+  "extracted_at": "2026-11-04T12:53:55+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-time-series",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-arima-evaluate",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-arima-coefficients",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-forecast",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-explain-forecast",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/access-control",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/bq-cli-reference",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/datasets/insert",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/datasets",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/dataframes-quickstart",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/docs/authentication/set-up-adc-local-dev-environment",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-multivariate-time-series",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/arima-single-time-series-forecasting-tutorial",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/arima-plus-xreg-single-time-series-forecasting-tutorial",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/arima-multiple-time-series-forecasting-tutorial",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/arima-speed-up-tutorial",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/arima-time-series-forecasting-with-hierarchical-time-series",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/bqml-introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-time-series",
+      "kind": "link",
+      "label": "decompose_time_series option",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery?p=bigquery-public-data&d=google_analytics_sample&t=ga_sessions_20170801&page=table",
+      "kind": "link",
+      "label": "bigquery-public-data.google_analytics_sample.ga_sessions sample table",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-arima-evaluate",
+      "kind": "link",
+      "label": "ML.ARIMA_EVALUATE function",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-arima-coefficients",
+      "kind": "link",
+      "label": "ML.ARIMA_COEFFICIENTS function",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-forecast",
+      "kind": "link",
+      "label": "ML.FORECAST function",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-explain-forecast",
+      "kind": "link",
+      "label": "ML.EXPLAIN_FORECAST function",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "kind": "link",
+      "label": "BigQuery ML pricing",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/freetrial",
+      "kind": "link",
+      "label": "create an account",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/granting-changing-revoking-access",
+      "kind": "link",
+      "label": "Learn how to grant roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/projectselector2/home/dashboard",
+      "kind": "link",
+      "label": "Go to project selector",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/billing/docs/how-to/verify-billing-enabled",
+      "kind": "link",
+      "label": "Verify that billing is enabled for your Google Cloud project",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/apis/enableflow?apiid=bigquery",
+      "kind": "link",
+      "label": "Enable the API",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/access-control",
+      "kind": "link",
+      "label": "Introduction to IAM",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery",
+      "kind": "link",
+      "label": "Go to the BigQuery page",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/explorer-tab.png",
+      "kind": "image",
+      "label": "Highlighted button for the Explorer pane.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/bq-cli-reference",
+      "kind": "link",
+      "label": "bq mk --dataset command",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/datasets/insert",
+      "kind": "link",
+      "label": "datasets.insert",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/datasets",
+      "kind": "link",
+      "label": "dataset resource",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/dataframes-quickstart",
+      "kind": "link",
+      "label": "BigQuery quickstart\n    using BigQuery DataFrames",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/python/docs/reference/bigframes/latest",
+      "kind": "link",
+      "label": "BigQuery DataFrames reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/docs/authentication/set-up-adc-local-dev-environment",
+      "kind": "link",
+      "label": "Set\n    up ADC for a local development environment",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquery/latest",
+      "kind": "link",
+      "label": "bigquery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquery/latest/google.cloud.bigquery.client.Client.html",
+      "kind": "link",
+      "label": "create_dataset",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/arima-history-plot.png",
+      "kind": "image",
+      "label": "Result_visualization",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/looker/docs/studio/contact-us",
+      "kind": "link",
+      "label": "Data Studio help and support options",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/arima-history-plot-bigframes.png",
+      "kind": "image",
+      "label": "Result_visualization",
+      "tag": "img"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Autoregressive_integrated_moving_average",
+      "kind": "link",
+      "label": "ARIMA",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-multivariate-time-series",
+      "kind": "link",
+      "label": "holiday_region option",
+      "tag": "a"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Akaike_information_criterion",
+      "kind": "link",
+      "label": "Akaike information criterion (AIC)",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/arima-single-series-ml-arima-evaluate.png",
+      "kind": "image",
+      "label": "ML.ARIMA_EVALUATE output.",
+      "tag": "img"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/KPSS_test",
+      "kind": "link",
+      "label": "KPSS test",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/arima-ml-forecast-result-single-series.png",
+      "kind": "image",
+      "label": "ML.FORECAST output.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/arima-single-series-ml-explain-forecast1.png",
+      "kind": "image",
+      "label": "The first nine output columns of forecasted data and forecast explanations.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/arima-single-series-ml-explain-forecast2.png",
+      "kind": "image",
+      "label": "The tenth through seventeenth output columns of forecasted data and forecast explanations.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/arima-single-series-ml-explain-forecast3.png",
+      "kind": "image",
+      "label": "The last six output columns of forecasted data and forecast explanations.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/arima-single-time-series-forecasting-tutorial",
+      "kind": "link",
+      "label": "Visualize the input data",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/projects",
+      "kind": "link",
+      "label": "Go to Manage resources",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/arima-plus-xreg-single-time-series-forecasting-tutorial",
+      "kind": "link",
+      "label": "forecast a single time series with a multivariate model",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/arima-multiple-time-series-forecasting-tutorial",
+      "kind": "link",
+      "label": "forecast multiple time series with a univariate model",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/arima-speed-up-tutorial",
+      "kind": "link",
+      "label": "scale a univariate model when forecasting multiple time series over many rows",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/arima-time-series-forecasting-with-hierarchical-time-series",
+      "kind": "link",
+      "label": "hierarchically forecast multiple time series with a univariate model",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/bqml-introduction",
+      "kind": "link",
+      "label": "Introduction to AI and ML in BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/explorer-tab.png",
+      "kind": "image",
+      "label": "Highlighted button for the Explorer pane.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/arima-history-plot.png",
+      "kind": "image",
+      "label": "Result_visualization",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/arima-history-plot-bigframes.png",
+      "kind": "image",
+      "label": "Result_visualization",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/arima-single-series-ml-arima-evaluate.png",
+      "kind": "image",
+      "label": "ML.ARIMA_EVALUATE output.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/arima-ml-forecast-result-single-series.png",
+      "kind": "image",
+      "label": "ML.FORECAST output.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/arima-single-series-ml-explain-forecast1.png",
+      "kind": "image",
+      "label": "The first nine output columns of forecasted data and forecast explanations.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/arima-single-series-ml-explain-forecast2.png",
+      "kind": "image",
+      "label": "The tenth through seventeenth output columns of forecasted data and forecast explanations.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/arima-single-series-ml-explain-forecast3.png",
+      "kind": "image",
+      "label": "The last six output columns of forecasted data and forecast explanations.",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 30427
+}

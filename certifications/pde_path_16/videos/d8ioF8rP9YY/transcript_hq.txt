@@ -1,0 +1,23 @@
+[0.2s] Hi, my name is Ajay. I'm a strategic cloud engineer at Google.
+[4.6s] Till now, you have covered different building blocks of a data flow pipeline
+[9.0s] like beam basic concepts, windows, watermarks, and triggers, and their usage in creating data
+[17.8s] processing pipelines, different sources and sinks supported in data flow, beam schemas
+[26.6s] for processing structured data pipeline state and timers in this chapter we will take a deep dive
+[34.6s] into some of the best practices involved in data flow we will begin with introduction of
+[40.8s] beam schemas we will explore how using schemas we can process structured data more efficiently
+[49.7s] then we will explore best practices for handling unprocessable or erroneous records in a pipeline
+[56.6s] We will also cover some best practices around error handling and generation of POJOs, also
+[63.6s] known as plain old Java objects.
+[66.1s] We will wrap up this section with an overview of DAG optimization and ways to exploit the
+[72.8s] lifecycle of DoFER to do batch processing.
+[76.9s] Let's start by looking into beam schemas.
+[80.1s] As we have discussed in previous chapters, a schema describes a type in terms of fields
+[85.4s] and values. Each field is named and has a type. Schemas can be nested arbitrarily
+[92.3s] and can contain repeated or complex fields as well. When you use schemas in Dataflow jobs,
+[100.1s] you make your code more readable and easier to manage.
+[105.3s] Also, it allows the Dataflow service to make optimizations behind the scenes as it is aware
+[111.7s] of the type and structure of data being processed for example the data flow service optimizes the
+[118.2s] encoder and decoder required for serialization and deserialization of data as it moves from
+[125.0s] one phase to another here is an example of using schemas in java and python sdk each code snippet
+[132.5s] shows an example of a class with the name purchase and in java and python respectively it has five
+[140.0s] fields, user ID, item ID, shipping address, cost sense, and transactions.

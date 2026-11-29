@@ -1,0 +1,103 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Hi, I'm Federico Patota, a cloud consultant here at Google.",
+      "start": 0.0,
+      "duration": 3.84
+    },
+    {
+      "text": "In this section, we will revisit some concepts on the relationship between Apache Beam",
+      "start": 3.84,
+      "duration": 4.720000000000001
+    },
+    {
+      "text": "and Dataflow, and we will see why customers value Dataflow so much.",
+      "start": 8.56,
+      "duration": 3.5999999999999996
+    },
+    {
+      "text": "Apache Beam is an open-source unified programming model to define both batch and streaming",
+      "start": 12.96,
+      "duration": 4.719999999999999
+    },
+    {
+      "text": "processing pipelines. To create a pipeline, you can use the Beam SDK of the language of your",
+      "start": 17.68,
+      "duration": 4.960000000000001
+    },
+    {
+      "text": "choice to build a program that defines your data processing pipeline.",
+      "start": 22.64,
+      "duration": 4.16
+    },
+    {
+      "text": "Beam SDKs use the same classes to represent both batch and streaming data sources,",
+      "start": 26.88,
+      "duration": 5.199999999999999
+    },
+    {
+      "text": "and the same transforms to operate on that data.",
+      "start": 32.08,
+      "duration": 2.480000000000004
+    },
+    {
+      "text": "We will talk more about this in the next course on developing pipelines.",
+      "start": 35.28,
+      "duration": 3.6000000000000014
+    },
+    {
+      "text": "A pipeline can be run locally on your computer, remotely on a virtual machine in a data center,",
+      "start": 39.76,
+      "duration": 5.1200000000000045
+    },
+    {
+      "text": "or by using the services of a cloud provider. To decide which will be the engine powering",
+      "start": 44.88,
+      "duration": 5.039999999999999
+    },
+    {
+      "text": "your pipeline, you need to specify a runner. Each runner has its own configuration,",
+      "start": 49.92,
+      "duration": 4.8799999999999955
+    },
+    {
+      "text": "and it is associated with a backend service. As you might know already, Dataflow is one of",
+      "start": 54.8,
+      "duration": 5.200000000000003
+    },
+    {
+      "text": "the runners available in Apache Beam. It is a fully managed data processing service with",
+      "start": 60.0,
+      "duration": 5.200000000000003
+    },
+    {
+      "text": "automated provisioning and management of processing resources. Dataflow includes",
+      "start": 65.2,
+      "duration": 5.11999999999999
+    },
+    {
+      "text": "resource autoscaling and dynamic work rebalancing to maximize resource usage and",
+      "start": 70.32,
+      "duration": 4.720000000000013
+    },
+    {
+      "text": "automatically optimize your pipeline execution. It is part of the Google Cloud ecosystem and",
+      "start": 75.04,
+      "duration": 5.439999999999998
+    },
+    {
+      "text": "uses horizontal services like logging and monitoring. Dataflow allows you to separate",
+      "start": 80.56,
+      "duration": 5.1200000000000045
+    },
+    {
+      "text": "compute and storage resources. We will cover this more in detail in another module of this course.",
+      "start": 85.68,
+      "duration": 5.759999999999991
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

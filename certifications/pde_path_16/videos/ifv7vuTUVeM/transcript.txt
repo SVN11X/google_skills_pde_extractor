@@ -1,0 +1,88 @@
+[0.1s] Hi, it's Moran again.
+[2.7s] Congratulations.
+[4.2s] You've made it to the end of the Foundations course
+[6.7s] of serverless data processing with Dataflow.
+[9.7s] Let's recap what you've learned.
+[12.3s] In this course, we started with the refresher
+[14.6s] of what Apache Beam is and its relationship with Dataflow.
+[18.9s] Apache Beam is an open source programming model
+[21.2s] with a unified approach for batch and streaming pipelines
+[24.4s] so that you don't have to manage multiple data
+[26.8s] processing architectures.
+[28.6s] No more land by architectures.
+[30.9s] Dataflow is a fully managed distributed data processing
+[34.2s] engine for Apache Beam pipelines integrated
+[37.1s] within the Google Cloud ecosystem.
+[39.8s] Dataflow automates the provisioning and orchestration
+[42.8s] of worker machines and uses techniques
+[45.0s] like horizontal auto scaling and dynamic work
+[47.7s] rebalancing to achieve the lowest total cost of ownership.
+[52.5s] Next, we talked about the Apache Beam vision
+[55.2s] and the benefits of the Beam portability framework.
+[58.4s] Thanks to the interoperability layer introduced
+[60.5s] by the portability API, Dataflow pipelines
+[63.4s] can leverage new features such as custom containers
+[66.0s] and multi-language pipelines.
+[68.6s] The Beam portability framework achieves the vision
+[71.4s] that a developer can use their favorite programming language
+[74.0s] with their preferred execution back end.
+[77.0s] Dataflow's Runner V2 implementation
+[79.5s] offers this portable architecture on Dataflow
+[82.3s] and can be enabled via a pipeline option
+[84.7s] without rewriting a single line of code.
+[88.6s] Another aspect that we looked at
+[90.8s] is how Dataflow allows you to separate compute and storage
+[94.0s] while saving money.
+[95.7s] The shuffle service helps batch pipelines scale seamlessly
+[100.3s] to hundreds of terabytes without any tuning required
+[104.0s] by offloading the shuffle operation from worker VMs
+[107.1s] onto the Dataflow service back end.
+[109.7s] Because operations are carried out on a service back end,
+[113.4s] pipelines consume less CPU, memory, and persistent storage.
+[118.8s] The same principle applies for streaming pipelines
+[121.0s] with streaming engine,
+[122.3s] which offloads window state storage
+[124.1s] from their persistent disks attached to workers
+[126.7s] onto a back end service.
+[128.9s] This significantly improves autoscaling and data latency
+[132.4s] and also reduces the resource footprint
+[134.7s] for your streaming pipeline.
+[137.2s] We've finished this module
+[138.3s] with flexible resource scheduling or FlexRS
+[141.3s] that can help you save and cost for your batch pipelines
+[143.8s] by using a combination of preemptible VMs
+[146.6s] and our shuffle back end.
+[149.2s] And the best thing about all of these features
+[151.2s] is that you can enable them for your pipelines
+[152.9s] without rewriting a line of code.
+[155.2s] All you need to do is pass it in parameter
+[156.9s] when you deploy the pipeline.
+[158.7s] We reviewed how identity access and management tools
+[161.7s] interact with your Dataflow pipelines.
+[164.3s] We learned about different predefined roles
+[166.2s] for Dataflow users and the different service accounts
+[169.0s] used to run Dataflow pipelines.
+[171.5s] Then we looked at which code
+[172.7s] has applied to Dataflow jobs,
+[173.9s] specifically VCPUs, IPs and persistent disks.
+[178.8s] Every capacity planning exercise
+[180.3s] that involves Dataflow workloads
+[182.1s] should involve estimating consumption needs
+[184.5s] for these resources.
+[187.2s] Lastly, we looked at how to implement
+[189.3s] the right security model for your use case on Dataflow.
+[193.0s] We learned how to comply with data locality requirements
+[195.7s] by specifying the region in zone parameters in your job.
+[199.3s] And we learned about how to run Dataflow jobs
+[201.2s] with various VPC configurations.
+[204.3s] We learned how to prevent data expulsion
+[206.5s] by disabling public IPs on your Dataflow workers.
+[210.1s] We ended our discussion on security
+[211.8s] by covering data encryption on Dataflow.
+[214.9s] By default, all data at rest is encrypted
+[217.5s] with Google managed keys,
+[219.2s] but Dataflow's integration with cloud key management service
+[222.4s] allows you to bring your own encryption keys
+[225.2s] to ensure the maximum level of security.
+[228.4s] I hope you enjoyed this course
+[230.3s] and you'll be able to put into practice what you've learned.

@@ -1,0 +1,33 @@
+[0.5s] Let's discuss different streaming data processing options.
+[4.5s] Batch processing involves analyzing a fixed set of stored data,
+[10.9s] suitable for tasks like payroll or billing systems.
+[13.9s] On the other hand, streaming data processing handles a continuous flow of data from various sources,
+[20.9s] making it ideal for real-time applications like fraud or intrusion detection.
+[27.2s] Streaming ETL workloads on Google Cloud involve the continuous ingestion of event data, often
+[33.4s] through PubSub.
+[35.0s] This data is often processed in real-time using Dataflow, allowing for transformations
+[39.9s] and enrichment.
+[40.9s] Finally, the processed data is loaded into various destinations, like BigQuery for analytics,
+[47.2s] enabling near real-time insights, or Bigtable for NoSQL storage.
+[53.7s] can efficiently manage high volumes of event data. PubSub acts as a central hub, receiving
+[59.9s] events like new employee or new contractor from various sources. PubSub then distributes these
+[66.2s] events to relevant systems like badge activation, facilities, and account provisioning, ensuring
+[71.8s] reliable delivery and enabling decoupled asynchronous communication between systems.
+[78.9s] Dataflow leverages the Apache Beam programming framework to efficiently process both batch
+[84.6s] and streaming data this unified approach simplifies development allowing you to use
+[90.1s] languages like java python or go dataflow seamlessly integrates with other google cloud
+[96.4s] services and offers features like a pipeline runner serverless execution templates and
+[101.8s] notebooks for a streamlined experience this code example demonstrates how to use apache beam to
+[110.3s] stream messages from pub sub transform them using a parsing function and then write the results into
+[116.2s] to BigQuery.
+[117.7s] The readFromPubSub function retrieves messages,
+[121.1s] beam.map applies the parsing transformation,
+[124.4s] and writeToBigQuery loads the transformed data
+[127.4s] into a specified BigQuery table, creating the table if necessary
+[131.5s] and appending new data to it.
+[135.0s] Dataflow templates allow you to create reusable pipelines
+[138.7s] for recurring tasks.
+[140.4s] You can separate the pipeline design from its deployment,
+[143.7s] making it easier to manage and update.
+[146.4s] By using parameters, you can customize the pipeline for different inputs, increasing its versatility.
+[152.9s] These templated pipelines can be easily deployed through various methods, and Google provides pre-built templates for common scenarios.

@@ -1,0 +1,49 @@
+{
+  "language": "en",
+  "language_probability": 0.9994879961013794,
+  "segments": [
+    {
+      "text": "In this lab, you use serverless for Apache Spark to load BigQuery.",
+      "start": 0.88,
+      "duration": 5.0,
+      "avg_logprob": -0.1276,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "First, you configure the environment.",
+      "start": 5.88,
+      "duration": 3.0,
+      "avg_logprob": -0.1276,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "Next, you download lab assets.",
+      "start": 8.88,
+      "duration": 3.0,
+      "avg_logprob": -0.1276,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "You then configure and execute the Spark code.",
+      "start": 11.88,
+      "duration": 3.0,
+      "avg_logprob": -0.1276,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "Finally, you view the data in BigQuery.",
+      "start": 14.88,
+      "duration": 3.0,
+      "avg_logprob": -0.1276,
+      "no_speech_prob": 0.0027
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

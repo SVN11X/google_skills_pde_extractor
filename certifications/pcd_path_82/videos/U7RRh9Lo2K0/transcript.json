@@ -1,0 +1,280 @@
+{
+  "language": "en",
+  "language_probability": 0.9999330043792725,
+  "segments": [
+    {
+      "text": "Cloud Tasks lets you manage the execution, dispatch, and delivery of large numbers of",
+      "start": 0.27,
+      "duration": 5.8,
+      "avg_logprob": -0.0977,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "distributed tasks.",
+      "start": 6.07,
+      "duration": 1.7,
+      "avg_logprob": -0.0977,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "A task is a piece of work that can be processed independently by dispatching it to an HTTP",
+      "start": 7.77,
+      "duration": 5.68,
+      "avg_logprob": -0.0977,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "service.",
+      "start": 13.45,
+      "duration": 1.0,
+      "avg_logprob": -0.0977,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "You can set up a queue for tasks that will be sent to a particular service.",
+      "start": 14.45,
+      "duration": 4.14,
+      "avg_logprob": -0.0977,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "A task added to this queue will be automatically dispatched to your chosen HTTP service.",
+      "start": 18.59,
+      "duration": 6.16,
+      "avg_logprob": -0.0977,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "The return status code indicates whether the task has been completed successfully or should",
+      "start": 24.75,
+      "duration": 4.68,
+      "avg_logprob": -0.0977,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "be retried.",
+      "start": 29.43,
+      "duration": 1.82,
+      "avg_logprob": -0.0864,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "When sending a task to a queue, you can schedule the task to be dispatched at a specified",
+      "start": 31.25,
+      "duration": 4.68,
+      "avg_logprob": -0.0864,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "future time.",
+      "start": 35.93,
+      "duration": 1.4,
+      "avg_logprob": -0.0864,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "You can configure the queue with a maximum rate to dispatch tasks or a maximum number",
+      "start": 37.33,
+      "duration": 4.58,
+      "avg_logprob": -0.0864,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "of tasks that can be dispatched concurrently.",
+      "start": 41.91,
+      "duration": 2.8,
+      "avg_logprob": -0.0864,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "You can also specify the maximum number of attempts and the delay between attempts when",
+      "start": 44.71,
+      "duration": 4.64,
+      "avg_logprob": -0.0864,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "tasks are retried.",
+      "start": 49.35,
+      "duration": 2.1,
+      "avg_logprob": -0.0864,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "At least once delivery is supported, with best effort task deduplication when task names",
+      "start": 51.45,
+      "duration": 5.86,
+      "avg_logprob": -0.0864,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "are explicitly provided.",
+      "start": 57.31,
+      "duration": 2.04,
+      "avg_logprob": -0.1023,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "HTTP services that require authentication may be called by automatically attaching a",
+      "start": 59.35,
+      "duration": 4.58,
+      "avg_logprob": -0.1023,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "token associated with a service account of the application creating the task.",
+      "start": 63.93,
+      "duration": 5.54,
+      "avg_logprob": -0.1023,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "Although Cloud Tasks and PubSub are conceptually similar, both implementing message passing",
+      "start": 69.47,
+      "duration": 4.78,
+      "avg_logprob": -0.1023,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "and asynchronous integration, they are designed for different use cases.",
+      "start": 74.25,
+      "duration": 4.7,
+      "avg_logprob": -0.1023,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "With Cloud Tasks, the task creator uses explicit invocation, where the creator retains full",
+      "start": 78.95,
+      "duration": 5.92,
+      "avg_logprob": -0.1023,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "control over the execution and destination of the task.",
+      "start": 84.87,
+      "duration": 4.74,
+      "avg_logprob": -0.0933,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "The creator places the task in a queue attached to a specified endpoint, and the creator can",
+      "start": 89.61,
+      "duration": 4.86,
+      "avg_logprob": -0.0933,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "defer the dispatching of the task.",
+      "start": 94.47,
+      "duration": 2.98,
+      "avg_logprob": -0.0933,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "With PubSub, the message publisher uses implicit invocation.",
+      "start": 97.45,
+      "duration": 4.24,
+      "avg_logprob": -0.0933,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "The publisher implicitly causes any subscribers to execute by publishing the message, but",
+      "start": 101.69,
+      "duration": 5.4,
+      "avg_logprob": -0.0933,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "the publisher has no control over which subscribing services receive the message.",
+      "start": 107.09,
+      "duration": 5.6,
+      "avg_logprob": -0.0933,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "CloudTask is appropriate for use cases where an application wants to asynchronously execute",
+      "start": 112.69,
+      "duration": 5.1,
+      "avg_logprob": -0.1083,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "a specific service, and possibly control the timing of the execution.",
+      "start": 117.79,
+      "duration": 4.98,
+      "avg_logprob": -0.1083,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "PubSub should be used for event-based architectures that rely on receiving services reacting to",
+      "start": 122.77,
+      "duration": 4.9,
+      "avg_logprob": -0.1083,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "events generated by other services.",
+      "start": 127.67,
+      "duration": 3.36,
+      "avg_logprob": -0.1083,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "CloudTask does a great job of separating out independent pieces of work to be processed",
+      "start": 131.03,
+      "duration": 3.76,
+      "avg_logprob": -0.1083,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "asynchronously.",
+      "start": 134.79,
+      "duration": 1.38,
+      "avg_logprob": -0.1083,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "Slow background operations can be offloaded to a separate worker, reducing the work required",
+      "start": 136.17,
+      "duration": 4.9,
+      "avg_logprob": -0.1083,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "by the main application and improving response time.",
+      "start": 141.07,
+      "duration": 3.44,
+      "avg_logprob": -0.1742,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "Unlike PubSub, the application retains control of the execution, specifying the endpoint",
+      "start": 144.51,
+      "duration": 5.7,
+      "avg_logprob": -0.1742,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "to handle the offloaded task.",
+      "start": 150.21,
+      "duration": 2.22,
+      "avg_logprob": -0.1742,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "Cloud Tasks lets you configure retries, scheduling, and rate limiting.",
+      "start": 152.43,
+      "duration": 4.16,
+      "avg_logprob": -0.1742,
+      "no_speech_prob": 0.0013
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": false,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

@@ -1,0 +1,297 @@
+{
+  "url": "https://cloud.google.com/dataflow/docs/guides/create-pipeline-java",
+  "title": "Create a Dataflow pipeline using Java Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Learn how to define a Dataflow pipeline by using the Apache Beam SDK for Java.",
+  "extracted_at": "2026-11-04T13:20:58+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/resources/locations",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/concepts/security-and-permissions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/reference/pipeline-options",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/concepts/beam-programming-model",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/use-beam",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/samples/beam-samples",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "kind": "link",
+      "label": "Cloud Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/overview",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=RTIOW1fIhkM",
+      "kind": "link",
+      "label": "How to use WordCount in Apache Beam",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/get-started/quickstart-java/",
+      "kind": "link",
+      "label": "Optional: Convert from Maven to Gradle",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/freetrial?redirectPath=/?walkthrough_id=dataflow--quickstart-beam--quickstart-beam-java",
+      "kind": "link",
+      "label": "Guide me",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/freetrial",
+      "kind": "link",
+      "label": "create an account",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/docs/install",
+      "kind": "link",
+      "label": "Install",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/workforce-log-in-gcloud",
+      "kind": "link",
+      "label": "signed in to the gcloud CLI with your federated identity",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/docs/initializing",
+      "kind": "link",
+      "label": "initialize",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/resource-manager/docs/creating-managing-projects",
+      "kind": "link",
+      "label": "Identifying projects",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/granting-changing-revoking-access",
+      "kind": "link",
+      "label": "Learn how to grant roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/billing/docs/how-to/verify-billing-enabled",
+      "kind": "link",
+      "label": "Verify that billing is enabled for your Google Cloud project",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/projects/describe",
+      "kind": "link",
+      "label": "gcloud projects describe",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.oracle.com/java/technologies/javase-jdk11-downloads.html",
+      "kind": "link",
+      "label": "Java Development Kit (JDK)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.oracle.com/javase/8/docs/technotes/guides/troubleshoot/envvars001.html",
+      "kind": "link",
+      "label": "JAVA_HOME",
+      "tag": "a"
+    },
+    {
+      "url": "https://maven.apache.org/download.cgi",
+      "kind": "link",
+      "label": "Apache Maven",
+      "tag": "a"
+    },
+    {
+      "url": "https://maven.apache.org/install.html",
+      "kind": "link",
+      "label": "installation guide",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/get-started/beam-overview/",
+      "kind": "link",
+      "label": "Apache Beam SDK",
+      "tag": "a"
+    },
+    {
+      "url": "https://maven.apache.org/archetype/maven-archetype-plugin/",
+      "kind": "link",
+      "label": "Maven Archetype Plugin",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/get-started/wordcount-example/",
+      "kind": "link",
+      "label": "Apache Beam WordCount Example",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/apache/beam/blob/master/examples/java/src/main/java/org/apache/beam/examples/WordCount.java",
+      "kind": "link",
+      "label": "WordCount.java",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/resources/locations",
+      "kind": "link",
+      "label": "Dataflow region",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/concepts/security-and-permissions",
+      "kind": "link",
+      "label": "Compute Engine default service account",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/reference/pipeline-options",
+      "kind": "link",
+      "label": "pipeline option",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/dataflow/jobs",
+      "kind": "link",
+      "label": "Go to\n      Jobs",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/storage/browser",
+      "kind": "link",
+      "label": "Go to Buckets",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/projects",
+      "kind": "link",
+      "label": "Go to Manage resources",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/concepts/beam-programming-model",
+      "kind": "link",
+      "label": "the Apache Beam\n    programming model",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/use-beam",
+      "kind": "link",
+      "label": "use Apache Beam to build pipelines",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/samples/beam-samples",
+      "kind": "link",
+      "label": "the WordCount and Mobile Gaming\n  examples",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [],
+  "videos": [
+    {
+      "id": "RTIOW1fIhkM",
+      "url": "https://www.youtube.com/watch?v=RTIOW1fIhkM"
+    }
+  ],
+  "text_length": 15297
+}

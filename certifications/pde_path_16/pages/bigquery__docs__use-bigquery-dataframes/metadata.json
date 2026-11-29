@@ -1,0 +1,373 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/use-bigquery-dataframes",
+  "title": "Introduction to BigQuery Data Frames Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "BigQuery DataFrames lets you use BigQuery to process terabytes of data and train machine learning models with Python, pandas, and scikit-learn APIs.",
+  "extracted_at": "2026-11-04T13:31:10+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/migrate-dataframes",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/remote-functions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/quotas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/dataframes-ml-ai",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/dataframes-custom-python-functions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/dataframes-visualizations",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/dataframes-dbt",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/jupyterlab-plugin",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/python-libraries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/dataframes-quickstart",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/install-dataframes",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/dataframes-data-manipulation",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/dataframes-data-types",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/dataframes-sessions-io",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/dataframes-performance",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/migrate-dataframes",
+      "kind": "link",
+      "label": "Migrate to BigQuery DataFrames\n2.0",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/remote-functions",
+      "kind": "link",
+      "label": "remote functions",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/googleapis/python-bigquery-dataframes/blob/main/LICENSE",
+      "kind": "link",
+      "label": "Apache-2.0 license",
+      "tag": "a"
+    },
+    {
+      "url": "https://ibis-project.org/",
+      "kind": "link",
+      "label": "Ibis",
+      "tag": "a"
+    },
+    {
+      "url": "https://pandas.pydata.org/",
+      "kind": "link",
+      "label": "pandas",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.python.org/",
+      "kind": "link",
+      "label": "Python",
+      "tag": "a"
+    },
+    {
+      "url": "https://scikit-learn.org/",
+      "kind": "link",
+      "label": "scikit-learn",
+      "tag": "a"
+    },
+    {
+      "url": "https://xgboost.readthedocs.io/en/stable/",
+      "kind": "link",
+      "label": "XGBoost",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/googleapis/python-bigquery-dataframes/tree/main/third_party/bigframes_vendored",
+      "kind": "link",
+      "label": "third_party/bigframes_vendored",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/quotas",
+      "kind": "link",
+      "label": "BigQuery quotas",
+      "tag": "a"
+    },
+    {
+      "url": "https://dataframes.bigquery.dev/supported_pandas_apis.html",
+      "kind": "link",
+      "label": "Supported pandas APIs",
+      "tag": "a"
+    },
+    {
+      "url": "https://dataframes.bigquery.dev/reference/api/bigframes._config.BigQueryOptions.html",
+      "kind": "link",
+      "label": "bf.options.bigquery.project option",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/dataframes-ml-ai",
+      "kind": "link",
+      "label": "Machine learning and AI",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/dataframes-custom-python-functions",
+      "kind": "link",
+      "label": "Customize Python functions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/dataframes-visualizations",
+      "kind": "link",
+      "label": "Visualize graphs using BigQuery DataFrames",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/dataframes-dbt",
+      "kind": "link",
+      "label": "Use BigQuery DataFrames in dbt",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/jupyterlab-plugin",
+      "kind": "link",
+      "label": "Use the BigQuery JupyterLab plugin",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/google/bigframes/tree/main/notebooks",
+      "kind": "link",
+      "label": "BigQuery DataFrames sample notebooks on GitHub",
+      "tag": "a"
+    },
+    {
+      "url": "https://dataframes.bigquery.dev/reference/index.html",
+      "kind": "link",
+      "label": "BigQuery DataFrames API reference",
+      "tag": "a"
+    },
+    {
+      "url": "https://dataframes.bigquery.dev/reference/api/bigframes.pandas.html",
+      "kind": "link",
+      "label": "bigframes.pandas",
+      "tag": "a"
+    },
+    {
+      "url": "https://dataframes.bigquery.dev/reference/api/bigframes.bigquery.ai.html",
+      "kind": "link",
+      "label": "bigframes.bigquery.ai",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/python/docs/reference/bigframes/latest",
+      "kind": "link",
+      "label": "BigQuery DataFrames Cloud client library reference",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/python-libraries",
+      "kind": "link",
+      "label": "BigQuery Python libraries overview",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/google/bigframes",
+      "kind": "link",
+      "label": "BigQuery DataFrames source code repository on GitHub",
+      "tag": "a"
+    },
+    {
+      "url": "https://pypi.org/project/bigframes/",
+      "kind": "link",
+      "label": "package on PyPI",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/dataframes-quickstart",
+      "kind": "link",
+      "label": "BigQuery DataFrames quickstart",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/install-dataframes",
+      "kind": "link",
+      "label": "Install and configure BigQuery DataFrames",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/dataframes-data-manipulation",
+      "kind": "link",
+      "label": "manipulate data",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/dataframes-data-types",
+      "kind": "link",
+      "label": "work with the data type system",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/dataframes-sessions-io",
+      "kind": "link",
+      "label": "manage sessions and I/O",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/dataframes-performance",
+      "kind": "link",
+      "label": "optimize performance",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "text_length": 4888
+}

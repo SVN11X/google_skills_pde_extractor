@@ -1,0 +1,396 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/quickstarts/quickstart-client-libraries",
+  "title": "Query a public dataset with the BigQuery client libraries Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Learn how to query a public dataset with the BigQuery client libraries.",
+  "extracted_at": "2026-11-04T12:30:05+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/sandbox",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/libraries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/public-data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/loading-data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/query-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/release-notes",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/quotas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/?walkthrough_id=bigquery--csharp-client-library",
+      "kind": "link",
+      "label": "Take the C# tour",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/?walkthrough_id=bigquery--go-client-library",
+      "kind": "link",
+      "label": "Take the Go tour",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/?walkthrough_id=bigquery--java-client-library",
+      "kind": "link",
+      "label": "Take the Java tour",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/?walkthrough_id=bigquery--node-client-library",
+      "kind": "link",
+      "label": "Take the Node.js tour",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/?walkthrough_id=bigquery--php-client-library",
+      "kind": "link",
+      "label": "Take the PHP tour",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/?walkthrough_id=bigquery--python-client-library",
+      "kind": "link",
+      "label": "Take the Python tour",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/?walkthrough_id=bigquery--ruby-client-library",
+      "kind": "link",
+      "label": "Take the Ruby tour",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/resource-manager/docs/creating-managing-projects",
+      "kind": "link",
+      "label": "Create or select a Google Cloud project",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/granting-changing-revoking-access",
+      "kind": "link",
+      "label": "Learn how to grant roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/sandbox",
+      "kind": "link",
+      "label": "use the BigQuery sandbox at no charge",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/billing/docs/how-to/modify-project",
+      "kind": "link",
+      "label": "enable billing for your Google Cloud project",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/?cloudshell=true",
+      "kind": "link",
+      "label": "Activate Cloud Shell",
+      "tag": "a"
+    },
+    {
+      "url": "https://shell.cloud.google.com/cloudshell/editor?show=ide&cloudshell_git_repo=https://github.com/GoogleCloudPlatform/dotnet-docs-samples&cloudshell_open_in_editor=bigquery/api/SimpleApp/Program.cs",
+      "kind": "link",
+      "label": "",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/dotnet-docs-samples/blob/main/bigquery/api/SimpleApp/Program.cs",
+      "kind": "link",
+      "label": "",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.BigQuery.V2/latest/Google.Cloud.BigQuery.V2.html",
+      "kind": "link",
+      "label": "Google.Cloud.BigQuery.V2",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.BigQuery.V2/latest/Google.Cloud.BigQuery.V2.BigQueryClient.html",
+      "kind": "link",
+      "label": "ExecuteQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/go/docs/reference/cloud.google.com/go/bigquery/latest/index.html",
+      "kind": "link",
+      "label": "RowIterator",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/java/docs/setup",
+      "kind": "link",
+      "label": "set up a Java development environment",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.BigQuery.html",
+      "kind": "link",
+      "label": "create",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.BigQueryException.html",
+      "kind": "link",
+      "label": "BigQueryException",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.BigQueryOptions.html",
+      "kind": "link",
+      "label": "BigQueryOptions",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.FieldValueList.html",
+      "kind": "link",
+      "label": "FieldValueList",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.Job.html",
+      "kind": "link",
+      "label": "getQueryResults",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.JobId.html",
+      "kind": "link",
+      "label": "JobId",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.JobInfo.html",
+      "kind": "link",
+      "label": "JobInfo",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.QueryJobConfiguration.html",
+      "kind": "link",
+      "label": "QueryJobConfiguration",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.TableResult.html",
+      "kind": "link",
+      "label": "iterateAll",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.JobStatus.html",
+      "kind": "link",
+      "label": "getExecutionErrors",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/nodejs/docs/reference/bigquery/latest/overview.html",
+      "kind": "link",
+      "label": "@google-cloud/bigquery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/nodejs/docs/reference/bigquery/latest/bigquery/bigquery.html",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquery/latest",
+      "kind": "link",
+      "label": "bigquery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquery/latest/google.cloud.bigquery.client.Client.html",
+      "kind": "link",
+      "label": "query_and_wait",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/ruby/docs/reference/google-cloud-bigquery-connection-v1/latest/Google-Cloud-Bigquery.html",
+      "kind": "link",
+      "label": "Bigquery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/ruby/docs/reference/google-cloud-bigquery/latest/Google-Cloud-Bigquery.html",
+      "kind": "link",
+      "label": "new",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/ruby/docs/reference/google-cloud-bigquery/latest/Google-Cloud-Bigquery-InsertResponse-InsertError.html",
+      "kind": "link",
+      "label": "row",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/projects",
+      "kind": "link",
+      "label": "Go to Manage resources",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/libraries",
+      "kind": "link",
+      "label": "BigQuery client libraries",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/public-data",
+      "kind": "link",
+      "label": "BigQuery public datasets",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/loading-data",
+      "kind": "link",
+      "label": "load data into BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/query-overview",
+      "kind": "link",
+      "label": "querying data in BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/release-notes",
+      "kind": "link",
+      "label": "updates about BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "kind": "link",
+      "label": "BigQuery pricing",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/quotas",
+      "kind": "link",
+      "label": "BigQuery quotas and limits",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "text_length": 33133
+}

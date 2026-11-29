@@ -1,0 +1,126 @@
+{
+  "language": "en",
+  "language_probability": 0.9991459846496582,
+  "segments": [
+    {
+      "text": "Welcome to Module 3 of Service Orchestration and Choreography on Google Cloud, Choreography",
+      "start": 0.7,
+      "duration": 5.8,
+      "avg_logprob": -0.1335,
+      "no_speech_prob": 0.0133
+    },
+    {
+      "text": "and Orchestration.",
+      "start": 6.5,
+      "duration": 2.2,
+      "avg_logprob": -0.1335,
+      "no_speech_prob": 0.0133
+    },
+    {
+      "text": "In this module, you learn about two primary patterns for coordinating microservices, choreography",
+      "start": 8.7,
+      "duration": 6.2,
+      "avg_logprob": -0.1335,
+      "no_speech_prob": 0.0133
+    },
+    {
+      "text": "and orchestration.",
+      "start": 14.9,
+      "duration": 1.58,
+      "avg_logprob": -0.1335,
+      "no_speech_prob": 0.0133
+    },
+    {
+      "text": "We explore the choreography pattern.",
+      "start": 16.48,
+      "duration": 2.38,
+      "avg_logprob": -0.1335,
+      "no_speech_prob": 0.0133
+    },
+    {
+      "text": "You learn how PubSub and EventArc can help you choreograph communication between microservices.",
+      "start": 18.86,
+      "duration": 5.92,
+      "avg_logprob": -0.1335,
+      "no_speech_prob": 0.0133
+    },
+    {
+      "text": "We also discuss when you should use EventArc for your applications.",
+      "start": 24.78,
+      "duration": 4.12,
+      "avg_logprob": -0.1335,
+      "no_speech_prob": 0.0133
+    },
+    {
+      "text": "You also learn about Workflows, Google Cloud's orchestration service.",
+      "start": 28.9,
+      "duration": 4.42,
+      "avg_logprob": -0.0856,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "We discuss when Workflows is the correct coordination solution.",
+      "start": 33.32,
+      "duration": 4.2,
+      "avg_logprob": -0.0856,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "We compare the use cases for choreography and orchestration, and you learn how each",
+      "start": 37.52,
+      "duration": 4.48,
+      "avg_logprob": -0.0856,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "pattern can be used in your applications.",
+      "start": 42.0,
+      "duration": 3.08,
+      "avg_logprob": -0.0856,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "You learn about Cloud Tasks, a service that helps you manage asynchronous HTTP requests.",
+      "start": 45.08,
+      "duration": 6.2,
+      "avg_logprob": -0.0856,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "You learn about Cloud Scheduler, a service for managing scheduled jobs.",
+      "start": 51.28,
+      "duration": 4.38,
+      "avg_logprob": -0.0856,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "Finally, this module concludes with a lab",
+      "start": 55.66,
+      "duration": 2.88,
+      "avg_logprob": -0.225,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "where you use all of these Google Cloud services",
+      "start": 58.54,
+      "duration": 2.42,
+      "avg_logprob": -0.225,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "to create a machine learning driven image application.",
+      "start": 60.96,
+      "duration": 4.3,
+      "avg_logprob": -0.225,
+      "no_speech_prob": 0.0024
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

@@ -1,0 +1,350 @@
+{
+  "language": "en",
+  "language_probability": 0.9997934699058533,
+  "segments": [
+    {
+      "text": "Data Stream enables continuous replication of your on-premises or multi-cloud relational databases,",
+      "start": 1.9,
+      "duration": 5.78,
+      "avg_logprob": -0.1654,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "such as Oracle, MySQL, PostgresSQL, or SQL Server into Google Cloud.",
+      "start": 8.12,
+      "duration": 5.04,
+      "avg_logprob": -0.1654,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "Data Stream offers change data capture options for historical backfill,",
+      "start": 13.98,
+      "duration": 3.92,
+      "avg_logprob": -0.1654,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "or allows you to just propagate new changes, with data landing in Cloud Storage or BigQuery for analytics.",
+      "start": 18.12,
+      "duration": 5.6,
+      "avg_logprob": -0.1654,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "You have flexibility in connectivity options,",
+      "start": 24.38,
+      "duration": 2.22,
+      "avg_logprob": -0.1654,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "and can selectively replicate data at the schema, table, or column level.",
+      "start": 26.6,
+      "duration": 4.36,
+      "avg_logprob": -0.1654,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "DataStream enables real-time data replication from source systems for various use cases.",
+      "start": 31.84,
+      "duration": 4.96,
+      "avg_logprob": -0.0847,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "It supports direct replication into BigQuery for analytics, allows custom data processing",
+      "start": 37.6,
+      "duration": 5.28,
+      "avg_logprob": -0.0847,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "in Dataflow before loading into BigQuery, and facilitates event-driven architectures.",
+      "start": 42.88,
+      "duration": 5.04,
+      "avg_logprob": -0.0847,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "Additionally, DataStream can be used with Dataflow templates for seamless database",
+      "start": 48.56,
+      "duration": 4.16,
+      "avg_logprob": -0.0847,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "replication and migration tasks, making it a versatile tool for integrating data into Google",
+      "start": 52.72,
+      "duration": 5.12,
+      "avg_logprob": -0.0847,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "cloud. Datastream taps into the source database's write-ahead log to capture and process changes",
+      "start": 57.84,
+      "duration": 6.42,
+      "avg_logprob": -0.0924,
+      "no_speech_prob": 0.0071
+    },
+    {
+      "text": "for propagation downstream. Datastream supports reading the logging mechanisms for the specific",
+      "start": 64.26,
+      "duration": 5.46,
+      "avg_logprob": -0.0924,
+      "no_speech_prob": 0.0071
+    },
+    {
+      "text": "source database, such as log miner for Oracle, binary log for MySQL, Postgres, SQL's logical",
+      "start": 69.72,
+      "duration": 6.54,
+      "avg_logprob": -0.0924,
+      "no_speech_prob": 0.0071
+    },
+    {
+      "text": "decoding, and transaction logs from SQL Server. These change events, such as inserts, updates,",
+      "start": 76.26,
+      "duration": 5.96,
+      "avg_logprob": -0.0924,
+      "no_speech_prob": 0.0071
+    },
+    {
+      "text": "and deletes are then processed by Datastream and transformed into structured formats like",
+      "start": 82.42,
+      "duration": 4.66,
+      "avg_logprob": -0.0924,
+      "no_speech_prob": 0.0071
+    },
+    {
+      "text": "Avro or JSON, ready for storage in Google Cloud, typically in BigQuery tables, enabling",
+      "start": 87.08,
+      "duration": 6.2,
+      "avg_logprob": -0.1169,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "near real-time data replication for analytics and other use cases.",
+      "start": 93.28,
+      "duration": 5.88,
+      "avg_logprob": -0.1169,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "DataString event messages contain two main sections, generic metadata and payload.",
+      "start": 99.16,
+      "duration": 5.98,
+      "avg_logprob": -0.1169,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "Metadata provides context about the data, like source table, timestamps, and related",
+      "start": 105.14,
+      "duration": 4.42,
+      "avg_logprob": -0.1169,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "information.",
+      "start": 109.56,
+      "duration": 1.64,
+      "avg_logprob": -0.1169,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "Payload contains the actual data changes in a key-value format, reflecting column names",
+      "start": 111.2,
+      "duration": 4.34,
+      "avg_logprob": -0.1169,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "and their corresponding values.",
+      "start": 115.54,
+      "duration": 2.7,
+      "avg_logprob": -0.0927,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "This structure allows for efficient and organized data replication and tracking of changes.",
+      "start": 118.24,
+      "duration": 6.66,
+      "avg_logprob": -0.0927,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "Data stream event messages also include source specific metadata in addition to generic metadata",
+      "start": 124.9,
+      "duration": 4.84,
+      "avg_logprob": -0.0927,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "and payload.",
+      "start": 129.74,
+      "duration": 1.82,
+      "avg_logprob": -0.0927,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "This metadata provides context about the data's origin within the source system, including",
+      "start": 131.56,
+      "duration": 4.5,
+      "avg_logprob": -0.0927,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "details like the database name, schema, table, change type, such as insert and other system",
+      "start": 136.06,
+      "duration": 5.92,
+      "avg_logprob": -0.0927,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "specific identifiers.",
+      "start": 141.98,
+      "duration": 2.26,
+      "avg_logprob": -0.0927,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "This additional information helps track data lineage and understand the context of changes",
+      "start": 144.24,
+      "duration": 4.28,
+      "avg_logprob": -0.0976,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "replicated from the source database.",
+      "start": 148.52,
+      "duration": 4.43,
+      "avg_logprob": -0.0976,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "DataStream simplifies data replication by using unified data types to map between different",
+      "start": 152.95,
+      "duration": 4.74,
+      "avg_logprob": -0.0976,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "source and destination databases.",
+      "start": 157.69,
+      "duration": 2.88,
+      "avg_logprob": -0.0976,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "This means that regardless of whether your source data is in Oracle as number, MySQL as",
+      "start": 160.57,
+      "duration": 4.28,
+      "avg_logprob": -0.0976,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "decimal, Hostgres SQL as numeric, or SQL Server as decimal, DataStream will consistently",
+      "start": 164.85,
+      "duration": 6.26,
+      "avg_logprob": -0.0976,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "represent it as decimal during replication.",
+      "start": 171.11,
+      "duration": 3.3,
+      "avg_logprob": -0.0976,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "When this data lands in Google Cloud, it can be further transformed into format-specific",
+      "start": 174.41,
+      "duration": 4.12,
+      "avg_logprob": -0.0607,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "data types in different file types or destinations, such as Avro as decimal, JSON as number, or",
+      "start": 178.53,
+      "duration": 6.64,
+      "avg_logprob": -0.0607,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "stored natively in BigQuery tables as numeric.",
+      "start": 185.17,
+      "duration": 3.84,
+      "avg_logprob": -0.0607,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "This ensures data type consistency and compatibility across different database systems, streamlining",
+      "start": 189.01,
+      "duration": 5.3,
+      "avg_logprob": -0.0607,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "the data replication process.",
+      "start": 194.31,
+      "duration": 4.24,
+      "avg_logprob": -0.0607,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "In summary, Google Cloud offers several data migration and replication options.",
+      "start": 198.55,
+      "duration": 4.88,
+      "avg_logprob": -0.0607,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "The gcloud storage command is suitable for smaller, online transfers.",
+      "start": 203.43,
+      "duration": 5.06,
+      "avg_logprob": -0.1428,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "Storage Transfer Service handles larger online transfers efficiently.",
+      "start": 208.49,
+      "duration": 4.36,
+      "avg_logprob": -0.1428,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "Transfer Appliance is ideal for massive offline data migrations, and DataStream provides continuous,",
+      "start": 212.85,
+      "duration": 5.72,
+      "avg_logprob": -0.1428,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "online replication of structured data, supporting both batch and streaming velocities.",
+      "start": 218.57,
+      "duration": 4.98,
+      "avg_logprob": -0.1428,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "Choose the option that best fits your data size, transfer type, and data availability",
+      "start": 223.55,
+      "duration": 4.72,
+      "avg_logprob": -0.1428,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "requirements.",
+      "start": 228.27,
+      "duration": 0.68,
+      "avg_logprob": -0.1428,
+      "no_speech_prob": 0.0005
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

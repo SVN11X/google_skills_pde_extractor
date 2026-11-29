@@ -1,0 +1,476 @@
+{
+  "language": "en",
+  "language_probability": 0.9988058805465698,
+  "segments": [
+    {
+      "text": "Hi, my name is Vince Gonzalez, and I'm a data engineer with Google Cloud.",
+      "start": 0.0,
+      "duration": 3.8,
+      "avg_logprob": -0.1329,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "This module will introduce frameworks and features available to streamline your CICD workflow for data flow pipelines.",
+      "start": 4.86,
+      "duration": 6.14,
+      "avg_logprob": -0.1329,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "In this module, we'll cover an overview of testing in CICD.",
+      "start": 11.98,
+      "duration": 3.86,
+      "avg_logprob": -0.1329,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "We'll discuss unit testing your beam pipelines, integration tests, artifact building, and considerations around deploying your pipelines.",
+      "start": 16.32,
+      "duration": 7.28,
+      "avg_logprob": -0.1329,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "Let's get into the overview.",
+      "start": 24.7,
+      "duration": 1.48,
+      "avg_logprob": -0.1329,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "you. Software engineers are no stranger to application life cycle management. After all,",
+      "start": 26.18,
+      "duration": 5.94,
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "that's how we keep applications fresh and up to date. Dataflow pipelines are no different.",
+      "start": 32.18,
+      "duration": 5.32,
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "Dataflow pipelines are authored according to well-understood best practices within software",
+      "start": 38.04,
+      "duration": 3.74,
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "engineering. First, Dataflow pipelines need a comprehensive testing strategy. So we should",
+      "start": 41.78,
+      "duration": 6.1,
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "be implementing unit tests, integration tests, and end-to-end tests to ensure that our pipeline",
+      "start": 47.88,
+      "duration": 4.96,
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "behaves as we expect. The approach to development should also be well-structured. A haphazard",
+      "start": 52.84,
+      "duration": 6.38,
+      "avg_logprob": -0.0736,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "rollout can result in corrupted data being written to the sink or disruptions to your",
+      "start": 59.22,
+      "duration": 4.14,
+      "avg_logprob": -0.0736,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "downstream applications. Finally, data engineers should strive to validate changes made to pipeline",
+      "start": 63.36,
+      "duration": 6.4,
+      "avg_logprob": -0.0736,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "logic and have a rollback plan if there's a bad release. While all these considerations are",
+      "start": 69.76,
+      "duration": 5.82,
+      "avg_logprob": -0.0736,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "similar to general application development, there are some key differences to point out.",
+      "start": 75.58,
+      "duration": 4.32,
+      "avg_logprob": -0.0736,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "Data pipelines often aggregate data, and this makes them stateful in that they must accumulate the result of some aggregation over time.",
+      "start": 79.9,
+      "duration": 9.0,
+      "avg_logprob": -0.0665,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "This means that if you need to update your pipeline, you need to consider any state that may exist in the pipeline you're updating.",
+      "start": 88.9,
+      "duration": 7.0,
+      "avg_logprob": -0.0665,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "We'll discuss this in more detail later, but when you change your pipeline, you'll need to account for existing state as well as any changes to the pipeline logic and topology.",
+      "start": 95.9,
+      "duration": 10.0,
+      "avg_logprob": -0.0665,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "Changes you make need to be compatible with the pipeline you're updating.",
+      "start": 105.9,
+      "duration": 4.0,
+      "avg_logprob": -0.076,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "If they're not, you might have to devise alternate migration strategies that might require reprocessing data.",
+      "start": 109.9,
+      "duration": 7.0,
+      "avg_logprob": -0.076,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "If you do roll out a bad configuration, you could be dealing with more than just an unpleasant experience for end users.",
+      "start": 116.9,
+      "duration": 7.0,
+      "avg_logprob": -0.076,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "If your pipeline makes non-identity side effects to external systems, you'll have to account for those effects after a rollback.",
+      "start": 123.9,
+      "duration": 8.0,
+      "avg_logprob": -0.076,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "This raises the stakes for ensuring safe releases.",
+      "start": 131.9,
+      "duration": 4.0,
+      "avg_logprob": -0.1197,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "Now that we understand some of the challenges that come with testing and deploying data processing applications,",
+      "start": 135.9,
+      "duration": 5.0,
+      "avg_logprob": -0.1197,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "let's take a look at what testing and CI-CD look like with Beam and Dataflow.",
+      "start": 140.9,
+      "duration": 4.0,
+      "avg_logprob": -0.1197,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "Testing in Beam is well summed up by this diagram.",
+      "start": 144.9,
+      "duration": 4.28,
+      "avg_logprob": -0.1197,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "You can read this from the center out, starting with the Beam pipeline itself and some handcrafted test inputs,",
+      "start": 149.18,
+      "duration": 6.0,
+      "avg_logprob": -0.1197,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "then moving to other P-Transforms and Dufun subclasses before considering integration testing,",
+      "start": 155.18,
+      "duration": 6.0,
+      "avg_logprob": -0.1197,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "testing, which involve real data sources and sinks.",
+      "start": 161.18,
+      "duration": 4.6,
+      "avg_logprob": -0.1332,
+      "no_speech_prob": 0.008
+    },
+    {
+      "text": "So let's talk about unit tests.",
+      "start": 165.78,
+      "duration": 2.58,
+      "avg_logprob": -0.1332,
+      "no_speech_prob": 0.008
+    },
+    {
+      "text": "All pipelines revolve around transforms,",
+      "start": 168.36,
+      "duration": 2.36,
+      "avg_logprob": -0.1332,
+      "no_speech_prob": 0.008
+    },
+    {
+      "text": "and the lowest level we typically deal with in Beam",
+      "start": 170.72,
+      "duration": 2.22,
+      "avg_logprob": -0.1332,
+      "no_speech_prob": 0.008
+    },
+    {
+      "text": "is the Dufun.",
+      "start": 172.94,
+      "duration": 2.2,
+      "avg_logprob": -0.1332,
+      "no_speech_prob": 0.008
+    },
+    {
+      "text": "Since these are essentially functions,",
+      "start": 175.14,
+      "duration": 1.58,
+      "avg_logprob": -0.1332,
+      "no_speech_prob": 0.008
+    },
+    {
+      "text": "we validate their behavior with unit tests",
+      "start": 176.72,
+      "duration": 2.14,
+      "avg_logprob": -0.1332,
+      "no_speech_prob": 0.008
+    },
+    {
+      "text": "that operate on input data sets.",
+      "start": 178.86,
+      "duration": 2.7,
+      "avg_logprob": -0.1332,
+      "no_speech_prob": 0.008
+    },
+    {
+      "text": "They produce output data sets that we",
+      "start": 181.56,
+      "duration": 1.76,
+      "avg_logprob": -0.1332,
+      "no_speech_prob": 0.008
+    },
+    {
+      "text": "validate with assertions.",
+      "start": 183.32,
+      "duration": 2.96,
+      "avg_logprob": -0.1332,
+      "no_speech_prob": 0.008
+    },
+    {
+      "text": "Similarly, we can provide test inputs",
+      "start": 186.28,
+      "duration": 2.2,
+      "avg_logprob": -0.1332,
+      "no_speech_prob": 0.008
+    },
+    {
+      "text": "the entire pipeline, which might include our Dufunds as well as other P-Transforms and",
+      "start": 188.48,
+      "duration": 4.86,
+      "avg_logprob": -0.1356,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "Dufund subclasses.",
+      "start": 193.34,
+      "duration": 2.1,
+      "avg_logprob": -0.1356,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "We also assert that the results of the entire pipeline are what we expect.",
+      "start": 195.44,
+      "duration": 5.1,
+      "avg_logprob": -0.1356,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "For system integration tests, we incorporate a small amount of test data using the actual",
+      "start": 200.54,
+      "duration": 4.66,
+      "avg_logprob": -0.1356,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "IOs.",
+      "start": 205.2,
+      "duration": 1.32,
+      "avg_logprob": -0.1356,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "This should be a small amount of data since our goal is to ensure the interaction with",
+      "start": 206.52,
+      "duration": 3.54,
+      "avg_logprob": -0.1356,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "the IOs produces the expected results.",
+      "start": 210.06,
+      "duration": 3.18,
+      "avg_logprob": -0.1356,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "Finally, end-to-end tests use a full testing dataset, which is more representative of the",
+      "start": 213.24,
+      "duration": 5.72,
+      "avg_logprob": -0.1063,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "data our pipeline will see in production.",
+      "start": 218.96,
+      "duration": 3.62,
+      "avg_logprob": -0.1063,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "Whatever tooling you're using in your CI-CD testing environment, you'll make use of",
+      "start": 222.58,
+      "duration": 3.9,
+      "avg_logprob": -0.1063,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "the direct runner, which runs on your local machine, and your production runners, which",
+      "start": 226.48,
+      "duration": 3.94,
+      "avg_logprob": -0.1063,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "run on the cloud service of your choice, like Dataflow.",
+      "start": 230.42,
+      "duration": 3.9,
+      "avg_logprob": -0.1063,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "The direct runner will be used for local development, unit tests, and small integration tests with",
+      "start": 234.32,
+      "duration": 4.58,
+      "avg_logprob": -0.1063,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "your data sources.",
+      "start": 238.9,
+      "duration": 2.3,
+      "avg_logprob": -0.1063,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "use your production runner when it's time to do larger integration tests and",
+      "start": 241.2,
+      "duration": 3.48,
+      "avg_logprob": -0.0809,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "when you want to test performance and when you want to test pipeline",
+      "start": 244.68,
+      "duration": 3.9,
+      "avg_logprob": -0.0809,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "deployment and rollback more broadly the CI CD lifecycle looks something like",
+      "start": 248.58,
+      "duration": 5.46,
+      "avg_logprob": -0.0809,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "this it's iterative and moves through a cycle of development artifact building",
+      "start": 254.04,
+      "duration": 5.1,
+      "avg_logprob": -0.0809,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "and testing followed by deployment in the development part of the lifecycle we",
+      "start": 259.14,
+      "duration": 5.44,
+      "avg_logprob": -0.0809,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "write our code executing unit tests locally using the direct runner and",
+      "start": 264.58,
+      "duration": 3.84,
+      "avg_logprob": -0.0809,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "and executing integration tests using the Dataflow runner.",
+      "start": 268.42,
+      "duration": 2.96,
+      "avg_logprob": -0.0968,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "As we develop and test, we're committing to source repositories along the way.",
+      "start": 272.1,
+      "duration": 3.76,
+      "avg_logprob": -0.0968,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "These commits and pushes trigger the continuous integration system to compile and test our code",
+      "start": 277.14,
+      "duration": 4.72,
+      "avg_logprob": -0.0968,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "in an automated manner using Cloud Build or a similar CI system.",
+      "start": 281.86,
+      "duration": 3.92,
+      "avg_logprob": -0.0968,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "Once the builds complete successfully, artifacts are deployed first to a pre-production environment",
+      "start": 287.38,
+      "duration": 5.44,
+      "avg_logprob": -0.0968,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "where end-to-end tests are run. If these succeed, we deploy to our production environment.",
+      "start": 292.82,
+      "duration": 5.36,
+      "avg_logprob": -0.0968,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "Thank you.",
+      "start": 298.42,
+      "duration": 29.98,
+      "avg_logprob": -0.4631,
+      "no_speech_prob": 0.8516
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

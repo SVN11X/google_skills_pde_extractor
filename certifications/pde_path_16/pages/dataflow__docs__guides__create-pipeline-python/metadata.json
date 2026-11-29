@@ -1,0 +1,305 @@
+{
+  "url": "https://cloud.google.com/dataflow/docs/guides/create-pipeline-python",
+  "title": "Create a Dataflow pipeline using Python Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Learn how to use the Apache Beam SDK for Python to define a Dataflow pipeline.",
+  "extracted_at": "2026-11-04T13:21:07+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/support/beam-runtime-support",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/resources/locations",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/concepts/security-and-permissions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/reference/pipeline-options",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/model/programming-model-beam",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/interactive-pipeline-development",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/pipelines/creating-a-pipeline-beam",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/examples/examples-beam",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "kind": "link",
+      "label": "Cloud Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/overview",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=RTIOW1fIhkM",
+      "kind": "link",
+      "label": "How to use WordCount in Apache Beam",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com//?walkthrough_id=dataflow--quickstart-beam--quickstart-beam-python",
+      "kind": "link",
+      "label": "Guide me",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/freetrial",
+      "kind": "link",
+      "label": "create an account",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/docs/install",
+      "kind": "link",
+      "label": "Install",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/workforce-log-in-gcloud",
+      "kind": "link",
+      "label": "signed in to the gcloud CLI with your federated identity",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/docs/initializing",
+      "kind": "link",
+      "label": "initialize",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/resource-manager/docs/creating-managing-projects",
+      "kind": "link",
+      "label": "delete the project",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/granting-changing-revoking-access",
+      "kind": "link",
+      "label": "Learn how to grant roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/billing/docs/how-to/verify-billing-enabled",
+      "kind": "link",
+      "label": "Verify that billing is enabled for your Google Cloud project",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/projects/describe",
+      "kind": "link",
+      "label": "gcloud projects describe",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/python/docs/python2-sunset",
+      "kind": "link",
+      "label": "Python 2 support on Google Cloud",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/support/beam-runtime-support",
+      "kind": "link",
+      "label": "Apache Beam runtime support",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.python.org/3/library/venv.html",
+      "kind": "link",
+      "label": "venv",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/?cloudshell=true",
+      "kind": "link",
+      "label": "Cloud Shell",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/python/docs/setup",
+      "kind": "link",
+      "label": "Setting up a Python development environment page",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/apache/beam/blob/master/sdks/python/apache_beam/examples/wordcount.py",
+      "kind": "link",
+      "label": "wordcount code",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/resources/locations",
+      "kind": "link",
+      "label": "region",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/concepts/security-and-permissions",
+      "kind": "link",
+      "label": "Compute Engine default service account",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/reference/pipeline-options",
+      "kind": "link",
+      "label": "pipeline option",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/dataflow",
+      "kind": "link",
+      "label": "Go to Jobs",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/storage/browser",
+      "kind": "link",
+      "label": "Go to Buckets",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/storage/ls",
+      "kind": "link",
+      "label": "gcloud storage ls command",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/storage/cat",
+      "kind": "link",
+      "label": "gcloud storage cat command",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/model/programming-model-beam",
+      "kind": "link",
+      "label": "Read about the Apache Beam programming model",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/interactive-pipeline-development",
+      "kind": "link",
+      "label": "Interactively develop a pipeline using an Apache Beam notebook",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/pipelines/creating-a-pipeline-beam",
+      "kind": "link",
+      "label": "Learn how to design and create your own pipeline",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/examples/examples-beam",
+      "kind": "link",
+      "label": "Work through the WordCount and Mobile Gaming examples",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [],
+  "videos": [
+    {
+      "id": "RTIOW1fIhkM",
+      "url": "https://www.youtube.com/watch?v=RTIOW1fIhkM"
+    }
+  ],
+  "text_length": 16782
+}

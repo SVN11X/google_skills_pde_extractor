@@ -1,0 +1,25 @@
+[0.2s] In this section, we'll talk about how selecting the location of your Dataflow processing can impact the reliability of your pipeline.
+[7.2s] Dataflow is a regional service. When a user submits a job to a regional endpoint without explicitly specifying a zone,
+[15.2s] the Dataflow service routes the job to a zone in a specified region based on resource availability.
+[22.2s] In other words, Dataflow will pick the best zone for the job based on available capacity.
+[28.2s] If you explicitly specify a zone, you will not get this benefit.
+[32.2s] If a job submission fails due to a zone issue, retrying without explicitly specifying a zone will usually fix the issue.
+[40.2s] This is a helpful technique in the event of a zonal outage.
+[45.2s] Note that you cannot change the location of a job after you are started.
+[49.2s] If it is a streaming job, you will have to drain or cancel the pipeline first before launching it again.
+[55.2s] This applies to when you relaunch a job in the same region without the zone specified
+[60.2s] or if you choose to relaunch a job in an entirely different region.
+[64.2s] When thinking about the locations of your Dataflow job, there are three elements to be aware.
+[70.2s] Your sources, your processing and your things.
+[73.2s] You should always locate your resources in the same region.
+[77.2s] For an additional layer of reliability, you can also elect to use multi-regional sources and things.
+[84.2s] Services like Google Cloud Storage, BigQuery and PubSaf provide georedental options
+[90.2s] that make your data seamlessly accessible in multiple regions.
+[94.2s] Dataflow processing can only occur in one region,
+[97.2s] but in the event of a regional outage, using multi-regional sources and things
+[101.2s] allows you to move your data processing to a different region without suffering from performance penalties.
+[108.2s] You should try to avoid any configurations that have critical cross-region dependencies.
+[113.2s] If you have a pipeline that has a critical dependency on services from multiple regions,
+[119.2s] your pipeline is likely to be affected by a failure in any of those regions.
+[124.2s] For example, a pipeline that is reading from a cloud storage bucket in US Central 1
+[129.2s] and writing to a BigQuery table in US East 4 could go down if either one of those two regions are down.

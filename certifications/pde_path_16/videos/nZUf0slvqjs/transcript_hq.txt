@@ -1,0 +1,28 @@
+[0.3s] BigQuery I.O. is a useful connector for BigQuery, a scalable and serverless data warehouse.
+[7.5s] In this example, you read from BigQuery and use the standard SQL statement to retrieve
+[12.7s] results from BigQuery.
+[15.5s] When using standard SQL, Dataflow will submit the query to BigQuery and first retrieve metadata.
+[21.8s] BigQuery will then export the results to a temporary staging location in cloud storage,
+[27.4s] And then Dataflow will read the contents from there, prioritizing throughput.
+[33.8s] Once in cloud storage, you can then map the results to be used in the data pipeline.
+[39.9s] The BigQuery storage API is built to facilitate consumption from distributed processing frameworks,
+[46.3s] such as Beam.
+[48.4s] This storage API allows you to achieve very high throughput when reading from BigQuery.
+[54.1s] invoke the storage api read method use the direct read method in this example you are using the
+[61.4s] column projection feature with selected fields to reduce the number of columns accessed by
+[66.7s] BigQuery there is also a simple predicate filter that you can pass through for flow filtering
+[72.7s] by invoking the with bro restriction clause you can write to BigQuery with BigQuery io
+[80.8s] There are multiple ways to specify schema, but using the built-in schema functionality
+[87.6s] is a quick and efficient way to specify it.
+[91.2s] You will be exploring schemas in more depth later on in this course.
+[95.7s] In this Java example, you are utilizing dynamic destinations to route your writes to various
+[101.1s] tables in BigQuery.
+[103.3s] Dynamic destinations allow you to write to multiple destinations, in this case tables,
+[108.4s] with varying schemas as well.
+[110.8s] BigQuery I.O. can write to BigQuery with streams or batches.
+[115.5s] Your streaming job can write to BigQuery in batches by windowing your data and using the
+[121.1s] file loads method.
+[124.0s] By default, your streaming job will default to the streaming write method.
+[129.3s] Here is a Python example of a BigQuery dynamic destination write.
+[134.7s] You can define the function to return the destination you would like the data routed
+[138.4s] to.

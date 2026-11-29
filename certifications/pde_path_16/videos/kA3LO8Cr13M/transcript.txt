@@ -1,0 +1,47 @@
+[0.0s] Hi, my name is Vince Gonzalez, and I'm a data engineer with Google Cloud.
+[5.0s] This module will introduce frameworks and features available to streamline your CICD workflow for data flow pipelines.
+[12.0s] In this module, we'll cover an overview of testing in CICD.
+[16.0s] We'll discuss unit testing your beam pipelines, integration tests, artifact building, and considerations around deploying your pipelines.
+[25.0s] Let's get into the overview.
+[27.0s] Software engineers are no stranger to application lifecycle management.
+[31.0s] After all, that's how we keep applications fresh and up to date.
+[35.0s] Data flow pipelines are no different.
+[37.0s] Data flow pipelines are authored according to well understood best practices within software engineering.
+[43.0s] First, data flow pipelines need a comprehensive testing strategy.
+[47.0s] So we should be implementing unit tests, integration tests, and end-to-end tests to ensure that our pipeline behaves as we expect.
+[55.0s] The approach to development should also be well structured.
+[58.0s] A haphazard rollout can result in corrupted data being written to the sync or disruptions to your downstream applications.
+[65.0s] Finally, data engineers should strive to validate changes made to pipeline logic and have a rollback plan if there's a bad release.
+[74.0s] While all these considerations are similar to general application development, there are some key differences to point out.
+[80.0s] Data pipelines often aggregate data, and this makes them stateful in that they must accumulate the result of some aggregation over time.
+[88.0s] This means that if you need to update your pipeline, you need to consider any state that may exist in the pipeline you're updating.
+[96.0s] We'll discuss this in more detail later, but when you change your pipeline, you'll need to account for existing state as well as any changes to the pipeline logic and topology.
+[106.0s] Changes you make need to be compatible with the pipeline you're updating.
+[109.0s] If they're not, you might have to devise alternate migration strategies that might require reprocessing data.
+[117.0s] If you do roll out a bad configuration, you could be dealing with more than just an unpleasant experience for end-users.
+[124.0s] If your pipeline makes non-independent side effects to external systems, you'll have to account for those effects after a rollback.
+[132.0s] This raises the stakes for ensuring safe releases.
+[136.0s] Now that we understand some of the challenges that come with testing and deploying data processing applications, let's take a look at what testing and CI CD look like with Beam and Dataflow.
+[145.0s] Testing in Beam is well summed up by this diagram.
+[149.3s] You can read this from the center route starting with the Beam pipeline itself and some handcrafted test inputs,
+[155.3s] then moving to other p-transforms and do-fun subclasses before considering integration testing, which involve real data sources and sinks.
+[165.3s] So let's talk about unit tests.
+[167.3s] All pipelines revolve around transforms, and the lowest level we typically deal with in Beam is the do-fun.
+[174.3s] Since these are essentially functions, we validate their behavior with unit tests that operate on input data sets.
+[180.3s] They produce output data sets that we validate with assertions.
+[185.3s] Similarly, we can provide test inputs to the entire pipeline, which might include our do-funs as well as other p-transforms and do-fun subclasses.
+[194.3s] We also assert that the results of the entire pipeline are what we expect.
+[199.3s] For system integration tests, we incorporate a small amount of test data using the actual IOs.
+[205.3s] This should be a small amount of data since our goal is to ensure the interaction with the IOs produces the expected results.
+[213.3s] Finally, end-to-end tests use a full testing data set, which is more representative of the data our pipeline will see in production.
+[221.3s] Whatever tooling you're using in your CICD testing environment, you'll make use of the direct runner, which runs on your local machine and your production runners,
+[229.3s] which run on the cloud service of your choice, like Dataflow.
+[233.3s] The direct runner will be used for local development, unit tests, and small integration tests with your data sources.
+[240.3s] You'll use your production runner when it's time to do larger integration tests and when you want to test performance and when you want to test pipeline deployment and rollback.
+[250.3s] More broadly, the CICD lifecycle looks something like this.
+[254.3s] It's iterative and moves through a cycle of development, artifact building, and testing, followed by deployment.
+[262.3s] In the development part of the lifecycle, we write our code, executing unit tests locally using the direct runner, and executing integration tests using the Dataflow runner.
+[272.3s] As we develop and test, we're committing to source repositories along the way.
+[277.3s] These commits and pushes trigger the continuous integration system to compile and test our code in an automated manner, using cloud build or a similar CI system.
+[287.3s] Once the builds complete successfully, artifacts are deployed first to a pre-production environment where end-to-end tests are run.
+[295.3s] If these succeed, we deploy to our production environment.

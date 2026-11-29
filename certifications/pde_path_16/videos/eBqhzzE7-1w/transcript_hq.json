@@ -1,0 +1,140 @@
+{
+  "language": "en",
+  "language_probability": 0.9950496554374695,
+  "segments": [
+    {
+      "text": "Metadata is a key element to making data more manageable and useful across an organization.",
+      "start": 0.4,
+      "duration": 5.68,
+      "avg_logprob": -0.0903,
+      "no_speech_prob": 0.0122
+    },
+    {
+      "text": "Knowledge Catalog is a comprehensive data management solution that allows you to",
+      "start": 8.35,
+      "duration": 4.56,
+      "avg_logprob": -0.0903,
+      "no_speech_prob": 0.0122
+    },
+    {
+      "text": "centrally discover, manage, monitor, and govern distributed data across your organization.",
+      "start": 12.91,
+      "duration": 5.68,
+      "avg_logprob": -0.0903,
+      "no_speech_prob": 0.0122
+    },
+    {
+      "text": "With Knowledge Catalog, you can break down data silos,",
+      "start": 19.23,
+      "duration": 3.6,
+      "avg_logprob": -0.0903,
+      "no_speech_prob": 0.0122
+    },
+    {
+      "text": "centralize security and governance while enabling distributed ownership,",
+      "start": 22.83,
+      "duration": 4.32,
+      "avg_logprob": -0.0903,
+      "no_speech_prob": 0.0122
+    },
+    {
+      "text": "and easily search and discover data based on business context.",
+      "start": 27.15,
+      "duration": 4.08,
+      "avg_logprob": -0.0903,
+      "no_speech_prob": 0.0122
+    },
+    {
+      "text": "Knowledge Catalog also offers built-in data intelligence, support for open source tools,",
+      "start": 31.39,
+      "duration": 5.28,
+      "avg_logprob": -0.06,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "and a robust partner ecosystem, helping you to trust your data and accelerate time to insights.",
+      "start": 36.67,
+      "duration": 5.52,
+      "avg_logprob": -0.06,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "Knowledge Catalog lets you standardize and unify metadata, security policies, governance,",
+      "start": 42.99,
+      "duration": 5.68,
+      "avg_logprob": -0.06,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "classification, and data lifecycle management across this distributed data.",
+      "start": 48.67,
+      "duration": 4.24,
+      "avg_logprob": -0.06,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "A common use case is when your data is accessible only to data engineers",
+      "start": 54.91,
+      "duration": 4.72,
+      "avg_logprob": -0.06,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "and is later refined and made available",
+      "start": 59.63,
+      "duration": 2.3,
+      "avg_logprob": -0.1194,
+      "no_speech_prob": 0.044
+    },
+    {
+      "text": "to data scientists and analysts.",
+      "start": 61.93,
+      "duration": 2.34,
+      "avg_logprob": -0.1194,
+      "no_speech_prob": 0.044
+    },
+    {
+      "text": "In this case, you can set up a lake to have the following.",
+      "start": 64.27,
+      "duration": 3.26,
+      "avg_logprob": -0.1194,
+      "no_speech_prob": 0.044
+    },
+    {
+      "text": "A raw zone for the data,",
+      "start": 68.45,
+      "duration": 1.8,
+      "avg_logprob": -0.1194,
+      "no_speech_prob": 0.044
+    },
+    {
+      "text": "which is accessed by data engineers and data scientists.",
+      "start": 70.25,
+      "duration": 4.32,
+      "avg_logprob": -0.1194,
+      "no_speech_prob": 0.044
+    },
+    {
+      "text": "And a curated zone for the data,",
+      "start": 74.57,
+      "duration": 2.16,
+      "avg_logprob": -0.1194,
+      "no_speech_prob": 0.044
+    },
+    {
+      "text": "which is accessed by all users.",
+      "start": 76.73,
+      "duration": 2.2,
+      "avg_logprob": -0.1194,
+      "no_speech_prob": 0.044
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

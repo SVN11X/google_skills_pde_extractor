@@ -1,0 +1,605 @@
+{
+  "source_url": "https://www.skills.google/paths/16/course_templates/52/html_bundles/592749",
+  "rise_lesson_id": "E_tXc9xTIioeCuejYZqDH6j96cFFSx0q",
+  "rise_lesson_route": "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/index.html#/lessons/E_tXc9xTIioeCuejYZqDH6j96cFFSx0q",
+  "lesson_title": "Architectural considerations for Pub/Sub and Managed Service for Apache Kafka",
+  "block_count_initial": 43,
+  "blocks_visited": 43,
+  "controls_detected": 44,
+  "controls_safe": 18,
+  "controls_activated": 35,
+  "new_text_states": 17,
+  "screenshots_saved": 17,
+  "screenshots_skipped_due_to_limit": 0,
+  "screenshots_failed": 0,
+  "visible_image_references": 9,
+  "images_saved": 6,
+  "images_failed": 3,
+  "images_limit_reached": false,
+  "blocks": [
+    {
+      "block_id": "cmehxcxzp001207ewehxc8cjf",
+      "visible_initial_text_characters": 677,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmeixub1703s807l6ezxa8qkl",
+      "visible_initial_text_characters": 220,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmeixub1703s907l62agae1f4",
+      "visible_initial_text_characters": 146,
+      "quiz_like_block": false,
+      "controls_detected": 5,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/T-STREAM-I_M3_Video%201_%20Pub_Sub%20and%20Managed%20Kafka%20v3.0.1.png"
+      ]
+    },
+    {
+      "block_id": "cmd3g4p4m003c07cl6u3p2tyn",
+      "visible_initial_text_characters": 505,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmez849qs005j07m92zuh2m0q",
+      "visible_initial_text_characters": 1584,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmezadth6001007ehcy76ae33",
+      "visible_initial_text_characters": 83,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmef5o4ds01ya07kog67j007u",
+      "visible_initial_text_characters": 950,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/T-STREAM-I_M3_High%20level%20Pub_Sub%20and%20Managed%20Kafka%20architecture_and_Concept%20mapping.svg"
+      ]
+    },
+    {
+      "block_id": "cmd4trmx0001907lsfah23t5t",
+      "visible_initial_text_characters": 144,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmd4v3k4d014907h06yo6gc2x",
+      "visible_initial_text_characters": 2242,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmd3jmxjz006i07ds6836b0s2",
+      "visible_initial_text_characters": 433,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfmtdmze07xc06f8ek331zxw",
+      "visible_initial_text_characters": 303,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmflfybce01mz07jld8v3d9te",
+      "visible_initial_text_characters": 103,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmflfybce01n007jlcoo25s9y",
+      "visible_initial_text_characters": 84,
+      "quiz_like_block": false,
+      "controls_detected": 4,
+      "controls_safe": 4,
+      "controls_activated": 8,
+      "unique_states": 5,
+      "states": [
+        {
+          "control": "Pull subscription",
+          "visible_text_characters": 309,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592749/rise_deep/screenshots/cmflfybce01n007jlcoo25s9y_002.png"
+        },
+        {
+          "control": "Push subscription",
+          "visible_text_characters": 360,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592749/rise_deep/screenshots/cmflfybce01n007jlcoo25s9y_003.png"
+        },
+        {
+          "control": "BigQuery subscription",
+          "visible_text_characters": 317,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592749/rise_deep/screenshots/cmflfybce01n007jlcoo25s9y_004.png"
+        },
+        {
+          "control": "Cloud Storage subscription",
+          "visible_text_characters": 206,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592749/rise_deep/screenshots/cmflfybce01n007jlcoo25s9y_005.png"
+        }
+      ],
+      "images": []
+    },
+    {
+      "block_id": "cmez9p67q007207lp0a1m59iy",
+      "visible_initial_text_characters": 187,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmez9p67q007307lp2viq2726",
+      "visible_initial_text_characters": 79,
+      "quiz_like_block": false,
+      "controls_detected": 5,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/Publishing%20with%20Pub_Sub%20(1).jpg"
+      ]
+    },
+    {
+      "block_id": "cmf79kfaa001d07d5acmb31m8",
+      "visible_initial_text_characters": 260,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf75paw8001m07j75yvx6hxr",
+      "visible_initial_text_characters": 81,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmehuyvuj001307f31ufka9m0",
+      "visible_initial_text_characters": 435,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmd3l62cf003a07icd1v165qy",
+      "visible_initial_text_characters": 282,
+      "quiz_like_block": false,
+      "controls_detected": 3,
+      "controls_safe": 3,
+      "controls_activated": 5,
+      "unique_states": 3,
+      "states": [
+        {
+          "control": "FAN OUT",
+          "visible_text_characters": 416,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592749/rise_deep/screenshots/cmd3l62cf003a07icd1v165qy_002.png"
+        },
+        {
+          "control": "FAN IN",
+          "visible_text_characters": 465,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592749/rise_deep/screenshots/cmd3l62cf003a07icd1v165qy_003.png"
+        }
+      ],
+      "images": []
+    },
+    {
+      "block_id": "cmd3ly83f00ag07me3p8d2ps0",
+      "visible_initial_text_characters": 297,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/Screenshot%202025-07-14%201.57.04%20PM%20-%20Display%202.png"
+      ]
+    },
+    {
+      "block_id": "cmehvbqoy00a208fybnaqcr17",
+      "visible_initial_text_characters": 776,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmehvemb0001c07f37xp8geyg",
+      "visible_initial_text_characters": 60,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmd3m2ueo00ct07icdo6y5pse",
+      "visible_initial_text_characters": 66,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmd3m2ueo00cu07icgcifh5uc",
+      "visible_initial_text_characters": 147,
+      "quiz_like_block": false,
+      "controls_detected": 6,
+      "controls_safe": 6,
+      "controls_activated": 12,
+      "unique_states": 7,
+      "states": [
+        {
+          "control": "Direct BigQuery integration",
+          "visible_text_characters": 285,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592749/rise_deep/screenshots/cmd3m2ueo00cu07icgcifh5uc_002.png"
+        },
+        {
+          "control": "Dataflow for complex ETL",
+          "visible_text_characters": 300,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592749/rise_deep/screenshots/cmd3m2ueo00cu07icgcifh5uc_003.png"
+        },
+        {
+          "control": "Cloud functions",
+          "visible_text_characters": 180,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592749/rise_deep/screenshots/cmd3m2ueo00cu07icgcifh5uc_004.png"
+        },
+        {
+          "control": "BigQuery Sharing (Analytics Hub)",
+          "visible_text_characters": 200,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592749/rise_deep/screenshots/cmd3m2ueo00cu07icgcifh5uc_005.png"
+        },
+        {
+          "control": "Single message transforms (SMT)",
+          "visible_text_characters": 344,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592749/rise_deep/screenshots/cmd3m2ueo00cu07icgcifh5uc_006.png"
+        },
+        {
+          "control": "Import topics",
+          "visible_text_characters": 316,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592749/rise_deep/screenshots/cmd3m2ueo00cu07icgcifh5uc_007.png"
+        }
+      ],
+      "images": []
+    },
+    {
+      "block_id": "cmehvewxd001h07d81vpwfork",
+      "visible_initial_text_characters": 68,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmd4uojk800zi07h05zdkbncy",
+      "visible_initial_text_characters": 96,
+      "quiz_like_block": false,
+      "controls_detected": 5,
+      "controls_safe": 5,
+      "controls_activated": 10,
+      "unique_states": 6,
+      "states": [
+        {
+          "control": "Push vs. pull",
+          "visible_text_characters": 192,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592749/rise_deep/screenshots/cmd4uojk800zi07h05zdkbncy_002.png"
+        },
+        {
+          "control": "Exactly-once delivery",
+          "visible_text_characters": 299,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592749/rise_deep/screenshots/cmd4uojk800zi07h05zdkbncy_003.png"
+        },
+        {
+          "control": "Message filtering",
+          "visible_text_characters": 185,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592749/rise_deep/screenshots/cmd4uojk800zi07h05zdkbncy_004.png"
+        },
+        {
+          "control": "Message ordering",
+          "visible_text_characters": 168,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592749/rise_deep/screenshots/cmd4uojk800zi07h05zdkbncy_005.png"
+        },
+        {
+          "control": "Dead-letter topics (DLTs)",
+          "visible_text_characters": 167,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592749/rise_deep/screenshots/cmd4uojk800zi07h05zdkbncy_006.png"
+        }
+      ],
+      "images": []
+    },
+    {
+      "block_id": "cmehvj1f6001g07f356whgydh",
+      "visible_initial_text_characters": 171,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmehvllce001j07f37qzch1ki",
+      "visible_initial_text_characters": 135,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmd4y5gg9002h07en29o4etm1",
+      "visible_initial_text_characters": 1237,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmd4ycilh01e407le5q9c38uf",
+      "visible_initial_text_characters": 0,
+      "quiz_like_block": false,
+      "controls_detected": 6,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/Interactive%20image%20slides.svg"
+      ]
+    },
+    {
+      "block_id": "cmereci9g002s07db6x1c1cki",
+      "visible_initial_text_characters": 79,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmehm1lcq02ah07p75uwq03bo",
+      "visible_initial_text_characters": 88,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/High%20level%20Pub_Sub%20and%20Managed%20Kafka%20architecture_Concept%20mapping%20%20(7).svg"
+      ]
+    },
+    {
+      "block_id": "cmehonnz2006a07er7h8mdp28",
+      "visible_initial_text_characters": 322,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmejign6u008c07kmgwb963zg",
+      "visible_initial_text_characters": 151,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmejign6u008d07km69ejcne9",
+      "visible_initial_text_characters": 128,
+      "quiz_like_block": false,
+      "controls_detected": 5,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/T-STREAM-I_M3_Video%203_%20Pub_Sub%20and%20Agent%20Platform%20v3.0.1.png"
+      ]
+    },
+    {
+      "block_id": "cmf1irhtl077o07ix6x6pb7j2",
+      "visible_initial_text_characters": 177,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf1irhtm077p07ix6bnwb3r6",
+      "visible_initial_text_characters": 132,
+      "quiz_like_block": false,
+      "controls_detected": 5,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/T-STREAM-I_M3_Video%204_%20Managed%20Service%20for%20Apache%20Kafka%20and%20Agent%20Platform%20v3.0.1.png"
+      ]
+    },
+    {
+      "block_id": "cmfvesunt001q07fegyb7hajo",
+      "visible_initial_text_characters": 13,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfvekxmw00hz347hwg5f569k",
+      "visible_initial_text_characters": 999,
+      "quiz_like_block": true,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [],
+      "note": "No se pulsa ningún control de evaluación."
+    },
+    {
+      "block_id": "cmfm27hsd005c07ctdpb1h0ec",
+      "visible_initial_text_characters": 244,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfx14rs8000007edf444fgfo",
+      "visible_initial_text_characters": 341,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfx13w2k000107bjhnm5akog",
+      "visible_initial_text_characters": 388,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfvn9hpu008207htdat1dh7g",
+      "visible_initial_text_characters": 0,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/Divider_3d_shapes.png"
+      ]
+    }
+  ],
+  "limitations": [],
+  "verified_full_coverage": false,
+  "note": "Verificación de ruta Rise y observaciones visibles, no garantía de cobertura exhaustiva."
+}

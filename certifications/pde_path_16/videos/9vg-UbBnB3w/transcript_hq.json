@@ -1,0 +1,595 @@
+{
+  "language": "en",
+  "language_probability": 0.9982364177703857,
+  "segments": [
+    {
+      "text": "In this video we will look at disaster recovery methods with Dataflow.",
+      "start": 0.56,
+      "duration": 3.68,
+      "avg_logprob": -0.0927,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "These methods only apply to streaming pipelines.",
+      "start": 4.8,
+      "duration": 2.48,
+      "avg_logprob": -0.0927,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "Data is your most prized asset, which is why it is essential to have a disaster recovery",
+      "start": 8.0,
+      "duration": 5.12,
+      "avg_logprob": -0.0927,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "strategy in place for your production systems. One way is to take snapshots of your data source.",
+      "start": 13.12,
+      "duration": 6.0,
+      "avg_logprob": -0.0927,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "This capability is supported in many popular relational databases and data warehouses,",
+      "start": 19.12,
+      "duration": 4.72,
+      "avg_logprob": -0.0927,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "but what if you are using a messaging application? PubSub offers this capability.",
+      "start": 23.84,
+      "duration": 5.6,
+      "avg_logprob": -0.0927,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "You can implement a disaster recovery strategies with two features,",
+      "start": 29.44,
+      "duration": 3.92,
+      "avg_logprob": -0.1153,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "PubSub Snapshots, which allows you to capture the message acknowledgement state of a subscription,",
+      "start": 33.36,
+      "duration": 5.44,
+      "avg_logprob": -0.1153,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "and PubSub SIG, which allows you to alter the acknowledgement state of messages in bulk.",
+      "start": 38.8,
+      "duration": 5.28,
+      "avg_logprob": -0.1153,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "If you are using this strategy, you will have to reprocess messages in the event of a pipeline",
+      "start": 44.64,
+      "duration": 5.04,
+      "avg_logprob": -0.1153,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "failure. This means you will have to consider how to reconcile this in your data sync and",
+      "start": 49.68,
+      "duration": 5.44,
+      "avg_logprob": -0.1153,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "duplicate some records that have been written twice. Let's go over what we need to do to use",
+      "start": 55.12,
+      "duration": 5.6,
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.009
+    },
+    {
+      "text": "PubSub Snapshot to support our disaster recovery requirements. First, you should take snapshots of",
+      "start": 60.72,
+      "duration": 6.32,
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.009
+    },
+    {
+      "text": "the PubSub subscription. To do this, you can use the command line interface, CLI in short,",
+      "start": 67.04,
+      "duration": 5.6,
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.009
+    },
+    {
+      "text": "or the cloud console. After your PubSub snapshot has been created, you can stop and drain your",
+      "start": 72.64,
+      "duration": 6.24,
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.009
+    },
+    {
+      "text": "dataflow pipeline. You can do this using the command line interface or in the job details",
+      "start": 78.88,
+      "duration": 5.2,
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.009
+    },
+    {
+      "text": "page of the Dataflow UI. Once your pipeline has stopped processing messages, you can use",
+      "start": 84.08,
+      "duration": 5.6,
+      "avg_logprob": -0.0966,
+      "no_speech_prob": 0.012
+    },
+    {
+      "text": "PubSub's SIG functionality to revert the acknowledgement of messages in your subscription.",
+      "start": 89.68,
+      "duration": 4.72,
+      "avg_logprob": -0.0966,
+      "no_speech_prob": 0.012
+    },
+    {
+      "text": "Again, you can achieve this using the command line tool. Finally, you are ready to resubmit",
+      "start": 95.2,
+      "duration": 5.36,
+      "avg_logprob": -0.0966,
+      "no_speech_prob": 0.012
+    },
+    {
+      "text": "your pipeline. You can launch your pipeline using any of the ways that you use to deploy",
+      "start": 100.56,
+      "duration": 4.72,
+      "avg_logprob": -0.0966,
+      "no_speech_prob": 0.012
+    },
+    {
+      "text": "your Dataflow job, either directly from the development environment or by using the command",
+      "start": 105.28,
+      "duration": 5.36,
+      "avg_logprob": -0.0966,
+      "no_speech_prob": 0.012
+    },
+    {
+      "text": "line tool to launch a template. The example on this slide shows a sample command for a templated",
+      "start": 110.64,
+      "duration": 5.52,
+      "avg_logprob": -0.0718,
+      "no_speech_prob": 0.0203
+    },
+    {
+      "text": "job that has been launched with the command line interface. An important caveat to consider is that",
+      "start": 116.16,
+      "duration": 5.6,
+      "avg_logprob": -0.0718,
+      "no_speech_prob": 0.0203
+    },
+    {
+      "text": "PubSub messages have a maximum data retention of seven days. This means that after seven days,",
+      "start": 121.76,
+      "duration": 6.16,
+      "avg_logprob": -0.0718,
+      "no_speech_prob": 0.0203
+    },
+    {
+      "text": "a PubSub snapshot no longer has any use for your stream processing. If you choose to use PubSub",
+      "start": 127.92,
+      "duration": 5.6,
+      "avg_logprob": -0.0718,
+      "no_speech_prob": 0.0203
+    },
+    {
+      "text": "snapshots for your disaster recovery, we recommend that you take snapshots weekly, at a minimum,",
+      "start": 133.52,
+      "duration": 5.44,
+      "avg_logprob": -0.0718,
+      "no_speech_prob": 0.0203
+    },
+    {
+      "text": "to ensure that you do not lose any data in the event of a pipeline failure.",
+      "start": 138.96,
+      "duration": 4.16,
+      "avg_logprob": -0.0906,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "Using PubSub Snapshots in conjunction with SIG is a good starting point.",
+      "start": 144.16,
+      "duration": 4.56,
+      "avg_logprob": -0.0906,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "But when you are using PubSub and Dataflow for your streaming analytics,",
+      "start": 148.72,
+      "duration": 3.6,
+      "avg_logprob": -0.0906,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "there are important things to consider.",
+      "start": 152.32,
+      "duration": 1.76,
+      "avg_logprob": -0.0906,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "When you use PubSub SIG to restart your data pipeline from a PubSub Snapshot,",
+      "start": 155.52,
+      "duration": 4.4,
+      "avg_logprob": -0.0906,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "messages will be reprocessed.",
+      "start": 160.48,
+      "duration": 1.92,
+      "avg_logprob": -0.0906,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "This creates a few challenges.",
+      "start": 162.96,
+      "duration": 1.6,
+      "avg_logprob": -0.0906,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "First, you might observe duplicate records in your sync.",
+      "start": 165.12,
+      "duration": 2.64,
+      "avg_logprob": -0.0906,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "The amount of duplication depends on how many messages were processed between the time of when",
+      "start": 168.4,
+      "duration": 4.72,
+      "avg_logprob": -0.1187,
+      "no_speech_prob": 0.0299
+    },
+    {
+      "text": "the snapshot was taken and the time the project line was terminated. In addition to that, data",
+      "start": 173.12,
+      "duration": 6.48,
+      "avg_logprob": -0.1187,
+      "no_speech_prob": 0.0299
+    },
+    {
+      "text": "that has been read by your pipeline but yet to be processed and written to sync will need to be",
+      "start": 179.6,
+      "duration": 4.48,
+      "avg_logprob": -0.1187,
+      "no_speech_prob": 0.0299
+    },
+    {
+      "text": "processed over again. Remember that Dataflow acknowledges a message from PubSub when it has",
+      "start": 184.08,
+      "duration": 5.92,
+      "avg_logprob": -0.1187,
+      "no_speech_prob": 0.0299
+    },
+    {
+      "text": "read the message, not when the record has been written to the sync. This presents a challenge",
+      "start": 190.0,
+      "duration": 5.68,
+      "avg_logprob": -0.1187,
+      "no_speech_prob": 0.0299
+    },
+    {
+      "text": "for pipelines with complex transformation logic. For example, if your pipeline is processing",
+      "start": 195.68,
+      "duration": 6.08,
+      "avg_logprob": -0.0544,
+      "no_speech_prob": 0.005
+    },
+    {
+      "text": "millions of messages per second and goes through multiple processing steps,",
+      "start": 201.76,
+      "duration": 4.48,
+      "avg_logprob": -0.0544,
+      "no_speech_prob": 0.005
+    },
+    {
+      "text": "having to reprocess the data represents a significant amount of lost compute.",
+      "start": 206.24,
+      "duration": 4.56,
+      "avg_logprob": -0.0544,
+      "no_speech_prob": 0.005
+    },
+    {
+      "text": "Lastly, if your pipeline has implemented exactly once processing,",
+      "start": 212.08,
+      "duration": 4.16,
+      "avg_logprob": -0.0544,
+      "no_speech_prob": 0.005
+    },
+    {
+      "text": "windowing logic will be interrupted when you drain and restart your pipeline.",
+      "start": 216.24,
+      "duration": 3.92,
+      "avg_logprob": -0.0544,
+      "no_speech_prob": 0.005
+    },
+    {
+      "text": "Since you have to lose the buffered state when you drain your pipeline,",
+      "start": 220.8,
+      "duration": 3.28,
+      "avg_logprob": -0.0544,
+      "no_speech_prob": 0.005
+    },
+    {
+      "text": "you must conduct a tedious reconciliation exercise if exactly once processing is a",
+      "start": 224.08,
+      "duration": 4.88,
+      "avg_logprob": -0.0869,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "requirement for your use case. Luckily, Dataflow also has snapshot capabilities.",
+      "start": 228.96,
+      "duration": 6.56,
+      "avg_logprob": -0.0869,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "If you recall, we introduced Dataflow Snapshots as a useful tool for testing and rolling back",
+      "start": 235.52,
+      "duration": 4.96,
+      "avg_logprob": -0.0869,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "updates to streaming pipelines in our Testing and CI-CD module.",
+      "start": 240.48,
+      "duration": 3.68,
+      "avg_logprob": -0.0869,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "Dataflow Snapshots can also be used over disaster recovery scenarios.",
+      "start": 244.16,
+      "duration": 3.76,
+      "avg_logprob": -0.0869,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "Since Dataflow Snapshots save streaming pipeline state, we can restart a pipeline without",
+      "start": 248.48,
+      "duration": 4.24,
+      "avg_logprob": -0.0869,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "with processing and flight data. This saves you money whenever you have to restart your pipeline.",
+      "start": 252.72,
+      "duration": 4.96,
+      "avg_logprob": -0.1121,
+      "no_speech_prob": 0.006
+    },
+    {
+      "text": "Moreover, you can restore your pipeline much faster than using the PubSub snapshots in",
+      "start": 258.64,
+      "duration": 4.8,
+      "avg_logprob": -0.1121,
+      "no_speech_prob": 0.006
+    },
+    {
+      "text": "SIG Strategy. This ensures that you have minimal downtime. Datablo snapshots can be created with",
+      "start": 263.44,
+      "duration": 7.04,
+      "avg_logprob": -0.1121,
+      "no_speech_prob": 0.006
+    },
+    {
+      "text": "a corresponding PubSub source snapshot. This helps you coordinate the snapshot of your pipeline with",
+      "start": 270.48,
+      "duration": 5.76,
+      "avg_logprob": -0.1121,
+      "no_speech_prob": 0.006
+    },
+    {
+      "text": "your source. In other words, you can pick up your processing where you left off when you restarted",
+      "start": 276.24,
+      "duration": 5.36,
+      "avg_logprob": -0.1121,
+      "no_speech_prob": 0.006
+    },
+    {
+      "text": "the pipeline. This saves you the hassle of having to manage PubSub snapshots.",
+      "start": 281.6,
+      "duration": 4.48,
+      "avg_logprob": -0.0814,
+      "no_speech_prob": 0.0136
+    },
+    {
+      "text": "Let's take a look at how we can use Dataflow snapshots for disaster recovery scenarios.",
+      "start": 287.12,
+      "duration": 4.8,
+      "avg_logprob": -0.0814,
+      "no_speech_prob": 0.0136
+    },
+    {
+      "text": "Our first step involves creating the snapshot of the Dataflow pipeline.",
+      "start": 291.92,
+      "duration": 3.92,
+      "avg_logprob": -0.0814,
+      "no_speech_prob": 0.0136
+    },
+    {
+      "text": "We can do this directly in the UI with the create snapshot button in the menu bar.",
+      "start": 295.84,
+      "duration": 4.64,
+      "avg_logprob": -0.0814,
+      "no_speech_prob": 0.0136
+    },
+    {
+      "text": "You will be prompted to create a snapshot with or without sources.",
+      "start": 300.48,
+      "duration": 4.08,
+      "avg_logprob": -0.0814,
+      "no_speech_prob": 0.0136
+    },
+    {
+      "text": "If your pipeline is using PubSub, we recommend that you select the with sources option.",
+      "start": 304.56,
+      "duration": 4.64,
+      "avg_logprob": -0.0814,
+      "no_speech_prob": 0.0136
+    },
+    {
+      "text": "you can also create a snapshot using the command line interface",
+      "start": 309.2,
+      "duration": 4.56,
+      "avg_logprob": -0.0641,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "next we need to stop and drain your dataflow pipeline",
+      "start": 313.76,
+      "duration": 3.2,
+      "avg_logprob": -0.0641,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "this is also possible in both the ui and using the command line interface",
+      "start": 316.96,
+      "duration": 5.12,
+      "avg_logprob": -0.0641,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "lastly we create a new job from the snapshot",
+      "start": 322.08,
+      "duration": 3.28,
+      "avg_logprob": -0.0641,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "this is accomplished by passing in the snapshot id",
+      "start": 325.36,
+      "duration": 3.04,
+      "avg_logprob": -0.0641,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "into a parameter when you deploy your job from your deployment environment",
+      "start": 328.4,
+      "duration": 5.12,
+      "avg_logprob": -0.0641,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "since dataflow snapshots like its pub sub counterpart has a maximum retention",
+      "start": 333.52,
+      "duration": 4.32,
+      "avg_logprob": -0.0641,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "of seven days, we recommend scheduling a coordinated Dataflow and PubSub snapshot at least once",
+      "start": 337.84,
+      "duration": 5.94,
+      "avg_logprob": -0.1113,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "a week.",
+      "start": 343.78,
+      "duration": 1.54,
+      "avg_logprob": -0.1113,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "This means that if your pipeline goes down, you have a point in time in the past seven",
+      "start": 345.32,
+      "duration": 4.52,
+      "avg_logprob": -0.1113,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "days from which you can restart processing, ensuring you can almost always avoid any data",
+      "start": 349.84,
+      "duration": 4.94,
+      "avg_logprob": -0.1113,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "loss scenario.",
+      "start": 354.78,
+      "duration": 2.14,
+      "avg_logprob": -0.1113,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "You can use Cloud Composer or Cloud Scheduler to schedule this weekly snapshot.",
+      "start": 356.92,
+      "duration": 5.36,
+      "avg_logprob": -0.1113,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "Snapshots are located in the region of their origin job.",
+      "start": 362.28,
+      "duration": 3.24,
+      "avg_logprob": -0.1113,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "create a job from a snapshot you must launch the job in the same region. This is useful for zonal",
+      "start": 365.52,
+      "duration": 5.6,
+      "avg_logprob": -0.0597,
+      "no_speech_prob": 0.0096
+    },
+    {
+      "text": "outages. If a zone goes down you can relaunch the job from a snapshot in a different zone in the",
+      "start": 371.12,
+      "duration": 4.88,
+      "avg_logprob": -0.0597,
+      "no_speech_prob": 0.0096
+    },
+    {
+      "text": "same region. This protects your workloads against zonal outages. However, dataflow snapshots cannot",
+      "start": 376.0,
+      "duration": 7.68,
+      "avg_logprob": -0.0597,
+      "no_speech_prob": 0.0096
+    },
+    {
+      "text": "help you migrate in a different region in the event of a regional outage. The best action to",
+      "start": 383.68,
+      "duration": 5.52,
+      "avg_logprob": -0.0597,
+      "no_speech_prob": 0.0096
+    },
+    {
+      "text": "take in that event is to wait for the region to come back online or to relaunch the job in a new",
+      "start": 389.2,
+      "duration": 5.12,
+      "avg_logprob": -0.0597,
+      "no_speech_prob": 0.0096
+    },
+    {
+      "text": "region without a snapshot if you've taken a snapshot though you",
+      "start": 394.32,
+      "duration": 3.52,
+      "avg_logprob": -0.2446,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "can ensure that your data is not lost",
+      "start": 397.84,
+      "duration": 3.84,
+      "avg_logprob": -0.2446,
+      "no_speech_prob": 0.0066
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

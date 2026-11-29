@@ -1,0 +1,22 @@
+[0.1s] We have reached the final section of our module, Google Provided Templates.
+[5.0s] Google readily provides a large collection of templates to data flow users.
+[9.1s] The good news is that you can use them without writing a single line of code.
+[14.1s] These templates can be used for transferring data between different systems.
+[19.1s] You can also add simple transformations through a JavaScript user defined function.
+[24.1s] Google has also open sourced all the templates with the full code available on GitHub.
+[30.1s] This repository also serves as a starting point for data flow developers to learn best practices for writing and testing beam pipelines.
+[39.0s] With active community support, we encourage you to contribute either new templates or enhancements to existing templates.
+[49.0s] Similar to user developed templates, Google provided templates can be launched through console, gcloud, REST API or scheduler.
+[59.0s] You can create a job using one of the templates by clicking on create job from template option on the data flow job screen.
+[69.0s] Choose the appropriate template, provide the pipeline options and run the job.
+[83.3s] You can also find usage instructions in the information pane on the right hand side by clicking on open tutorial.
+[91.3s] When you select a template, you can also view the graph on the right hand side for all classic templates.
+[101.4s] For flex templates, the graph is not rendered as the final graph might change based on the user options.
+[108.4s] Based on whether graph is displayed or not, you can also determine if the template is a classic template or a flex template.
+[116.4s] Google provided templates are classified into streaming, batch and utility templates.
+[122.4s] The list provided here represents a sample of available templates.
+[127.4s] Some of the popular streaming templates are PubSubto BigQuery and data masking using DLP.
+[135.4s] Whereas in batch, the templates like BigQuery export to parquet and Spanner export to cloud storage are widely used.
+[143.4s] Utility templates like streaming data generator are helpful to generate synthetic records used during proof of concept or for evaluating performance benchmarks.
+[155.4s] You reached the end of flex templates module.
+[159.4s] Now you are ready to convert any data flow pipeline into a flex template and share with others.

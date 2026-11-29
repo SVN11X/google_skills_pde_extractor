@@ -1,0 +1,518 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Hi there, Heather again.",
+      "start": 8.62,
+      "duration": 1.8800000000000008
+    },
+    {
+      "text": "Hi, I'm Priyanka.",
+      "start": 10.5,
+      "duration": 1.4000000000000004
+    },
+    {
+      "text": "You've probably seen me on GCP Live YouTube series.",
+      "start": 11.9,
+      "duration": 3.08
+    },
+    {
+      "text": "I'm also a customer engineer here at Google.",
+      "start": 14.98,
+      "duration": 2.3599999999999994
+    },
+    {
+      "text": "As a CE, I help companies understand their big data.",
+      "start": 17.34,
+      "duration": 3.3999999999999986
+    },
+    {
+      "text": "Having access to big data adds no value",
+      "start": 20.74,
+      "duration": 2.6800000000000033
+    },
+    {
+      "text": "unless there's a way to use it.",
+      "start": 23.42,
+      "duration": 1.7199999999999989
+    },
+    {
+      "text": "That's right.",
+      "start": 25.14,
+      "duration": 0.879999999999999
+    },
+    {
+      "text": "Big data requires a way to perform big queries,",
+      "start": 26.02,
+      "duration": 3.0
+    },
+    {
+      "text": "which brings us to the topic of today's episode,",
+      "start": 29.02,
+      "duration": 2.120000000000001
+    },
+    {
+      "text": "Google BigQuery.",
+      "start": 31.14,
+      "duration": 6.479999999999997
+    },
+    {
+      "text": "Today's data is complex.",
+      "start": 37.62,
+      "duration": 1.8400000000000034
+    },
+    {
+      "text": "And handling it requires a massive investment",
+      "start": 39.46,
+      "duration": 2.3999999999999986
+    },
+    {
+      "text": "in system architecture and hardware.",
+      "start": 41.86,
+      "duration": 2.520000000000003
+    },
+    {
+      "text": "It doesn't end there, though.",
+      "start": 44.38,
+      "duration": 1.6400000000000006
+    },
+    {
+      "text": "You need strategies for scalability.",
+      "start": 46.02,
+      "duration": 2.719999999999999
+    },
+    {
+      "text": "Then it needs to be managed and maintained.",
+      "start": 48.74,
+      "duration": 3.039999999999999
+    },
+    {
+      "text": "The result?",
+      "start": 51.78,
+      "duration": 0.8799999999999955
+    },
+    {
+      "text": "A system where queries can still take minutes to hours",
+      "start": 52.66,
+      "duration": 3.6000000000000014
+    },
+    {
+      "text": "to run.",
+      "start": 56.26,
+      "duration": 0.8000000000000043
+    },
+    {
+      "text": "But what's more important, developing the infrastructure",
+      "start": 57.06,
+      "duration": 2.479999999999997
+    },
+    {
+      "text": "or finding insights from your data?",
+      "start": 59.54,
+      "duration": 2.3999999999999986
+    },
+    {
+      "text": "Well, this is where Google BigQuery comes in.",
+      "start": 61.94,
+      "duration": 2.4399999999999977
+    },
+    {
+      "text": "It's a fully managed, massive-scale, low-cost,",
+      "start": 64.38,
+      "duration": 3.480000000000004
+    },
+    {
+      "text": "enterprise data warehouse running on top of Google's",
+      "start": 67.86,
+      "duration": 3.280000000000001
+    },
+    {
+      "text": "proven compute, storage, and networking infrastructure.",
+      "start": 71.14,
+      "duration": 3.760000000000005
+    },
+    {
+      "text": "So by replacing the typical hardware setup",
+      "start": 74.9,
+      "duration": 2.319999999999993
+    },
+    {
+      "text": "for a traditional data warehouse with a BigQuery service,",
+      "start": 77.22,
+      "duration": 3.280000000000001
+    },
+    {
+      "text": "there's no infrastructure to manage,",
+      "start": 80.5,
+      "duration": 1.7199999999999989
+    },
+    {
+      "text": "no database and administrator.",
+      "start": 82.22,
+      "duration": 2.1200000000000045
+    },
+    {
+      "text": "And you can focus on analyzing data",
+      "start": 84.34,
+      "duration": 1.759999999999991
+    },
+    {
+      "text": "to find meaningful insights using familiar SQL.",
+      "start": 86.1,
+      "duration": 3.8000000000000114
+    },
+    {
+      "text": "BigQuery can serve as a collective home",
+      "start": 89.9,
+      "duration": 6.599999999999994
+    },
+    {
+      "text": "for all analytical data in your organization.",
+      "start": 96.5,
+      "duration": 3.4000000000000057
+    },
+    {
+      "text": "BigQuery is fantastic for running ad hoc queries",
+      "start": 99.9,
+      "duration": 3.1999999999999886
+    },
+    {
+      "text": "and aggregating queries across extremely large data sets.",
+      "start": 103.14,
+      "duration": 3.760000000000005
+    },
+    {
+      "text": "And it's really fast.",
+      "start": 106.9,
+      "duration": 1.1599999999999966
+    },
+    {
+      "text": "It can scan terabytes in seconds and petabytes in minutes.",
+      "start": 108.06,
+      "duration": 3.8400000000000034
+    },
+    {
+      "text": "This makes interactive self-service exploration",
+      "start": 111.9,
+      "duration": 2.5999999999999943
+    },
+    {
+      "text": "of massive data sets viable, which",
+      "start": 114.5,
+      "duration": 2.4000000000000057
+    },
+    {
+      "text": "means better analysis, more creativity,",
+      "start": 116.9,
+      "duration": 2.6400000000000006
+    },
+    {
+      "text": "and you can drive more interesting insights from your data.",
+      "start": 119.54,
+      "duration": 3.0799999999999983
+    },
+    {
+      "text": "BigQuery does not replace every enterprise data store,",
+      "start": 122.62,
+      "duration": 3.319999999999993
+    },
+    {
+      "text": "though.",
+      "start": 125.94,
+      "duration": 0.519999999999996
+    },
+    {
+      "text": "For instance, it's not an online transaction processing",
+      "start": 126.46,
+      "duration": 3.160000000000011
+    },
+    {
+      "text": "system.",
+      "start": 129.62,
+      "duration": 0.799999999999983
+    },
+    {
+      "text": "And it's not geared towards applying changes as they happen.",
+      "start": 130.42,
+      "duration": 4.0800000000000125
+    },
+    {
+      "text": "Since BigQuery is a self-contained cloud-based solution,",
+      "start": 134.5,
+      "duration": 3.4000000000000057
+    },
+    {
+      "text": "it's also not an on-premise solution.",
+      "start": 137.9,
+      "duration": 7.269999999999982
+    },
+    {
+      "text": "Query and storage resources are allocated dynamically",
+      "start": 145.17,
+      "duration": 3.0
+    },
+    {
+      "text": "based on your usage patterns.",
+      "start": 148.17,
+      "duration": 1.8000000000000114
+    },
+    {
+      "text": "Got a really big query?",
+      "start": 149.97,
+      "duration": 1.3600000000000136
+    },
+    {
+      "text": "BigQuery scales for you using the processing power",
+      "start": 151.33,
+      "duration": 2.719999999999999
+    },
+    {
+      "text": "of Google's infrastructure.",
+      "start": 154.05,
+      "duration": 2.1999999999999886
+    },
+    {
+      "text": "Sharing and collaboration are easy.",
+      "start": 156.25,
+      "duration": 2.4799999999999898
+    },
+    {
+      "text": "You can control access to both the project and your data",
+      "start": 158.73,
+      "duration": 3.5600000000000023
+    },
+    {
+      "text": "based on your business needs, such",
+      "start": 162.29,
+      "duration": 1.960000000000008
+    },
+    {
+      "text": "as giving others the ability to view or query your data.",
+      "start": 164.25,
+      "duration": 4.159999999999997
+    },
+    {
+      "text": "And because you can use standard SQL queries,",
+      "start": 168.41,
+      "duration": 2.8000000000000114
+    },
+    {
+      "text": "anyone can get involved.",
+      "start": 171.21,
+      "duration": 1.9599999999999795
+    },
+    {
+      "text": "Replicating data across multiple geographies",
+      "start": 173.17,
+      "duration": 2.5200000000000102
+    },
+    {
+      "text": "ensures a 99.9% SLA.",
+      "start": 175.69,
+      "duration": 3.1200000000000045
+    },
+    {
+      "text": "You're always going to be able to access your data,",
+      "start": 178.81,
+      "duration": 2.039999999999992
+    },
+    {
+      "text": "and you won't lose your data.",
+      "start": 180.85,
+      "duration": 1.8000000000000114
+    },
+    {
+      "text": "BigQuery also encrypts all data at rest",
+      "start": 182.65,
+      "duration": 2.719999999999999
+    },
+    {
+      "text": "and in transit by default.",
+      "start": 185.37,
+      "duration": 2.240000000000009
+    },
+    {
+      "text": "In terms of pricing, BigQuery separates",
+      "start": 187.61,
+      "duration": 2.3999999999999773
+    },
+    {
+      "text": "the concepts of storage and compute.",
+      "start": 190.01,
+      "duration": 2.5600000000000023
+    },
+    {
+      "text": "This allows you to scale and pay for each independently.",
+      "start": 192.57,
+      "duration": 3.920000000000016
+    },
+    {
+      "text": "You can either choose a pay-as-you-go model",
+      "start": 196.49,
+      "duration": 2.759999999999991
+    },
+    {
+      "text": "or a flat rate monthly price.",
+      "start": 199.25,
+      "duration": 7.530000000000001
+    },
+    {
+      "text": "Now the fun part, Quiklabs.",
+      "start": 206.78,
+      "duration": 2.039999999999992
+    },
+    {
+      "text": "You can check out the links to start the Quiklabs",
+      "start": 208.82,
+      "duration": 2.240000000000009
+    },
+    {
+      "text": "yourself here.",
+      "start": 211.06,
+      "duration": 1.3599999999999852
+    },
+    {
+      "text": "These laps provide an introductory vox",
+      "start": 212.42,
+      "duration": 2.0800000000000125
+    },
+    {
+      "text": "through of how to load and query data",
+      "start": 214.5,
+      "duration": 2.280000000000001
+    },
+    {
+      "text": "using both BigQuery WebUI and the command line tool.",
+      "start": 216.78,
+      "duration": 4.0
+    },
+    {
+      "text": "Keep in mind that these labs will take about 30 minutes",
+      "start": 220.78,
+      "duration": 3.319999999999993
+    },
+    {
+      "text": "each to complete.",
+      "start": 224.1,
+      "duration": 1.7199999999999989
+    },
+    {
+      "text": "At this point in the lab, we've loaded a custom data set",
+      "start": 225.82,
+      "duration": 2.8000000000000114
+    },
+    {
+      "text": "into the new table.",
+      "start": 228.62,
+      "duration": 1.240000000000009
+    },
+    {
+      "text": "We're going to preview the table and query the custom data set.",
+      "start": 229.86,
+      "duration": 3.839999999999975
+    },
+    {
+      "text": "Locate the table in BigQuery.",
+      "start": 233.7,
+      "duration": 2.480000000000018
+    },
+    {
+      "text": "Open the table and click Preview to view the data.",
+      "start": 236.18,
+      "duration": 3.5999999999999943
+    },
+    {
+      "text": "Click Compose Query.",
+      "start": 239.78,
+      "duration": 2.039999999999992
+    },
+    {
+      "text": "Query the baby names data set.",
+      "start": 241.82,
+      "duration": 2.680000000000007
+    },
+    {
+      "text": "In this demo, the query displays the top five boy",
+      "start": 244.5,
+      "duration": 2.759999999999991
+    },
+    {
+      "text": "names for 2014.",
+      "start": 247.26,
+      "duration": 2.920000000000016
+    },
+    {
+      "text": "Well, that's all the time we have for today.",
+      "start": 250.18,
+      "duration": 2.1200000000000045
+    },
+    {
+      "text": "We hope you enjoyed this episode on BigQuery.",
+      "start": 252.3,
+      "duration": 2.4399999999999977
+    },
+    {
+      "text": "That's right.",
+      "start": 254.74,
+      "duration": 0.7199999999999989
+    },
+    {
+      "text": "Don't forget to keep visiting our on-air webinar series,",
+      "start": 255.46,
+      "duration": 3.119999999999976
+    },
+    {
+      "text": "Quiklabs, and our blogs.",
+      "start": 258.58,
+      "duration": 2.0400000000000205
+    },
+    {
+      "text": "All the links are below.",
+      "start": 260.62,
+      "duration": 1.7199999999999704
+    },
+    {
+      "text": "You can learn more about BigQuery through our Google Cloud",
+      "start": 262.34,
+      "duration": 2.5200000000000387
+    },
+    {
+      "text": "on demand courses on Coursera.",
+      "start": 264.86,
+      "duration": 2.079999999999984
+    },
+    {
+      "text": "Thanks for watching, and we'll see you soon.",
+      "start": 266.94,
+      "duration": 2.8000000000000114
+    },
+    {
+      "text": "In case you missed it, be sure to check out last week's",
+      "start": 269.74,
+      "duration": 2.0399999999999636
+    },
+    {
+      "text": "episode where we discuss Google Cloud Storage.",
+      "start": 271.78,
+      "duration": 2.1200000000000045
+    },
+    {
+      "text": "You get to walk through a Quiklab",
+      "start": 273.9,
+      "duration": 1.4399999999999977
+    },
+    {
+      "text": "on creating and managing storage buckets.",
+      "start": 275.34,
+      "duration": 2.160000000000025
+    },
+    {
+      "text": "Give it a shot.",
+      "start": 277.5,
+      "duration": 1.759999999999991
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

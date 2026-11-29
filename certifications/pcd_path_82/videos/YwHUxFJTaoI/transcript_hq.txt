@@ -1,0 +1,76 @@
+[0.1s] now that you understand the basics of service choreography and orchestration
+[4.2s] we will discuss how you can choreograph services in google cloud pubsub is one of the services on
+[10.3s] google cloud that can be used to choreograph services pubsub is a fully managed real-time
+[16.0s] messaging service that lets you send and receive messages between independent services or
+[21.6s] applications a publisher sends a message to a pubsub topic this publisher is often a custom
+[28.2s] built application but it could also be a google service the message is stored within pubsub
+[34.5s] and then delivered to the message queue for each subscriber for the topic each pubsub subscriber
+[40.7s] then receives the message a subscriber with a pull subscription would occasionally pull for messages
+[46.9s] that have been sent to the topic a push subscription would cause the message to
+[51.8s] be automatically sent to a configured endpoint for the subscription the subscriber would then
+[57.8s] acknowledge the message. Acknowledging a message removes it from the queue. The
+[63.3s] deletion of the queued message follows handling of the message, which guarantees
+[67.6s] that a message will be handled at least once. Here is an example of using PubSub
+[73.1s] to connect services and build an application. This diagram shows an image
+[78.2s] resizing application. A PubSub topic is created for image uploads. A specific
+[84.6s] cloud storage bucket is configured to send a PubSub message to that topic when a new
+[89.4s] image is received.
+[91.4s] When the mobile device application uploads a new image to the image uploads bucket, a
+[96.2s] PubSub message is automatically sent to PubSub.
+[99.8s] This message is then forwarded to the two subscribers, the resizing service and the
+[105.2s] upload confirm application.
+[107.6s] The upload confirm application updates Firestore, storing the fact that the image upload completed
+[112.8s] successfully.
+[114.1s] The resizing service resizes the image, storing it in the resized image bucket, and also updating
+[120.8s] Firestore with the status.
+[123.3s] The application can track status updates in Firestore using Firebase real-time database
+[128.7s] updates.
+[129.7s] Each of the Cloud Run services can remain fairly simple, with PubSub initiating processing
+[135.4s] when there's an image to act upon.
+[138.2s] Event Arc is Google Cloud's fully managed eventing system that makes building event-driven
+[142.7s] applications easy.
+[145.3s] EventArc supports many Google Cloud products as event sources.
+[149.2s] For some Google Cloud services, the source can directly send events to EventArc.
+[154.3s] For Google services or event types that do not support direct access, EventArc can seamlessly
+[159.7s] use Cloud Audit Logs entries to generate events.
+[163.8s] Third-party providers can also utilize the EventArc API to create events.
+[169.2s] don't need to write code to parse audit logs or poll for events.
+[174.4s] PubSub messages to specified topics may also be used as event sources.
+[178.6s] This integration allows custom applications to send events.
+[182.7s] An event trigger is a rule-based filter to route specific event types from a particular
+[188.1s] event source to specified event consumers or targets.
+[193.4s] EventArc uses PubSub as its transport layer due to its superior reliability and observability.
+[199.9s] EventArc automatically creates and manages PubSub topics and subscriptions to facilitate
+[205.0s] event delivery.
+[207.0s] Your applications only need to accept HTTP requests that are automatically sent by EventArc.
+[213.5s] Applications do not need to use PubSub directly.
+[217.1s] Events are delivered to targets using the standard CNCF cloud events format, regardless
+[222.5s] of event source.
+[224.6s] Whenever you create a trigger, you can see the format and fields that will be used for
+[228.5s] that specific event.
+[231.4s] The Cloud Events format used by Event Arc specifies a common metadata format for describing
+[236.9s] event data, providing interoperability across services, platforms, and systems.
+[243.1s] Publishers of events historically tended to use their own formats for their events.
+[247.9s] By standardizing on a specific format, Cloud Events allows developers to use the same event
+[253.2s] handling logic in their code, regardless of the source or type of the event.
+[258.0s] Cloud Events provides SDKs for many of the common programming languages in use today,
+[263.5s] like Python, JavaScript, Java, Go, C Sharp, Ruby, and PHP.
+[270.6s] Developers can use these SDKs to easily parse incoming events, increasing code portability
+[275.8s] and developer productivity.
+[278.8s] EventArc is an abstraction layer on top of PubSub
+[282.0s] that provides some significant benefits when designing
+[284.7s] an event-driven application.
+[286.7s] EventArc can use many built-in services
+[288.7s] as a source for events.
+[290.8s] EventArc makes it easy to detect changes
+[293.1s] within many Google Cloud services and third-party applications
+[296.8s] and automatically trigger code to run
+[298.7s] in response to those changes.
+[301.0s] EventArc provides a simple rule-based interface
+[303.8s] to select the source, filter, and destination of a trigger.
+[308.3s] With PubSub, you must write code to ingest events
+[311.3s] and manage topics and subscriptions.
+[313.8s] Finally, you should use EventArc
+[315.3s] when you want a standardized event format.
+[317.8s] By using the standard Cloud Events format,
+[320.1s] you can use Cloud Event SDKs to create and consume events.

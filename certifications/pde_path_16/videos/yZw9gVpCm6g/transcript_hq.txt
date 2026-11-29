@@ -1,0 +1,27 @@
+[0.4s] In this video we look at cross-language transforms. With the language-agnostic
+[4.7s] representation of pipelines and the possibility to specify the environment of each operation,
+[10.1s] you are no longer limited to a single language in a given pipeline. Portability makes it possible
+[17.2s] for you to run multi-language pipelines that leverage the respective benefits of the individual
+[22.1s] SDKs. For example, you can now write a Python pipeline while using IEO connectors that were
+[28.5s] are only available in Java.
+[30.6s] Or if you want to use a TensorFlow extended block
+[33.6s] of code for a machine learning model in your Java pipeline,
+[36.5s] you can now use a cross-language transform.
+[39.7s] Let's go through an example together.
+[41.9s] The code you see represents a part of a Python streaming
+[44.8s] pipeline.
+[45.8s] The read from Kafka transform imported from the Apache Beam
+[49.1s] IO Kafka module is a cross-language transform
+[51.7s] implemented using the Beam Java SDK.
+[54.7s] Under the hood, to make Java transforms available
+[57.6s] to a Dataflow Python pipeline,
+[59.5s] the Apache Beam Python SDK
+[61.6s] starts up a local Java service on your computer
+[64.8s] to create and inject the appropriate Java pipeline fragments
+[68.4s] into your Python pipeline.
+[70.4s] Then, the SDK downloads and stages
+[73.0s] the necessary Java dependencies
+[74.9s] needed to execute these transforms.
+[77.7s] And at runtime, the Dataflow workers
+[80.1s] will execute the Python and Java code simultaneously
+[83.0s] to run your pipeline.

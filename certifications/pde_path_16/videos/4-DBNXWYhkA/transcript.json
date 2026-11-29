@@ -1,0 +1,591 @@
+{
+  "video_id": "4-DBNXWYhkA",
+  "language": "en",
+  "segments": [
+    {
+      "text": "SPEAKER: Dataform is\na serverless framework",
+      "start": 0.0,
+      "duration": 2.76
+    },
+    {
+      "text": "that simplifies the\ndevelopment and management",
+      "start": 2.76,
+      "duration": 2.6
+    },
+    {
+      "text": "of ELT pipelines using SQL.",
+      "start": 5.36,
+      "duration": 4.6
+    },
+    {
+      "text": "Dataform enables data\ntransformation within BigQuery,",
+      "start": 9.96,
+      "duration": 3.82
+    },
+    {
+      "text": "ensuring data quality and\nproviding documentation.",
+      "start": 13.78,
+      "duration": 3.46
+    },
+    {
+      "text": "This approach\nstreamlines the process",
+      "start": 17.24,
+      "duration": 2.08
+    },
+    {
+      "text": "of moving data\nfrom source systems",
+      "start": 19.32,
+      "duration": 1.88
+    },
+    {
+      "text": "to production\ntables in BigQuery,",
+      "start": 21.2,
+      "duration": 2.26
+    },
+    {
+      "text": "making operations more\nefficient and manageable.",
+      "start": 23.46,
+      "duration": 4.58
+    },
+    {
+      "text": "Dataform streamlines data\noperations in BigQuery",
+      "start": 28.04,
+      "duration": 3.4
+    },
+    {
+      "text": "by unifying transformation,\nassertion, and automation.",
+      "start": 31.44,
+      "duration": 4.16
+    },
+    {
+      "text": "Without Dataform, tasks like\ndefining tables, managing code,",
+      "start": 35.6,
+      "duration": 4.48
+    },
+    {
+      "text": "testing data quality,\nand scheduling pipelines",
+      "start": 40.08,
+      "duration": 2.8
+    },
+    {
+      "text": "would be time-consuming\nand prone to errors.",
+      "start": 42.88,
+      "duration": 2.8
+    },
+    {
+      "text": "They could also involve multiple\ntools and manual processes.",
+      "start": 45.68,
+      "duration": 4.0
+    },
+    {
+      "text": "Dataform simplifies these\ntasks within BigQuery,",
+      "start": 49.68,
+      "duration": 3.22
+    },
+    {
+      "text": "improving efficiency\nand data reliability.",
+      "start": 52.9,
+      "duration": 4.5
+    },
+    {
+      "text": "Dataform and BigQuery\nwork together",
+      "start": 57.4,
+      "duration": 2.52
+    },
+    {
+      "text": "to manage SQL workflows.",
+      "start": 59.92,
+      "duration": 2.08
+    },
+    {
+      "text": "With Dataform, developers\ncreate and compile SQL workflows",
+      "start": 62.0,
+      "duration": 3.85
+    },
+    {
+      "text": "using SQL and JavaScript.",
+      "start": 65.85,
+      "duration": 2.32
+    },
+    {
+      "text": "Dataform then performs\nreal time compilation,",
+      "start": 68.17,
+      "duration": 3.02
+    },
+    {
+      "text": "including dependency\nchecks and error handling.",
+      "start": 71.19,
+      "duration": 2.94
+    },
+    {
+      "text": "Finally, the compiled\nSQL workflows",
+      "start": 74.13,
+      "duration": 2.28
+    },
+    {
+      "text": "are executed within BigQuery,\nenabling SQL transformations",
+      "start": 76.41,
+      "duration": 3.72
+    },
+    {
+      "text": "and materialization\neither on demand",
+      "start": 80.13,
+      "duration": 2.52
+    },
+    {
+      "text": "or through scheduled runs.",
+      "start": 82.65,
+      "duration": 3.32
+    },
+    {
+      "text": "Development using\nDataform utilizes",
+      "start": 85.97,
+      "duration": 2.4
+    },
+    {
+      "text": "workspaces containing\ndefault files and folders.",
+      "start": 88.37,
+      "duration": 3.56
+    },
+    {
+      "text": "Key folders include\n\"definitions\" for sqlx files,",
+      "start": 91.93,
+      "duration": 3.6
+    },
+    {
+      "text": "and \"includes\" for\nJavaScript files.",
+      "start": 95.53,
+      "duration": 3.0
+    },
+    {
+      "text": "The .gitignore file is used\nfor managing Git commits.",
+      "start": 98.53,
+      "duration": 4.32
+    },
+    {
+      "text": "Developers may also\nuse package.json",
+      "start": 102.85,
+      "duration": 2.96
+    },
+    {
+      "text": "and package-lock.json\nfor handling JavaScript",
+      "start": 105.81,
+      "duration": 3.0
+    },
+    {
+      "text": "dependencies.",
+      "start": 108.81,
+      "duration": 1.56
+    },
+    {
+      "text": "The workflow_settings.yaml\nfile stores project compilation",
+      "start": 110.37,
+      "duration": 4.04
+    },
+    {
+      "text": "settings, and custom files like\nREADME.md can also be added.",
+      "start": 114.41,
+      "duration": 6.64
+    },
+    {
+      "text": "The sqlx file structure\nprovides a clear framework",
+      "start": 121.05,
+      "duration": 3.28
+    },
+    {
+      "text": "for organizing SQL code\nand associated tasks.",
+      "start": 124.33,
+      "duration": 3.69
+    },
+    {
+      "text": "It begins with a config block\nfor metadata and data quality",
+      "start": 128.02,
+      "duration": 3.6
+    },
+    {
+      "text": "tests, followed by a js block\nto define reusable JavaScript",
+      "start": 131.62,
+      "duration": 4.16
+    },
+    {
+      "text": "functions.",
+      "start": 135.78,
+      "duration": 1.2
+    },
+    {
+      "text": "The pre_operations block\nhandles SQL statements",
+      "start": 136.98,
+      "duration": 2.88
+    },
+    {
+      "text": "executed before the main SQL\nbody, which defines the core SQL",
+      "start": 139.86,
+      "duration": 4.16
+    },
+    {
+      "text": "logic.",
+      "start": 144.02,
+      "duration": 1.12
+    },
+    {
+      "text": "Finally, the\npost_operations block",
+      "start": 145.14,
+      "duration": 2.16
+    },
+    {
+      "text": "contains SQL statements to be\nrun after the main execution,",
+      "start": 147.3,
+      "duration": 3.74
+    },
+    {
+      "text": "ensuring a structured\nand efficient workflow.",
+      "start": 151.04,
+      "duration": 4.42
+    },
+    {
+      "text": "Sqlx development\nstreamlines SQL code",
+      "start": 155.46,
+      "duration": 3.2
+    },
+    {
+      "text": "by replacing repetitive patterns\nwith concise definitions.",
+      "start": 158.66,
+      "duration": 4.12
+    },
+    {
+      "text": "The code example demonstrates\nhow a complex case statement",
+      "start": 162.78,
+      "duration": 3.4
+    },
+    {
+      "text": "for categorizing\ncountries can be replaced",
+      "start": 166.18,
+      "duration": 2.48
+    },
+    {
+      "text": "with a simple function call--",
+      "start": 168.66,
+      "duration": 1.88
+    },
+    {
+      "text": "$(mapping.region(\"country\")).",
+      "start": 170.54,
+      "duration": 3.44
+    },
+    {
+      "text": "This approach improves code\nreadability and maintainability",
+      "start": 173.98,
+      "duration": 3.6
+    },
+    {
+      "text": "by reducing boilerplate code\nand promoting reusability.",
+      "start": 177.58,
+      "duration": 5.48
+    },
+    {
+      "text": "With Dataform,\n\"table\" and \"view\"",
+      "start": 183.06,
+      "duration": 2.16
+    },
+    {
+      "text": "definitions should be created in\na specific manner so that they",
+      "start": 185.22,
+      "duration": 3.36
+    },
+    {
+      "text": "can be compiled\ninto SQL statements.",
+      "start": 188.58,
+      "duration": 2.64
+    },
+    {
+      "text": "Key configuration\ntypes are \"declaration\"",
+      "start": 191.22,
+      "duration": 2.92
+    },
+    {
+      "text": "for referencing existing\nBigQuery tables, \"table\"",
+      "start": 194.14,
+      "duration": 3.52
+    },
+    {
+      "text": "for creating or replacing\ntables with a select statement,",
+      "start": 197.66,
+      "duration": 3.8
+    },
+    {
+      "text": "\"incremental\" for creating\ntables and updating them with",
+      "start": 201.46,
+      "duration": 2.92
+    },
+    {
+      "text": "new data, and \"view\" for\ncreating or replacing views,",
+      "start": 204.38,
+      "duration": 4.32
+    },
+    {
+      "text": "which can optionally\nbe materialized.",
+      "start": 208.7,
+      "duration": 4.08
+    },
+    {
+      "text": "Dataform offers\nassertions to define data",
+      "start": 212.78,
+      "duration": 2.92
+    },
+    {
+      "text": "quality tests, ensuring data\nconsistency and accuracy.",
+      "start": 215.7,
+      "duration": 4.24
+    },
+    {
+      "text": "Assertions can be written\nin SQL or JavaScript,",
+      "start": 219.94,
+      "duration": 3.02
+    },
+    {
+      "text": "providing flexibility\nfor complex checks.",
+      "start": 222.96,
+      "duration": 2.9
+    },
+    {
+      "text": "Operations allow you to\nrun custom SQL statements",
+      "start": 225.86,
+      "duration": 2.92
+    },
+    {
+      "text": "before, after, or during\npipeline execution.",
+      "start": 228.78,
+      "duration": 3.72
+    },
+    {
+      "text": "These two options enable\ncustom data transformations,",
+      "start": 232.5,
+      "duration": 3.22
+    },
+    {
+      "text": "data quality checks, and other\ntasks within your workflows.",
+      "start": 235.72,
+      "duration": 3.66
+    },
+    {
+      "text": "By combining assertions\nand operations,",
+      "start": 239.38,
+      "duration": 2.74
+    },
+    {
+      "text": "Dataform empowers you to\ncreate robust and reliable data",
+      "start": 242.12,
+      "duration": 3.38
+    },
+    {
+      "text": "pipelines in BigQuery.",
+      "start": 245.5,
+      "duration": 3.28
+    },
+    {
+      "text": "Dataform provides\ntwo methods to manage",
+      "start": 248.78,
+      "duration": 2.61
+    },
+    {
+      "text": "dependencies\nimplicit declaration",
+      "start": 251.39,
+      "duration": 2.32
+    },
+    {
+      "text": "and explicit declaration.",
+      "start": 253.71,
+      "duration": 2.36
+    },
+    {
+      "text": "Implicit declaration is when\nyou reference tables or views",
+      "start": 256.07,
+      "duration": 3.36
+    },
+    {
+      "text": "directly within your SQL\nusing the \"ref\" function.",
+      "start": 259.43,
+      "duration": 3.72
+    },
+    {
+      "text": "Explicit declaration is\nwhen you list dependencies",
+      "start": 263.15,
+      "duration": 2.72
+    },
+    {
+      "text": "within a config block using\nthe dependencies array.",
+      "start": 265.87,
+      "duration": 3.52
+    },
+    {
+      "text": "It is also possible to use the\nresolve function to reference",
+      "start": 269.39,
+      "duration": 3.12
+    },
+    {
+      "text": "without creating a dependency.",
+      "start": 272.51,
+      "duration": 3.6
+    },
+    {
+      "text": "Dataform allows you to compile\nuser-defined table definitions",
+      "start": 276.11,
+      "duration": 4.16
+    },
+    {
+      "text": "into executable SQL scripts.",
+      "start": 280.27,
+      "duration": 2.88
+    },
+    {
+      "text": "The sample code shows a\ncustomer details table",
+      "start": 283.15,
+      "duration": 2.8
+    },
+    {
+      "text": "being created or replaced based\non a customer source table,",
+      "start": 285.95,
+      "duration": 4.02
+    },
+    {
+      "text": "using a select statement.",
+      "start": 289.97,
+      "duration": 2.14
+    },
+    {
+      "text": "Dataform manages\nthe dependencies",
+      "start": 292.11,
+      "duration": 2.04
+    },
+    {
+      "text": "between these tables and\norchestrates their execution",
+      "start": 294.15,
+      "duration": 2.92
+    },
+    {
+      "text": "within a workflow.",
+      "start": 297.07,
+      "duration": 1.76
+    },
+    {
+      "text": "This process streamlines\ndata transformation",
+      "start": 298.83,
+      "duration": 2.76
+    },
+    {
+      "text": "and ensures efficient\ndata pipeline management.",
+      "start": 301.59,
+      "duration": 4.44
+    },
+    {
+      "text": "Dataform SQL workflows are best\nvisualized in graph format.",
+      "start": 306.03,
+      "duration": 4.8
+    },
+    {
+      "text": "The sample workflow\nstarts with a declaration",
+      "start": 310.83,
+      "duration": 2.37
+    },
+    {
+      "text": "of customer_source, followed by\na customer_intermediate table,",
+      "start": 313.2,
+      "duration": 4.3
+    },
+    {
+      "text": "likely derived from a SOAR\nsystem as a pre-processed data",
+      "start": 317.5,
+      "duration": 3.26
+    },
+    {
+      "text": "source.",
+      "start": 320.76,
+      "duration": 0.96
+    },
+    {
+      "text": "Next, customer_rowCon\napplies assertions",
+      "start": 321.72,
+      "duration": 3.52
+    },
+    {
+      "text": "for data quality checks.",
+      "start": 325.24,
+      "duration": 1.92
+    },
+    {
+      "text": "The graph then splits\ninto two paths.",
+      "start": 327.16,
+      "duration": 2.72
+    },
+    {
+      "text": "In one path, an operation named\ncustomer_ml_training is invoked.",
+      "start": 329.88,
+      "duration": 4.64
+    },
+    {
+      "text": "It performs operations\non the validated data.",
+      "start": 334.52,
+      "duration": 2.96
+    },
+    {
+      "text": "In the other path, a view named\ncustomer_prod_view is created.",
+      "start": 337.48,
+      "duration": 5.92
+    },
+    {
+      "text": "There are several scheduling\nand execution mechanisms",
+      "start": 343.4,
+      "duration": 3.12
+    },
+    {
+      "text": "for data form SQL workflows.",
+      "start": 346.52,
+      "duration": 2.32
+    },
+    {
+      "text": "One path is through\ninternal triggers.",
+      "start": 348.84,
+      "duration": 2.64
+    },
+    {
+      "text": "These include manual\nexecution in the Dataform UI,",
+      "start": 351.48,
+      "duration": 3.32
+    },
+    {
+      "text": "or scheduled configurations\nwithin Dataform itself.",
+      "start": 354.8,
+      "duration": 3.48
+    },
+    {
+      "text": "The other path is through\nexternal triggers.",
+      "start": 358.28,
+      "duration": 2.64
+    },
+    {
+      "text": "These include tools\nlike Cloud Scheduler",
+      "start": 360.92,
+      "duration": 2.24
+    },
+    {
+      "text": "and managed service\nfor Apache airflow,",
+      "start": 363.16,
+      "duration": 2.4
+    },
+    {
+      "text": "commonly referred to\nas Managed Airflow.",
+      "start": 365.56,
+      "duration": 2.92
+    },
+    {
+      "text": "Ultimately, all workflows\nare executed within BigQuery,",
+      "start": 368.48,
+      "duration": 3.7
+    },
+    {
+      "text": "showcasing its central\nrole in this process.",
+      "start": 372.18,
+      "duration": 3.17
+    }
+  ]
+}

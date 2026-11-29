@@ -1,0 +1,193 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Hey there! My name is Omar Ismail, a solutions developer at Google Cloud.",
+      "start": 0.0,
+      "duration": 6.0
+    },
+    {
+      "text": "In this module, we talk about the different ways you can enhance security while running Dataflow.",
+      "start": 6.0,
+      "duration": 6.0
+    },
+    {
+      "text": "We discuss four security features in this module.",
+      "start": 12.0,
+      "duration": 4.0
+    },
+    {
+      "text": "Let us get started with data locality.",
+      "start": 16.0,
+      "duration": 3.0
+    },
+    {
+      "text": "Data locality ensures that all data and metadata stay in one region.",
+      "start": 19.0,
+      "duration": 5.0
+    },
+    {
+      "text": "When you launch a Dataflow job, a backend exists in a Google Managed project that deploys and controls your pipeline.",
+      "start": 24.0,
+      "duration": 8.0
+    },
+    {
+      "text": "As we discussed in the IAM module, the Dataflow service account communicates between your project and the Dataflow backend.",
+      "start": 32.0,
+      "duration": 8.0
+    },
+    {
+      "text": "The Dataflow backend exists in a few regions across the globe and can be different from the region in which your workers run.",
+      "start": 40.0,
+      "duration": 8.0
+    },
+    {
+      "text": "What metadata is transferred between your project and the regional endpoint?",
+      "start": 48.0,
+      "duration": 4.0
+    },
+    {
+      "text": "There are regular health checks from the workers, workers requesting a work item, and the regional endpoint responding with a work item,",
+      "start": 52.0,
+      "duration": 9.0
+    },
+    {
+      "text": "the worker item status, and auto-scaling events.",
+      "start": 61.0,
+      "duration": 5.0
+    },
+    {
+      "text": "Unexpected events are also transferred to the regional endpoint.",
+      "start": 66.0,
+      "duration": 4.0
+    },
+    {
+      "text": "For example, unhandled exceptions in user code, jobs that fail to launch because of permissions, worker item failures,",
+      "start": 70.0,
+      "duration": 9.0
+    },
+    {
+      "text": "and errors from another related system such as Compute Engine.",
+      "start": 79.0,
+      "duration": 5.0
+    },
+    {
+      "text": "These items are stored at the regional endpoint and are visible to you on the Dataflow UI along with any other info you see in the UI,",
+      "start": 84.0,
+      "duration": 9.0
+    },
+    {
+      "text": "such as pipeline parameter values, job name, job ID, and start time.",
+      "start": 93.0,
+      "duration": 6.0
+    },
+    {
+      "text": "There are a couple of reasons for specifying a regional endpoint.",
+      "start": 99.0,
+      "duration": 5.0
+    },
+    {
+      "text": "The first is to support your project's security and compliance needs.",
+      "start": 104.0,
+      "duration": 4.0
+    },
+    {
+      "text": "For example, if you work for a bank in certain countries, regulatory rules mandate that data does not leave the country of operation.",
+      "start": 108.0,
+      "duration": 9.0
+    },
+    {
+      "text": "These rules can be met by specifying the regional endpoint.",
+      "start": 117.0,
+      "duration": 4.0
+    },
+    {
+      "text": "You can also specify a regional endpoint to minimize network latency and network transport costs.",
+      "start": 121.0,
+      "duration": 7.0
+    },
+    {
+      "text": "If your pipeline sources, sinks, and staging locations are all in the same region,",
+      "start": 128.0,
+      "duration": 5.0
+    },
+    {
+      "text": "you will not be charged for network egress because all the info remains in the same region.",
+      "start": 133.0,
+      "duration": 5.0
+    },
+    {
+      "text": "If you have a pipeline with workers in North America, Northeast, and its regional endpoint is set to US Central One,",
+      "start": 138.0,
+      "duration": 8.0
+    },
+    {
+      "text": "your network egress charge will increase because of the metadata that is transferred between your project and the regional endpoint.",
+      "start": 146.0,
+      "duration": 7.0
+    },
+    {
+      "text": "In the next couple of slides, we will show you how to specify the regional endpoint you want the Dataflow service to run in.",
+      "start": 153.0,
+      "duration": 8.0
+    },
+    {
+      "text": "If you want to use a supported regional endpoint and have no zone preference within the region, specify the regional flag only.",
+      "start": 161.0,
+      "duration": 9.0
+    },
+    {
+      "text": "In this case, the regional endpoint automatically selects the best zone based on available capacity.",
+      "start": 170.0,
+      "duration": 7.0
+    },
+    {
+      "text": "In Apache Beam 2.15 and greater, specifying this flag is mandatory.",
+      "start": 177.0,
+      "duration": 6.0
+    },
+    {
+      "text": "If you need worker processing to occur in a specific zone of a region that has a regional endpoint, specify both region and worker zone flags.",
+      "start": 183.0,
+      "duration": 10.0
+    },
+    {
+      "text": "Use the region flag to specify the regional endpoint, and use the worker zone flag to specify the specific zone within that region.",
+      "start": 193.0,
+      "duration": 10.0
+    },
+    {
+      "text": "If you need worker processing to occur in a specific region that does not have a regional endpoint, specify both region and worker region flags.",
+      "start": 203.0,
+      "duration": 11.0
+    },
+    {
+      "text": "Use the region flag to specify the supported regional endpoint that is closest to the region where the worker processing must occur.",
+      "start": 214.0,
+      "duration": 9.0
+    },
+    {
+      "text": "Use worker region flag to specify a region where worker processing must occur.",
+      "start": 223.0,
+      "duration": 6.0
+    },
+    {
+      "text": "Compared to the scenarios on the two previous slides, specifying a different region for the regional endpoint and the worker has the potential to create greater latency.",
+      "start": 229.0,
+      "duration": 10.0
+    },
+    {
+      "text": "It is important to note that even if no regional endpoint exists in a region you want your data to be kept in, only metadata is transferred.",
+      "start": 239.0,
+      "duration": 10.0
+    },
+    {
+      "text": "Your application data states in that region.",
+      "start": 249.0,
+      "duration": 3.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

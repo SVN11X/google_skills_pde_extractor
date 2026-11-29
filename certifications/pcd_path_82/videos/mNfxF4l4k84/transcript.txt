@@ -1,0 +1,12 @@
+[0.0s] You'll now complete a lab on integrating Cloud Run functions with Firestore.
+[5.0s] In this lab, you develop a Cloud Run function to read and write a document to and from a Firestore database
+[12.0s] and update that document by responding to create events in Firestore.
+[17.0s] You first set up Firestore by creating and initializing a Firebase project and database.
+[23.0s] You then write and deploy an HTTP function that creates a document entity in the Firestore database.
+[30.0s] Next, you write an event-driven function
+[32.2s] that is triggered when a document is created
+[34.2s] in the Firestore database.
+[36.0s] This function will update the data in the document
+[38.6s] that was originally created.
+[41.2s] Finally, you create a secret using secret manager
+[44.0s] and then access that secret in your Cloud Run function.

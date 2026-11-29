@@ -1,0 +1,623 @@
+{
+  "language": "en",
+  "language_probability": 0.9998852014541626,
+  "segments": [
+    {
+      "text": "The other page available on the Dataflow UI is the Job Metrics tab.",
+      "start": 0.05,
+      "duration": 4.4,
+      "avg_logprob": -0.1666,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "This shows us time series data for our job.",
+      "start": 5.75,
+      "duration": 3.12,
+      "avg_logprob": -0.1666,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "This page varies between batch and streaming.",
+      "start": 9.51,
+      "duration": 2.18,
+      "avg_logprob": -0.1666,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "Let's look at the job metrics for the BigQuery to TensorFlow Records batch pipeline we ran earlier.",
+      "start": 12.61,
+      "duration": 5.86,
+      "avg_logprob": -0.1666,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "The first graph shows the number of workers that ran across the lifetime of the job with autoscaling enabled.",
+      "start": 18.91,
+      "duration": 6.04,
+      "avg_logprob": -0.1666,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "At certain points during the job, we can see that the Dataflow service decided that more workers",
+      "start": 25.59,
+      "duration": 5.52,
+      "avg_logprob": -0.0778,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "were needed to increase the job throughput. The green line shows how many workers are needed and",
+      "start": 31.11,
+      "duration": 6.08,
+      "avg_logprob": -0.0778,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "the blue line shows the current number of workers. There will be a small time gap between the two as",
+      "start": 37.19,
+      "duration": 6.4,
+      "avg_logprob": -0.0778,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "each new worker needs time to spin up and for work to be assigned to it. The second graph shows the",
+      "start": 43.59,
+      "duration": 8.54,
+      "avg_logprob": -0.0778,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "throughput for each substep versus time. Recall that your beam steps are made up of substeps,",
+      "start": 52.13,
+      "duration": 5.92,
+      "avg_logprob": -0.0789,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "and here we see the throughput of each one. In the job graph tab, we discussed how batch",
+      "start": 58.05,
+      "duration": 5.44,
+      "avg_logprob": -0.0789,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "pipelines do not run all the steps concurrently. We can see that on this graph here. The first hump",
+      "start": 63.49,
+      "duration": 6.64,
+      "avg_logprob": -0.0789,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "shows the records being read, and the second one shows the records being partitioned and saved to",
+      "start": 70.13,
+      "duration": 5.2,
+      "avg_logprob": -0.0789,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "Google Cloud Storage.",
+      "start": 75.33,
+      "duration": 3.04,
+      "avg_logprob": -0.0966,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "The third graph shows each CPU's utilization percentage.",
+      "start": 78.37,
+      "duration": 3.92,
+      "avg_logprob": -0.0966,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "In our job run, we see that all workers reach near 100% CPU utilization.",
+      "start": 82.29,
+      "duration": 6.18,
+      "avg_logprob": -0.0966,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "A healthy pipeline should have all the workers running at around the same CPU utilization",
+      "start": 88.47,
+      "duration": 4.72,
+      "avg_logprob": -0.0966,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "rate.",
+      "start": 93.19,
+      "duration": 1.32,
+      "avg_logprob": -0.0966,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "If you see that a couple of your workers are running at 100% and the rest of the workers",
+      "start": 94.51,
+      "duration": 4.52,
+      "avg_logprob": -0.0966,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "have low utilization, your pipeline is likely unhealthy and suffering from an uneven distribution",
+      "start": 99.03,
+      "duration": 6.04,
+      "avg_logprob": -0.0966,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "of workload. Some beam operations, like group-by-key, cannot be split across workers. Each worker",
+      "start": 105.07,
+      "duration": 6.94,
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "will be assigned a range of keys to group. If your data is heavily skewed, one worker",
+      "start": 112.01,
+      "duration": 5.24,
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "could end up doing all the work while the others do nothing. On the CPU utilization",
+      "start": 117.25,
+      "duration": 5.88,
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "graph, we see this as a couple of workers having a high CPU utilization while the others",
+      "start": 123.13,
+      "duration": 5.32,
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "have low CPU utilization.",
+      "start": 128.45,
+      "duration": 3.58,
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "The last graph in batch pipelines is the worker error log count.",
+      "start": 132.03,
+      "duration": 3.68,
+      "avg_logprob": -0.1023,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "As the name suggests, this shows the number of log entries from the workers that had a",
+      "start": 135.71,
+      "duration": 4.02,
+      "avg_logprob": -0.1023,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "level of error.",
+      "start": 139.73,
+      "duration": 1.82,
+      "avg_logprob": -0.1023,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "In batch jobs, if processing an element fails four times in a row, the whole batch pipeline",
+      "start": 141.55,
+      "duration": 5.76,
+      "avg_logprob": -0.1023,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "fails.",
+      "start": 147.31,
+      "duration": 1.4,
+      "avg_logprob": -0.1023,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "Let us now look at a streaming pipeline's job metrics page.",
+      "start": 148.71,
+      "duration": 3.78,
+      "avg_logprob": -0.1023,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "This is for a pipeline I ran that reads from PubSub and syncs to BigQuery.",
+      "start": 152.49,
+      "duration": 5.6,
+      "avg_logprob": -0.1023,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "Just like batch pipelines, there are graphs for autoscaling, throughput, CPU utilization,",
+      "start": 158.09,
+      "duration": 5.22,
+      "avg_logprob": -0.0853,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "and worker error lock count.",
+      "start": 163.31,
+      "duration": 2.08,
+      "avg_logprob": -0.0853,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "In addition to these graphs, there are a few graphs for streaming jobs.",
+      "start": 165.39,
+      "duration": 4.46,
+      "avg_logprob": -0.0853,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "Let us start with the first two, the data freshness and system latency graphs.",
+      "start": 169.85,
+      "duration": 5.2,
+      "avg_logprob": -0.0853,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "These graphs are great to measure the health of a streaming pipeline.",
+      "start": 175.05,
+      "duration": 4.36,
+      "avg_logprob": -0.0853,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "The data freshness graph shows the difference between real time and the output watermark.",
+      "start": 179.41,
+      "duration": 5.72,
+      "avg_logprob": -0.0853,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "The output watermark is a timestamp where any timestamp prior to the watermark is nearly",
+      "start": 185.13,
+      "duration": 5.84,
+      "avg_logprob": -0.077,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "guaranteed to have been processed.",
+      "start": 190.97,
+      "duration": 2.56,
+      "avg_logprob": -0.077,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "For example, if the current time is 9.26am and the data freshness graph's value at that",
+      "start": 193.53,
+      "duration": 6.28,
+      "avg_logprob": -0.077,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "time is 6 minutes, that means that all elements with a timestamp of 9.20am or earlier have",
+      "start": 199.81,
+      "duration": 7.08,
+      "avg_logprob": -0.077,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "arrived and have been processed by the pipeline.",
+      "start": 206.89,
+      "duration": 4.67,
+      "avg_logprob": -0.077,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "The system latency graph shows how long it takes elements to go through the pipeline.",
+      "start": 211.56,
+      "duration": 5.5,
+      "avg_logprob": -0.0959,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "If the pipeline is blocked at any stage, the latency will increase.",
+      "start": 217.06,
+      "duration": 4.18,
+      "avg_logprob": -0.0959,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "For example, imagine our pipeline reads from PubSub, does some beam transformation on the",
+      "start": 221.24,
+      "duration": 5.4,
+      "avg_logprob": -0.0959,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "elements, then syncs them into Spanner.",
+      "start": 226.64,
+      "duration": 2.52,
+      "avg_logprob": -0.0959,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "Suddenly, Spanner goes down for 5 minutes.",
+      "start": 229.16,
+      "duration": 3.2,
+      "avg_logprob": -0.0959,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "When this happens, PubSub won't receive confirmation from Dataflow that an element has been sunk",
+      "start": 232.36,
+      "duration": 5.62,
+      "avg_logprob": -0.0959,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "into Spanner.",
+      "start": 237.98,
+      "duration": 1.7,
+      "avg_logprob": -0.0959,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "confirmation is needed for PubSub to delete that element. As there is no confirmation,",
+      "start": 239.68,
+      "duration": 5.34,
+      "avg_logprob": -0.0825,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "the system latency and data freshness graphs will both rise to 5 minutes. Once the Spanner",
+      "start": 245.02,
+      "duration": 5.22,
+      "avg_logprob": -0.0825,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "service comes back, all the elements will be written into Spanner and Dataflow will",
+      "start": 250.24,
+      "duration": 4.76,
+      "avg_logprob": -0.0825,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "confirm that with PubSub, returning the system latency and data freshness graphs to normal.",
+      "start": 255.0,
+      "duration": 6.96,
+      "avg_logprob": -0.0825,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "In addition to the data freshness and system latency graphs, streaming jobs can also have",
+      "start": 261.96,
+      "duration": 4.44,
+      "avg_logprob": -0.0825,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "an input and output metrics at the bottom of the metrics page. Input metrics and output metrics are",
+      "start": 266.4,
+      "duration": 5.76,
+      "avg_logprob": -0.0681,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "displayed if your streaming data flow job has read or written records using PubSub. In my case,",
+      "start": 272.16,
+      "duration": 5.76,
+      "avg_logprob": -0.0681,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "I only had PubSub as an input so I can only see input metrics. If I have more than one PubSub",
+      "start": 277.92,
+      "duration": 7.68,
+      "avg_logprob": -0.0681,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "source or sink, I can view the metrics of any one of them by clicking on the drop down and choosing",
+      "start": 285.6,
+      "duration": 5.2,
+      "avg_logprob": -0.0681,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "the PubSub source or sink I want. In my case, I only have one PubSub source,",
+      "start": 290.8,
+      "duration": 5.68,
+      "avg_logprob": -0.1179,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "and that is my subscription, named DataFlowFun.",
+      "start": 296.48,
+      "duration": 3.12,
+      "avg_logprob": -0.1179,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "The first graph we talk about is the request per second graph. Request per seconds is the rate of",
+      "start": 301.04,
+      "duration": 5.28,
+      "avg_logprob": -0.1179,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "API requests to read or write data by the source or sink over time. If this rate drops to zero,",
+      "start": 306.32,
+      "duration": 6.4,
+      "avg_logprob": -0.1179,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "or decreases significantly for an extended period relative to your expected behavior,",
+      "start": 312.72,
+      "duration": 5.12,
+      "avg_logprob": -0.1179,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "then the pipeline might be blocked performing certain operations or there is no data to read.",
+      "start": 317.84,
+      "duration": 5.52,
+      "avg_logprob": -0.0566,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "If this happens, you should review steps that have a high system watermark to see where the",
+      "start": 323.36,
+      "duration": 4.96,
+      "avg_logprob": -0.0566,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "blockage is happening. Also, examine the worker logs for errors or indications that slow processing",
+      "start": 328.32,
+      "duration": 7.2,
+      "avg_logprob": -0.0566,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "is occurring. The second graph is the response errors per seconds by error type graph. Response",
+      "start": 335.52,
+      "duration": 8.56,
+      "avg_logprob": -0.0566,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "errors per second by type error is the rate of failed API requests to read or write data",
+      "start": 344.08,
+      "duration": 6.08,
+      "avg_logprob": -0.0689,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "by the source or sync over time. If errors occur frequently and repeatedly, see what they are and",
+      "start": 350.16,
+      "duration": 6.32,
+      "avg_logprob": -0.0689,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "cross-reference them to the specific error code documentation on PubSub error codes.",
+      "start": 356.48,
+      "duration": 5.36,
+      "avg_logprob": -0.0689,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "For all pipelines, you can restrict the timeline for the graphs and logs using the time selector",
+      "start": 364.84,
+      "duration": 5.04,
+      "avg_logprob": -0.0689,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "tool. Right now, I have a job that has been running for a few hours. How do I focus on a",
+      "start": 369.88,
+      "duration": 5.6,
+      "avg_logprob": -0.0689,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "specific time interval. This is where the time selector tool comes in and I'll show you how to",
+      "start": 375.48,
+      "duration": 4.88,
+      "avg_logprob": -0.0536,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "use it. Open the time selector tool by pressing on the button showing the current time range selected.",
+      "start": 380.36,
+      "duration": 5.52,
+      "avg_logprob": -0.0536,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "This will open a drop down menu. You can select a time range for the charts and logs ranging from",
+      "start": 386.76,
+      "duration": 5.68,
+      "avg_logprob": -0.0536,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "hours to the maximum lifetime of the pipeline. You can even choose a custom time range by setting the",
+      "start": 392.44,
+      "duration": 6.56,
+      "avg_logprob": -0.0536,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "start and end time you want to view. Let's click the max time for the pipeline to see how the",
+      "start": 399.0,
+      "duration": 5.44,
+      "avg_logprob": -0.0536,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "graphs change across the pipelines entire time, and press apply to see the change. Keep an eye",
+      "start": 404.44,
+      "duration": 5.76,
+      "avg_logprob": -0.0622,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "on the data freshness and system latency graphs. At the beginning of our run, the pipeline had a",
+      "start": 410.2,
+      "duration": 5.52,
+      "avg_logprob": -0.0622,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "lot of data to read. If I bring the cursor near the peak of the data freshness graph,",
+      "start": 415.72,
+      "duration": 5.04,
+      "avg_logprob": -0.0622,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "we can see the pipeline was approximately 16 hours behind wall time when it started.",
+      "start": 420.76,
+      "duration": 4.64,
+      "avg_logprob": -0.0622,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "This is because I first sent data to a PubSub subscription for 16 hours before starting the",
+      "start": 426.04,
+      "duration": 4.96,
+      "avg_logprob": -0.0622,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "pipeline. If I want to zoom into a specific time period from the graph, I press on the start point",
+      "start": 431.0,
+      "duration": 5.52,
+      "avg_logprob": -0.0932,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "I am interested in and drag and hold to the end of the time period I am interested in.",
+      "start": 436.52,
+      "duration": 4.64,
+      "avg_logprob": -0.0932,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "Once I release the pointer, all the graphs will be zoomed in to the time range highlighted.",
+      "start": 441.72,
+      "duration": 4.48,
+      "avg_logprob": -0.0932,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "If I want to exit the zoomed view, I press on the reset zoom button at the top.",
+      "start": 446.92,
+      "duration": 4.8,
+      "avg_logprob": -0.0932,
+      "no_speech_prob": 0.0039
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

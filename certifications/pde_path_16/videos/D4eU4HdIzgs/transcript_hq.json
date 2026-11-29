@@ -1,0 +1,798 @@
+{
+  "language": "en",
+  "language_probability": 0.9192013740539551,
+  "segments": [
+    {
+      "text": "You have seen how the watermark is useful to have an idea of data completeness",
+      "start": 0.24,
+      "duration": 4.88,
+      "avg_logprob": -0.0735,
+      "no_speech_prob": 0.01
+    },
+    {
+      "text": "and how to use metrics to see how the watermark is evolving.",
+      "start": 5.12,
+      "duration": 3.28,
+      "avg_logprob": -0.0735,
+      "no_speech_prob": 0.01
+    },
+    {
+      "text": "The default behavior is to trigger results when the watermark is passed,",
+      "start": 9.12,
+      "duration": 4.72,
+      "avg_logprob": -0.0735,
+      "no_speech_prob": 0.01
+    },
+    {
+      "text": "but that can be often a very long time.",
+      "start": 13.84,
+      "duration": 2.24,
+      "avg_logprob": -0.0735,
+      "no_speech_prob": 0.01
+    },
+    {
+      "text": "Do you have to wait that long before you can see results coming out of your windows?",
+      "start": 16.96,
+      "duration": 4.08,
+      "avg_logprob": -0.0735,
+      "no_speech_prob": 0.01
+    },
+    {
+      "text": "No, you don't.",
+      "start": 21.6,
+      "duration": 0.8,
+      "avg_logprob": -0.0735,
+      "no_speech_prob": 0.01
+    },
+    {
+      "text": "Triggers are useful to define in precise detail",
+      "start": 22.96,
+      "duration": 3.2,
+      "avg_logprob": -0.0735,
+      "no_speech_prob": 0.01
+    },
+    {
+      "text": "when we want to see the results of our window.",
+      "start": 26.16,
+      "duration": 2.64,
+      "avg_logprob": -0.0735,
+      "no_speech_prob": 0.01
+    },
+    {
+      "text": "let's see how triggers work by using triggers you can control the latency to produce a result",
+      "start": 28.8,
+      "duration": 6.88,
+      "avg_logprob": -0.0878,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "or you can ensure the data completeness before you emit a result or a combination of both",
+      "start": 35.68,
+      "duration": 6.64,
+      "avg_logprob": -0.0878,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "triggers can be based on event time for instance emit results after 30 seconds as measured by the",
+      "start": 43.2,
+      "duration": 4.72,
+      "avg_logprob": -0.0878,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "messages and stamps or on processing time for instance emit results every 30 seconds as",
+      "start": 47.92,
+      "duration": 6.4,
+      "avg_logprob": -0.0878,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "measured by the worker's clock, regardless of the messages and stamps. And they can also be based",
+      "start": 54.32,
+      "duration": 5.28,
+      "avg_logprob": -0.1385,
+      "no_speech_prob": 0.0134
+    },
+    {
+      "text": "on data. For instance, emit some results after seeing 25 messages. Or you can use any combination",
+      "start": 59.6,
+      "duration": 8.08,
+      "avg_logprob": -0.1385,
+      "no_speech_prob": 0.0134
+    },
+    {
+      "text": "of the above triggers. With a composite trigger, we can implement a very complex logic for deciding",
+      "start": 67.68,
+      "duration": 6.48,
+      "avg_logprob": -0.1385,
+      "no_speech_prob": 0.0134
+    },
+    {
+      "text": "when and how many times to trigger the results of our windows. The default behavior is to trigger at",
+      "start": 74.16,
+      "duration": 6.88,
+      "avg_logprob": -0.1385,
+      "no_speech_prob": 0.0134
+    },
+    {
+      "text": "the watermark. So if you don't specify a trigger, you are actually using the trigger after watermark.",
+      "start": 81.04,
+      "duration": 5.76,
+      "avg_logprob": -0.1005,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "After watermark is an event time trigger. We could also apply any other trigger using event time.",
+      "start": 87.36,
+      "duration": 6.24,
+      "avg_logprob": -0.1005,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "The messages time stamps are used to measure time with these triggers.",
+      "start": 94.24,
+      "duration": 3.68,
+      "avg_logprob": -0.1005,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "But we could also add custom triggers. If the trigger is based on processing time,",
+      "start": 98.88,
+      "duration": 4.0,
+      "avg_logprob": -0.1005,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "the actual clock real time is used to decide when to emit the results. For instance,",
+      "start": 102.88,
+      "duration": 4.56,
+      "avg_logprob": -0.1005,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "you could decide to emit exactly every 30 seconds, regardless of the timestamps of the messages",
+      "start": 107.44,
+      "duration": 5.12,
+      "avg_logprob": -0.0926,
+      "no_speech_prob": 0.0076
+    },
+    {
+      "text": "that have arrived to the window. After count is an example of a data-driven trigger.",
+      "start": 112.56,
+      "duration": 5.36,
+      "avg_logprob": -0.0926,
+      "no_speech_prob": 0.0076
+    },
+    {
+      "text": "Rather than emitting results based on time, here we trigger based on the amount of data",
+      "start": 118.8,
+      "duration": 5.6,
+      "avg_logprob": -0.0926,
+      "no_speech_prob": 0.0076
+    },
+    {
+      "text": "that has arrived within the window. The combination of several types of triggers",
+      "start": 124.4,
+      "duration": 4.72,
+      "avg_logprob": -0.0926,
+      "no_speech_prob": 0.0076
+    },
+    {
+      "text": "opens a world of possibilities with streaming pipelines. We may emit some results early,",
+      "start": 129.12,
+      "duration": 4.72,
+      "avg_logprob": -0.0926,
+      "no_speech_prob": 0.0076
+    },
+    {
+      "text": "using after processing time, and then again at the watermark when data is complete,",
+      "start": 133.84,
+      "duration": 5.0,
+      "avg_logprob": -0.1077,
+      "no_speech_prob": 0.0141
+    },
+    {
+      "text": "and then for the next five messages that arrive late after the watermark.",
+      "start": 138.84,
+      "duration": 6.0,
+      "avg_logprob": -0.1077,
+      "no_speech_prob": 0.0141
+    },
+    {
+      "text": "In summary, you can use triggers to make sure that you emit results early,",
+      "start": 144.84,
+      "duration": 4.0,
+      "avg_logprob": -0.1077,
+      "no_speech_prob": 0.0141
+    },
+    {
+      "text": "which is to say with minimal latency.",
+      "start": 148.84,
+      "duration": 2.0,
+      "avg_logprob": -0.1077,
+      "no_speech_prob": 0.0141
+    },
+    {
+      "text": "Or you can use them to make sure that you process late data and that your results include all the relevant messages,",
+      "start": 150.84,
+      "duration": 5.0,
+      "avg_logprob": -0.1077,
+      "no_speech_prob": 0.0141
+    },
+    {
+      "text": "even if those messages are delayed.",
+      "start": 155.84,
+      "duration": 3.0,
+      "avg_logprob": -0.1077,
+      "no_speech_prob": 0.0141
+    },
+    {
+      "text": "Or you can combine the two conditions.",
+      "start": 158.84,
+      "duration": 2.0,
+      "avg_logprob": -0.1077,
+      "no_speech_prob": 0.0141
+    },
+    {
+      "text": "For instance, make sure that you emit results early and later repeat the calculation and",
+      "start": 160.84,
+      "duration": 5.08,
+      "avg_logprob": -0.1378,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "emit new results when data is complete.",
+      "start": 165.92,
+      "duration": 3.3,
+      "avg_logprob": -0.1378,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "But when you emit results several times, how does Apache Beam repeat the calculation?",
+      "start": 169.22,
+      "duration": 5.64,
+      "avg_logprob": -0.1378,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "You can actually control that.",
+      "start": 174.86,
+      "duration": 1.84,
+      "avg_logprob": -0.1378,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "Let's talk about accumulation modes.",
+      "start": 176.7,
+      "duration": 3.56,
+      "avg_logprob": -0.1378,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "When you trigger the window several times, you have to decide on the desired accumulation",
+      "start": 180.26,
+      "duration": 6.26,
+      "avg_logprob": -0.1378,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "mode.",
+      "start": 186.52,
+      "duration": 1.0,
+      "avg_logprob": -0.1378,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "There are two accumulation modes in Apache Beam.",
+      "start": 187.52,
+      "duration": 2.82,
+      "avg_logprob": -0.1378,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "Accumulate and discard.",
+      "start": 190.34,
+      "duration": 1.9,
+      "avg_logprob": -0.1282,
+      "no_speech_prob": 0.0253
+    },
+    {
+      "text": "With accumulate, every time you trigger a gain in the same window, the calculation is",
+      "start": 192.24,
+      "duration": 4.52,
+      "avg_logprob": -0.1282,
+      "no_speech_prob": 0.0253
+    },
+    {
+      "text": "just repeated, with all the messages that have been included in the window so far.",
+      "start": 196.76,
+      "duration": 5.68,
+      "avg_logprob": -0.1282,
+      "no_speech_prob": 0.0253
+    },
+    {
+      "text": "With discard, once some messages have been used for a calculation, those messages are",
+      "start": 202.44,
+      "duration": 5.26,
+      "avg_logprob": -0.1282,
+      "no_speech_prob": 0.0253
+    },
+    {
+      "text": "discarded.",
+      "start": 207.7,
+      "duration": 1.5,
+      "avg_logprob": -0.1282,
+      "no_speech_prob": 0.0253
+    },
+    {
+      "text": "If new messages arrive later and there is a new trigger, the result will only include",
+      "start": 209.2,
+      "duration": 5.64,
+      "avg_logprob": -0.1282,
+      "no_speech_prob": 0.0253
+    },
+    {
+      "text": "the new messages.",
+      "start": 214.84,
+      "duration": 1.74,
+      "avg_logprob": -0.1282,
+      "no_speech_prob": 0.0253
+    },
+    {
+      "text": "those messages will be discarded again, should there be any additional trigger later.",
+      "start": 216.58,
+      "duration": 5.4,
+      "avg_logprob": -0.1612,
+      "no_speech_prob": 0.0054
+    },
+    {
+      "text": "Let's see how these modes work with an example.",
+      "start": 221.98,
+      "duration": 4.38,
+      "avg_logprob": -0.1612,
+      "no_speech_prob": 0.0054
+    },
+    {
+      "text": "This example is using fixed windows of 10 minutes, but you don't want to wait so long",
+      "start": 226.36,
+      "duration": 3.84,
+      "avg_logprob": -0.1612,
+      "no_speech_prob": 0.0054
+    },
+    {
+      "text": "until you see results, so the trigger is set to event timed every couple of minutes.",
+      "start": 230.2,
+      "duration": 5.74,
+      "avg_logprob": -0.1612,
+      "no_speech_prob": 0.0054
+    },
+    {
+      "text": "In the first trigger, the window has only seen 2 messages, and we emit the list containing",
+      "start": 235.94,
+      "duration": 5.58,
+      "avg_logprob": -0.1612,
+      "no_speech_prob": 0.0054
+    },
+    {
+      "text": "just 2 messages. By the time the next trigger fires up, the window has received 4 more messages.",
+      "start": 241.52,
+      "duration": 10.08,
+      "avg_logprob": -0.1137,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "Now the trigger emits the list again containing the previous messages and the new messages.",
+      "start": 251.6,
+      "duration": 5.72,
+      "avg_logprob": -0.1137,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "The third trigger again includes all the previous messages and the new messages.",
+      "start": 257.32,
+      "duration": 6.0,
+      "avg_logprob": -0.1137,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "If your window is very wide, using accumulate as the accumulation mode may consume considerable",
+      "start": 263.32,
+      "duration": 6.04,
+      "avg_logprob": -0.1137,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "resources, as the accumulated output has to be stored while the window is still open.",
+      "start": 269.36,
+      "duration": 5.98,
+      "avg_logprob": -0.0938,
+      "no_speech_prob": 0.0141
+    },
+    {
+      "text": "The windows and the messages here are the same as in the previous slide, but now we",
+      "start": 275.34,
+      "duration": 4.26,
+      "avg_logprob": -0.0938,
+      "no_speech_prob": 0.0141
+    },
+    {
+      "text": "have set the accumulation mode to discard.",
+      "start": 279.6,
+      "duration": 3.82,
+      "avg_logprob": -0.0938,
+      "no_speech_prob": 0.0141
+    },
+    {
+      "text": "Every new trigger will only use the new messages that the window has received so far, and once",
+      "start": 283.42,
+      "duration": 5.8,
+      "avg_logprob": -0.0938,
+      "no_speech_prob": 0.0141
+    },
+    {
+      "text": "the result is emitted, it will discard those messages.",
+      "start": 289.22,
+      "duration": 4.5,
+      "avg_logprob": -0.0938,
+      "no_speech_prob": 0.0141
+    },
+    {
+      "text": "If the calculation you need to make with your windows is associative and commutative, you",
+      "start": 293.72,
+      "duration": 5.14,
+      "avg_logprob": -0.0938,
+      "no_speech_prob": 0.0141
+    },
+    {
+      "text": "can safely update that calculation using discard mode without any loss of accuracy.",
+      "start": 298.86,
+      "duration": 6.42,
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "In the output storage where you store the partial results, you should be able to aggregate",
+      "start": 305.28,
+      "duration": 4.56,
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "the partial results to get the actual calculation value.",
+      "start": 309.84,
+      "duration": 3.94,
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "The main advantage of using the discard mode is that the performance will not suffer even",
+      "start": 313.78,
+      "duration": 7.34,
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "if you use a very wide window because no state, no accumulation is stored for very long, only",
+      "start": 321.12,
+      "duration": 7.58,
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "until the next trigger is released.",
+      "start": 328.7,
+      "duration": 3.62,
+      "avg_logprob": -0.1428,
+      "no_speech_prob": 0.0058
+    },
+    {
+      "text": "Let's see how to specify triggers in Apache Bean.",
+      "start": 332.32,
+      "duration": 2.86,
+      "avg_logprob": -0.1428,
+      "no_speech_prob": 0.0058
+    },
+    {
+      "text": "These examples here are in Python.",
+      "start": 335.18,
+      "duration": 2.26,
+      "avg_logprob": -0.1428,
+      "no_speech_prob": 0.0058
+    },
+    {
+      "text": "In the example at the top, the pipeline triggers more than once per window.",
+      "start": 337.44,
+      "duration": 4.96,
+      "avg_logprob": -0.1428,
+      "no_speech_prob": 0.0058
+    },
+    {
+      "text": "There will be a trigger 30 seconds after opening the window.",
+      "start": 342.4,
+      "duration": 3.88,
+      "avg_logprob": -0.1428,
+      "no_speech_prob": 0.0058
+    },
+    {
+      "text": "And then again once the watermark is reached.",
+      "start": 346.28,
+      "duration": 3.54,
+      "avg_logprob": -0.1428,
+      "no_speech_prob": 0.0058
+    },
+    {
+      "text": "After that, for every late message within the first two days, there will be an additional",
+      "start": 349.82,
+      "duration": 5.26,
+      "avg_logprob": -0.1428,
+      "no_speech_prob": 0.0058
+    },
+    {
+      "text": "trigger.",
+      "start": 355.08,
+      "duration": 1.32,
+      "avg_logprob": -0.1428,
+      "no_speech_prob": 0.0058
+    },
+    {
+      "text": "So every window will produce more than one output.",
+      "start": 356.4,
+      "duration": 4.6,
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "Bear that in mind when designing your trigger.",
+      "start": 361.0,
+      "duration": 3.18,
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "In the example at the bottom, the window is not triggered at the watermark, but whenever",
+      "start": 364.18,
+      "duration": 4.46,
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "the window sees 100 messages, or 60 seconds have passed, whichever happens first.",
+      "start": 368.64,
+      "duration": 6.66,
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "The trigger only computes the deltas.",
+      "start": 375.3,
+      "duration": 3.42,
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "Once a trigger is calculated, the previous messages are discarded.",
+      "start": 378.72,
+      "duration": 4.06,
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "Because the window allows for two days to wait for late data, the trigger will produce",
+      "start": 382.78,
+      "duration": 4.82,
+      "avg_logprob": -0.1003,
+      "no_speech_prob": 0.0219
+    },
+    {
+      "text": "output if we have late messages within two days after the watermark.",
+      "start": 387.6,
+      "duration": 5.7,
+      "avg_logprob": -0.1003,
+      "no_speech_prob": 0.0219
+    },
+    {
+      "text": "So even if we are not triggering at the watermark, the watermark is still important.",
+      "start": 393.3,
+      "duration": 6.24,
+      "avg_logprob": -0.1003,
+      "no_speech_prob": 0.0219
+    },
+    {
+      "text": "You may have heard, by the way, that the Python SDK of Apache Bean doesn't support setting",
+      "start": 399.54,
+      "duration": 4.18,
+      "avg_logprob": -0.1003,
+      "no_speech_prob": 0.0219
+    },
+    {
+      "text": "a value for allowed lateness.",
+      "start": 403.72,
+      "duration": 2.36,
+      "avg_logprob": -0.1003,
+      "no_speech_prob": 0.0219
+    },
+    {
+      "text": "That was the case some time ago.",
+      "start": 406.08,
+      "duration": 2.06,
+      "avg_logprob": -0.1003,
+      "no_speech_prob": 0.0219
+    },
+    {
+      "text": "But now allowed lateness is fully supported in Python, in Dataflow and other runners.",
+      "start": 408.14,
+      "duration": 7.79,
+      "avg_logprob": -0.1651,
+      "no_speech_prob": 0.0154
+    },
+    {
+      "text": "These are the same examples, but in Java.",
+      "start": 415.93,
+      "duration": 3.5,
+      "avg_logprob": -0.1651,
+      "no_speech_prob": 0.0154
+    },
+    {
+      "text": "Here you need to specify the type of the P collection.",
+      "start": 419.43,
+      "duration": 3.16,
+      "avg_logprob": -0.1651,
+      "no_speech_prob": 0.0154
+    },
+    {
+      "text": "We are assuming it's a string, but it could be actually any other type, even a custom",
+      "start": 422.59,
+      "duration": 4.2,
+      "avg_logprob": -0.1651,
+      "no_speech_prob": 0.0154
+    },
+    {
+      "text": "class.",
+      "start": 426.79,
+      "duration": 1.0,
+      "avg_logprob": -0.1651,
+      "no_speech_prob": 0.0154
+    },
+    {
+      "text": "The API is different than in the case of Python, more adapted to the customs of Java.",
+      "start": 427.79,
+      "duration": 6.0,
+      "avg_logprob": -0.1651,
+      "no_speech_prob": 0.0154
+    },
+    {
+      "text": "But the concepts are exactly the same as those shown in the previous slide.",
+      "start": 433.79,
+      "duration": 4.48,
+      "avg_logprob": -0.1651,
+      "no_speech_prob": 0.0154
+    },
+    {
+      "text": "You have learned how to process data in streaming with Apache Beam.",
+      "start": 438.27,
+      "duration": 4.58,
+      "avg_logprob": -0.1193,
+      "no_speech_prob": 0.0154
+    },
+    {
+      "text": "Streaming is not only about the continuity of data.",
+      "start": 442.85,
+      "duration": 2.52,
+      "avg_logprob": -0.1193,
+      "no_speech_prob": 0.0154
+    },
+    {
+      "text": "It has other important features as well.",
+      "start": 445.37,
+      "duration": 2.2,
+      "avg_logprob": -0.1193,
+      "no_speech_prob": 0.0154
+    },
+    {
+      "text": "The most prominent, lack of order when receiving data.",
+      "start": 447.57,
+      "duration": 4.02,
+      "avg_logprob": -0.1193,
+      "no_speech_prob": 0.0154
+    },
+    {
+      "text": "Windows can help with that.",
+      "start": 451.59,
+      "duration": 1.34,
+      "avg_logprob": -0.1193,
+      "no_speech_prob": 0.0154
+    },
+    {
+      "text": "Window by event time lets you recover the natural order of the data.",
+      "start": 452.93,
+      "duration": 4.86,
+      "avg_logprob": -0.1193,
+      "no_speech_prob": 0.0154
+    },
+    {
+      "text": "But you can also use processing time, which is more like micro-batching.",
+      "start": 457.79,
+      "duration": 3.84,
+      "avg_logprob": -0.1193,
+      "no_speech_prob": 0.0154
+    },
+    {
+      "text": "To emit results in a window, watermarks are important to know if our data is complete",
+      "start": 461.63,
+      "duration": 5.44,
+      "avg_logprob": -0.1193,
+      "no_speech_prob": 0.0154
+    },
+    {
+      "text": "or whether we should still wait for more data.",
+      "start": 467.07,
+      "duration": 3.42,
+      "avg_logprob": -0.1362,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "If data arise after the watermark,",
+      "start": 470.49,
+      "duration": 2.24,
+      "avg_logprob": -0.1362,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "that data will be considered late.",
+      "start": 472.73,
+      "duration": 2.82,
+      "avg_logprob": -0.1362,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "That's not a big deal.",
+      "start": 475.55,
+      "duration": 1.48,
+      "avg_logprob": -0.1362,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "With triggers, we can decide how to deal with late data.",
+      "start": 477.03,
+      "duration": 4.24,
+      "avg_logprob": -0.1362,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "Remember that custom triggers let you decide",
+      "start": 481.27,
+      "duration": 2.26,
+      "avg_logprob": -0.1362,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "when to meet results,",
+      "start": 483.53,
+      "duration": 1.22,
+      "avg_logprob": -0.1362,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "early when the data is complete and so on.",
+      "start": 484.75,
+      "duration": 2.52,
+      "avg_logprob": -0.1362,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "And the window may have several triggers.",
+      "start": 487.27,
+      "duration": 2.38,
+      "avg_logprob": -0.1362,
+      "no_speech_prob": 0.0041
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

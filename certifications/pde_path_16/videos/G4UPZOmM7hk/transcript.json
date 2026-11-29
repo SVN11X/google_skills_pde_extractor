@@ -1,0 +1,346 @@
+{
+  "video_id": "G4UPZOmM7hk",
+  "language": "en",
+  "segments": [
+    {
+      "text": "In the previous lesson, you learned\nhow to use Gemini in BigQuery with SQL.",
+      "start": 0.1,
+      "duration": 5.071
+    },
+    {
+      "text": "In this lesson, Tate",
+      "start": 5.171,
+      "duration": 1.602
+    },
+    {
+      "text": "wants to demonstrate how to write Python\nto perform the similar tasks.",
+      "start": 6.773,
+      "duration": 4.037
+    },
+    {
+      "text": "BigQuery integrates\nColab Enterprise notebooks, enabling",
+      "start": 11.277,
+      "duration": 3.804
+    },
+    {
+      "text": "developers to use Python directly\nwithin BigQuery,",
+      "start": 15.081,
+      "duration": 3.337
+    },
+    {
+      "text": "without switching to a separate\ndevelopment environment.",
+      "start": 18.418,
+      "duration": 3.203
+    },
+    {
+      "text": "How do you decide\nbetween using SQL queries",
+      "start": 21.721,
+      "duration": 2.936
+    },
+    {
+      "text": "or Python notebooks,\nbesides personal preferences?",
+      "start": 24.657,
+      "duration": 3.738
+    },
+    {
+      "text": "Similarities: Both methods can accomplish\nsimilar tasks in BigQuery.",
+      "start": 28.762,
+      "duration": 5.338
+    },
+    {
+      "text": "They both have the features offered\nby Google Cloud and BigQuery,",
+      "start": 34.234,
+      "duration": 3.904
+    },
+    {
+      "text": "such as code assistance with Gemini,\nautocomplete, and code management.",
+      "start": 38.138,
+      "duration": 4.771
+    },
+    {
+      "text": "Despite their similarities,\neach tool has its own unique advantages.",
+      "start": 42.942,
+      "duration": 4.638
+    },
+    {
+      "text": "Skillset: SQL queries:\nSQL-only users. Python notebook:",
+      "start": 47.58,
+      "duration": 5.873
+    },
+    {
+      "text": "Python users can also code in SQL\nwith the imported BigQuery library.",
+      "start": 53.52,
+      "duration": 5.338
+    },
+    {
+      "text": "Flexibility: Python offers greater\nflexibility with extensive libraries.",
+      "start": 58.892,
+      "duration": 5.172
+    },
+    {
+      "text": "Workflow automation: Python\nhas more control for end-to-end workflow",
+      "start": 64.431,
+      "duration": 4.771
+    },
+    {
+      "text": "automation.",
+      "start": 69.202,
+      "duration": 1.335
+    },
+    {
+      "text": "Performance:\nSQL is highly optimized",
+      "start": 70.537,
+      "duration": 3.403
+    },
+    {
+      "text": "for large-scale data processing.",
+      "start": 73.94,
+      "duration": 3.003
+    },
+    {
+      "text": "Recommendation: SQL\nfor straightforward data analysis.",
+      "start": 76.943,
+      "duration": 4.872
+    },
+    {
+      "text": "Python for complex\ntasks and pipeline automation.",
+      "start": 82.082,
+      "duration": 3.87
+    },
+    {
+      "text": "Combine both in a Python notebook for data",
+      "start": 86.252,
+      "duration": 2.87
+    },
+    {
+      "text": "analysis and pipeline automation.",
+      "start": 89.122,
+      "duration": 2.97
+    },
+    {
+      "text": "Let’s dive into the code.",
+      "start": 92.358,
+      "duration": 2.103
+    },
+    {
+      "text": "After installing the required packages,",
+      "start": 94.461,
+      "duration": 2.602
+    },
+    {
+      "text": "the first step is to import\nthe Python libraries you use.",
+      "start": 97.063,
+      "duration": 3.871
+    },
+    {
+      "text": "from google.cloud import\nbigquery for querying data.",
+      "start": 101.034,
+      "duration": 4.504
+    },
+    {
+      "text": "from google.cloud import storage\nfor uploading, downloading,",
+      "start": 105.905,
+      "duration": 3.971
+    },
+    {
+      "text": "and managing files\nin Google Cloud Storage.",
+      "start": 109.876,
+      "duration": 3.003
+    },
+    {
+      "text": "from vertexai.generative_models",
+      "start": 112.979,
+      "duration": 3.704
+    },
+    {
+      "text": "import GenerativeModel for interacting\nwith Gen AI models, and import Part",
+      "start": 116.716,
+      "duration": 5.739
+    },
+    {
+      "text": "for accessing a section of the input\nor output for a Gen AI model.",
+      "start": 122.455,
+      "duration": 4.438
+    },
+    {
+      "text": "import other libraries\nif needed, like matplotlib.pyplot",
+      "start": 127.026,
+      "duration": 4.672
+    },
+    {
+      "text": "as plt for data visualization.",
+      "start": 131.698,
+      "duration": 2.736
+    },
+    {
+      "text": "You can use similar SQL code\nfrom the previous lab to build a dataset,",
+      "start": 134.434,
+      "duration": 4.304
+    },
+    {
+      "text": "create remote models,\nand analyze sentiment in the Python",
+      "start": 138.771,
+      "duration": 3.704
+    },
+    {
+      "text": "notebook. Tate wants to demonstrate\na new task, audio analysis,",
+      "start": 142.475,
+      "duration": 4.538
+    },
+    {
+      "text": "by trying Gemini Flash,\na new member of the Gemini family.",
+      "start": 147.013,
+      "duration": 3.904
+    },
+    {
+      "text": "First, create the model of Gemini Flash.",
+      "start": 150.95,
+      "duration": 3.003
+    },
+    {
+      "text": "Second, prompt to convert audio\nto scripts,",
+      "start": 154.22,
+      "duration": 3.17
+    },
+    {
+      "text": "summarize, decide sentiment,\nand generate a response.",
+      "start": 157.39,
+      "duration": 3.971
+    },
+    {
+      "text": "And yes,\nyou can do all these in one prompt.",
+      "start": 161.361,
+      "duration": 3.17
+    },
+    {
+      "text": "Make sure to draft the prompt as specific,\nclear, and concise as possible.",
+      "start": 164.597,
+      "duration": 4.705
+    },
+    {
+      "text": "Finally, use the function\nmode.generate_content()",
+      "start": 169.702,
+      "duration": 4.338
+    },
+    {
+      "text": "to get the results\nand save them in a JSON file.",
+      "start": 174.04,
+      "duration": 3.103
+    },
+    {
+      "text": "The result contains the transcript,\nsummary, sentiment,",
+      "start": 177.31,
+      "duration": 3.47
+    },
+    {
+      "text": "and response as key-value pairs\nin a JSON file.",
+      "start": 180.78,
+      "duration": 3.804
+    },
+    {
+      "text": "Recap time!",
+      "start": 185.318,
+      "duration": 1.401
+    },
+    {
+      "text": "In this course,\nyou joined Diane, Tate, and Bea",
+      "start": 186.719,
+      "duration": 3.204
+    },
+    {
+      "text": "on their journey\nto solve a business challenge.",
+      "start": 189.956,
+      "duration": 3.003
+    },
+    {
+      "text": "They showed you how to manage customer\nrelationships efficiently and at scale.",
+      "start": 193.026,
+      "duration": 4.704
+    },
+    {
+      "text": "They unlocked the secret workflow\nand chose Gemini models",
+      "start": 198.131,
+      "duration": 3.537
+    },
+    {
+      "text": "and BigQuery on Google Cloud\nas their development tools.",
+      "start": 201.668,
+      "duration": 3.436
+    },
+    {
+      "text": "They followed a two-stage\njourney, model creation, and model",
+      "start": 205.471,
+      "duration": 4.105
+    },
+    {
+      "text": "use when they developed the\nAI application in BigQuery.",
+      "start": 209.576,
+      "duration": 3.503
+    },
+    {
+      "text": "To create a",
+      "start": 214.113,
+      "duration": 0.701
+    },
+    {
+      "text": "model, they used the SQL statement\nCREATE MODEL.",
+      "start": 214.814,
+      "duration": 3.103
+    },
+    {
+      "text": "The specific syntax of this statement\nvaries depending on the type of model",
+      "start": 218.017,
+      "duration": 4.038
+    },
+    {
+      "text": "being created, such as local, remote,\nor imported models.",
+      "start": 222.121,
+      "duration": 4.505
+    },
+    {
+      "text": "When it comes to using a generative\nAI model, they had several options,",
+      "start": 226.659,
+      "duration": 4.338
+    },
+    {
+      "text": "with ML.generate_text\nbeing the primary one.",
+      "start": 230.997,
+      "duration": 4.238
+    },
+    {
+      "text": "They specified the prompt",
+      "start": 235.435,
+      "duration": 1.434
+    },
+    {
+      "text": "and adjusted a few hyperparameters\nto tune the results as needed.",
+      "start": 236.869,
+      "duration": 4.038
+    },
+    {
+      "text": "It’s time for an exciting Python adventure\nin BigQuery!",
+      "start": 241.174,
+      "duration": 3.503
+    },
+    {
+      "text": "Let’s dive into a hands-on lab,\nusing the Gemini models",
+      "start": 244.711,
+      "duration": 3.67
+    },
+    {
+      "text": "to analyze customer reviews and gain\nvaluable insights.",
+      "start": 248.381,
+      "duration": 3.737
+    },
+    {
+      "text": "We hope you enjoyed this course!",
+      "start": 252.752,
+      "duration": 2.002
+    },
+    {
+      "text": "Be sure to check out other Google\nCloud courses for continued learning.",
+      "start": 254.754,
+      "duration": 3.937
+    }
+  ]
+}

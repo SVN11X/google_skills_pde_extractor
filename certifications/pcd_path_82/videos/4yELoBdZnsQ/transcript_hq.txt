@@ -1,0 +1,101 @@
+[0.4s] Welcome to this module on Securing Cloud Run Functions.
+[4.4s] In this module, we discuss how to secure Cloud Run Functions with identity and network-based access controls.
+[12.4s] You learn how to authenticate and authorize access to Cloud Functions,
+[16.4s] and how to protect Cloud Run Functions and related data with encryption keys.
+[22.4s] We'll first discuss how you can secure access to your Cloud Run Functions
+[27.4s] and how to authenticate and authorize to Cloud Run functions during invocation.
+[32.0s] We'll also discuss how you can protect Cloud Run functions and the associated data.
+[36.7s] Finally, we'll review what was discussed in this module.
+[40.1s] Let's get started with securing access to Cloud Run functions.
+[44.7s] You secure access to Cloud Run functions with identity-based access controls
+[49.7s] and network-based access controls.
+[53.2s] To secure access with identity-based access controls,
+[56.3s] the first step is to validate the identity credential and make sure that the requester
+[62.6s] is who it says it is. Once the requester's identity has been authenticated, its level
+[69.2s] of access or permissions can be evaluated. This step is called authorization. By default,
+[78.3s] functions are deployed as private and require authentication. You can also deploy a function
+[83.9s] as public and not require authentication.
+[87.9s] Cloud Run Functions supports two different kinds of identities.
+[92.2s] Service accounts, which serve as the identity of a non-person
+[96.0s] like a function, application, or a VM.
+[99.7s] And user accounts, which represent people,
+[102.9s] either as individual Google account holders
+[105.1s] or as part of a Google group.
+[107.7s] To authenticate to Cloud Run Functions,
+[111.2s] clients create a token based on the service account
+[113.8s] or user account credential. The token has a limited lifetime, is passed with the request,
+[120.1s] and serves to safely authenticate the account. The token-based authentication is used to limit
+[125.8s] the potential damage that might occur if the service or user account credential is leaked.
+[132.8s] Cloud Run Functions uses two types of tokens. OAuth 2.0 access tokens used to authenticate
+[139.3s] API calls, and ID tokens used to authenticate calls to develop a created code, for example,
+[146.3s] a function calling another function. The tokens are created using the OAuth 2.0 framework
+[152.7s] and Open Identity Connect, or OIDC. Once the identity of the requesting entity has been
+[159.3s] confirmed, the permissions of the identity are evaluated. The permissions are granted when the
+[165.8s] authenticated account was set up. Cloud Run Functions uses Identity and Access Management
+[171.6s] to evaluate permissions using roles. A role is a set of individual permissions
+[179.7s] that are grouped together and assigned to the account, either directly or through a policy
+[185.2s] configuration. Each individual permission in the role set usually corresponds to a single REST API
+[194.1s] call exposed by the requested service. For more information on this process, see the documentation
+[201.5s] on authorizing access with IAM. To authorize identities to perform administrative actions
+[208.2s] like creating, updating, and deleting functions, you add principles or identities a user or service
+[215.3s] account email to the function with the appropriate IAM roles. Roles include permissions that define
+[222.9s] a set of allowed actions that can be performed on the function.
+[227.0s] The predefined roles that are supported by Cloud Run Functions are Cloud Functions Admin,
+[233.8s] Cloud Functions Developer, Cloud Functions Invoker, and Cloud Functions Viewer.
+[241.6s] You can authorize access to a function in the Google Cloud Console or with the GCloud
+[245.5s] CLI.
+[247.7s] For a complete list of user roles and service accounts used with Cloud Run Functions, see
+[252.8s] the access control with IAM documentation. For a list of permissions in each role,
+[258.9s] see the Cloud Functions IAM roles documentation.
+[263.5s] Event-driven functions can only be invoked by the event source that they are subscribed to.
+[268.9s] HTTP functions can be invoked by different types of identities, for example,
+[274.1s] a developer who is testing the function, or a service that uses the function.
+[278.3s] These identities must provide an ID token with the appropriate permissions for authentication
+[285.2s] and authorization.
+[287.7s] When testing a function as a developer, you must have a user account to access Cloud Run
+[293.3s] functions with a role that contains the appropriate permissions on the function being invoked.
+[300.7s] Then generate an ID token using this account and pass the token in the authorization header
+[307.3s] of the request to the function.
+[310.0s] Functions often need access to other resources in Google Cloud to do their work.
+[314.7s] Every function is associated with a service account that serves as its identity when the
+[319.7s] function accesses other resources.
+[322.8s] The service account that a function uses as its identity is known as its runtime service
+[328.3s] account.
+[330.6s] Cloud Run functions use a default runtime service account for function identity.
+[335.6s] The Compute Engine default service account or the App Engine default service account
+[340.7s] for first generation.
+[342.7s] Use the default service account for testing and development purposes only.
+[347.5s] For production, specify a different individual runtime service account when deploying a function
+[354.1s] and grant the runtime service account only the minimum set of permissions required to
+[359.5s] achieve its goal.
+[362.2s] When building services that connect multiple functions, ensure that each function can only
+[367.1s] send requests to a specific subset of your functions.
+[370.9s] To configure a receiving function to accept requests from a specific calling function,
+[376.4s] grant the Cloud Run Invoker role to the calling function's service account
+[383.3s] on the receiving function.
+[385.7s] For Cloud Run functions first generation, grant the Cloud Run function's Invoker role
+[391.2s] role slash cloud functions dot invoker the calling function must also provide a google signed id
+[398.5s] token for authentication with the audience field aud set to the url of the receiving function
+[406.6s] the id token must be sent in an authorization header in the request to the function to learn
+[413.1s] more about generating the token view the documentation you can also limit access by
+[419.3s] specifying network settings for Cloud Run functions. Network settings enable you to
+[425.0s] control network ingress and egress to and from individual functions. Ingress settings restrict
+[432.2s] whether a function can be invoked by resources outside of your Google Cloud project or VPC
+[438.1s] service control service perimeter. You can choose to allow all traffic, allow internal traffic only,
+[445.4s] or allow internal traffic and traffic from cloud load balancing.
+[450.2s] Internal traffic is traffic from workflows and VPC networks
+[454.6s] in the same project or VPC service controls perimeter.
+[459.3s] egress settings control the routing of outbound HTTP requests from a function.
+[465.1s] To specify egress settings, you must connect functions to a VPC network
+[470.1s] using a serverless VPC access connector.
+[472.5s] egress settings control which types of traffic are routed through the connector to your vpc network
+[480.7s] you can set egress settings to route all outbound traffic from the function through the connector
+[486.6s] or route only requests to private ips through the connector you can use vpc service controls
+[494.0s] with cloud run functions to add additional security to your functions to do this you
+[500.2s] create a service parameter and add one or more projects to the parameter. For shared VPCs,
+[506.1s] add the host and service projects to the parameter. And restrict the Cloud Functions API by setting up
+[513.3s] organization policies that control the network settings for functions in the service parameter.
+[519.3s] With the organization policies in place, HTTP functions will only accept traffic that originates
+[525.7s] from a vpc network within the service perimeter all functions must use a serverless vpc access
+[532.8s] connector and functions must route all egress traffic through your vpc network
+[538.4s] View the VPC Service Controls with Cloud Run Functions documentation for more details.

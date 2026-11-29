@@ -1,0 +1,28 @@
+[0.3s] Hi and welcome back! Now you will learn about BIM Portability. This module is made up of four
+[6.4s] sections. In this video we talk about the BIM Portability framework. To better understand
+[12.5s] the purpose of BIM Portability we can start with the vision behind it. The BIM vision is to provide
+[19.0s] a comprehensive portability framework for data processing pipelines. One that allows you to write
+[25.0s] your pipeline once in the programming language of your choice and run it with minimal effort
+[30.4s] on the execution engine of your choice with apache beam you can define your pipeline in
+[36.2s] popular languages like java python go sql with beam you also have the flexibility to move your
+[43.9s] data processing pipeline from your on-premise environment to dataflow on google cloud or any
+[49.4s] other clouds there is no vendor lock-in at the same time we believe that dataflow offers the
+[55.5s] most compelling experience across all of the runners the portability framework is a language
+[61.3s] agnostic way of representing and executing beam pipelines it introduces well-defined language
+[67.3s] neutral data structures and protocols between the sdks and the runners this interoperability layer
+[73.4s] is called portability api and enables you to use the language of your choice with the runner of
+[78.4s] your choice thus ensuring that sdks and runners can work with each other uniformly moreover because
+[85.4s] docker containerization is used you can customize the execution environment running on the worker
+[90.8s] nodes of the backend service portability brings several additional benefits let's review them
+[96.3s] together with portability every runner can work with every supported language containerization
+[103.9s] allows us a configurable hermetic worker environment.
+[107.6s] You can have multi-language pipelines
+[109.9s] and cross-language transforms
+[111.6s] because of the language agnostic representation of pipelines
+[114.9s] and the isolated environment of each operation.
+[118.2s] And all of this will bring you a faster delivery
+[121.1s] of new features available in the SDKs
+[123.5s] because with portability,
+[125.1s] every time a new functionality is added
+[127.2s] to a supported language,
+[128.8s] it will automatically be available to all the orders.

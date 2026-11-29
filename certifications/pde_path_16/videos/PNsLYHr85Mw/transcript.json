@@ -1,0 +1,781 @@
+{
+  "video_id": "PNsLYHr85Mw",
+  "language": "en",
+  "segments": [
+    {
+      "text": "In the previous lesson, you",
+      "start": 0.0,
+      "duration": 1.735
+    },
+    {
+      "text": "explored the workflow\nfor building an AI project in BigQuery,",
+      "start": 1.735,
+      "duration": 4.104
+    },
+    {
+      "text": "along with the key technologies\nand concepts involved in the process.",
+      "start": 5.839,
+      "duration": 4.171
+    },
+    {
+      "text": "Now Diane, the data analyst, is excited\nto show you how to analyze",
+      "start": 10.41,
+      "duration": 4.371
+    },
+    {
+      "text": "customer reviews\nwith Gemini using pure SQL in BigQuery.",
+      "start": 14.781,
+      "duration": 4.538
+    },
+    {
+      "text": "Get ready for some SQL magic!",
+      "start": 19.586,
+      "duration": 2.669
+    },
+    {
+      "text": "Let's first take a quick\ntour of your workspace, BigQuery Studio!",
+      "start": 22.255,
+      "duration": 4.037
+    },
+    {
+      "text": "This nifty graphic user interface, GUI,\nwill be your playground for discovering,",
+      "start": 26.359,
+      "duration": 5.039
+    },
+    {
+      "text": "exploring, analyzing, and predicting data\nin BigQuery like a pro.",
+      "start": 31.464,
+      "duration": 4.872
+    },
+    {
+      "text": "On the left, you'll find the menu,\nacting as your command center.",
+      "start": 36.336,
+      "duration": 4.004
+    },
+    {
+      "text": "In the middle, meet the explorer—your\nproject folder and organizational guru",
+      "start": 40.44,
+      "duration": 5.372
+    },
+    {
+      "text": "for queries, notebooks,\nexternal connections, models, and tables.",
+      "start": 45.812,
+      "duration": 5.439
+    },
+    {
+      "text": "It's like a filing cabinet,\nbut way cooler!",
+      "start": 51.251,
+      "duration": 2.803
+    },
+    {
+      "text": "And on the right,\nbehold your real workspace—",
+      "start": 54.054,
+      "duration": 3.703
+    },
+    {
+      "text": "the place where the magic happens.",
+      "start": 57.757,
+      "duration": 2.136
+    },
+    {
+      "text": "Start a SQL query,\nwhip up a Python notebook,",
+      "start": 59.893,
+      "duration": 3.236
+    },
+    {
+      "text": "or unleash\nyour creativity with data canvas.",
+      "start": 63.129,
+      "duration": 3.137
+    },
+    {
+      "text": "The possibilities are endless.",
+      "start": 66.299,
+      "duration": 2.803
+    },
+    {
+      "text": "Remember Diane, Tate, and Bea,\nthe fantastic trio who’re about to conquer",
+      "start": 69.102,
+      "duration": 4.538
+    },
+    {
+      "text": "the challenge of customer relationship\nmanagement for Coffee on Wheels.",
+      "start": 73.64,
+      "duration": 3.603
+    },
+    {
+      "text": "Their quest began with data\ningestion, model",
+      "start": 77.343,
+      "duration": 3.003
+    },
+    {
+      "text": "creation, data analysis,\nand finally actions.",
+      "start": 80.346,
+      "duration": 3.671
+    },
+    {
+      "text": "Ready to conquer the coffee world.",
+      "start": 84.05,
+      "duration": 2.403
+    },
+    {
+      "text": "From a technical perspective,",
+      "start": 86.453,
+      "duration": 1.835
+    },
+    {
+      "text": "the workflow can be broken down\ninto a five-step pipeline:",
+      "start": 88.288,
+      "duration": 3.637
+    },
+    {
+      "text": "Establish a connection to the generative\nAI remote models hosted on Agent Platform.",
+      "start": 92.559,
+      "duration": 5.338
+    },
+    {
+      "text": "Construct a dataset for multimodal data\nusing an object table",
+      "start": 98.398,
+      "duration": 4.304
+    },
+    {
+      "text": "that stores unstructured data\nsuch as text and images.",
+      "start": 102.702,
+      "duration": 3.871
+    },
+    {
+      "text": "Create a remote model to reference\nthe endpoint of the Gemini model.",
+      "start": 107.173,
+      "duration": 4.271
+    },
+    {
+      "text": "Analyze customer reviews\nby extracting keywords,",
+      "start": 112.011,
+      "duration": 3.938
+    },
+    {
+      "text": "determining sentiment,\nand producing a report.",
+      "start": 115.949,
+      "duration": 3.57
+    },
+    {
+      "text": "Take action by formulating responses\nto customer feedback",
+      "start": 119.586,
+      "duration": 3.403
+    },
+    {
+      "text": "and planning marketing campaigns.",
+      "start": 122.989,
+      "duration": 2.97
+    },
+    {
+      "text": "Let’s delve into each of these steps\nin greater detail.",
+      "start": 126.126,
+      "duration": 3.336
+    },
+    {
+      "text": "In the previous lesson,\nyou learned that you can create three",
+      "start": 130.363,
+      "duration": 3.37
+    },
+    {
+      "text": "main types of AI models\nin BigQuery: local, remote, and imported.",
+      "start": 133.733,
+      "duration": 5.706
+    },
+    {
+      "text": "The type of model you create\ndepends on where the model is hosted.",
+      "start": 139.739,
+      "duration": 3.871
+    },
+    {
+      "text": "Which category do Gemini models fall into?",
+      "start": 144.077,
+      "duration": 3.07
+    },
+    {
+      "text": "Yes, Gemini",
+      "start": 148.648,
+      "duration": 1.401
+    },
+    {
+      "text": "models, like other large foundation\nmodels, are remote models trained",
+      "start": 150.049,
+      "duration": 3.838
+    },
+    {
+      "text": "and deployed in Agent Platform, Google's\nAI development platform.",
+      "start": 153.887,
+      "duration": 4.371
+    },
+    {
+      "text": "To use them in BigQuery,\nyou must first establish the connection.",
+      "start": 158.892,
+      "duration": 3.97
+    },
+    {
+      "text": "This can be done either\nthrough the UI or code.",
+      "start": 162.896,
+      "duration": 3.603
+    },
+    {
+      "text": "Create the connection:\nIn the Google Cloud console, click Add.",
+      "start": 167.167,
+      "duration": 4.371
+    },
+    {
+      "text": "Choose Connections\nto external data sources.",
+      "start": 171.905,
+      "duration": 3.203
+    },
+    {
+      "text": "Select Agent Platform remote models.",
+      "start": 175.408,
+      "duration": 2.936
+    },
+    {
+      "text": "No coding is required. 2.",
+      "start": 178.344,
+      "duration": 2.002
+    },
+    {
+      "text": "Grant permission: Specify\nIAM permissions to grant access.",
+      "start": 180.346,
+      "duration": 5.105
+    },
+    {
+      "text": "Choose a Agent Platform user\nto allow access",
+      "start": 185.685,
+      "duration": 2.836
+    },
+    {
+      "text": "to all resources in Agent Platform.\nFor more information on roles,",
+      "start": 188.521,
+      "duration": 3.971
+    },
+    {
+      "text": "refer to “Agent Platform access control\nwith IAM” in the reading list.",
+      "start": 192.492,
+      "duration": 5.105
+    },
+    {
+      "text": "Ready to build the multimodal dataset?",
+      "start": 198.264,
+      "duration": 2.603
+    },
+    {
+      "text": "If you have unstructured\ndata like text and image,",
+      "start": 200.867,
+      "duration": 3.136
+    },
+    {
+      "text": "most likely\nyour data is saved on Cloud Storage.",
+      "start": 204.003,
+      "duration": 3.003
+    },
+    {
+      "text": "Use the SQL statement LOAD DATA...FROM\nFILES.",
+      "start": 207.14,
+      "duration": 3.303
+    },
+    {
+      "text": "You need to specify the file\nname; each column; the data format,",
+      "start": 210.476,
+      "duration": 4.538
+    },
+    {
+      "text": "which in this case is the csv file\nthat includes customer feedback in text;",
+      "start": 215.014,
+      "duration": 4.605
+    },
+    {
+      "text": "and the file location on Cloud Storage.",
+      "start": 219.619,
+      "duration": 3.236
+    },
+    {
+      "text": "You then upload the image data\nusing an object table.",
+      "start": 223.523,
+      "duration": 3.503
+    },
+    {
+      "text": "Object tables provide a structured way\nto access and analyze",
+      "start": 227.727,
+      "duration": 3.537
+    },
+    {
+      "text": "unstructured data stored in Cloud Storage.",
+      "start": 231.264,
+      "duration": 3.003
+    },
+    {
+      "text": "Think of them as a magical bridge\nthat connects BigQuery",
+      "start": 234.3,
+      "duration": 3.137
+    },
+    {
+      "text": "with your messy data,\nsuch as images, songs, and movies.",
+      "start": 237.437,
+      "duration": 5.405
+    },
+    {
+      "text": "It's like giving BigQuery superpowers\nto handle all kinds of unstructured",
+      "start": 243.009,
+      "duration": 4.338
+    },
+    {
+      "text": "multimodal data, not just structured\ndata like the numbers in tables.",
+      "start": 247.347,
+      "duration": 4.371
+    },
+    {
+      "text": "What does an object table do?",
+      "start": 252.885,
+      "duration": 2.603
+    },
+    {
+      "text": "It stores the references to data \nobjects in Cloud Storage.",
+      "start": 255.488,
+      "duration": 3.871
+    },
+    {
+      "text": "Each row represents an object.",
+      "start": 259.759,
+      "duration": 2.002
+    },
+    {
+      "text": "And columns contain metadata\nsuch as Uniform Resource Identifier",
+      "start": 261.761,
+      "duration": 4.505
+    },
+    {
+      "text": "(URI), content type, and size.",
+      "start": 266.299,
+      "duration": 3.17
+    },
+    {
+      "text": "One more thing to note:\nObject tables use access delegation,",
+      "start": 269.736,
+      "duration": 4.07
+    },
+    {
+      "text": "so users can access the object table\nwithout directly accessing",
+      "start": 273.806,
+      "duration": 4.071
+    },
+    {
+      "text": "Cloud Storage, which adds\nan additional layer of security.",
+      "start": 277.877,
+      "duration": 3.404
+    },
+    {
+      "text": "Let's examine the coding.\nUse the SQL statement CREATE",
+      "start": 282.081,
+      "duration": 3.938
+    },
+    {
+      "text": "EXTERNAL TABLE with the connection\nyou created in the previous step.",
+      "start": 286.052,
+      "duration": 4.071
+    },
+    {
+      "text": "Set the following options:\nObject metadata: specify",
+      "start": 290.323,
+      "duration": 4.204
+    },
+    {
+      "text": "how BigQuery should handle metadata\nassociated with the unstructured data",
+      "start": 294.527,
+      "duration": 3.67
+    },
+    {
+      "text": "objects you're accessing.\nURIs:",
+      "start": 298.197,
+      "duration": 3.137
+    },
+    {
+      "text": "specify the Cloud Storage paths (URIs)",
+      "start": 301.534,
+      "duration": 3.17
+    },
+    {
+      "text": "where your unstructured\ndata files are located.",
+      "start": 304.737,
+      "duration": 3.003
+    },
+    {
+      "text": "What happens next to the unstructured data\nin an object table?",
+      "start": 308.641,
+      "duration": 3.737
+    },
+    {
+      "text": "Well,\nthrough a technology called embeddings,",
+      "start": 312.979,
+      "duration": 2.803
+    },
+    {
+      "text": "that data is converted to numeric vectors\nthat represent semantic meanings.",
+      "start": 315.782,
+      "duration": 4.838
+    },
+    {
+      "text": "Combined with structured data,\nthese vectors form the input for AI/ML",
+      "start": 320.82,
+      "duration": 4.838
+    },
+    {
+      "text": "models, enabling further tasks\nsuch as prediction or generation.",
+      "start": 325.658,
+      "duration": 4.638
+    },
+    {
+      "text": "Want to dive deeper into embeddings?",
+      "start": 331.064,
+      "duration": 2.068
+    },
+    {
+      "text": "Check out our Vector Search and Embeddings\ncourse in the reading list.",
+      "start": 333.132,
+      "duration": 3.938
+    },
+    {
+      "text": "Once the data is prepared,\nyou proceed to create the Gemini models.",
+      "start": 337.804,
+      "duration": 4.437
+    },
+    {
+      "text": "Currently,\nthe widely used gemini models include",
+      "start": 342.742,
+      "duration": 2.903
+    },
+    {
+      "text": "gemini-pro and gemini-flash.",
+      "start": 345.645,
+      "duration": 3.003
+    },
+    {
+      "text": "You get a chance to try both in the labs.\nAs you have learned",
+      "start": 348.815,
+      "duration": 3.703
+    },
+    {
+      "text": "from the previous lesson, in addition\nto a regular CREATE MODEL statement,",
+      "start": 352.518,
+      "duration": 4.038
+    },
+    {
+      "text": "you must specify the remote connection\nand the endpoint",
+      "start": 356.589,
+      "duration": 3.07
+    },
+    {
+      "text": "that refers to the Gemini model\nyou want to use.",
+      "start": 359.659,
+      "duration": 3.003
+    },
+    {
+      "text": "Diane also needs to create a Gemini\nvision model to process image data.",
+      "start": 362.895,
+      "duration": 4.772
+    },
+    {
+      "text": "Once the model is created,\nuse it to analyze customer reviews.",
+      "start": 368.101,
+      "duration": 4.304
+    },
+    {
+      "text": "The ML.GENERATE_TEXT () function",
+      "start": 372.638,
+      "duration": 3.07
+    },
+    {
+      "text": "enables you to perform\ngenerative natural language tasks",
+      "start": 375.708,
+      "duration": 3.737
+    },
+    {
+      "text": "using data from BigQuery\nstandard tables or object tables.",
+      "start": 379.445,
+      "duration": 4.104
+    },
+    {
+      "text": "This function works\nby sending requests to a remote BigQuery",
+      "start": 383.883,
+      "duration": 3.937
+    },
+    {
+      "text": "ML model like Gemini\nand then returning the model's response.",
+      "start": 387.854,
+      "duration": 4.07
+    },
+    {
+      "text": "You need to specify the model\nyou want to use and the object",
+      "start": 392.125,
+      "duration": 3.303
+    },
+    {
+      "text": "table for unstructured data if any.",
+      "start": 395.461,
+      "duration": 3.003
+    },
+    {
+      "text": "Use STRUCT() to define the parameters\nfor the generation tasks.",
+      "start": 398.731,
+      "duration": 4.238
+    },
+    {
+      "text": "For example, prompt\nthe instruction to the model.",
+      "start": 403.369,
+      "duration": 3.17
+    },
+    {
+      "text": "Customize the model's response",
+      "start": 406.773,
+      "duration": 1.735
+    },
+    {
+      "text": "by adjusting parameters\nsuch as top-p and temperature.",
+      "start": 408.508,
+      "duration": 3.937
+    },
+    {
+      "text": "Top-p controls\nthe range of words considered for output,",
+      "start": 412.779,
+      "duration": 3.47
+    },
+    {
+      "text": "while temperature influences\nthe randomness within that range.",
+      "start": 416.249,
+      "duration": 3.57
+    },
+    {
+      "text": "For more information\nabout parameter tuning, refer",
+      "start": 420.052,
+      "duration": 3.137
+    },
+    {
+      "text": "to the Introduction to Agent Studio course\nin the reading list.",
+      "start": 423.189,
+      "duration": 3.704
+    },
+    {
+      "text": "Let’s explore the coding examples.",
+      "start": 427.36,
+      "duration": 2.469
+    },
+    {
+      "text": "ML.GENERATE_TEXT (),\nthis is where the magic happens.",
+      "start": 429.829,
+      "duration": 4.638
+    },
+    {
+      "text": "Specify the model you want to use,\nwhich is the Gemini model",
+      "start": 434.7,
+      "duration": 3.504
+    },
+    {
+      "text": "you created earlier.",
+      "start": 438.204,
+      "duration": 1.802
+    },
+    {
+      "text": "Create a prompt to tell the model\nto extract the keywords,",
+      "start": 440.006,
+      "duration": 3.37
+    },
+    {
+      "text": "and set the parameters.",
+      "start": 443.376,
+      "duration": 2.602
+    },
+    {
+      "text": "Follow the same syntax for the sentiment\nanalysis, only with a different prompt.",
+      "start": 445.978,
+      "duration": 4.805
+    },
+    {
+      "text": "This time,\nyou tell the Gemini model to classify",
+      "start": 450.817,
+      "duration": 3.303
+    },
+    {
+      "text": "a review as either positive or negative.",
+      "start": 454.12,
+      "duration": 3.003
+    },
+    {
+      "text": "You can also prompt to analyze the images,\nfor example,",
+      "start": 457.323,
+      "duration": 3.403
+    },
+    {
+      "text": "providing a caption and generating keywords.\nNote that, here,",
+      "start": 460.76,
+      "duration": 4.104
+    },
+    {
+      "text": "you refer to the gemini_pro_vision model\nand draft a prompt",
+      "start": 464.864,
+      "duration": 3.87
+    },
+    {
+      "text": "to explain the instructions\nas specifically as possible.",
+      "start": 468.734,
+      "duration": 3.204
+    },
+    {
+      "text": "After thoroughly analyzing\ncustomer reviews,",
+      "start": 472.705,
+      "duration": 2.736
+    },
+    {
+      "text": "the next step involves\ntaking appropriate actions.",
+      "start": 475.441,
+      "duration": 3.037
+    },
+    {
+      "text": "Using the Gemini model, you can create\nresponses to customer reviews",
+      "start": 478.611,
+      "duration": 4.204
+    },
+    {
+      "text": "automatically.",
+      "start": 482.815,
+      "duration": 1.435
+    },
+    {
+      "text": "To personalize the response\naccording to your preferences,",
+      "start": 484.25,
+      "duration": 3.07
+    },
+    {
+      "text": "you can train the model\nby providing it with some examples.",
+      "start": 487.32,
+      "duration": 3.503
+    },
+    {
+      "text": "This process is known as prompt tuning.",
+      "start": 490.857,
+      "duration": 3.436
+    },
+    {
+      "text": "Three primary methods are available:\nZero-shot prompting:",
+      "start": 494.293,
+      "duration": 3.837
+    },
+    {
+      "text": "give instructions to the model\nwithout any examples.",
+      "start": 498.13,
+      "duration": 3.637
+    },
+    {
+      "text": "For instance,\nyou could simply prompt Gemini",
+      "start": 501.767,
+      "duration": 3.404
+    },
+    {
+      "text": "to “Generate a response to the customer\nreview.”",
+      "start": 505.171,
+      "duration": 2.803
+    },
+    {
+      "text": "One-shot prompting: provide\na single example of the task.",
+      "start": 507.974,
+      "duration": 4.004
+    },
+    {
+      "text": "You can illustrate to Gemini\nif a customer says that the coffee",
+      "start": 512.011,
+      "duration": 3.17
+    },
+    {
+      "text": "tastes fresh, the response can be “Thank\nyou for choosing us.",
+      "start": 515.181,
+      "duration": 3.47
+    },
+    {
+      "text": "We're delighted you enjoyed our service.”\nFew-shot prompting: provide",
+      "start": 518.651,
+      "duration": 4.171
+    },
+    {
+      "text": "numerous examples.",
+      "start": 522.855,
+      "duration": 1.235
+    },
+    {
+      "text": "For instance, you can guide Gemini's\nresponses to different customer",
+      "start": 524.09,
+      "duration": 4.004
+    },
+    {
+      "text": "reviews including both positive\nand negative comments.",
+      "start": 528.094,
+      "duration": 3.57
+    },
+    {
+      "text": "You’ll practice prompt\ntuning in the lab. Last",
+      "start": 531.898,
+      "duration": 3.77
+    },
+    {
+      "text": "but not least, prompts can be utilized\nto strategize marketing campaigns.",
+      "start": 535.668,
+      "duration": 4.671
+    },
+    {
+      "text": "Quiz time: unleash your knowledge!",
+      "start": 541.34,
+      "duration": 2.903
+    },
+    {
+      "text": "In BigQuery,\nwhich function can be used to perform",
+      "start": 544.243,
+      "duration": 3.504
+    },
+    {
+      "text": "language tasks by leveraging remote Gen\nAI models?",
+      "start": 547.747,
+      "duration": 3.77
+    },
+    {
+      "text": "ML.generate_text",
+      "start": 551.617,
+      "duration": 3.27
+    },
+    {
+      "text": "ML.create _model",
+      "start": 554.887,
+      "duration": 2.703
+    },
+    {
+      "text": "ML.generate_prompt ML.create_table",
+      "start": 557.59,
+      "duration": 5.639
+    },
+    {
+      "text": "Did you get it right?",
+      "start": 565.598,
+      "duration": 2.602
+    },
+    {
+      "text": "Time for a hands-on practice!",
+      "start": 568.2,
+      "duration": 2.169
+    },
+    {
+      "text": "Join a lab session to analyze\ncustomer reviews and uncover",
+      "start": 570.369,
+      "duration": 3.737
+    },
+    {
+      "text": "valuable insights with Gemini in BigQuery\nusing SQL.",
+      "start": 574.106,
+      "duration": 3.771
+    },
+    {
+      "text": "Get ready for a journey of discovery!",
+      "start": 578.177,
+      "duration": 2.336
+    }
+  ]
+}

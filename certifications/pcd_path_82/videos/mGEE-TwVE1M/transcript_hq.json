@@ -1,0 +1,679 @@
+{
+  "language": "en",
+  "language_probability": 0.9995383024215698,
+  "segments": [
+    {
+      "text": "We start by looking at the components of Google Cloud Observability.",
+      "start": 0.18,
+      "duration": 4.0,
+      "avg_logprob": -0.1089,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "The integrated managed services in Google Cloud Observability",
+      "start": 4.18,
+      "duration": 4.0,
+      "avg_logprob": -0.1089,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "help you manage your running services and applications.",
+      "start": 8.18,
+      "duration": 4.0,
+      "avg_logprob": -0.1089,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "Cloud monitoring provides visibility into the performance, availability,",
+      "start": 12.18,
+      "duration": 4.0,
+      "avg_logprob": -0.1089,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "and overall health of cloud applications.",
+      "start": 16.18,
+      "duration": 4.0,
+      "avg_logprob": -0.1089,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "You can collect metrics, events, and metadata from Google Cloud services",
+      "start": 20.18,
+      "duration": 4.0,
+      "avg_logprob": -0.1089,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "and applications, and create alerting policies to provide timely",
+      "start": 24.18,
+      "duration": 4.0,
+      "avg_logprob": -0.1089,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "the awareness of problems in your applications.",
+      "start": 28.18,
+      "duration": 3.66,
+      "avg_logprob": -0.1004,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "Cloud Logging is a fully managed service",
+      "start": 31.84,
+      "duration": 2.52,
+      "avg_logprob": -0.1004,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "that ingests application and platform log data,",
+      "start": 34.36,
+      "duration": 2.92,
+      "avg_logprob": -0.1004,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "as well as custom log data from GKE environments, VMs,",
+      "start": 37.28,
+      "duration": 3.92,
+      "avg_logprob": -0.1004,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "and other services inside and outside of Google Cloud.",
+      "start": 41.2,
+      "duration": 3.84,
+      "avg_logprob": -0.1004,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "Cloud Logging lets you search and filter your logs",
+      "start": 45.04,
+      "duration": 2.96,
+      "avg_logprob": -0.1004,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "and provides you the ability to troubleshoot and analyze",
+      "start": 48.0,
+      "duration": 3.22,
+      "avg_logprob": -0.1004,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "log data for your applications.",
+      "start": 51.22,
+      "duration": 2.82,
+      "avg_logprob": -0.1004,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "Error reporting counts, analyzes, and aggregates",
+      "start": 54.04,
+      "duration": 3.58,
+      "avg_logprob": -0.1004,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "errors produced in your running cloud services.",
+      "start": 57.62,
+      "duration": 3.08,
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.0078
+    },
+    {
+      "text": "You add the error reporting library to your application",
+      "start": 60.7,
+      "duration": 2.86,
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.0078
+    },
+    {
+      "text": "and then report an error when it occurs.",
+      "start": 63.56,
+      "duration": 3.06,
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.0078
+    },
+    {
+      "text": "The error reporting dashboard displays",
+      "start": 66.62,
+      "duration": 2.08,
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.0078
+    },
+    {
+      "text": "a summary of each error found and the number",
+      "start": 68.7,
+      "duration": 2.28,
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.0078
+    },
+    {
+      "text": "of occurrences of each error, and notifications",
+      "start": 70.98,
+      "duration": 2.78,
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.0078
+    },
+    {
+      "text": "can be sent when a new or resolved error occurs.",
+      "start": 73.76,
+      "duration": 3.94,
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.0078
+    },
+    {
+      "text": "Cloud Trace is a distributed tracing system for Google Cloud",
+      "start": 77.7,
+      "duration": 3.82,
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.0078
+    },
+    {
+      "text": "that collects latency data from applications",
+      "start": 81.52,
+      "duration": 2.48,
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.0078
+    },
+    {
+      "text": "and displays it in near real time in the Google Cloud",
+      "start": 84.0,
+      "duration": 2.58,
+      "avg_logprob": -0.1042,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "Console.",
+      "start": 86.58,
+      "duration": 1.5,
+      "avg_logprob": -0.1042,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "Cloud Trace helps you understand how long it",
+      "start": 88.08,
+      "duration": 1.86,
+      "avg_logprob": -0.1042,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "takes your application to handle incoming requests",
+      "start": 89.94,
+      "duration": 3.3,
+      "avg_logprob": -0.1042,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "and analyze latency across services in the application.",
+      "start": 93.24,
+      "duration": 4.44,
+      "avg_logprob": -0.1042,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "Cloud Profiler uses statistical techniques and low impact",
+      "start": 97.68,
+      "duration": 3.82,
+      "avg_logprob": -0.1042,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "instrumentation that runs across all production application",
+      "start": 101.5,
+      "duration": 3.26,
+      "avg_logprob": -0.1042,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "instances to provide a complete picture of an application's",
+      "start": 104.76,
+      "duration": 3.32,
+      "avg_logprob": -0.1042,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "performance without slowing it down.",
+      "start": 108.08,
+      "duration": 2.96,
+      "avg_logprob": -0.1042,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "Cloud Profiler helps you identify and eliminate",
+      "start": 111.04,
+      "duration": 2.3,
+      "avg_logprob": -0.1042,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "potential performance issues.",
+      "start": 113.34,
+      "duration": 2.84,
+      "avg_logprob": -0.1303,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "Cloud Monitoring helps increase reliability by giving users",
+      "start": 116.18,
+      "duration": 3.24,
+      "avg_logprob": -0.1303,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "the ability to monitor Google Cloud and multi-cloud",
+      "start": 119.42,
+      "duration": 2.52,
+      "avg_logprob": -0.1303,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "environments to identify trends and prevent issues.",
+      "start": 121.94,
+      "duration": 3.98,
+      "avg_logprob": -0.1303,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "With Cloud Monitoring, you can reduce monitoring overhead",
+      "start": 125.92,
+      "duration": 3.48,
+      "avg_logprob": -0.1303,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "and improve your signal-to-noise ratio,",
+      "start": 129.4,
+      "duration": 2.46,
+      "avg_logprob": -0.1303,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "letting you detect and fix problems faster.",
+      "start": 131.86,
+      "duration": 3.44,
+      "avg_logprob": -0.1303,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "Why should application developers care about monitoring",
+      "start": 135.3,
+      "duration": 2.3,
+      "avg_logprob": -0.1303,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "their applications?",
+      "start": 137.6,
+      "duration": 1.86,
+      "avg_logprob": -0.1303,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "Monitoring is the foundation of application reliability.",
+      "start": 139.46,
+      "duration": 4.14,
+      "avg_logprob": -0.1111,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "With Cloud Monitoring, you can build custom dashboards",
+      "start": 143.6,
+      "duration": 3.06,
+      "avg_logprob": -0.1111,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "and use out-of-the-box dashboards",
+      "start": 146.66,
+      "duration": 1.86,
+      "avg_logprob": -0.1111,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "to answer basic questions about your application.",
+      "start": 148.52,
+      "duration": 3.34,
+      "avg_logprob": -0.1111,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "You can monitor your apps and infrastructure,",
+      "start": 151.86,
+      "duration": 2.6,
+      "avg_logprob": -0.1111,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "whether they are running in Google Cloud, on-premises,",
+      "start": 154.46,
+      "duration": 2.86,
+      "avg_logprob": -0.1111,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "or in other clouds.",
+      "start": 157.32,
+      "duration": 1.78,
+      "avg_logprob": -0.1111,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "These dashboards let you monitor the health",
+      "start": 159.1,
+      "duration": 1.92,
+      "avg_logprob": -0.1111,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "of your infrastructure and applications",
+      "start": 161.02,
+      "duration": 2.18,
+      "avg_logprob": -0.1111,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "and easily spot anomalies.",
+      "start": 163.2,
+      "duration": 3.06,
+      "avg_logprob": -0.1111,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "Monitoring over time also lets you",
+      "start": 166.26,
+      "duration": 1.74,
+      "avg_logprob": -0.1111,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "see trends in application usage patterns. How large is my database and how fast is",
+      "start": 168.0,
+      "duration": 4.74,
+      "avg_logprob": -0.0912,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "it growing? How quickly is my daily active user count growing? Which features",
+      "start": 172.74,
+      "duration": 4.92,
+      "avg_logprob": -0.0912,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "of my application are used the most? Monitoring also can tell you what needs",
+      "start": 177.66,
+      "duration": 4.96,
+      "avg_logprob": -0.0912,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "urgent attention. Is the application broken or will it soon break? Alerting on",
+      "start": 182.62,
+      "duration": 5.96,
+      "avg_logprob": -0.0912,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "metric trends or limits lets you be notified of issues and fix them before",
+      "start": 188.58,
+      "duration": 4.46,
+      "avg_logprob": -0.0912,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "they cause catastrophic failures. Monitoring can also be useful for",
+      "start": 193.04,
+      "duration": 4.0,
+      "avg_logprob": -0.0912,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "for conducting retrospective analysis.",
+      "start": 197.04,
+      "duration": 3.02,
+      "avg_logprob": -0.0537,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "The latency of our application",
+      "start": 200.06,
+      "duration": 1.58,
+      "avg_logprob": -0.0537,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "increased dramatically overnight.",
+      "start": 201.64,
+      "duration": 2.16,
+      "avg_logprob": -0.0537,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "What else happened around the same time?",
+      "start": 203.8,
+      "duration": 2.18,
+      "avg_logprob": -0.0537,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "Is there a condition that I can alert on",
+      "start": 205.98,
+      "duration": 1.88,
+      "avg_logprob": -0.0537,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "to let me fix the issue before it affects users?",
+      "start": 207.86,
+      "duration": 3.16,
+      "avg_logprob": -0.0537,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "At a minimum, there are some key metrics",
+      "start": 211.02,
+      "duration": 2.26,
+      "avg_logprob": -0.0537,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "that you should capture for your applications.",
+      "start": 213.28,
+      "duration": 2.44,
+      "avg_logprob": -0.0537,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "You should create application dashboards",
+      "start": 215.72,
+      "duration": 1.84,
+      "avg_logprob": -0.0537,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "that include the four golden signals,",
+      "start": 217.56,
+      "duration": 2.42,
+      "avg_logprob": -0.0537,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "latency, traffic, errors, and saturation.",
+      "start": 219.98,
+      "duration": 4.58,
+      "avg_logprob": -0.0537,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "Latency is the amount of time",
+      "start": 224.56,
+      "duration": 1.48,
+      "avg_logprob": -0.0537,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "it takes to serve a request. Make sure to distinguish between the latency of successful",
+      "start": 226.04,
+      "duration": 5.68,
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "and unsuccessful requests. For example, an HTTP error that occurs due to a loss of connection",
+      "start": 231.72,
+      "duration": 6.4,
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "to a database or other backend service might be solved really quickly. However, because an",
+      "start": 238.12,
+      "duration": 5.84,
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "HTTP 500 error indicates a failed request, including 500 errors in your overall latency",
+      "start": 243.96,
+      "duration": 6.56,
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "might result in misleading metrics.",
+      "start": 250.52,
+      "duration": 3.5,
+      "avg_logprob": -0.1105,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "Traffic is a measure of how much demand is placed on your system.",
+      "start": 254.02,
+      "duration": 3.9,
+      "avg_logprob": -0.1105,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "It's measured as a system-specific metric.",
+      "start": 257.92,
+      "duration": 2.7,
+      "avg_logprob": -0.1105,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "For example, web server traffic is measured",
+      "start": 260.62,
+      "duration": 2.7,
+      "avg_logprob": -0.1105,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "as the number of HTTP or HTTPS requests per second.",
+      "start": 263.32,
+      "duration": 4.0,
+      "avg_logprob": -0.1105,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "Traffic to a NoSQL database is measured",
+      "start": 267.32,
+      "duration": 2.4,
+      "avg_logprob": -0.1105,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "as the number of read or write operations per second.",
+      "start": 269.72,
+      "duration": 3.5,
+      "avg_logprob": -0.1105,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "Errors indicate the number of failed requests.",
+      "start": 273.22,
+      "duration": 3.4,
+      "avg_logprob": -0.1105,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "Criteria for failure might be anything,",
+      "start": 276.62,
+      "duration": 2.4,
+      "avg_logprob": -0.1105,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "like an explicit error, such as an HTTP 500 error,",
+      "start": 279.02,
+      "duration": 3.6,
+      "avg_logprob": -0.0893,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "or a successful HTTP 200 response, but with incorrect content.",
+      "start": 282.62,
+      "duration": 4.16,
+      "avg_logprob": -0.0893,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "It might also be a policy error.",
+      "start": 287.82,
+      "duration": 2.08,
+      "avg_logprob": -0.0893,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "For example, your application promises a response time of one second,",
+      "start": 289.9,
+      "duration": 3.92,
+      "avg_logprob": -0.0893,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "but some requests take over a second.",
+      "start": 293.82,
+      "duration": 1.76,
+      "avg_logprob": -0.0893,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "Saturation indicates how full your application is,",
+      "start": 296.54,
+      "duration": 3.12,
+      "avg_logprob": -0.0893,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "or what resources are being stretched and reaching target capacity.",
+      "start": 299.66,
+      "duration": 3.28,
+      "avg_logprob": -0.0893,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "Systems can degrade in performance before they achieve 100% utilization,",
+      "start": 303.74,
+      "duration": 4.24,
+      "avg_logprob": -0.0893,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "so make sure to set utilization targets carefully.",
+      "start": 307.98,
+      "duration": 2.96,
+      "avg_logprob": -0.365,
+      "no_speech_prob": 0.008
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

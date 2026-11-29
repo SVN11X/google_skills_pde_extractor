@@ -1,0 +1,224 @@
+{
+  "language": "en",
+  "language_probability": 0.999663233757019,
+  "segments": [
+    {
+      "text": "Welcome to Developing Applications with Google Cloud Foundations, Module 7, Compute Options for Your Application.",
+      "start": 0.0,
+      "duration": 6.94,
+      "avg_logprob": -0.1403,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "Google Cloud has a range of compute options that you can use to run your applications.",
+      "start": 7.86,
+      "duration": 3.66,
+      "avg_logprob": -0.1403,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "You can choose a platform that matches the needs of your application, including the level of control that you need for the infrastructure.",
+      "start": 12.32,
+      "duration": 6.3,
+      "avg_logprob": -0.1403,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "Having more control over the infrastructure usually leads to a greater operational burden.",
+      "start": 19.6,
+      "duration": 4.36,
+      "avg_logprob": -0.1403,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "If you use cloud client libraries in your application to work with Google Cloud Services,",
+      "start": 23.96,
+      "duration": 5.06,
+      "avg_logprob": -0.1609,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "you can usually move to another platform without reworking your application.",
+      "start": 29.5,
+      "duration": 3.9,
+      "avg_logprob": -0.1609,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "In this module, you learn about which use cases are most appropriate for each compute option",
+      "start": 36.08,
+      "duration": 4.64,
+      "avg_logprob": -0.1609,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "and how to decide between them.",
+      "start": 40.72,
+      "duration": 1.92,
+      "avg_logprob": -0.1609,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "Google Cloud provides a range of platforms to run your applications.",
+      "start": 44.02,
+      "duration": 3.12,
+      "avg_logprob": -0.1609,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "Compute Engine lets you create virtual machines, or VMs,",
+      "start": 48.56,
+      "duration": 3.56,
+      "avg_logprob": -0.1609,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "that mimic the servers you may have used in a traditional data center.",
+      "start": 52.12,
+      "duration": 4.28,
+      "avg_logprob": -0.1989,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "Virtual machines are highly flexible.",
+      "start": 57.52,
+      "duration": 1.98,
+      "avg_logprob": -0.1989,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "They let you run the same wide range of applications you can run on physical hardware,",
+      "start": 60.26,
+      "duration": 3.64,
+      "avg_logprob": -0.1989,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "but now on Google's infrastructure.",
+      "start": 64.34,
+      "duration": 1.92,
+      "avg_logprob": -0.1989,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "Google Kubernetes Engine, or GKE,",
+      "start": 67.52,
+      "duration": 2.6,
+      "avg_logprob": -0.1989,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "is Google Cloud's managed service for running containers",
+      "start": 70.6,
+      "duration": 3.02,
+      "avg_logprob": -0.1989,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "and managing the virtual machines used to run them.",
+      "start": 73.62,
+      "duration": 2.84,
+      "avg_logprob": -0.1989,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "With GKE, a cluster of virtual machines is created for running your containerized",
+      "start": 76.46,
+      "duration": 5.62,
+      "avg_logprob": -0.1104,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "applications. When you deploy containerized applications to the cluster, GKE manages the",
+      "start": 82.08,
+      "duration": 6.2,
+      "avg_logprob": -0.1104,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "scaling and security for the cluster and applications, reducing the operational costs",
+      "start": 88.28,
+      "duration": 5.28,
+      "avg_logprob": -0.1104,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "of running your applications. Cloud Run is a fully managed serverless platform that also",
+      "start": 93.56,
+      "duration": 7.14,
+      "avg_logprob": -0.1104,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "runs containerized applications. Unlike with GKE, all infrastructure management for Cloud",
+      "start": 100.7,
+      "duration": 5.4,
+      "avg_logprob": -0.1104,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "Cloud Run is abstracted away.",
+      "start": 106.1,
+      "duration": 2.34,
+      "avg_logprob": -0.1535,
+      "no_speech_prob": 0.0058
+    },
+    {
+      "text": "Cloud Run automatically scales up and down from zero almost instantaneously, depending",
+      "start": 108.44,
+      "duration": 4.82,
+      "avg_logprob": -0.1535,
+      "no_speech_prob": 0.0058
+    },
+    {
+      "text": "on traffic.",
+      "start": 113.26,
+      "duration": 1.84,
+      "avg_logprob": -0.1535,
+      "no_speech_prob": 0.0058
+    },
+    {
+      "text": "You only pay when your code is running.",
+      "start": 115.1,
+      "duration": 2.72,
+      "avg_logprob": -0.1535,
+      "no_speech_prob": 0.0058
+    },
+    {
+      "text": "You can also have Cloud Run create and manage the containers, so you only need to supply",
+      "start": 117.82,
+      "duration": 4.66,
+      "avg_logprob": -0.1535,
+      "no_speech_prob": 0.0058
+    },
+    {
+      "text": "the source code.",
+      "start": 122.48,
+      "duration": 2.66,
+      "avg_logprob": -0.1535,
+      "no_speech_prob": 0.0058
+    },
+    {
+      "text": "So which Compute Engine should you use to run your applications?",
+      "start": 125.14,
+      "duration": 3.2,
+      "avg_logprob": -0.1535,
+      "no_speech_prob": 0.0058
+    },
+    {
+      "text": "Well, it depends.",
+      "start": 128.34,
+      "duration": 1.4,
+      "avg_logprob": -0.1535,
+      "no_speech_prob": 0.0058
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": false,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

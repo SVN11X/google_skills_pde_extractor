@@ -1,0 +1,489 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/access-control",
+  "title": "BigQuery IAM roles and permissions Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Lists the Identity and Access Management (IAM) predefined roles and permissions for BigQuery.",
+  "extracted_at": "2026-11-04T12:27:13+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/control-access-to-resources-iam",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/access-control-basic-roles",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/models/delete",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/models/get",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/models/list",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/creating-custom-roles",
+      "kind": "link",
+      "label": "custom IAM roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions",
+      "kind": "link",
+      "label": "role and permission index",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/control-access-to-resources-iam",
+      "kind": "link",
+      "label": "Work with table and view controls",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/access-control-basic-roles",
+      "kind": "link",
+      "label": "READER",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/service-agents",
+      "kind": "link",
+      "label": "service agents",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-overview",
+      "kind": "link",
+      "label": "Editor (Legacy)",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/bigquery",
+      "kind": "link",
+      "label": "BigQuery User",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/bigquerydatapolicy",
+      "kind": "link",
+      "label": "BigQuery Data Policy Editor",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/dlp",
+      "kind": "link",
+      "label": "DLP Project Data Profiles Driver",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/jobfunctions",
+      "kind": "link",
+      "label": "Support User",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/dataflow",
+      "kind": "link",
+      "label": "Cloud Dataflow Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/dataplex",
+      "kind": "link",
+      "label": "Cloud Dataplex Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/dataprep",
+      "kind": "link",
+      "label": "Dataprep Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/iam",
+      "kind": "link",
+      "label": "Security Reviewer",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/bigquerydatatransfer",
+      "kind": "link",
+      "label": "BigQuery Data Transfer Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/datafusion",
+      "kind": "link",
+      "label": "Cloud Data Fusion API Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/enterpriseknowledgegraph",
+      "kind": "link",
+      "label": "Enterprise Knowledge Graph Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/fleetengine",
+      "kind": "link",
+      "label": "FleetEngine Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/looker",
+      "kind": "link",
+      "label": "(Legacy) Looker Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/assuredworkloads",
+      "kind": "link",
+      "label": "Assured Workloads Editor",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/chronicle",
+      "kind": "link",
+      "label": "Chronicle Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/datastream",
+      "kind": "link",
+      "label": "Datastream Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/datacatalog",
+      "kind": "link",
+      "label": "Data Catalog Tag Editor",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/deploymentmanager",
+      "kind": "link",
+      "label": "Cloud Deployment Manager Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/wiz",
+      "kind": "link",
+      "label": "Wiz Cloud Inventory Viewer",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/commercebusinessenablement",
+      "kind": "link",
+      "label": "Commerce Business Enablement Configuration Admin",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/aiplatform",
+      "kind": "link",
+      "label": "Vertex AI Tuning Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/automl",
+      "kind": "link",
+      "label": "AutoML Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/automlrecommendations",
+      "kind": "link",
+      "label": "Recommendations AI Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/ces",
+      "kind": "link",
+      "label": "Customer Engagement Suite Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/contactcenterinsights",
+      "kind": "link",
+      "label": "Contact Center AI Insights Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/container",
+      "kind": "link",
+      "label": "Kubernetes Engine Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/datalabeling",
+      "kind": "link",
+      "label": "Data Labeling Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/dialogflow",
+      "kind": "link",
+      "label": "Dialogflow Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/discoveryengine",
+      "kind": "link",
+      "label": "Discovery Engine Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/firebase",
+      "kind": "link",
+      "label": "Firebase Service Management Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/firebasecrash",
+      "kind": "link",
+      "label": "Firebase Crashlytics Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/logging",
+      "kind": "link",
+      "label": "Cloud Logging Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/ml",
+      "kind": "link",
+      "label": "AI Platform Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/observability",
+      "kind": "link",
+      "label": "Observability Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/retail",
+      "kind": "link",
+      "label": "Retail Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/spectrumsas",
+      "kind": "link",
+      "label": "Spectrum SAS Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/storageinsights",
+      "kind": "link",
+      "label": "StorageInsights Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/visionai",
+      "kind": "link",
+      "label": "Cloud Vision AI Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/resourcemanager",
+      "kind": "link",
+      "label": "Tag Viewer",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/dspm",
+      "kind": "link",
+      "label": "DSPM Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/securedlandingzone",
+      "kind": "link",
+      "label": "SLZ BQDW Blueprint Project Level Remediator",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/auditmanager",
+      "kind": "link",
+      "label": "Audit Manager Auditing Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/cloudasset",
+      "kind": "link",
+      "label": "Cloud Asset Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/cloudsecuritycompliance",
+      "kind": "link",
+      "label": "Cloud Security Compliance Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/datastudio",
+      "kind": "link",
+      "label": "Data Studio Managed Storage Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/securitycenter",
+      "kind": "link",
+      "label": "Security Center Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/bigqueryomni",
+      "kind": "link",
+      "label": "BigQuery Omni Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/monitoring",
+      "kind": "link",
+      "label": "Monitoring Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/datapipelines",
+      "kind": "link",
+      "label": "Datapipelines Service Agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/managedflink",
+      "kind": "link",
+      "label": "Managed Flink Developer",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/bigquerymigration",
+      "kind": "link",
+      "label": "MigrationWorkflow Editor",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/analyticshub",
+      "kind": "link",
+      "label": "Analytics Hub Subscription Owner",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/models/delete",
+      "kind": "link",
+      "label": "models.delete",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/models/get",
+      "kind": "link",
+      "label": "models.get",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/models/list",
+      "kind": "link",
+      "label": "models.list",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/data-catalog/docs/tags-and-tag-templates",
+      "kind": "link",
+      "label": "Data Catalog tags",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "text_length": 268167
+}

@@ -1,0 +1,210 @@
+{
+  "language": "en",
+  "language_probability": 0.9993718266487122,
+  "segments": [
+    {
+      "text": "FEDERICO PATOTA Hi, I'm Federico Patotta, a cloud consultant here at Google.",
+      "start": 0.59,
+      "duration": 4.0,
+      "avg_logprob": -0.1558,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "In this module, we will learn how to implement reliability in data flow pipelines.",
+      "start": 4.59,
+      "duration": 5.0,
+      "avg_logprob": -0.1558,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "There are different approaches for reliability based on the type of pipeline you are running.",
+      "start": 9.59,
+      "duration": 6.0,
+      "avg_logprob": -0.1558,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "Batch jobs are simple. If a batch job does not launch or if it fails during execution, you can always rerun the job.",
+      "start": 15.59,
+      "duration": 7.0,
+      "avg_logprob": -0.1558,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "Source data is not lost and partial data written to sinks can be rewritten if it was written at all.",
+      "start": 22.59,
+      "duration": 6.0,
+      "avg_logprob": -0.1558,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "all. Streaming jobs, on the other hand, are more complex. Streaming jobs are",
+      "start": 28.59,
+      "duration": 5.44,
+      "avg_logprob": -0.1404,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "continuously processing data and behave like a long-lived application. Thus,",
+      "start": 34.03,
+      "duration": 4.94,
+      "avg_logprob": -0.1404,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "reliability is of the utmost importance. You must be vigilant for various failure",
+      "start": 38.97,
+      "duration": 5.56,
+      "avg_logprob": -0.1404,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "modes and when a failure inevitably occurs, you must act fast to minimize",
+      "start": 44.53,
+      "duration": 4.62,
+      "avg_logprob": -0.1404,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "data loss and downtime. Most of the reliability best practices in this",
+      "start": 49.15,
+      "duration": 4.84,
+      "avg_logprob": -0.1404,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "specific module are for streaming pipelines. In particular, the second half",
+      "start": 53.99,
+      "duration": 5.28,
+      "avg_logprob": -0.1351,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "of this module focuses on disaster recovery and high availability",
+      "start": 59.27,
+      "duration": 3.6,
+      "avg_logprob": -0.1351,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "configurations. With that being said, lessons covered in the monitoring and",
+      "start": 62.87,
+      "duration": 4.94,
+      "avg_logprob": -0.1351,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "geolocation sections are also relevant for your batch workloads. We can classify",
+      "start": 67.81,
+      "duration": 5.5,
+      "avg_logprob": -0.1351,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "the pipeline's failures in two broad categories. Failures related to user code",
+      "start": 73.31,
+      "duration": 5.04,
+      "avg_logprob": -0.1351,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "data shapes and failures caused by autoges. Software bugs are a reality of software engineering,",
+      "start": 78.35,
+      "duration": 7.52,
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.0079
+    },
+    {
+      "text": "including data processing applications. Transient errors and corrupted data can impact your data",
+      "start": 85.87,
+      "duration": 6.32,
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.0079
+    },
+    {
+      "text": "processing jobs, so it's important to know how to mitigate the adverse effects that can be produced",
+      "start": 92.19,
+      "duration": 5.44,
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.0079
+    },
+    {
+      "text": "unintentionally by software bugs. Dataflow sits at the center of multiple Google Cloud services.",
+      "start": 97.63,
+      "duration": 6.4,
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.0079
+    },
+    {
+      "text": "That also means that Dataflow is susceptible to various outage modalities, including service",
+      "start": 104.03,
+      "duration": 6.6,
+      "avg_logprob": -0.1604,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "outages, zonal outages, and regional outages.",
+      "start": 110.63,
+      "duration": 4.86,
+      "avg_logprob": -0.1604,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "If a network service is down, Dataflow will likely be impacted by it.",
+      "start": 115.49,
+      "duration": 4.66,
+      "avg_logprob": -0.1604,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "Similarly, if Compute Engine instances are inaccessible in a particular zone or region",
+      "start": 120.15,
+      "duration": 4.88,
+      "avg_logprob": -0.1604,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "where Dataflow workers are running, the data processing jobs will be affected.",
+      "start": 125.03,
+      "duration": 5.66,
+      "avg_logprob": -0.1604,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "Since Dataflow is often connected between different parts of a customer application",
+      "start": 130.69,
+      "duration": 4.94,
+      "avg_logprob": -0.1356,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "running on GCP, users need to be especially vigilant for any service disruptions.",
+      "start": 135.63,
+      "duration": 6.38,
+      "avg_logprob": -0.1356,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "In the following modules, we will discuss different strategies to mitigate the risk",
+      "start": 142.01,
+      "duration": 3.72,
+      "avg_logprob": -0.1356,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "of these incidents and increase the reliability of your Dataflow workloads.",
+      "start": 145.73,
+      "duration": 4.24,
+      "avg_logprob": -0.1356,
+      "no_speech_prob": 0.0016
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

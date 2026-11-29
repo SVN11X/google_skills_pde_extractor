@@ -1,0 +1,84 @@
+{
+  "language": "en",
+  "language_probability": 0.9997877478599548,
+  "segments": [
+    {
+      "text": "To move larger datasets, consider using Storage Transfer Service.",
+      "start": 2.0,
+      "duration": 4.0,
+      "avg_logprob": -0.1216,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "Storage Transfer Service efficiently moves large datasets from on-premises,",
+      "start": 6.0,
+      "duration": 5.0,
+      "avg_logprob": -0.1216,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "multi-cloud file systems, object stores, including Amazon S3 and Azure Blob storage,",
+      "start": 11.0,
+      "duration": 6.0,
+      "avg_logprob": -0.1216,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "and HDFS into cloud storage.",
+      "start": 17.0,
+      "duration": 3.0,
+      "avg_logprob": -0.1216,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "It boasts high transfer speeds, up to tens of gigabits per second,",
+      "start": 20.0,
+      "duration": 5.0,
+      "avg_logprob": -0.1216,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "and supports scheduled transfers for convenient data migration.",
+      "start": 25.0,
+      "duration": 4.0,
+      "avg_logprob": -0.1216,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "Transfer Appliance is Google's solution for moving massive datasets offline.",
+      "start": 29.0,
+      "duration": 4.0,
+      "avg_logprob": -0.1242,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "Google provides the hardware, you transfer your data onto it, then ship it back.",
+      "start": 33.0,
+      "duration": 5.0,
+      "avg_logprob": -0.1242,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "It is ideal for scenarios with limited bandwidth or very large transfers,",
+      "start": 38.0,
+      "duration": 4.0,
+      "avg_logprob": -0.1242,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "and it comes in multiple sizes to suit your needs.",
+      "start": 42.0,
+      "duration": 3.0,
+      "avg_logprob": -0.1242,
+      "no_speech_prob": 0.0016
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

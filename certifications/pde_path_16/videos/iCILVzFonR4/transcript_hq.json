@@ -1,0 +1,287 @@
+{
+  "language": "en",
+  "language_probability": 0.9989131689071655,
+  "segments": [
+    {
+      "text": "Hi, and welcome to the first installment",
+      "start": 0.3,
+      "duration": 2.82,
+      "avg_logprob": -0.1496,
+      "no_speech_prob": 0.0153
+    },
+    {
+      "text": "of the Serverless Data Processing with Dataflow",
+      "start": 3.12,
+      "duration": 2.64,
+      "avg_logprob": -0.1496,
+      "no_speech_prob": 0.0153
+    },
+    {
+      "text": "series, Dataflow Foundations.",
+      "start": 5.76,
+      "duration": 2.88,
+      "avg_logprob": -0.1496,
+      "no_speech_prob": 0.0153
+    },
+    {
+      "text": "My name is Mehran Nazir, and I'm a product manager with Dataflow.",
+      "start": 8.64,
+      "duration": 4.4,
+      "avg_logprob": -0.1496,
+      "no_speech_prob": 0.0153
+    },
+    {
+      "text": "The Serverless Data Processing with Dataflow core series",
+      "start": 13.04,
+      "duration": 3.4,
+      "avg_logprob": -0.1496,
+      "no_speech_prob": 0.0153
+    },
+    {
+      "text": "builds on the concepts covered in the data engineering",
+      "start": 16.44,
+      "duration": 2.7,
+      "avg_logprob": -0.1496,
+      "no_speech_prob": 0.0153
+    },
+    {
+      "text": "specialization.",
+      "start": 19.14,
+      "duration": 1.74,
+      "avg_logprob": -0.1496,
+      "no_speech_prob": 0.0153
+    },
+    {
+      "text": "We introduced core Dataflow principles",
+      "start": 20.88,
+      "duration": 2.24,
+      "avg_logprob": -0.1496,
+      "no_speech_prob": 0.0153
+    },
+    {
+      "text": "when exploring how to build batch data pipelines",
+      "start": 23.12,
+      "duration": 2.4,
+      "avg_logprob": -0.1496,
+      "no_speech_prob": 0.0153
+    },
+    {
+      "text": "on Google Cloud.",
+      "start": 25.52,
+      "duration": 1.64,
+      "avg_logprob": -0.1496,
+      "no_speech_prob": 0.0153
+    },
+    {
+      "text": "We also covered streaming basics, concepts",
+      "start": 27.16,
+      "duration": 2.2,
+      "avg_logprob": -0.1496,
+      "no_speech_prob": 0.0153
+    },
+    {
+      "text": "like windowing, triggers, and watermarks",
+      "start": 29.36,
+      "duration": 2.58,
+      "avg_logprob": -0.0832,
+      "no_speech_prob": 0.0183
+    },
+    {
+      "text": "while learning how to build resilient streaming",
+      "start": 31.94,
+      "duration": 2.1,
+      "avg_logprob": -0.0832,
+      "no_speech_prob": 0.0183
+    },
+    {
+      "text": "systems using Dataflow.",
+      "start": 34.04,
+      "duration": 1.98,
+      "avg_logprob": -0.0832,
+      "no_speech_prob": 0.0183
+    },
+    {
+      "text": "This course series expands on those concepts",
+      "start": 36.02,
+      "duration": 1.98,
+      "avg_logprob": -0.0832,
+      "no_speech_prob": 0.0183
+    },
+    {
+      "text": "with three additional courses, Foundations,",
+      "start": 38.0,
+      "duration": 3.28,
+      "avg_logprob": -0.0832,
+      "no_speech_prob": 0.0183
+    },
+    {
+      "text": "which will cover the fundamentals of the Apache",
+      "start": 41.28,
+      "duration": 2.14,
+      "avg_logprob": -0.0832,
+      "no_speech_prob": 0.0183
+    },
+    {
+      "text": "Beam and Dataflow model, Developing Pipelines, which",
+      "start": 43.42,
+      "duration": 3.56,
+      "avg_logprob": -0.0832,
+      "no_speech_prob": 0.0183
+    },
+    {
+      "text": "will provide a comprehensive review of the Apache Beam SDK,",
+      "start": 46.98,
+      "duration": 4.22,
+      "avg_logprob": -0.0832,
+      "no_speech_prob": 0.0183
+    },
+    {
+      "text": "and Operations, which will equip learners with the tools",
+      "start": 51.2,
+      "duration": 2.94,
+      "avg_logprob": -0.0832,
+      "no_speech_prob": 0.0183
+    },
+    {
+      "text": "to run your Dataflow pipelines at scale.",
+      "start": 54.14,
+      "duration": 3.5,
+      "avg_logprob": -0.0832,
+      "no_speech_prob": 0.0183
+    },
+    {
+      "text": "In this course, we will do a deep dive on foundations.",
+      "start": 57.64,
+      "duration": 4.28,
+      "avg_logprob": -0.0914,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "Let's review the outline for the Dataflow Foundations course.",
+      "start": 61.92,
+      "duration": 3.6,
+      "avg_logprob": -0.0914,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "First, we will do a quick refresh",
+      "start": 65.52,
+      "duration": 2.12,
+      "avg_logprob": -0.0914,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "on the Apache Beam programming model and Google's Dataflow",
+      "start": 67.64,
+      "duration": 3.56,
+      "avg_logprob": -0.0914,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "managed service.",
+      "start": 71.2,
+      "duration": 1.8,
+      "avg_logprob": -0.0914,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "Next, we will learn about the Beam Portability Framework,",
+      "start": 73.0,
+      "duration": 3.48,
+      "avg_logprob": -0.0914,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "which allows users to write pipelines",
+      "start": 76.48,
+      "duration": 2.28,
+      "avg_logprob": -0.0914,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "in their preferred programming language",
+      "start": 78.76,
+      "duration": 2.04,
+      "avg_logprob": -0.0914,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "and run on their desired execution engine.",
+      "start": 80.8,
+      "duration": 2.98,
+      "avg_logprob": -0.0914,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "In the next module, we will learn",
+      "start": 83.78,
+      "duration": 1.86,
+      "avg_logprob": -0.0914,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "about Dataflow's premium backends that separate compute",
+      "start": 85.64,
+      "duration": 2.74,
+      "avg_logprob": -0.1005,
+      "no_speech_prob": 0.0177
+    },
+    {
+      "text": "and storage for maximum performance.",
+      "start": 88.38,
+      "duration": 3.02,
+      "avg_logprob": -0.1005,
+      "no_speech_prob": 0.0177
+    },
+    {
+      "text": "We will then explore how IAM, quotas, and permissions",
+      "start": 91.4,
+      "duration": 3.84,
+      "avg_logprob": -0.1005,
+      "no_speech_prob": 0.0177
+    },
+    {
+      "text": "work together to enable Dataflow pipelines.",
+      "start": 95.24,
+      "duration": 3.24,
+      "avg_logprob": -0.1005,
+      "no_speech_prob": 0.0177
+    },
+    {
+      "text": "Finally, we will review the main security features",
+      "start": 98.48,
+      "duration": 2.82,
+      "avg_logprob": -0.1005,
+      "no_speech_prob": 0.0177
+    },
+    {
+      "text": "that are available with Dataflow and how to implement them.",
+      "start": 101.3,
+      "duration": 3.48,
+      "avg_logprob": -0.1005,
+      "no_speech_prob": 0.0177
+    },
+    {
+      "text": "To conclude, we will summarize the main concepts covered",
+      "start": 104.78,
+      "duration": 3.42,
+      "avg_logprob": -0.1005,
+      "no_speech_prob": 0.0177
+    },
+    {
+      "text": "in the Foundations course.",
+      "start": 108.2,
+      "duration": 1.2,
+      "avg_logprob": -0.1005,
+      "no_speech_prob": 0.0177
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

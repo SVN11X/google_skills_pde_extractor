@@ -1,0 +1,33 @@
+[0.0s] Now we discuss some other authentication and authorization methods for applications.
+[6.0s] Your applications might need to access resources on behalf of a user.
+[11.0s] Examples of use cases where you might want to access resources on behalf of a user include
+[16.0s] your application needs access to BigQuery datasets that belong to your application users,
+[20.0s] or your application needs to authenticate as a user to create projects or resources on their behalf.
+[27.0s] You can use the OAuth 2.0 protocol to access resources on behalf of a user.
+[32.0s] When your application requests access to the resources, the user is prompted for consent.
+[38.0s] If consent is provided, the application can then request credentials from an authorization server.
+[43.0s] The application can use those credentials to access resources on behalf of the user.
+[48.0s] Another way to provide access to users is to use Identity Aware Proxy, or IAP.
+[54.0s] IAP controls access to your cloud applications running in your Google Cloud project.
+[59.6s] IAP verifies a user's identity and determines whether that user should be given access to the application based on configuration.
+[67.7s] The developer does not need to write code to control access.
+[71.5s] IAP lets you establish a central authorization layer for applications accessed by HTTPS.
+[78.2s] IAP helps you adopt an application-level access control model instead of relying on VPNs,
+[84.5s] network-level firewalls, or complex authorization code in your applications.
+[90.3s] Firebase is an app development platform that helps you build mobile applications.
+[95.8s] Firebase Authentication provides features to help you add authentication and identity
+[99.9s] management to your mobile apps.
+[102.8s] Firebase Auth supports authentication using passwords, phone numbers, and popular federated
+[108.0s] identity providers like Google, Apple, and GitHub.
+[112.3s] Firebase Auth provides drop-in auth components that handle UI flows for sign-up and signing-in
+[118.0s] in edge cases like account recovery.
+[120.7s] SDKs and ready-made UI libraries make development easy.
+[126.1s] After a successful login, you can access the user's profile and use the provided token
+[131.2s] in OAuth 2.0 and OpenID Connect flows for backend services.
+[136.2s] Identity Platform and Firebase Authentication offer similar functionality.
+[140.7s] Both let you easily sign in users to your apps by providing back-end services, SDKs,
+[145.8s] and UI libraries.
+[147.4s] However, Identity Platform offers additional capabilities designed for enterprise customers.
+[154.0s] Identity Platform supports signing in with OpenID Connect and SAML authentication.
+[159.1s] Other enterprise features, such as multi-factor authentication and integration with Identity
+[164.0s] Proxy are also supported.

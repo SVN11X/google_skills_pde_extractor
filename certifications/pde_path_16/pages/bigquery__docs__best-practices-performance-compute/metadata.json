@@ -1,0 +1,562 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/best-practices-performance-compute",
+  "title": "Optimize query computation Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Best practices to optimize query performance.",
+  "extracted_at": "2026-11-04T12:20:08+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/query-insights",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/information-schema-jobs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/query-plan-explanation",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/best-practices-costs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/creating-partitioned-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/querying-partitioned-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/querying-wildcard-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/partitioned-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/aggregate_functions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/bigquery/in-memory-query-execution-in-google-bigquery",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/materialized-views-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/materialized-views-use",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/bi-engine-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/search-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/search_functions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/search",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/procedural-language",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/multi-statement-queries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/best-practices-performance-nested",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/primary-foreign-keys",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/window-function-calls",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/procedures",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/writing-results",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/troubleshooting-errors",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/paging-results",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/datasets",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/best-practices-storage",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/best-practices-performance-compute",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/data-manipulation-language",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/quotas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/write-api-rest",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/transactions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/sessions-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/best-practices-performance-functions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/query-insights",
+      "kind": "link",
+      "label": "high cardinality join",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/information-schema-jobs",
+      "kind": "link",
+      "label": "INFORMATION_SCHEMA.JOBS* views",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/query-plan-explanation",
+      "kind": "link",
+      "label": "jobs.get REST API method",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/best-practices-costs",
+      "kind": "link",
+      "label": "optimize cost",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/creating-partitioned-tables",
+      "kind": "link",
+      "label": "time-partitioned tables",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/querying-partitioned-tables",
+      "kind": "link",
+      "label": "partitioned table",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/querying-wildcard-tables",
+      "kind": "link",
+      "label": "wildcard tables",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/partitioned-tables",
+      "kind": "link",
+      "label": "Partitioned tables",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax",
+      "kind": "link",
+      "label": "PIVOT operator",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/aggregate_functions",
+      "kind": "link",
+      "label": "aggregate functions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/bigquery/in-memory-query-execution-in-google-bigquery",
+      "kind": "link",
+      "label": "shuffle",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/materialized-views-intro",
+      "kind": "link",
+      "label": "Materialized views",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/materialized-views-use",
+      "kind": "link",
+      "label": "whenever\npossible",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/bi-engine-intro",
+      "kind": "link",
+      "label": "BI Engine",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/search-intro",
+      "kind": "link",
+      "label": "search index",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/search_functions",
+      "kind": "link",
+      "label": "SEARCH function",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/search",
+      "kind": "link",
+      "label": "other operators and functions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/procedural-language",
+      "kind": "link",
+      "label": "procedural language",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/multi-statement-queries",
+      "kind": "link",
+      "label": "temporary tables",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/best-practices-performance-nested",
+      "kind": "link",
+      "label": "Use nested and repeated fields",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/tables",
+      "kind": "link",
+      "label": "Get information about tables",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/primary-foreign-keys",
+      "kind": "link",
+      "label": "primary key or foreign key constraints",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/window-function-calls",
+      "kind": "link",
+      "label": "window functions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/procedures",
+      "kind": "link",
+      "label": "stored procedures",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/writing-results",
+      "kind": "link",
+      "label": "materializing large result sets",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/troubleshooting-errors",
+      "kind": "link",
+      "label": "Response too large",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/paging-results",
+      "kind": "link",
+      "label": "Paging through table data",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/datasets",
+      "kind": "link",
+      "label": "default table expiration",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/best-practices-storage",
+      "kind": "link",
+      "label": "optimize storage",
+      "tag": "a"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Relational_algebra",
+      "kind": "link",
+      "label": "Cartesian product",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/best-practices-performance-compute",
+      "kind": "link",
+      "label": "pre-aggregate the data",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/data-manipulation-language",
+      "kind": "link",
+      "label": "DML queuing",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sql/docs",
+      "kind": "link",
+      "label": "Cloud SQL",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/quotas",
+      "kind": "link",
+      "label": "quotas",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/write-api-rest",
+      "kind": "link",
+      "label": "streaming",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/transactions",
+      "kind": "link",
+      "label": "Find overlapping jobs for a failed\ntransaction",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/sessions-intro",
+      "kind": "link",
+      "label": "session",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/best-practices-performance-functions",
+      "kind": "link",
+      "label": "optimize functions",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "text_length": 26496
+}

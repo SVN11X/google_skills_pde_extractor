@@ -1,0 +1,30 @@
+[0.3s] Now, let's explore some dataflow specific performance optimization options.
+[7.0s] Dataflow Shuffle is the base operation behind dataflow transforms such as group by key, co-group
+[12.6s] by key and combine.
+[14.7s] The dataflow shuffle operation partitions and groups data by key in a scalable, efficient
+[20.6s] and fault tolerant manner.
+[22.6s] Currently, dataflow uses a shuffle implementation that runs entirely on worker virtual machines
+[28.9s] and consumes worker CPU, memory and persistent disk storage.
+[35.0s] The service-based dataflow shuffle feature available for batch pipelines only moves the
+[40.1s] shuffle operation out of the worker into the dataflow service backend.
+[45.1s] The service-based dataflow shuffle has the following benefits.
+[49.5s] It's faster execution time of batch pipelines for majority of job types.
+[55.2s] A reduction in consumed CPU, memory and persistent disk storage resources on the worker VMs.
+[63.5s] It also results in better auto-scaling, since VMs no longer hold any shuffle data and can
+[68.8s] therefore be scaled down earlier.
+[71.5s] It also gives better fault tolerance.
+[74.8s] An unhealthy VM holding dataflow shuffle data will not cause the entire job to fail
+[80.3s] as would happen if not using the feature.
+[84.5s] Dataflow shuffle and the streaming engine feature offloads the Windows state storage operation
+[88.9s] from persistent disks attached to workers to a backend service.
+[93.1s] It also implements an efficient shuffle for streaming cases.
+[97.2s] The dataflow shuffle service is applicable to batch pipelines while the streaming engine
+[102.0s] service is built for streaming pipelines.
+[105.5s] No code changes are required to get the benefit of these features.
+[110.3s] User nodes continue running your user code that implement data transforms and transparently
+[116.5s] communicate with the streaming or shuffle engine to store the pipeline state.
+[121.8s] Many scalability and auto-scaling issues can be resolved by enabling shuffle and streaming
+[127.0s] engine for your batch and streaming pipelines respectively.
+[132.3s] This is the end of this nerd module.
+[135.1s] You should now be able to understand performance considerations for pipelines and consider
+[141.2s] how the shape of your data can affect pipeline performance.

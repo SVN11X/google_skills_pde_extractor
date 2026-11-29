@@ -1,0 +1,10 @@
+[0.4s] Let's start with automation patterns and options for pipelines.
+[6.2s] On Google Cloud, ELT and ETL workloads can be automated for recurring execution.
+[12.5s] For example, in a scheduled ELT, a defined schedule triggers data extraction from BigQuery,
+[18.6s] transformation via dataform, and loading back into BigQuery.
+[22.4s] Meanwhile, in the example shown for an event-driven ETL, a file upload to cloud storage initiates
+[28.6s] batch process using managed service for Apache Spark, culminating in data landing in cloud storage.
+[36.1s] Google Cloud offers a suite of services to automate and orchestrate your workloads.
+[41.4s] For scheduled tasks or one-off jobs, you can leverage Cloud Scheduler and Managed Airflow.
+[47.6s] If your workflows require orchestration, Managed Airflow is the ideal choice.
+[52.4s] To trigger actions based on events, consider using Cloud Run Functions or EventArc.

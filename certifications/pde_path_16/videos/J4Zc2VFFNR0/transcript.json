@@ -1,0 +1,288 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Hi, and welcome to the third installment of the Dataflow",
+      "start": 0.0,
+      "duration": 3.48
+    },
+    {
+      "text": "series, Dataflow Operations.",
+      "start": 3.48,
+      "duration": 2.56
+    },
+    {
+      "text": "My name is Moran Nazir, and I'm a product manager",
+      "start": 6.04,
+      "duration": 2.6399999999999997
+    },
+    {
+      "text": "with Google Cloud Dataflow.",
+      "start": 8.68,
+      "duration": 2.6400000000000006
+    },
+    {
+      "text": "You have arrived at the final course of the Dataflow course",
+      "start": 11.32,
+      "duration": 2.6400000000000006
+    },
+    {
+      "text": "series, which seeks to provide you",
+      "start": 13.96,
+      "duration": 2.1199999999999974
+    },
+    {
+      "text": "all of the skills needed to build your modern data",
+      "start": 16.08,
+      "duration": 2.3200000000000003
+    },
+    {
+      "text": "platform on Dataflow.",
+      "start": 18.4,
+      "duration": 2.5600000000000023
+    },
+    {
+      "text": "In the foundations course, we learned",
+      "start": 20.96,
+      "duration": 1.5999999999999979
+    },
+    {
+      "text": "about the building blocks of Dataflow,",
+      "start": 22.56,
+      "duration": 1.9600000000000009
+    },
+    {
+      "text": "including shuffle, streaming engine, flexible resource",
+      "start": 24.52,
+      "duration": 3.16
+    },
+    {
+      "text": "scheduling, and beam portability.",
+      "start": 27.68,
+      "duration": 2.879999999999999
+    },
+    {
+      "text": "We also covered horizontal integrations with Dataflow,",
+      "start": 30.56,
+      "duration": 3.0000000000000036
+    },
+    {
+      "text": "including IAM, quotas, and security features.",
+      "start": 33.56,
+      "duration": 4.199999999999996
+    },
+    {
+      "text": "We then moved to developing pipelines,",
+      "start": 37.76,
+      "duration": 1.8000000000000043
+    },
+    {
+      "text": "which explored how you can turn your business logic",
+      "start": 39.56,
+      "duration": 2.719999999999999
+    },
+    {
+      "text": "into a Dataflow pipeline.",
+      "start": 42.28,
+      "duration": 2.1599999999999966
+    },
+    {
+      "text": "We reexamined the building blocks of the BMS-DK,",
+      "start": 44.44,
+      "duration": 3.3200000000000003
+    },
+    {
+      "text": "introduced advanced features like state and timers,",
+      "start": 47.76,
+      "duration": 2.8400000000000034
+    },
+    {
+      "text": "reviewed best practices, and concluded",
+      "start": 50.6,
+      "duration": 2.6000000000000014
+    },
+    {
+      "text": "with the deep dive on SQL, data frames, and notebooks.",
+      "start": 53.2,
+      "duration": 4.759999999999998
+    },
+    {
+      "text": "In the last installment of the Dataflow course series,",
+      "start": 57.96,
+      "duration": 3.0799999999999983
+    },
+    {
+      "text": "we will introduce the components of the Dataflow operational",
+      "start": 61.04,
+      "duration": 3.1199999999999974
+    },
+    {
+      "text": "model.",
+      "start": 64.16,
+      "duration": 1.4399999999999977
+    },
+    {
+      "text": "These lessons will help ensure that your data platform is",
+      "start": 65.6,
+      "duration": 2.3200000000000074
+    },
+    {
+      "text": "stable and resilient to unanticipated circumstances.",
+      "start": 67.92,
+      "duration": 5.3999999999999915
+    },
+    {
+      "text": "Let's review the outline for the Dataflow Operations",
+      "start": 73.32,
+      "duration": 2.200000000000003
+    },
+    {
+      "text": "course.",
+      "start": 75.52,
+      "duration": 1.4399999999999977
+    },
+    {
+      "text": "First, we'll explore Dataflow monitoring,",
+      "start": 76.96,
+      "duration": 2.680000000000007
+    },
+    {
+      "text": "which includes a walkthrough of the various screens",
+      "start": 79.64,
+      "duration": 2.1200000000000045
+    },
+    {
+      "text": "of the Dataflow console experience.",
+      "start": 81.76,
+      "duration": 3.1599999999999966
+    },
+    {
+      "text": "Next, we'll discuss the logging and error reporting",
+      "start": 84.92,
+      "duration": 2.6799999999999926
+    },
+    {
+      "text": "integrations, a critical piece of the Dataflow Operations",
+      "start": 87.6,
+      "duration": 2.8400000000000034
+    },
+    {
+      "text": "stack.",
+      "start": 90.44,
+      "duration": 1.8400000000000034
+    },
+    {
+      "text": "We will review our recommended approach",
+      "start": 92.28,
+      "duration": 1.8400000000000034
+    },
+    {
+      "text": "for troubleshooting and debugging Dataflow pipelines,",
+      "start": 94.12,
+      "duration": 2.9200000000000017
+    },
+    {
+      "text": "then explore common causes for pipeline errors.",
+      "start": 97.04,
+      "duration": 3.6799999999999926
+    },
+    {
+      "text": "From there, we will do a thorough examination",
+      "start": 100.72,
+      "duration": 2.5999999999999943
+    },
+    {
+      "text": "of performance optimization techniques",
+      "start": 103.32,
+      "duration": 2.0400000000000063
+    },
+    {
+      "text": "for Dataflow pipelines.",
+      "start": 105.36,
+      "duration": 2.0400000000000063
+    },
+    {
+      "text": "This module will help you get the most out",
+      "start": 107.4,
+      "duration": 1.8399999999999892
+    },
+    {
+      "text": "of your Dataflow jobs.",
+      "start": 109.24,
+      "duration": 2.760000000000005
+    },
+    {
+      "text": "We will discuss testing and continuous integration,",
+      "start": 112.0,
+      "duration": 2.5999999999999943
+    },
+    {
+      "text": "continuous deployment, otherwise known as CICD,",
+      "start": 114.6,
+      "duration": 3.280000000000001
+    },
+    {
+      "text": "with Dataflow, which will help you safely test and roll out",
+      "start": 117.88,
+      "duration": 2.960000000000008
+    },
+    {
+      "text": "changes to your pipelines.",
+      "start": 120.84,
+      "duration": 3.1199999999999903
+    },
+    {
+      "text": "We will move on to reliability with Dataflow pipelines",
+      "start": 123.96,
+      "duration": 2.760000000000005
+    },
+    {
+      "text": "and discuss methods for building systems that",
+      "start": 126.72,
+      "duration": 2.319999999999993
+    },
+    {
+      "text": "are resilient to corrupted data and data center outages.",
+      "start": 129.04,
+      "duration": 4.480000000000018
+    },
+    {
+      "text": "The final module of this course will cover flex templates,",
+      "start": 133.52,
+      "duration": 3.6399999999999864
+    },
+    {
+      "text": "a feature that helps data engineering teams",
+      "start": 137.16,
+      "duration": 2.280000000000001
+    },
+    {
+      "text": "standardize and reuse Dataflow pipeline code.",
+      "start": 139.44,
+      "duration": 3.8799999999999955
+    },
+    {
+      "text": "Many operational challenges can be solved with flex templates.",
+      "start": 143.32,
+      "duration": 4.680000000000007
+    },
+    {
+      "text": "We will conclude the course with the recap of all the key",
+      "start": 148.0,
+      "duration": 2.4000000000000057
+    },
+    {
+      "text": "lessons from the modules.",
+      "start": 150.4,
+      "duration": 3.8499999999999943
+    },
+    {
+      "text": "Let's get started.",
+      "start": 154.25,
+      "duration": 1.8799999999999955
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

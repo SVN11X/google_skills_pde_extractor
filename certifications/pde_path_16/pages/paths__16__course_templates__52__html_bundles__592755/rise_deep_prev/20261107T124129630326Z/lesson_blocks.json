@@ -1,0 +1,721 @@
+{
+  "source_url": "https://www.skills.google/paths/16/course_templates/52/html_bundles/592755",
+  "rise_lesson_id": "QxHADPGud62-BsbTwiajqIx3Mo5E0FX_",
+  "rise_lesson_route": "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/index.html#/lessons/QxHADPGud62-BsbTwiajqIx3Mo5E0FX_",
+  "lesson_title": "BigQuery: The analytical engine",
+  "block_count_initial": 54,
+  "blocks_visited": 54,
+  "controls_detected": 48,
+  "controls_safe": 18,
+  "controls_activated": 31,
+  "new_text_states": 17,
+  "screenshots_saved": 12,
+  "visible_image_references": 10,
+  "images_saved": 7,
+  "images_failed": 3,
+  "images_limit_reached": false,
+  "blocks": [
+    {
+      "block_id": "cmf7a7a3i001m07dndysffgq6",
+      "visible_initial_text_characters": 685,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf7a5f2p010x07jg23hj8wdt",
+      "visible_initial_text_characters": 127,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/T-STREAM-I_M3_Pipeline%20architectures%20v3.0.1%20(3).svg"
+      ]
+    },
+    {
+      "block_id": "cmdz17p96005p07fu385j2kzx",
+      "visible_initial_text_characters": 703,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmdz1ik0902ue07mp63qd2j7x",
+      "visible_initial_text_characters": 52,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmdz1ik0902uf07mp29np8fua",
+      "visible_initial_text_characters": 369,
+      "quiz_like_block": false,
+      "controls_detected": 3,
+      "controls_safe": 3,
+      "controls_activated": 5,
+      "unique_states": 3,
+      "states": [
+        {
+          "control": "CONTINUOUS QUERIES AND ANALYTICS",
+          "visible_text_characters": 297,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592755/rise_deep/screenshots/cmdz1ik0902uf07mp29np8fua_002.png"
+        },
+        {
+          "control": "ETL AND REVERSE ETL",
+          "visible_text_characters": 284,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592755/rise_deep/screenshots/cmdz1ik0902uf07mp29np8fua_003.png"
+        }
+      ],
+      "images": []
+    },
+    {
+      "block_id": "cme0dudgr000q07cd8zlxc3ge",
+      "visible_initial_text_characters": 114,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmen9kr6600kl07dd1z2f0pv4",
+      "visible_initial_text_characters": 41,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf4cjkke001m07ay3py69f9x",
+      "visible_initial_text_characters": 269,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cme0eyn3g00vx08j199umgw2s",
+      "visible_initial_text_characters": 1433,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf4ckhb1001407f7azy05x6y",
+      "visible_initial_text_characters": 171,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cme372ywi004407ozg54rffuj",
+      "visible_initial_text_characters": 457,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cme377tya000j07a55lyo692v",
+      "visible_initial_text_characters": 90,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmenr0ybz008t07k15h4bay7k",
+      "visible_initial_text_characters": 331,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cme3bh47q003q0781h7af10ho",
+      "visible_initial_text_characters": 187,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmen9vsj300l407gufypshxiw",
+      "visible_initial_text_characters": 30,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmekc7du600b707j34d5jek0o",
+      "visible_initial_text_characters": 155,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmekc7du600b807j35274cjmu",
+      "visible_initial_text_characters": 78,
+      "quiz_like_block": false,
+      "controls_detected": 5,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/BQ%20Storage%20Write%20API.jpg"
+      ]
+    },
+    {
+      "block_id": "cmf4clxsa001q07clh2byht8g",
+      "visible_initial_text_characters": 306,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmekdu4cr000y07ctczpwbpm3",
+      "visible_initial_text_characters": 736,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/T-STREAM-I_M3_Pipeline%20architectures%20v3.0.1%20(4).svg"
+      ]
+    },
+    {
+      "block_id": "cmen9zxy5010107eu7y6883e1",
+      "visible_initial_text_characters": 284,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmena0iil00ks07dd1jkf7hcc",
+      "visible_initial_text_characters": 25,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmeuwitx405br07lu5fr9g9zg",
+      "visible_initial_text_characters": 350,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmeuwitx405bs07lu60gv4tqz",
+      "visible_initial_text_characters": 151,
+      "quiz_like_block": false,
+      "controls_detected": 5,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/T-STREAM-I_M3_Video%2010_BigQuery%20CDC%20v3.0.1.png"
+      ]
+    },
+    {
+      "block_id": "cmf4cl9a2001k07c66bum06y0",
+      "visible_initial_text_characters": 498,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmencyy8b08pr07kk8p2rgcua",
+      "visible_initial_text_characters": 68,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmencyy8b08ps07kk6ywjdkx0",
+      "visible_initial_text_characters": 145,
+      "quiz_like_block": false,
+      "controls_detected": 5,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/T-STREAM-I_M3_Video%2011_BQ%20Complex%20Transformations%20v3.0.1.png"
+      ]
+    },
+    {
+      "block_id": "cmf4eq1se003107fy8ooneiec",
+      "visible_initial_text_characters": 309,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf35bwtg003d07dm3l3ecd45",
+      "visible_initial_text_characters": 938,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf4fnkli01tl07k05lpi2pfp",
+      "visible_initial_text_characters": 48,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf4fnkli01tm07k09hj62az3",
+      "visible_initial_text_characters": 149,
+      "quiz_like_block": false,
+      "controls_detected": 7,
+      "controls_safe": 7,
+      "controls_activated": 14,
+      "unique_states": 8,
+      "states": [
+        {
+          "control": "Continuous execution",
+          "visible_text_characters": 197,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592755/rise_deep/screenshots/cmf4fnkli01tm07k09hj62az3_002.png"
+        },
+        {
+          "control": "SQL-based",
+          "visible_text_characters": 240,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592755/rise_deep/screenshots/cmf4fnkli01tm07k09hj62az3_003.png"
+        },
+        {
+          "control": "Event-driven",
+          "visible_text_characters": 249,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592755/rise_deep/screenshots/cmf4fnkli01tm07k09hj62az3_004.png"
+        },
+        {
+          "control": "Simplified real-time pipelines",
+          "visible_text_characters": 235,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592755/rise_deep/screenshots/cmf4fnkli01tm07k09hj62az3_005.png"
+        },
+        {
+          "control": "Real-time AI use cases",
+          "visible_text_characters": 238,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592755/rise_deep/screenshots/cmf4fnkli01tm07k09hj62az3_006.png"
+        },
+        {
+          "control": "Streamlined reverse ETL",
+          "visible_text_characters": 242,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592755/rise_deep/screenshots/cmf4fnkli01tm07k09hj62az3_007.png"
+        },
+        {
+          "control": "Scalability and performance",
+          "visible_text_characters": 266,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592755/rise_deep/screenshots/cmf4fnkli01tm07k09hj62az3_008.png"
+        }
+      ],
+      "images": []
+    },
+    {
+      "block_id": "cmekdleg500bm07ir3t4ob2cg",
+      "visible_initial_text_characters": 773,
+      "quiz_like_block": false,
+      "controls_detected": 4,
+      "controls_safe": 4,
+      "controls_activated": 4,
+      "unique_states": 5,
+      "states": [
+        {
+          "control": "control 0",
+          "visible_text_characters": 773,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592755/rise_deep/screenshots/cmekdleg500bm07ir3t4ob2cg_002.png"
+        },
+        {
+          "control": "control 1",
+          "visible_text_characters": 773,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592755/rise_deep/screenshots/cmekdleg500bm07ir3t4ob2cg_003.png"
+        },
+        {
+          "control": "control 2",
+          "visible_text_characters": 773,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592755/rise_deep/screenshots/cmekdleg500bm07ir3t4ob2cg_004.png"
+        },
+        {
+          "control": "control 3",
+          "visible_text_characters": 773
+        }
+      ],
+      "images": []
+    },
+    {
+      "block_id": "cmf35c61p003r07ao5o4417r4",
+      "visible_initial_text_characters": 688,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf4ioytq00b007e8clbzd7p7",
+      "visible_initial_text_characters": 157,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf4imh4q00ek07h98no10ibp",
+      "visible_initial_text_characters": 49,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/Reverse%20ETL%20(1).svg"
+      ]
+    },
+    {
+      "block_id": "cmf4is63f00110795ho1380cd",
+      "visible_initial_text_characters": 112,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf4irtfz00bm07e84826ftpg",
+      "visible_initial_text_characters": 321,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf4ix2x8000s079316mpa2il",
+      "visible_initial_text_characters": 93,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf7ups74006l07d5hj4m1m2o",
+      "visible_initial_text_characters": 668,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfakebkz00y407jl1zhg0ikz",
+      "visible_initial_text_characters": 334,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf7twdkl02d407hng6mj7dfx",
+      "visible_initial_text_characters": 58,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf7twdkl02d507hn55pw6y6q",
+      "visible_initial_text_characters": 259,
+      "quiz_like_block": false,
+      "controls_detected": 5,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/BigQuery%20Stateful%20Continuous%20Queries%20+%20ADK%20Demo%201%20(1).jpg"
+      ]
+    },
+    {
+      "block_id": "cmfiu74qz04mo07hzcjsugcu0",
+      "visible_initial_text_characters": 478,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfiu74qz04mp07hza215gdpo",
+      "visible_initial_text_characters": 191,
+      "quiz_like_block": false,
+      "controls_detected": 5,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/Continuous%20Query%20Demo%20(original%20splices).jpg"
+      ]
+    },
+    {
+      "block_id": "cmfcymuwm005h07bzak5m8drw",
+      "visible_initial_text_characters": 67,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfbwk3n700gv07iyck1re63e",
+      "visible_initial_text_characters": 481,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfbwk3n700gw07iy8j358fxp",
+      "visible_initial_text_characters": 86,
+      "quiz_like_block": false,
+      "controls_detected": 5,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/BigQuery%20partitions.jpg"
+      ]
+    },
+    {
+      "block_id": "cmfvh7097002y07j8ezj05664",
+      "visible_initial_text_characters": 214,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfvfrjb2002l08c3cm4mgazg",
+      "visible_initial_text_characters": 13,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfvfu2d403e5347h1e6gc53r",
+      "visible_initial_text_characters": 595,
+      "quiz_like_block": true,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [],
+      "note": "No se pulsa ningún control de evaluación."
+    },
+    {
+      "block_id": "cmfvg88o2017b07mmajragqo6",
+      "visible_initial_text_characters": 416,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfvg88o2017c07mm05flhxu9",
+      "visible_initial_text_characters": 125,
+      "quiz_like_block": false,
+      "controls_detected": 4,
+      "controls_safe": 4,
+      "controls_activated": 8,
+      "unique_states": 5,
+      "states": [
+        {
+          "control": "View-based filtering",
+          "visible_text_characters": 421
+        },
+        {
+          "control": "Table-level partition filter enforcement",
+          "visible_text_characters": 507
+        },
+        {
+          "control": "IAM policy query enforcement",
+          "visible_text_characters": 431
+        },
+        {
+          "control": "Slot reservation for query control",
+          "visible_text_characters": 400
+        }
+      ],
+      "images": []
+    },
+    {
+      "block_id": "cmfn40oye001o07d69hvke90b",
+      "visible_initial_text_characters": 714,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf35drkc003707dgcfg95032",
+      "visible_initial_text_characters": 337,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfvnamfq007706ina4ak12me",
+      "visible_initial_text_characters": 0,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/Divider_3d_shapes.png"
+      ]
+    }
+  ],
+  "limitations": [],
+  "verified_full_coverage": false,
+  "note": "Verificación de ruta Rise y observaciones visibles, no garantía de cobertura exhaustiva."
+}

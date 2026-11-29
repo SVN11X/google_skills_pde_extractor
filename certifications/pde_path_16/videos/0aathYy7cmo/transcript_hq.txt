@@ -1,0 +1,47 @@
+[0.1s] We have reached the final section of our module, Google Provided Templates.
+[5.3s] Google readily provides a large collection of templates to Dataflow users.
+[9.8s] The good news is that you can use them without writing a single line of code.
+[14.9s] These templates can be used for transferring data between different systems.
+[19.9s] You can also add simple transformations through a JavaScript user-defined function.
+[25.1s] Google has also open-sourced all the templates
+[28.1s] with the full code available on GitHub.
+[30.9s] This repository also serves as a starting point
+[34.1s] for Dataflow developers to learn best practices
+[36.8s] for writing and testing Beam pipelines.
+[40.2s] With active community support,
+[42.4s] we encourage you to contribute either new templates
+[45.9s] or enhancements to existing templates.
+[50.3s] Similar to user-developed templates,
+[52.5s] Google-provided templates can be launched
+[55.0s] through console, G Cloud, REST API, or scheduler.
+[60.3s] You can create a job using one of the templates
+[63.5s] by clicking on create job from template option
+[67.1s] on the data flow job screen.
+[70.2s] Choose the appropriate template,
+[79.3s] provide the pipeline options, and run the job.
+[83.6s] You can also find usage instructions
+[86.3s] in the information pane on the right-hand side
+[89.2s] by clicking on open tutorial.
+[93.8s] When you select a template,
+[95.4s] you can also view the graph on the right hand side
+[100.1s] for all classic templates.
+[102.0s] For flex templates, the graph is not rendered
+[105.2s] as the final graph might change based on the user options.
+[109.4s] Based on whether graph is displayed or not,
+[112.3s] you can also determine if the template
+[114.5s] is a classic template or a flex template.
+[117.5s] Google provided templates are classified
+[119.9s] into streaming, batch, and utility templates.
+[123.3s] The list provided here represents
+[125.6s] a sample of available templates.
+[129.3s] Some of the popular streaming templates
+[131.2s] are PubSub to BigQuery and data masking using DLP.
+[135.9s] Whereas in batch, the templates like BigQuery export to Parquet
+[140.1s] and Spanner export to Cloud Storage are widely used.
+[144.8s] Utility templates like streaming data generator
+[147.5s] are helpful to generate synthetic records used
+[150.4s] during proof of concept or for evaluating performance
+[153.8s] benchmarks.
+[156.4s] You reached the end of Flex Templates module.
+[159.7s] Now you're ready to convert any data flow pipeline
+[163.7s] into a Flex Template and share with others.

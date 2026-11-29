@@ -1,0 +1,18 @@
+[0.0s] Another security feature you can use with Dataflow is Shared VPC.
+[5.4s] Dataflow can run in networks that are either in the same project or in a separate project, which we call the host project.
+[12.3s] When a network exists in a host project, we call the networking setup Shared VPC.
+[19.0s] Shared VPC lets organization admins delegate administrative responsibilities such as creating and managing instances to others while maintaining centralized control over network resources like subnets, routes, and firewalls.
+[36.0s] When set to run in a shared VPC, Dataflow works in either a default or custom network.
+[43.0s] network. The default network is the one automatically set by Google Cloud when you create a project.
+[50.3s] A custom network is one where you create the network and define the regions and the subnets
+[55.7s] in the network.
+[57.7s] When setting the number of workers to use, remember to have enough IP addresses available.
+[63.3s] For example, if you have a subnet with a slash 29 subnet and no other VMs running in it,
+[70.3s] The maximum number of Dataflow workers that you can launch is 4.
+[74.8s] Finally, the Dataflow service account needs the compute network user role in the host
+[80.1s] project, on either a project level or subnet level.
+[85.3s] We show the difference between using the network and subnetwork flags here.
+[89.8s] In the Python example, the Dataflow service account has the compute network role set at
+[94.8s] the project level and the user wants to deploy to the default network.
+[99.8s] In the Java example, the Dataflow service account's permissions are defined at the
+[104.2s] subnet level and the user is launching the job in a custom subnet.

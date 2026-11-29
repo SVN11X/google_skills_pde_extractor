@@ -1,0 +1,8 @@
+# Adding intelligence to your application - Overview | Google Skills for Partners
+
+Origen: https://partner.skills.google/paths/82/course_templates/874/video/685712
+
+Previous
+
+Mark as completed
+Next

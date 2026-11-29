@@ -1,0 +1,15 @@
+[0.0s] In this section, we will explore some of the utility classes that the Beam SDK provides
+[6.2s] for generating POJOs, which stands for Plain Old Java Object. Overall, Apache Beam Schemas
+[15.2s] are the best way to represent objects in a pipeline because of the intuitive way they allow
+[22.2s] you to work with structured data. However, there are still places where a POJO is needed. While
+[29.5s] developing pipelines in Java, for example, when dealing with key value objects or handling
+[35.1s] the object state. Hand-building POJOs require you to code appropriate overrides for the
+[42.5s] equal and hash code methods, which can be time-consuming and error-prone. You can end
+[48.9s] up with inconsistent applications easily. To avoid this, use the AutoValue class builder
+[57.3s] to generate POJOs. This ensures that the necessary overrides are covered and lets you avoid the
+[64.7s] potential errors introduced by hand coding. AutoValue is heavily used within the Apache
+[72.0s] Beam codebase, so familiarity with it is useful if you want to develop Apache Beam pipelines
+[78.9s] on Dataflow using Java SDK. AutoValue can also be used in concert with Apache Beam schemas
+[87.0s] if you add on default schemas annotation for more information see creating schemas
+[95.1s] in reference section in the end for more information on auto value see auto value docs
+[102.7s] in the reference section remember this is only applicable to java based pipelines

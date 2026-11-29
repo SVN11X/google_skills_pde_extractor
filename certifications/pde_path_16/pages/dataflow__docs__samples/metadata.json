@@ -1,0 +1,961 @@
+{
+  "url": "https://cloud.google.com/dataflow/docs/samples",
+  "title": "All Dataflow code samples  |  Google Cloud Documentation",
+  "description": "",
+  "extracted_at": "2026-11-04T13:05:51+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-JobsV1Beta3-UpdateJob-sync?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-Metrics-GetJobExecutionDetails-sync?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-cmek?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-MetricsV1Beta3-GetJobMetrics-async?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-bigquery-read-avro?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-Jobs-CreateJob-sync?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-JobsV1Beta3-ListJobs-async?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-MetricsV1Beta3-GetStageExecutionDetails-async?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-JobsV1Beta3-UpdateJob-async?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-apache-iceberg-dynamic-destinations?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-TemplatesService-LaunchTemplate-async?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-bigquery-stream-exactly-once?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-Jobs-UpdateJob-sync?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-Snapshots-ListSnapshots-sync?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-kafka-read-multi-topic?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-Jobs-SnapshotJob-sync?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-FlexTemplatesService-LaunchFlexTemplate-async?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-Jobs-CheckActiveJobs-sync?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-SnapshotsV1Beta3-ListSnapshots-async?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-JobsV1Beta3-CreateJob-async?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-JobsV1Beta3-ListJobs-sync?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-SnapshotsV1Beta3-GetSnapshot-sync?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-apache-iceberg-write?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-Metrics-GetJobMetrics-sync?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-FlexTemplatesService-LaunchFlexTemplate-sync?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-SnapshotsV1Beta3-GetSnapshot-async?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-Snapshots-DeleteSnapshot-sync?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-SnapshotsV1Beta3-ListSnapshots-sync?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-JobsV1Beta3-CheckActiveJobs-async?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-JobsV1Beta3-CreateJob-sync?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-Snapshots-GetSnapshot-sync?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-apache-iceberg-read?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-JobsV1Beta3-GetJob-async?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-MetricsV1Beta3-GetJobExecutionDetails-sync?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-bigquery-read-projection-and-filtering?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-TemplatesService-GetTemplate-async?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-MetricsV1Beta3-GetStageExecutionDetails-sync?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-Messages-ListJobMessages-sync?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-read-from-cloud-storage?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-MetricsV1Beta3-GetJobExecutionDetails-async?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-kafka-read?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-MessagesV1Beta3-ListJobMessages-async?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-bigquery-write-with-schema?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-SnapshotsV1Beta3-DeleteSnapshot-sync?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-JobsV1Beta3-CheckActiveJobs-sync?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-TemplatesService-LaunchTemplate-sync?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-batch-write-to-storage?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-JobsV1Beta3-AggregatedListJobs-async?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-Jobs-ListJobs-sync?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-extensible-template-udf?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-JobsV1Beta3-GetJob-sync?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-pubsub-write-with-attributes?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-Jobs-AggregatedListJobs-sync?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-bigquery-write?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-MetricsV1Beta3-GetJobMetrics-sync?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-JobsV1Beta3-SnapshotJob-sync?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-TemplatesService-CreateJobFromTemplate-sync?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-SnapshotsV1Beta3-DeleteSnapshot-async?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-JobsV1Beta3-AggregatedListJobs-sync?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-Jobs-GetJob-sync?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-Metrics-GetStageExecutionDetails-sync?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-JobsV1Beta3-SnapshotJob-async?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-MessagesV1Beta3-ListJobMessages-sync?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-TemplatesService-GetTemplate-sync?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-bigquery-read-tablerows?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-bigquery-read-query?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-run-template?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-TemplatesService-CreateJobFromTemplate-async?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/docs/samples",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "kind": "link",
+      "label": "Cloud Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples",
+      "kind": "link",
+      "label": "Samples",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-JobsV1Beta3-UpdateJob-sync?hl=en",
+      "kind": "link",
+      "label": " - Update the state of an existing job",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-Metrics-GetJobExecutionDetails-sync?hl=en",
+      "kind": "link",
+      "label": " - Get job execution details (Ruby)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-cmek?hl=en",
+      "kind": "link",
+      "label": " - Use customer-managed encryption keys",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-MetricsV1Beta3-GetJobMetrics-async?hl=en",
+      "kind": "link",
+      "label": " - Get job metrics (async)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-bigquery-read-avro?hl=en",
+      "kind": "link",
+      "label": " - Read Avro format",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-Jobs-CreateJob-sync?hl=en",
+      "kind": "link",
+      "label": " - Create a job (Ruby)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-JobsV1Beta3-ListJobs-async?hl=en",
+      "kind": "link",
+      "label": " - List jobs (async)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-MetricsV1Beta3-GetStageExecutionDetails-async?hl=en",
+      "kind": "link",
+      "label": " - Get stage execution details (async)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-JobsV1Beta3-UpdateJob-async?hl=en",
+      "kind": "link",
+      "label": " - Update the state of an existing job (async)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-apache-iceberg-dynamic-destinations?hl=en",
+      "kind": "link",
+      "label": " - Write to Iceberg using dynamic destinations",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-TemplatesService-LaunchTemplate-async?hl=en",
+      "kind": "link",
+      "label": " - Launch a template (async)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-bigquery-stream-exactly-once?hl=en",
+      "kind": "link",
+      "label": " - Stream to BigQuery with exactly-once processing",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-Jobs-UpdateJob-sync?hl=en",
+      "kind": "link",
+      "label": " - Update a job (Ruby)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-Snapshots-ListSnapshots-sync?hl=en",
+      "kind": "link",
+      "label": " - List snapshots (Ruby)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-kafka-read-multi-topic?hl=en",
+      "kind": "link",
+      "label": " - Read from multiple Kafka topics to Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-Jobs-SnapshotJob-sync?hl=en",
+      "kind": "link",
+      "label": " - Snapshot the state of a streaming job (Ruby)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-FlexTemplatesService-LaunchFlexTemplate-async?hl=en",
+      "kind": "link",
+      "label": " - Launch a Flex Template asynchronously",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-Jobs-CheckActiveJobs-sync?hl=en",
+      "kind": "link",
+      "label": " - Check if active jobs exist for a project (Ruby)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-SnapshotsV1Beta3-ListSnapshots-async?hl=en",
+      "kind": "link",
+      "label": " - List snapshots (async)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-JobsV1Beta3-CreateJob-async?hl=en",
+      "kind": "link",
+      "label": " - Create a job asynchronously",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-JobsV1Beta3-ListJobs-sync?hl=en",
+      "kind": "link",
+      "label": " - List jobs",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-SnapshotsV1Beta3-GetSnapshot-sync?hl=en",
+      "kind": "link",
+      "label": " - Get a snapshot",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-apache-iceberg-write?hl=en",
+      "kind": "link",
+      "label": " - Write to Apache Iceberg",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-Metrics-GetJobMetrics-sync?hl=en",
+      "kind": "link",
+      "label": " - Get job metrics (Ruby)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-FlexTemplatesService-LaunchFlexTemplate-sync?hl=en",
+      "kind": "link",
+      "label": " - Launch a Flex Template",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-SnapshotsV1Beta3-GetSnapshot-async?hl=en",
+      "kind": "link",
+      "label": " - Get a snapshot (async)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-Snapshots-DeleteSnapshot-sync?hl=en",
+      "kind": "link",
+      "label": " - Delete a snapshot (Ruby)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-SnapshotsV1Beta3-ListSnapshots-sync?hl=en",
+      "kind": "link",
+      "label": " - List snapshots",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-JobsV1Beta3-CheckActiveJobs-async?hl=en",
+      "kind": "link",
+      "label": " - Check if active jobs exist for a project (async)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-JobsV1Beta3-CreateJob-sync?hl=en",
+      "kind": "link",
+      "label": " - Create a job",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-Snapshots-GetSnapshot-sync?hl=en",
+      "kind": "link",
+      "label": " - Get a snapshot (Ruby)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-apache-iceberg-read?hl=en",
+      "kind": "link",
+      "label": " - Read from Apache Iceberg",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-JobsV1Beta3-GetJob-async?hl=en",
+      "kind": "link",
+      "label": " - Get the state of a job asynchronously",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-MetricsV1Beta3-GetJobExecutionDetails-sync?hl=en",
+      "kind": "link",
+      "label": " - Get job execution details",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-bigquery-read-projection-and-filtering?hl=en",
+      "kind": "link",
+      "label": " - Read with projection and filtering",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-TemplatesService-GetTemplate-async?hl=en",
+      "kind": "link",
+      "label": " - Get a template (async)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-MetricsV1Beta3-GetStageExecutionDetails-sync?hl=en",
+      "kind": "link",
+      "label": " - Get stage execution details",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-Messages-ListJobMessages-sync?hl=en",
+      "kind": "link",
+      "label": " - List job messages (Ruby)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-read-from-cloud-storage?hl=en",
+      "kind": "link",
+      "label": " - Read from Cloud Storage",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-MetricsV1Beta3-GetJobExecutionDetails-async?hl=en",
+      "kind": "link",
+      "label": " - Get job execution details (async)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-kafka-read?hl=en",
+      "kind": "link",
+      "label": " - Read from Apache Kafka to Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-MessagesV1Beta3-ListJobMessages-async?hl=en",
+      "kind": "link",
+      "label": " - List job messages (async)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-bigquery-write-with-schema?hl=en",
+      "kind": "link",
+      "label": " - Write to BigQuery using a table schema",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-SnapshotsV1Beta3-DeleteSnapshot-sync?hl=en",
+      "kind": "link",
+      "label": " - Delete a snapshot",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-JobsV1Beta3-CheckActiveJobs-sync?hl=en",
+      "kind": "link",
+      "label": " - Check if active jobs exist for a project",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-TemplatesService-LaunchTemplate-sync?hl=en",
+      "kind": "link",
+      "label": " - Launch a template",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-batch-write-to-storage?hl=en",
+      "kind": "link",
+      "label": " - Output text to Cloud Storage",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-JobsV1Beta3-AggregatedListJobs-async?hl=en",
+      "kind": "link",
+      "label": " - List the jobs of a project across all regions (async)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-Jobs-ListJobs-sync?hl=en",
+      "kind": "link",
+      "label": " - List jobs (Ruby)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-extensible-template-udf?hl=en",
+      "kind": "link",
+      "label": " - Create UDF for an extensible template",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-JobsV1Beta3-GetJob-sync?hl=en",
+      "kind": "link",
+      "label": " - Get the state of a job",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-pubsub-write-with-attributes?hl=en",
+      "kind": "link",
+      "label": " - Write messages with custom attributes to Pub/Sub",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-Jobs-AggregatedListJobs-sync?hl=en",
+      "kind": "link",
+      "label": " - List the jobs of a project across all regions (Ruby)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-bigquery-write?hl=en",
+      "kind": "link",
+      "label": " - Write to BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-MetricsV1Beta3-GetJobMetrics-sync?hl=en",
+      "kind": "link",
+      "label": " - Get job metrics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-JobsV1Beta3-SnapshotJob-sync?hl=en",
+      "kind": "link",
+      "label": " - Snapshot the state of a streaming job",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-TemplatesService-CreateJobFromTemplate-sync?hl=en",
+      "kind": "link",
+      "label": " - Create a job from a template",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-SnapshotsV1Beta3-DeleteSnapshot-async?hl=en",
+      "kind": "link",
+      "label": " - Delete a snapshot (async)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-JobsV1Beta3-AggregatedListJobs-sync?hl=en",
+      "kind": "link",
+      "label": " - List the jobs of a project across all regions",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-Jobs-GetJob-sync?hl=en",
+      "kind": "link",
+      "label": " - Get the state of a job (Ruby)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-Metrics-GetStageExecutionDetails-sync?hl=en",
+      "kind": "link",
+      "label": " - Get stage execution details (Ruby)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-JobsV1Beta3-SnapshotJob-async?hl=en",
+      "kind": "link",
+      "label": " - Snapshot the state of a streaming job (async)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-MessagesV1Beta3-ListJobMessages-sync?hl=en",
+      "kind": "link",
+      "label": " - List job messages",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-TemplatesService-GetTemplate-sync?hl=en",
+      "kind": "link",
+      "label": " - Get a template",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-bigquery-read-tablerows?hl=en",
+      "kind": "link",
+      "label": " - Read into TableRow objects",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-bigquery-read-query?hl=en",
+      "kind": "link",
+      "label": " - Read from a query",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-run-template?hl=en",
+      "kind": "link",
+      "label": " - Run a template",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/samples/dataflow-v1beta3-generated-TemplatesService-CreateJobFromTemplate-async?hl=en",
+      "kind": "link",
+      "label": " - Create a job from a template (async)",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/docs/samples",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "text_length": 9082
+}

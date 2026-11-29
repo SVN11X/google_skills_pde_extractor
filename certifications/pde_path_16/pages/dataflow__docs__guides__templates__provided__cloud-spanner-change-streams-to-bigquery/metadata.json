@@ -1,0 +1,404 @@
+{
+  "url": "https://cloud.google.com/dataflow/docs/guides/templates/provided/cloud-spanner-change-streams-to-bigquery",
+  "title": "Spanner change streams to BigQuery template Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "",
+  "extracted_at": "2026-11-04T13:03:15+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/apis",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/stopping-a-pipeline",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/concepts/regional-endpoints",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/error-messages",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/write-api",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/resources/locations",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/reference/rest/v1b3/projects.templates/launch",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/tune-horizontal-autoscaling",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/using-monitoring-intf",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/concepts/dataflow-templates",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/provided-templates",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "kind": "link",
+      "label": "Cloud Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/apis",
+      "kind": "link",
+      "label": "Reference",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/stopping-a-pipeline",
+      "kind": "link",
+      "label": "cancel the job",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/spanner/docs/change-streams/use-dataflow",
+      "kind": "link",
+      "label": "Sizing your Dataflow cluster",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/spanner/docs/change-streams/details",
+      "kind": "link",
+      "label": "Data change records",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/spanner/docs/commit-timestamp",
+      "kind": "link",
+      "label": "commit timestamp",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/spanner/docs/transactions",
+      "kind": "link",
+      "label": "partitions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/concepts/regional-endpoints",
+      "kind": "link",
+      "label": "Dataflow regions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/spanner/docs/change-streams",
+      "kind": "link",
+      "label": "value capture type",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/error-messages",
+      "kind": "link",
+      "label": "invalid error code",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/spanner/docs/information-schema",
+      "kind": "link",
+      "label": "information_schema.COLUMNS",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/spanner/docs/change-streams/manage",
+      "kind": "link",
+      "label": "alter your\n  change stream",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/spanner/docs/fgac-change-streams",
+      "kind": "link",
+      "label": "https://cloud.google.com/spanner/docs/fgac-change-streams",
+      "tag": "a"
+    },
+    {
+      "url": "https://datatracker.ietf.org/doc/html/rfc3339",
+      "kind": "link",
+      "label": "https://datatracker.ietf.org/doc/html/rfc3339",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/spanner/docs/directed-reads",
+      "kind": "link",
+      "label": "https://docs.cloud.google.com/spanner/docs/directed-reads",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/write-api",
+      "kind": "link",
+      "label": "https://cloud.google.com/bigquery/docs/write-api",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/documentation/io/built-in/google-bigquery/",
+      "kind": "link",
+      "label": "https://beam.apache.org/documentation/io/built-in/google-bigquery/#at-least-once-semantics",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/dataflow/createjob",
+      "kind": "link",
+      "label": "Go to Create job from template",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/resources/locations",
+      "kind": "link",
+      "label": "region",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/docs/install",
+      "kind": "link",
+      "label": "Google Cloud CLI",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/storage/browser/dataflow-templates/latest",
+      "kind": "link",
+      "label": "gs://dataflow-templates/latest/",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/storage/browser/dataflow-templates",
+      "kind": "link",
+      "label": "gs://dataflow-templates/",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/reference/rest/v1b3/projects.templates/launch",
+      "kind": "link",
+      "label": "projects.templates.launch",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-translate/latest/com.google.cloud.translate.Translate.TranslateOption.html",
+      "kind": "link",
+      "label": "model",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-document-ai/latest/com.google.cloud.documentai.v1.Document.Page.Table.TableRow.html",
+      "kind": "link",
+      "label": "TableRow",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-core/latest/com.google.cloud.Timestamp.html",
+      "kind": "link",
+      "label": "parseTimestamp",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-modelarmor/latest/com.google.cloud.modelarmor.v1.Template.html",
+      "kind": "link",
+      "label": "Template",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-chronicle/latest/com.google.cloud.chronicle.v1.ExecuteDashboardQueryResponse.ColumnType.List.html",
+      "kind": "link",
+      "label": "List",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-aiplatform/latest/com.google.cloud.aiplatform.v1.Pipeline.html",
+      "kind": "link",
+      "label": "Pipeline",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-firestore/latest/com.google.cloud.firestore.PipelineResult.html",
+      "kind": "link",
+      "label": "PipelineResult",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.JobInfo.CreateDisposition.html",
+      "kind": "link",
+      "label": "CreateDisposition",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-firestore/latest/com.google.cloud.firestore.WriteResult.html",
+      "kind": "link",
+      "label": "WriteResult",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigtable/latest/com.google.cloud.bigtable.common.Type.String.html",
+      "kind": "link",
+      "label": "String",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-dialogflow-cx/latest/com.google.cloud.dialogflow.cx.v3.ListExperimentsResponse.Builder.html",
+      "kind": "link",
+      "label": "setExperiments",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigtable/latest/com.google.cloud.bigtable.data.v2.BigtableDataClient.html",
+      "kind": "link",
+      "label": "readChangeStream",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-firestore/latest/com.google.cloud.firestore.pipeline.expressions.Expression.html",
+      "kind": "link",
+      "label": "mod",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-firestore/latest/com.google.cloud.firestore.Firestore.html",
+      "kind": "link",
+      "label": "pipeline",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-dns/latest/com.google.cloud.dns.spi.v1.DnsRpc.ListResult.html",
+      "kind": "link",
+      "label": "results",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.ValueBinder.html",
+      "kind": "link",
+      "label": "to",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-storage/latest/com.google.cloud.storage.PostPolicyV4.PostPolicyV4Document.html",
+      "kind": "link",
+      "label": "toJson",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/tune-horizontal-autoscaling",
+      "kind": "link",
+      "label": "Tune horizontal autoscaling",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/using-monitoring-intf",
+      "kind": "link",
+      "label": "Dataflow job metrics",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/concepts/dataflow-templates",
+      "kind": "link",
+      "label": "Dataflow templates",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/provided-templates",
+      "kind": "link",
+      "label": "Google-provided templates",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "text_length": 49425
+}

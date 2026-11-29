@@ -1,0 +1,141 @@
+{
+  "video_id": "CTBZ7xiCdsQ",
+  "language": "en",
+  "segments": [
+    {
+      "text": "Next, we discuss the Cloud Client Libraries.",
+      "start": 0.14,
+      "duration": 2.91
+    },
+    {
+      "text": "Using a Cloud Client Library is easier than\nmaking direct API calls.",
+      "start": 3.05,
+      "duration": 4.18
+    },
+    {
+      "text": "The Cloud Client Libraries are the recommended\nmethod for accessing Google Cloud resources",
+      "start": 7.23,
+      "duration": 4.48
+    },
+    {
+      "text": "from your applications.",
+      "start": 11.71,
+      "duration": 2.089
+    },
+    {
+      "text": "The Cloud Client Libraries provide an optimized\ndeveloper experience by handling low-level",
+      "start": 13.799,
+      "duration": 4.461
+    },
+    {
+      "text": "communication with the server, including authentication.",
+      "start": 18.26,
+      "duration": 3.02
+    },
+    {
+      "text": "They also provide retry logic for transient\nnetwork failures.",
+      "start": 21.28,
+      "duration": 4.14
+    },
+    {
+      "text": "These libraries use the natural conventions\nand style for each of the supported languages.",
+      "start": 25.42,
+      "duration": 5.17
+    },
+    {
+      "text": "Many libraries also give you performance benefits\nby automatically calling the gRPC Cloud APIs.",
+      "start": 30.59,
+      "duration": 6.27
+    },
+    {
+      "text": "Cloud Client Libraries are available for many\nof the most popular programming languages.",
+      "start": 36.86,
+      "duration": 4.53
+    },
+    {
+      "text": "Supported languages include Python, Node.js,\nJava, Go, PHP, Ruby, C++, and the .NET languages,",
+      "start": 41.39,
+      "duration": 9.7
+    },
+    {
+      "text": "including C#.",
+      "start": 51.09,
+      "duration": 2.5
+    },
+    {
+      "text": "If your application uses any of these languages,\nyou will probably want to use the corresponding",
+      "start": 53.59,
+      "duration": 4.44
+    },
+    {
+      "text": "Cloud Client Library.",
+      "start": 58.03,
+      "duration": 1.669
+    },
+    {
+      "text": "Here's an example of using the Python Cloud\nClient Library to create a Cloud Storage bucket.",
+      "start": 59.699,
+      "duration": 5.131
+    },
+    {
+      "text": "Every package provides a client that interacts\nwith an API.",
+      "start": 64.83,
+      "duration": 4.18
+    },
+    {
+      "text": "Your application runs with a particular identity,\nwhich is typically a service account.",
+      "start": 69.01,
+      "duration": 4.38
+    },
+    {
+      "text": "This example imports the Cloud Storage client\nlibrary, instantiates the client by using",
+      "start": 73.39,
+      "duration": 5.269
+    },
+    {
+      "text": "the default credentials provided by the service\naccount, and creates a cloud bucket.",
+      "start": 78.659,
+      "duration": 4.951
+    },
+    {
+      "text": "The Cloud Client Libraries let you easily\nmanage your Google Cloud resources by using",
+      "start": 83.61,
+      "duration": 4.41
+    },
+    {
+      "text": "the natural style of the language you have\nchosen.",
+      "start": 88.02,
+      "duration": 2.59
+    },
+    {
+      "text": "You can download and install the Google Cloud\nSDK on Linux, macOS, and Windows.",
+      "start": 90.61,
+      "duration": 6.66
+    },
+    {
+      "text": "The Google Cloud SDK is initialized by running\n'gcloud init.'",
+      "start": 97.27,
+      "duration": 4.37
+    },
+    {
+      "text": "After it's initialized, you can immediately\nstart using the Google Cloud SDK.",
+      "start": 101.64,
+      "duration": 4.54
+    },
+    {
+      "text": "You can install and manage SDK components\nand use the gcloud CLI interactive shell,",
+      "start": 106.18,
+      "duration": 5.33
+    },
+    {
+      "text": "which provides prompt completion and suggests\ncommand options.",
+      "start": 111.51,
+      "duration": 3.609
+    },
+    {
+      "text": "You can also script gcloud CLI commands to\nautomate your processes.",
+      "start": 115.119,
+      "duration": 3.721
+    }
+  ]
+}

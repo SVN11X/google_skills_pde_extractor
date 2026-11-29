@@ -1,0 +1,22 @@
+[0.0s] PubSub is Google's highly scalable and robust messaging service.
+[5.0s] Dataflow and PubSub often go hand in hand, and you can connect them using PubSub.io.
+[12.0s] In this Java example, you're reading from a PubSub topic using PubSub.io.
+[19.5s] This read method automatically creates a subscription when the Dataflow job is deployed
+[24.5s] and is destroyed upon termination of the job.
+[28.5s] If you would like to have a subscription remain upon termination of the job,
+[32.5s] create a subscription and use the from subscription method.
+[38.8s] Dataflow PubSub.io automatically acknowledges the messages
+[42.8s] when the data is durably persisted in Dataflow,
+[45.8s] in other words when it is materialized in the service.
+[49.8s] By default, PubSub's message timestamp is used for windowing features.
+[56.8s] It is possible to reassign that value to take advantage of other timestamps.
+[61.8s] One example would be if you had a reported timestamp from the source
+[65.8s] versus the published timestamp in the message.
+[68.8s] You could use the reported timestamp to compute your windows and other calculations.
+[74.8s] A common scenario in any data pipeline is the ability to capture failures.
+[79.8s] You want to be able to capture these failures so that you can act upon them.
+[84.8s] One method is to use a dead letter Q.
+[87.8s] A dead letter Q is a Q where you divert messages that meet one or more criteria.
+[93.8s] This could be a failure or a piece of data that you may need to do the second look at.
+[98.8s] Here is an example of reading from a Kafka system and publishing it to PubSub.
+[103.8s] There are two scenarios and you can see the failed messages are diverted to a second topic.

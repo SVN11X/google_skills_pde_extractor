@@ -1,0 +1,133 @@
+{
+  "language": "en",
+  "language_probability": 0.9998185038566589,
+  "segments": [
+    {
+      "text": "Let's review what was discussed in this module.",
+      "start": 0.37,
+      "duration": 3.64,
+      "avg_logprob": -0.1352,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "In this module, we introduced Cloud Run Functions and discussed the types of Cloud Run Functions,",
+      "start": 4.01,
+      "duration": 5.24,
+      "avg_logprob": -0.1352,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "their features, and their benefits.",
+      "start": 9.25,
+      "duration": 2.32,
+      "avg_logprob": -0.1352,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "We reviewed some of the use cases for Cloud Run Functions and completed a lab to create",
+      "start": 11.57,
+      "duration": 5.04,
+      "avg_logprob": -0.1352,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "functions in the Google Cloud Console and with the GCloud CLI.",
+      "start": 16.61,
+      "duration": 5.0,
+      "avg_logprob": -0.1352,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "You learned that Cloud Run Functions is a fully managed, serverless Functions-as-a-Service",
+      "start": 21.61,
+      "duration": 4.54,
+      "avg_logprob": -0.1352,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "platform that enables you to create single-purpose functions that can be deployed and run on",
+      "start": 26.15,
+      "duration": 5.54,
+      "avg_logprob": -0.1222,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "Google Cloud.",
+      "start": 31.69,
+      "duration": 1.8,
+      "avg_logprob": -0.1222,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "You learned about the features and benefits of Cloud Run functions that include local",
+      "start": 33.49,
+      "duration": 4.16,
+      "avg_logprob": -0.1222,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "development and testing, integration with cloud databases, and autoscalability, and",
+      "start": 37.65,
+      "duration": 6.78,
+      "avg_logprob": -0.1222,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "about some of their use cases that include webhooks and APIs and data processing.",
+      "start": 44.43,
+      "duration": 5.7,
+      "avg_logprob": -0.1222,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "We reviewed the language runtimes that are supported by Cloud Run functions and their",
+      "start": 50.13,
+      "duration": 3.72,
+      "avg_logprob": -0.1222,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "basic directory structure requirements when developing",
+      "start": 53.85,
+      "duration": 3.1,
+      "avg_logprob": -0.1806,
+      "no_speech_prob": 0.0057
+    },
+    {
+      "text": "in Node.js, Python, and Go.",
+      "start": 56.95,
+      "duration": 2.52,
+      "avg_logprob": -0.1806,
+      "no_speech_prob": 0.0057
+    },
+    {
+      "text": "You learned how Cloud Run functions are built",
+      "start": 59.47,
+      "duration": 2.18,
+      "avg_logprob": -0.1806,
+      "no_speech_prob": 0.0057
+    },
+    {
+      "text": "and deployed and completed a lab on deploying Cloud Run",
+      "start": 61.65,
+      "duration": 3.48,
+      "avg_logprob": -0.1806,
+      "no_speech_prob": 0.0057
+    },
+    {
+      "text": "functions from the Google Cloud Console and the G Cloud CLI.",
+      "start": 65.13,
+      "duration": 4.34,
+      "avg_logprob": -0.1806,
+      "no_speech_prob": 0.0057
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": false,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

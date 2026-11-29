@@ -1,0 +1,76 @@
+{
+  "video_id": "yJAn2xVE2bA",
+  "language": "en",
+  "segments": [
+    {
+      "text": "SPEAKER: Cloud Scheduler\nempowers you to automate tasks",
+      "start": 0.84,
+      "duration": 3.16
+    },
+    {
+      "text": "by invoking your workloads at\nspecified recurring intervals.",
+      "start": 4.0,
+      "duration": 5.52
+    },
+    {
+      "text": "It grants you the\nflexibility to define",
+      "start": 9.52,
+      "duration": 2.16
+    },
+    {
+      "text": "both the frequency and precise\ntime of day for job execution.",
+      "start": 11.68,
+      "duration": 4.64
+    },
+    {
+      "text": "Triggers can be based on HTTPS\ncalls, App Engine, HTTP calls,",
+      "start": 16.32,
+      "duration": 4.82
+    },
+    {
+      "text": "Pub/Sub messages, or workflows.",
+      "start": 21.14,
+      "duration": 4.14
+    },
+    {
+      "text": "Cloud Scheduler can be used to\ntrigger a dataform SQL workflow.",
+      "start": 25.28,
+      "duration": 4.68
+    },
+    {
+      "text": "In the example code, a\nscheduled job in Cloud Scheduler",
+      "start": 29.96,
+      "duration": 3.36
+    },
+    {
+      "text": "initiates the process defined\nin a YAML config file.",
+      "start": 33.32,
+      "duration": 3.96
+    },
+    {
+      "text": "The workflow involves\ntwo main steps,",
+      "start": 37.28,
+      "duration": 2.4
+    },
+    {
+      "text": "creating a compilation result\nfrom your dataform code,",
+      "start": 39.68,
+      "duration": 3.3
+    },
+    {
+      "text": "and then triggering a workflow\ninvocation using that result,",
+      "start": 42.98,
+      "duration": 3.48
+    },
+    {
+      "text": "ensuring only specific parts\nof your dataform project",
+      "start": 46.46,
+      "duration": 2.98
+    },
+    {
+      "text": "execute based on included tags.",
+      "start": 49.44,
+      "duration": 3.07
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+[0.0s] Let's now show some code examples.
+[3.0s] Let's show with an example how to use these more concise APIs for typical data processing examples.
+[10.0s] We'll start by filtering purchases based on geolocation using longitude and latitude coordinates.
+[17.0s] Please note that these examples only cover the Java SDK.
+[21.0s] For Python, SQL and DataFrames APIs are used instead and will be introduced later in the course.
+[27.0s] Feel free to check out the public documentation on the Apache Beam website for guidance on using schemas in Python as well.
+[34.0s] We can see how concise the code for filtering is in both cases.
+[38.0s] This is possible thanks to features introduced in Java SDK 8 to filter streams with lambdas.
+[46.0s] It's easy to understand the logic we're trying to implement with and without using schemas.
+[51.0s] Now, let's see a more verbose example to implement joins in the Java SDK.
+[56.0s] Let's talk about joining datasets using this example.
+[60.0s] We're going to join transactions with purchases from an online system.
+[65.0s] It's important to point out that one transaction always has one or more purchases, so we can use an inner join.
+[73.0s] We want to calculate the total purchases per transaction group by user ID.
+[78.0s] We can see how expressive the solution is when using schemas compared with actual Java without the schemas.
+[86.0s] Focusing on the business logic instead of having to embed steps to cast types, schemas made your code more readable and easy to manage.

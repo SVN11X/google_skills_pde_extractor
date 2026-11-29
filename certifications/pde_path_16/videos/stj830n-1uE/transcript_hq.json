@@ -1,0 +1,154 @@
+{
+  "language": "en",
+  "language_probability": 0.998799204826355,
+  "segments": [
+    {
+      "text": "Hello and welcome to Introduction to Data Engineering on Google Cloud.",
+      "start": 0.32,
+      "duration": 4.72,
+      "avg_logprob": -0.0841,
+      "no_speech_prob": 0.0345
+    },
+    {
+      "text": "Whether you already work in data engineering and want to learn how to be successful on",
+      "start": 5.04,
+      "duration": 3.96,
+      "avg_logprob": -0.0841,
+      "no_speech_prob": 0.0345
+    },
+    {
+      "text": "Google Cloud, or you are looking to progress in your career, this course will help you",
+      "start": 9.0,
+      "duration": 4.48,
+      "avg_logprob": -0.0841,
+      "no_speech_prob": 0.0345
+    },
+    {
+      "text": "get started.",
+      "start": 13.48,
+      "duration": 1.4,
+      "avg_logprob": -0.0841,
+      "no_speech_prob": 0.0345
+    },
+    {
+      "text": "Through a series of lectures, quizzes, and hands-on labs, you'll learn the fundamentals",
+      "start": 14.88,
+      "duration": 4.52,
+      "avg_logprob": -0.0841,
+      "no_speech_prob": 0.0345
+    },
+    {
+      "text": "of data engineering on Google Cloud.",
+      "start": 19.4,
+      "duration": 4.26,
+      "avg_logprob": -0.0841,
+      "no_speech_prob": 0.0345
+    },
+    {
+      "text": "This course was designed for data engineers or anyone interested in preparing and storing",
+      "start": 23.66,
+      "duration": 4.88,
+      "avg_logprob": -0.0841,
+      "no_speech_prob": 0.0345
+    },
+    {
+      "text": "data assets for further usage in their organization. This involves using tools such as, but not",
+      "start": 28.54,
+      "duration": 5.84,
+      "avg_logprob": -0.1545,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "limited to, Dataflow, Managed Service for Apache Spark, Managed Service for Apache Airflow,",
+      "start": 34.38,
+      "duration": 10.52,
+      "avg_logprob": -0.1545,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "BigQuery, Bigtable, and Datastream. In this course, you'll learn about the duties and",
+      "start": 44.9,
+      "duration": 9.3,
+      "avg_logprob": -0.1545,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "responsibilities of a data engineer. Identify data engineering tasks and core",
+      "start": 54.2,
+      "duration": 6.93,
+      "avg_logprob": -0.1087,
+      "no_speech_prob": 0.0291
+    },
+    {
+      "text": "components used on Google Cloud to accomplish those tasks. Understand how to",
+      "start": 61.13,
+      "duration": 5.56,
+      "avg_logprob": -0.1087,
+      "no_speech_prob": 0.0291
+    },
+    {
+      "text": "create and deploy data pipelines of varying patterns on Google Cloud and",
+      "start": 66.69,
+      "duration": 7.17,
+      "avg_logprob": -0.1087,
+      "no_speech_prob": 0.0291
+    },
+    {
+      "text": "identify and utilize various automation techniques on Google Cloud to complete",
+      "start": 73.86,
+      "duration": 5.28,
+      "avg_logprob": -0.1087,
+      "no_speech_prob": 0.0291
+    },
+    {
+      "text": "data engineering tasks. The course is divided into six modules designed to",
+      "start": 79.14,
+      "duration": 6.8,
+      "avg_logprob": -0.1087,
+      "no_speech_prob": 0.0291
+    },
+    {
+      "text": "address the learning objectives. First, you look at data engineering tasks and",
+      "start": 85.94,
+      "duration": 4.74,
+      "avg_logprob": -0.1046,
+      "no_speech_prob": 0.016
+    },
+    {
+      "text": "components on Google Cloud. Next, you explore data replication and migration.",
+      "start": 90.68,
+      "duration": 6.32,
+      "avg_logprob": -0.1046,
+      "no_speech_prob": 0.016
+    },
+    {
+      "text": "Then, you explore each of the three main data pipeline patterns, extract and load,",
+      "start": 97.0,
+      "duration": 6.04,
+      "avg_logprob": -0.1046,
+      "no_speech_prob": 0.016
+    },
+    {
+      "text": "extract, load, and transform, and extract, transform, and load. You conclude the",
+      "start": 103.04,
+      "duration": 7.32,
+      "avg_logprob": -0.1046,
+      "no_speech_prob": 0.016
+    },
+    {
+      "text": "course by examining automation techniques important to a data engineer.",
+      "start": 110.36,
+      "duration": 4.24,
+      "avg_logprob": -0.2312,
+      "no_speech_prob": 0.0951
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

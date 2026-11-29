@@ -1,0 +1,168 @@
+{
+  "language": "en",
+  "language_probability": 0.9994275569915771,
+  "segments": [
+    {
+      "text": "PubSub is Google's highly scalable and robust messaging service.",
+      "start": 0.32,
+      "duration": 4.16,
+      "avg_logprob": -0.1176,
+      "no_speech_prob": 0.0148
+    },
+    {
+      "text": "Dataflow and PubSub often go hand in hand, and you can connect them using PubSub.io.",
+      "start": 5.52,
+      "duration": 6.16,
+      "avg_logprob": -0.1176,
+      "no_speech_prob": 0.0148
+    },
+    {
+      "text": "In this Java example, you are reading from a PubSub topic using PubSub.io.",
+      "start": 13.95,
+      "duration": 4.64,
+      "avg_logprob": -0.1176,
+      "no_speech_prob": 0.0148
+    },
+    {
+      "text": "This read method automatically creates a subscription when the Dataflow job is deployed,",
+      "start": 19.55,
+      "duration": 5.04,
+      "avg_logprob": -0.1176,
+      "no_speech_prob": 0.0148
+    },
+    {
+      "text": "and is destroyed upon termination of the job.",
+      "start": 25.15,
+      "duration": 2.48,
+      "avg_logprob": -0.1176,
+      "no_speech_prob": 0.0148
+    },
+    {
+      "text": "job.",
+      "start": 27.63,
+      "duration": 1.4,
+      "avg_logprob": -0.1425,
+      "no_speech_prob": 0.0435
+    },
+    {
+      "text": "If you would like to have a subscription remain upon termination of the job, create a subscription",
+      "start": 29.03,
+      "duration": 5.7,
+      "avg_logprob": -0.1425,
+      "no_speech_prob": 0.0435
+    },
+    {
+      "text": "and use the from subscription method.",
+      "start": 34.73,
+      "duration": 4.63,
+      "avg_logprob": -0.1425,
+      "no_speech_prob": 0.0435
+    },
+    {
+      "text": "Dataflow PubSub IO automatically acknowledges the messages when the data is durably persisted",
+      "start": 39.36,
+      "duration": 5.82,
+      "avg_logprob": -0.1425,
+      "no_speech_prob": 0.0435
+    },
+    {
+      "text": "in Dataflow, in other words when it is materialized in the service.",
+      "start": 45.18,
+      "duration": 5.86,
+      "avg_logprob": -0.1425,
+      "no_speech_prob": 0.0435
+    },
+    {
+      "text": "By default, PubSub's message timestamp is used for windowing features.",
+      "start": 51.04,
+      "duration": 6.16,
+      "avg_logprob": -0.1425,
+      "no_speech_prob": 0.0435
+    },
+    {
+      "text": "It is possible to reassign that value to take advantage of other timestamps.",
+      "start": 57.2,
+      "duration": 5.24,
+      "avg_logprob": -0.0663,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "One example would be if you had a reported timestamp from the source versus the published",
+      "start": 62.44,
+      "duration": 5.08,
+      "avg_logprob": -0.0663,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "timestamp in the message, you could use the reported timestamp to compute your windows",
+      "start": 67.52,
+      "duration": 5.08,
+      "avg_logprob": -0.0663,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "and other calculations.",
+      "start": 72.6,
+      "duration": 3.18,
+      "avg_logprob": -0.0663,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "A common scenario in any data pipeline is the ability to capture failures.",
+      "start": 75.78,
+      "duration": 5.0,
+      "avg_logprob": -0.0663,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "You want to be able to capture these failures so that you can act upon them.",
+      "start": 80.78,
+      "duration": 4.84,
+      "avg_logprob": -0.0663,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "One method is to use a dead letter queue.",
+      "start": 85.62,
+      "duration": 2.88,
+      "avg_logprob": -0.1233,
+      "no_speech_prob": 0.0099
+    },
+    {
+      "text": "A dead letter queue is a queue where you divert messages that meet one or more criteria.",
+      "start": 88.5,
+      "duration": 5.92,
+      "avg_logprob": -0.1233,
+      "no_speech_prob": 0.0099
+    },
+    {
+      "text": "This could be a failure or a piece of data that you may need to do a second look at.",
+      "start": 94.42,
+      "duration": 4.62,
+      "avg_logprob": -0.1233,
+      "no_speech_prob": 0.0099
+    },
+    {
+      "text": "Here is an example of reading from a Kafka system and publishing it to PubSub.",
+      "start": 99.04,
+      "duration": 4.94,
+      "avg_logprob": -0.1233,
+      "no_speech_prob": 0.0099
+    },
+    {
+      "text": "There are two scenarios, and you can see the failed messages are divided to a second topic.",
+      "start": 103.98,
+      "duration": 4.88,
+      "avg_logprob": -0.2813,
+      "no_speech_prob": 0.0226
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

@@ -1,0 +1,804 @@
+{
+  "url": "https://docs.cloud.google.com/bigquery/docs/data-engineering-agent-pipelines",
+  "title": "Use the Data Engineering Agent to build and modify data pipelines Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Use the Data Engineering Agent to build data pipelines to load and process data in BigQuery",
+  "extracted_at": "2026-11-04T12:51:28+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/data-engineering-agent-pipelines",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/gemini-set-up",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/customer-managed-encryption",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-forecast",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-detect-anomalies",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-causal-effect",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-evaluate",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-key-drivers",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-generate",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-generate-table",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-generate-embedding",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-if",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-score",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-classify",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-search",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-similarity",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-agg",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-glm",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-kmeans",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-contribution-analysis",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-remote-model",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/autonomous-embedding-generation",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-predict",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-evaluate",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-correlation",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-detect-change-points",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-get-insights",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-seasonality",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-trend",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-validate-data-drift",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/search_functions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/objectref_functions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/permissions-for-ai-functions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/work-with-objectref",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/ai-introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/public-data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/gemini/data-agents/data-engineering-agent/agent-overview",
+      "kind": "link",
+      "label": "agent instruction file",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/gemini/data-agents/data-engineering-agent/api-overview",
+      "kind": "link",
+      "label": "Data Engineering\nAgent API",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/gemini/docs/overview",
+      "kind": "link",
+      "label": "Gemini for\nGoogle Cloud",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/data-engineering-agent-pipelines",
+      "kind": "link",
+      "label": "data preview",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/gemini/docs/discover/responsible-ai",
+      "kind": "link",
+      "label": "general limitations of AI\ntechnology",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/lakehouse/docs/about-lakehouse-catalogs",
+      "kind": "link",
+      "label": "Lakehouse runtime catalog limitations",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/lakehouse/docs/understand-catalog-types",
+      "kind": "link",
+      "label": "Apache Iceberg REST catalog endpoint concepts",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/gemini-set-up",
+      "kind": "link",
+      "label": "Set up Gemini in\nBigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/apis/dashboard",
+      "kind": "link",
+      "label": "APIs & Services\n  dashboard",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/service-usage/docs/access-control",
+      "kind": "link",
+      "label": "Service Usage Admin\n  ( roles/serviceusage.serviceUsageAdmin )",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/apis/enableflow?apiid=geminidataanalytics.googleapis.com",
+      "kind": "link",
+      "label": "Enable the Gemini Data Analytics API",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/apis/enableflow?apiid=cloudaicompanion.googleapis.com",
+      "kind": "link",
+      "label": "Enable the Gemini for Google Cloud API",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/apis/enableflow?apiid=bigquery.googleapis.com",
+      "kind": "link",
+      "label": "Enable the BigQuery API",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/sdk/docs/install-sdk",
+      "kind": "link",
+      "label": "Google Cloud CLI",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/sdk/gcloud/reference/services/enable",
+      "kind": "link",
+      "label": "gcloud services enable",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/iam/docs/roles-permissions/dataform",
+      "kind": "link",
+      "label": "Dataform Code Editor",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/iam/docs/roles-permissions/bigquery",
+      "kind": "link",
+      "label": "BigQuery Job User",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/iam/docs/roles-permissions/geminidataanalytics",
+      "kind": "link",
+      "label": "Gemini Data Analytics Stateless Chat User",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/iam/docs/granting-changing-revoking-access",
+      "kind": "link",
+      "label": "Manage access to projects, folders, and organizations",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/iam/docs/creating-custom-roles",
+      "kind": "link",
+      "label": "custom roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/iam/docs/roles-overview",
+      "kind": "link",
+      "label": "predefined roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/lakehouse/docs/lakehouse-iceberg-rest-catalog",
+      "kind": "link",
+      "label": "Required roles for Lakehouse Apache Iceberg support",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/iam/docs/roles-permissions/dataplex",
+      "kind": "link",
+      "label": "Dataplex Catalog Editor",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/flows/enableapi?apiid=dataplex.googleapis.com",
+      "kind": "link",
+      "label": "Dataplex API",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/customer-managed-encryption",
+      "kind": "link",
+      "label": "Set a project default key",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataform/docs/cmek",
+      "kind": "link",
+      "label": "setting a default Dataform Cloud Key Management Service key",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/vpc-service-controls/docs/supported-products",
+      "kind": "link",
+      "label": "Conversational Analytics API",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery",
+      "kind": "link",
+      "label": "Go to BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/bigquery/images/dea-apply.png",
+      "kind": "image",
+      "label": "Data pipeline with an 'Apply' button highlighted, indicating changes suggested by the Data Engineering Agent.",
+      "tag": "img"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery/dataform",
+      "kind": "link",
+      "label": "Go to Dataform",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/bigquery/images/dea-ask-agent.png",
+      "kind": "image",
+      "label": "Data pipeline interface with the 'Ask agent' button highlighted.",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/bigquery/images/dea-investigate-execution.png",
+      "kind": "image",
+      "label": "Data pipeline interface with a failed execution run highlighted and the Investigate button in the Executions tab.",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/gemini/docs/codeassist/use-agentic-chat-pair-programmer",
+      "kind": "link",
+      "label": "GEMINI.MD context\nfile",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-forecast",
+      "kind": "link",
+      "label": "AI.FORECAST",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-detect-anomalies",
+      "kind": "link",
+      "label": "AI.DETECT_ANOMALIES",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-causal-effect",
+      "kind": "link",
+      "label": "AI.CAUSAL_EFFECT",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-evaluate",
+      "kind": "link",
+      "label": "AI.EVALUATE",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-key-drivers",
+      "kind": "link",
+      "label": "AI.KEY_DRIVERS",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-generate",
+      "kind": "link",
+      "label": "AI.GENERATE",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-generate-table",
+      "kind": "link",
+      "label": "AI.GENERATE_TABLE",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-generate-embedding",
+      "kind": "link",
+      "label": "AI.GENERATE_EMBEDDING",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-if",
+      "kind": "link",
+      "label": "AI.IF",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-score",
+      "kind": "link",
+      "label": "AI.SCORE",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-classify",
+      "kind": "link",
+      "label": "AI.CLASSIFY",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-search",
+      "kind": "link",
+      "label": "AI.SEARCH",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-similarity",
+      "kind": "link",
+      "label": "AI.SIMILARITY",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-agg",
+      "kind": "link",
+      "label": "AI.AGG",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create",
+      "kind": "link",
+      "label": "TRANSFORM",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-glm",
+      "kind": "link",
+      "label": "LOGISTIC_REG",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-kmeans",
+      "kind": "link",
+      "label": "KMEANS",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-contribution-analysis",
+      "kind": "link",
+      "label": "CONTRIBUTION_ANALYSIS",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-remote-model",
+      "kind": "link",
+      "label": "remote models",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/autonomous-embedding-generation",
+      "kind": "link",
+      "label": "CREATE TABLE with autonomous embedding\ngeneration",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-predict",
+      "kind": "link",
+      "label": "ML.PREDICT",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-evaluate",
+      "kind": "link",
+      "label": "ML.EVALUATE",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-correlation",
+      "kind": "link",
+      "label": "ML.CORRELATION",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-detect-change-points",
+      "kind": "link",
+      "label": "ML.DETECT_CHANGE_POINTS",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-get-insights",
+      "kind": "link",
+      "label": "ML.GET_INSIGHTS",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-seasonality",
+      "kind": "link",
+      "label": "ML.SEASONALITY",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-trend",
+      "kind": "link",
+      "label": "ML.TREND",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-validate-data-drift",
+      "kind": "link",
+      "label": "ML.VALIDATE_DATA_DRIFT",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/search_functions",
+      "kind": "link",
+      "label": "VECTOR_SEARCH",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/objectref_functions",
+      "kind": "link",
+      "label": "OBJ.GET_ACCESS_URL",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/permissions-for-ai-functions",
+      "kind": "link",
+      "label": "the required permissions to run generative AI\nqueries",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/work-with-objectref",
+      "kind": "link",
+      "label": "Delegated access",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/ai-introduction",
+      "kind": "link",
+      "label": "Introduction to AI in BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/public-data",
+      "kind": "link",
+      "label": "Public dataset",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery?p=bigquery-public-data&d=bbc_news&t=fulltext&page=table",
+      "kind": "link",
+      "label": "bigquery-public-data.bbc_news.fulltext",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/storage/browser/cloud-samples-data/bigquery/tutorials/cymbal-pets/images",
+      "kind": "link",
+      "label": "gs://cloud-samples-data/bigquery/tutorials/cymbal-pets/images/*.png",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery?p=bigquery-public-data&d=imdb&t=reviews&page=table",
+      "kind": "link",
+      "label": "bigquery-public-data.imdb.reviews",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery?p=bigquery-public-data&d=san_francisco_bikeshare&t=bikeshare_trips&page=table",
+      "kind": "link",
+      "label": "bigquery-public-data.san_francisco_bikeshare.bikeshare_trips",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery?p=bigquery-public-data&d=austin_bikeshare&t=bikeshare_trips&page=table",
+      "kind": "link",
+      "label": "bigquery-public-data.austin_bikeshare.bikeshare_trips",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery?p=bigquery-public-data&d=ml_datasets&t=census_adult_income&page=table",
+      "kind": "link",
+      "label": "bigquery-public-data.ml_datasets.census_adult_income",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery?p=bigquery-public-data&d=ml_datasets&t=penguins&page=table",
+      "kind": "link",
+      "label": "bigquery-public-data.ml_datasets.penguins",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://docs.cloud.google.com/static/bigquery/images/dea-apply.png",
+      "kind": "image",
+      "label": "Data pipeline with an 'Apply' button highlighted, indicating changes suggested by the Data Engineering Agent.",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/bigquery/images/dea-ask-agent.png",
+      "kind": "image",
+      "label": "Data pipeline interface with the 'Ask agent' button highlighted.",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/bigquery/images/dea-investigate-execution.png",
+      "kind": "image",
+      "label": "Data pipeline interface with a failed execution run highlighted and the Investigate button in the Executions tab.",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 26646
+}

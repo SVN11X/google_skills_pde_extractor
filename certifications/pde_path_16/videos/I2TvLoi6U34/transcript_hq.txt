@@ -1,0 +1,21 @@
+[1.9s] The replicate and migrate stage of a data pipeline focuses on the tools and options
+[6.4s] to bring data from external or internal systems into Google Cloud for further refinement.
+[11.8s] Google Cloud provides a comprehensive suite of tools to migrate and replicate your data.
+[17.0s] Start replicating and migrating data by using tools like the gcloud storage command, transfer
+[22.0s] appliance, storage transfer service, or data stream.
+[25.8s] You can then transform the data as needed before finally storing it within Google Cloud.
+[31.7s] Data can originate from on-premises or multi-cloud environments, including file systems, object
+[37.3s] stores, HDFS, and relational databases.
+[41.4s] Google Cloud offers options for one-off transfers, scheduled replications, and change data capture,
+[46.9s] ultimately landing data in cloud storage or BigQuery.
+[51.4s] Google Cloud provides additional workload migration with options for various database
+[55.6s] types.
+[57.1s] database migration service for seamless transitions from Oracle, MySQL, PostgreSQL, and SQL Server.
+[64.6s] For other data formats or complex migrations, use ETL tools like Dataflow with a wide range
+[70.0s] of templates that handle NoSQL or non-relational databases.
+[74.6s] Your target destination can be Cloud SQL, AlloyDB, or BigQuery depending on your needs.
+[80.7s] The ease of migrating data depends heavily on data size and network bandwidth.
+[85.2s] With one terabyte of data, a 100 gigabits per second network takes about two minutes
+[89.8s] to transfer, while the same size on a 100 megabits per second network takes 30 hours.
+[95.8s] The G-Cloud Storage Command or Storage Transfer Service are suitable for smaller datasets.
+[101.3s] For larger datasets, consider Transfer Appliance for faster offline transfer.

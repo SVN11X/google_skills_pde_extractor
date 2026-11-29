@@ -1,0 +1,83 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Now let's talk about the error reporting page.",
+      "start": 0.21,
+      "duration": 3.0
+    },
+    {
+      "text": "In the last module, we showed the different types of tabs available in the locks pane.",
+      "start": 3.21,
+      "duration": 4.0
+    },
+    {
+      "text": "One of them was the diagnostic tab, which shows you a list of frequently occurring errors for your job.",
+      "start": 7.21,
+      "duration": 6.000000000000001
+    },
+    {
+      "text": "Pressing on the error takes you to the error reporting page.",
+      "start": 13.21,
+      "duration": 3.0
+    },
+    {
+      "text": "Error reporting aggregates and displays errors produced in your running cloud services.",
+      "start": 16.21,
+      "duration": 5.0
+    },
+    {
+      "text": "For Dataflow, error reporting shows you your most frequent or new errors that occur across all the Dataflow pipelines in your project.",
+      "start": 21.21,
+      "duration": 8.0
+    },
+    {
+      "text": "You can see how many times the error occurred across a specific time frame",
+      "start": 29.21,
+      "duration": 4.0
+    },
+    {
+      "text": "by pressing on the different time ranges on the top right.",
+      "start": 33.21,
+      "duration": 3.0
+    },
+    {
+      "text": "You can view the jobs where the error occurred.",
+      "start": 36.21,
+      "duration": 3.0
+    },
+    {
+      "text": "We can see the error occurred in a couple of Dataflow jobs that I ran.",
+      "start": 39.21,
+      "duration": 4.0
+    },
+    {
+      "text": "If we scroll down, we can see the full stack trace for the error.",
+      "start": 43.21,
+      "duration": 5.0
+    },
+    {
+      "text": "If your company has an issue tracker, you can link this error reporting page to it by pasting your issue tracker link here.",
+      "start": 48.21,
+      "duration": 7.0
+    },
+    {
+      "text": "Once you've seen an error and have it handled, you can change its status from open to either acknowledged, resolved, or muted.",
+      "start": 55.21,
+      "duration": 8.999999999999993
+    },
+    {
+      "text": "This is the end of this module.",
+      "start": 64.21,
+      "duration": 2.0
+    },
+    {
+      "text": "You should now be able to use the Dataflow logs and diagnostic widgets to troubleshoot pipeline issues.",
+      "start": 66.21,
+      "duration": 7.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

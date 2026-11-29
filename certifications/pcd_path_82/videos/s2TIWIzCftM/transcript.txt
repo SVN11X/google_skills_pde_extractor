@@ -1,0 +1,68 @@
+[0.3s] Hey Martin, how's it going?
+[3.1s] Hey Abby. Well, I'm having a European wine party with a group of friends soon,
+[7.2s] and we each want to buy a vintage wine from a small wine store in Paris.
+[11.2s] The website shows how many euros it is, but it doesn't convert to US dollars.
+[16.9s] You know, I think we could build you a new tool with Python that'll save you and your friends some conversion time.
+[22.4s] I'll show you how.
+[33.2s] Python is one of the most popular programming languages and growing.
+[36.8s] It's well suited for a number of use cases, including web applications, machine learning and big data.
+[42.8s] Cloud Run lets you use any runtime you want, making it easy to deploy Python in a serverless way.
+[48.8s] Cloud Run is also fully managed, meaning you don't have to worry about infrastructure scaling if your server starts getting a ton of traffic.
+[55.8s] That sounds awesome. Do I have to change my Python code to get it to run on Cloud Run?
+[61.8s] If you have an existing stateless Python app, all you need to do is add one file to deploy
+[66.8s] a service to Cloud Run.
+[68.2s] No code change is needed.
+[69.9s] We like to use Flask for small services like this because it's a lightweight framework
+[73.9s] that's easy to set up.
+[75.8s] Our service has the basics, an HTML file where we create a form to get user input, a simple
+[82.1s] CSS file, and an app.py file where we set routes and define functions.
+[87.7s] Okay, that looks exactly like the web apps I've built before.
+[91.8s] What is that extra file I need for Cloud Run?
+[94.9s] The last file we need to define is the Dockerfile.
+[98.0s] This allows us to customize the runtime of our container to suit our needs exactly.
+[103.1s] Containers are a way to isolate our application to make it run the same no matter where it's deployed.
+[108.4s] When creating a Dockerfile, we first need to specify a base Docker image with the from command.
+[113.8s] This is where we set our Python runtime.
+[115.6s] The copy command adds files from your docker client's current directory.
+[119.6s] The run command installs flask, gunicorn, and currency converter dependencies for our service.
+[126.6s] And finally, cmd is the command to start our application inside the container and binds it to a port.
+[132.6s] The app app at the end means import our app from the app.py file.
+[137.6s] What if I want to use a different version of Python?
+[140.6s] one of the advantages of cloud run is that you can run any python version you want as long as
+[146.4s] there is a base docker image available for it i can even use the newest version of python version
+[151.2s] 3.8 if i want to now that we have our docker file we can build our container with cloud build this
+[157.2s] bundles up our code along with everything we've added in our docker file and pushes it to the
+[161.8s] container registry a place to store container images and finally we deploy the surface to
+[167.2s] Cloud Run.
+[168.8s] It only takes two commands to get this service out
+[171.2s] to the world.
+[172.2s] In our terminal, we first build the container
+[174.5s] using the builds command, and then we
+[176.8s] deploy the service using the container image we just built.
+[180.3s] If we check out the Cloud Run section of Google Cloud Console,
+[183.3s] we now see our Cloud Run service.
+[185.8s] If we click the service, we can see important info,
+[188.3s] like metrics and the URL of our service.
+[191.0s] We can also redirect or split user traffic
+[193.4s] to previous revisions if we discover our latest revision has
+[196.7s] breaking change wow this sounds great let me test it out oh wait I think I'm
+[204.7s] doing something wrong I'm being taken to an error page how can I find out what's
+[209.5s] going on that's where cloud monitoring comes to the rescue everything that
+[213.8s] happens within this service is logged in cloud monitoring including errors you
+[218.4s] can see the logs of our service from the cloud monitoring powered logs tab I
+[222.2s] I think this is showing a little too much info though.
+[225.6s] If I head to the metrics tab,
+[227.0s] I can see the latest errors filtering out
+[229.1s] all the other noise.
+[230.2s] Let's take a look.
+[231.8s] Hmm, looks like an error,
+[235.3s] a value error was triggered on line 20.
+[239.6s] Ah, I didn't account for submitting an empty string.
+[242.4s] Let's fix that, build and deploy one more time.
+[245.8s] Ah, that should do the trick.
+[250.2s] Awesome, looks like it's now working.
+[252.2s] Let me see how much this wine is going to cost me.
+[254.8s] oh I think I need to take some money out of my savings account oh no I'm sure
+[263.5s] it'll be worth it though but anyways thanks I can't wait to share this
+[267.7s] service with my friends I think it'll come in handy if you want to check out
+[272.1s] the code for this video look in the description below until next time

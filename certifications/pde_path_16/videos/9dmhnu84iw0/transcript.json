@@ -1,0 +1,1593 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "So having tested, built, and established our environment,",
+      "start": 1.65,
+      "duration": 2.9200000000000004
+    },
+    {
+      "text": "let's talk about deployment.",
+      "start": 4.57,
+      "duration": 1.3999999999999995
+    },
+    {
+      "text": "We'll look at three distinct stages",
+      "start": 7.11,
+      "duration": 1.5799999999999992
+    },
+    {
+      "text": "of the pipeline lifecycle, deployment,",
+      "start": 8.69,
+      "duration": 2.8000000000000007
+    },
+    {
+      "text": "in-flight, and termination.",
+      "start": 11.49,
+      "duration": 1.799999999999999
+    },
+    {
+      "text": "Let's begin with deployment.",
+      "start": 14.45,
+      "duration": 1.3200000000000003
+    },
+    {
+      "text": "There are two ways to deploy your Dataflow job.",
+      "start": 17.05,
+      "duration": 2.919999999999998
+    },
+    {
+      "text": "We can use a direct launch in which we run the pipeline",
+      "start": 19.97,
+      "duration": 2.5199999999999996
+    },
+    {
+      "text": "directly from the development environment.",
+      "start": 22.49,
+      "duration": 2.84
+    },
+    {
+      "text": "For Java pipelines,",
+      "start": 25.33,
+      "duration": 1.0400000000000027
+    },
+    {
+      "text": "this means running the pipeline from Gradle or Maven.",
+      "start": 26.37,
+      "duration": 3.0799999999999983
+    },
+    {
+      "text": "For Python, this means running",
+      "start": 29.45,
+      "duration": 1.6799999999999997
+    },
+    {
+      "text": "the Python script directly.",
+      "start": 31.13,
+      "duration": 1.9199999999999982
+    },
+    {
+      "text": "This method can be used for both batch and streaming pipelines.",
+      "start": 33.05,
+      "duration": 3.1600000000000037
+    },
+    {
+      "text": "We can also use templates.",
+      "start": 37.21,
+      "duration": 2.039999999999999
+    },
+    {
+      "text": "Templates allow us to launch a pipeline",
+      "start": 39.25,
+      "duration": 2.0799999999999983
+    },
+    {
+      "text": "without having access to a developer environment.",
+      "start": 41.33,
+      "duration": 3.280000000000001
+    },
+    {
+      "text": "Templates are built and deployed as an artifact",
+      "start": 44.61,
+      "duration": 2.4399999999999977
+    },
+    {
+      "text": "on cloud storage and can be used",
+      "start": 47.05,
+      "duration": 1.720000000000006
+    },
+    {
+      "text": "for both batch and streaming pipelines.",
+      "start": 48.77,
+      "duration": 4.449999999999996
+    },
+    {
+      "text": "Separating the development and execution environments",
+      "start": 53.22,
+      "duration": 2.5600000000000023
+    },
+    {
+      "text": "makes it easy to automate your Dataflow deployments",
+      "start": 55.78,
+      "duration": 2.479999999999997
+    },
+    {
+      "text": "and enable non-technical users.",
+      "start": 58.26,
+      "duration": 2.719999999999999
+    },
+    {
+      "text": "If you're using an external scheduler like Airflow,",
+      "start": 60.98,
+      "duration": 3.0
+    },
+    {
+      "text": "you'll be able to use Airflow's built-in support",
+      "start": 63.98,
+      "duration": 2.1199999999999974
+    },
+    {
+      "text": "for Dataflow, which calls a template when invoked.",
+      "start": 66.1,
+      "duration": 2.680000000000007
+    },
+    {
+      "text": "You would supply your pipeline options",
+      "start": 69.66,
+      "duration": 1.6000000000000085
+    },
+    {
+      "text": "via the operator arguments.",
+      "start": 71.26,
+      "duration": 2.3999999999999915
+    },
+    {
+      "text": "More generically, if you're operating the deployment",
+      "start": 73.66,
+      "duration": 2.760000000000005
+    },
+    {
+      "text": "via CLI tooling, you can provide the options",
+      "start": 76.42,
+      "duration": 2.5600000000000023
+    },
+    {
+      "text": "via GCloud commands.",
+      "start": 78.98,
+      "duration": 2.0
+    },
+    {
+      "text": "You might notice that Dataflow SQL is not on this list.",
+      "start": 80.98,
+      "duration": 3.1799999999999926
+    },
+    {
+      "text": "Dataflow SQL is a special case",
+      "start": 84.16,
+      "duration": 1.740000000000009
+    },
+    {
+      "text": "of a templated deployment.",
+      "start": 85.9,
+      "duration": 1.8399999999999892
+    },
+    {
+      "text": "It's actually a user interface built",
+      "start": 87.74,
+      "duration": 1.8400000000000034
+    },
+    {
+      "text": "on top of a flex template.",
+      "start": 89.58,
+      "duration": 1.7600000000000051
+    },
+    {
+      "text": "When we're deploying our pipeline for the first time,",
+      "start": 92.46,
+      "duration": 2.160000000000011
+    },
+    {
+      "text": "we need to submit the pipelines",
+      "start": 94.62,
+      "duration": 1.3999999999999915
+    },
+    {
+      "text": "at the Dataflow service with a unique name.",
+      "start": 96.02,
+      "duration": 2.4200000000000017
+    },
+    {
+      "text": "This name will be used by the cloud monitoring tools",
+      "start": 98.44,
+      "duration": 2.780000000000001
+    },
+    {
+      "text": "when you look at the monitoring page in the console.",
+      "start": 101.22,
+      "duration": 4.400000000000006
+    },
+    {
+      "text": "Next, we'll move on to pipeline actions",
+      "start": 105.62,
+      "duration": 1.9599999999999937
+    },
+    {
+      "text": "that can be taken on in-flight pipelines.",
+      "start": 107.58,
+      "duration": 3.0
+    },
+    {
+      "text": "These actions are only available to streaming pipelines",
+      "start": 110.58,
+      "duration": 2.719999999999999
+    },
+    {
+      "text": "since batch jobs can simply be relaunched.",
+      "start": 113.3,
+      "duration": 3.3200000000000074
+    },
+    {
+      "text": "As a streaming pipeline processes data,",
+      "start": 116.62,
+      "duration": 2.0
+    },
+    {
+      "text": "it accumulates state.",
+      "start": 118.62,
+      "duration": 1.6400000000000006
+    },
+    {
+      "text": "It's useful to have ways to preserve the state",
+      "start": 120.26,
+      "duration": 2.280000000000001
+    },
+    {
+      "text": "so that we can manage changes to our pipeline",
+      "start": 122.54,
+      "duration": 2.1199999999999903
+    },
+    {
+      "text": "without the risk of permanent data loss.",
+      "start": 124.66,
+      "duration": 3.0
+    },
+    {
+      "text": "We can use snapshots for this.",
+      "start": 127.66,
+      "duration": 2.0800000000000125
+    },
+    {
+      "text": "With snapshots, we can save the state",
+      "start": 129.74,
+      "duration": 1.759999999999991
+    },
+    {
+      "text": "of an executing pipeline",
+      "start": 131.5,
+      "duration": 1.1599999999999966
+    },
+    {
+      "text": "before launching the new pipeline.",
+      "start": 132.66,
+      "duration": 2.5999999999999943
+    },
+    {
+      "text": "This way, if we need to roll back our pipeline",
+      "start": 135.26,
+      "duration": 2.4000000000000057
+    },
+    {
+      "text": "to a previous version,",
+      "start": 137.66,
+      "duration": 1.200000000000017
+    },
+    {
+      "text": "we can do that without losing the data processed",
+      "start": 138.86,
+      "duration": 2.2399999999999807
+    },
+    {
+      "text": "by the version being rolled back.",
+      "start": 141.1,
+      "duration": 1.7199999999999989
+    },
+    {
+      "text": "Since streaming pipelines are long-running applications,",
+      "start": 144.26,
+      "duration": 2.640000000000015
+    },
+    {
+      "text": "we're likely to need to modify our pipeline",
+      "start": 146.9,
+      "duration": 2.2399999999999807
+    },
+    {
+      "text": "from time to time.",
+      "start": 149.14,
+      "duration": 1.6000000000000227
+    },
+    {
+      "text": "Now that we've saved the state",
+      "start": 150.74,
+      "duration": 1.3599999999999852
+    },
+    {
+      "text": "of the running pipeline with a snapshot,",
+      "start": 152.1,
+      "duration": 2.1200000000000045
+    },
+    {
+      "text": "we can safely update it.",
+      "start": 154.22,
+      "duration": 2.240000000000009
+    },
+    {
+      "text": "When you update a job on a Dataflow service,",
+      "start": 156.46,
+      "duration": 2.6399999999999864
+    },
+    {
+      "text": "you replace the existing job with a new job",
+      "start": 159.1,
+      "duration": 2.1599999999999966
+    },
+    {
+      "text": "that runs your updated pipeline code.",
+      "start": 161.26,
+      "duration": 2.5600000000000023
+    },
+    {
+      "text": "The Dataflow service retains the job name",
+      "start": 163.82,
+      "duration": 2.4000000000000057
+    },
+    {
+      "text": "but runs the replacement job with an updated job ID.",
+      "start": 166.22,
+      "duration": 3.1200000000000045
+    },
+    {
+      "text": "If for any reason you're not happy",
+      "start": 170.46,
+      "duration": 1.6799999999999784
+    },
+    {
+      "text": "with how the replacement job is running,",
+      "start": 172.14,
+      "duration": 1.960000000000008
+    },
+    {
+      "text": "you can roll back the prior version",
+      "start": 174.1,
+      "duration": 1.6800000000000068
+    },
+    {
+      "text": "by creating a job from a snapshot.",
+      "start": 175.78,
+      "duration": 2.719999999999999
+    },
+    {
+      "text": "Let's explore these two actions a little more deeply.",
+      "start": 178.5,
+      "duration": 2.6399999999999864
+    },
+    {
+      "text": "Dataflow snapshots are useful for several scenarios.",
+      "start": 182.58,
+      "duration": 3.359999999999985
+    },
+    {
+      "text": "As mentioned, Dataflow snapshots provides a copy",
+      "start": 185.94,
+      "duration": 2.719999999999999
+    },
+    {
+      "text": "of intermediate state of your pipeline",
+      "start": 188.66,
+      "duration": 1.6400000000000148
+    },
+    {
+      "text": "at the moment the snapshot is taken.",
+      "start": 190.3,
+      "duration": 2.4799999999999898
+    },
+    {
+      "text": "You can use that snapshot to validate a pipeline update",
+      "start": 192.78,
+      "duration": 3.0800000000000125
+    },
+    {
+      "text": "or use it as a checkpoint",
+      "start": 195.86,
+      "duration": 1.1999999999999886
+    },
+    {
+      "text": "for you to roll back your pipeline",
+      "start": 197.06,
+      "duration": 1.6399999999999864
+    },
+    {
+      "text": "in the event of an unhealthy release.",
+      "start": 198.7,
+      "duration": 1.9800000000000182
+    },
+    {
+      "text": "You can also use snapshots for backups",
+      "start": 201.98,
+      "duration": 1.8800000000000239
+    },
+    {
+      "text": "and recovery use cases.",
+      "start": 203.86,
+      "duration": 1.839999999999975
+    },
+    {
+      "text": "We'll explore this in more depth",
+      "start": 205.7,
+      "duration": 1.4000000000000057
+    },
+    {
+      "text": "in the reliability module.",
+      "start": 207.1,
+      "duration": 1.5200000000000102
+    },
+    {
+      "text": "Lastly, snapshots create a safe path",
+      "start": 209.9,
+      "duration": 2.5999999999999943
+    },
+    {
+      "text": "for migrating pipelines to Streaming Engine.",
+      "start": 212.5,
+      "duration": 3.319999999999993
+    },
+    {
+      "text": "If you want to reap the benefits of smoother auto-scaling",
+      "start": 215.82,
+      "duration": 2.719999999999999
+    },
+    {
+      "text": "and superior performance,",
+      "start": 218.54,
+      "duration": 1.5800000000000125
+    },
+    {
+      "text": "you can take a snapshot",
+      "start": 220.12,
+      "duration": 1.259999999999991
+    },
+    {
+      "text": "and create a job from that snapshot.",
+      "start": 221.38,
+      "duration": 2.4399999999999977
+    },
+    {
+      "text": "The new job will run on Streaming Engine.",
+      "start": 223.82,
+      "duration": 2.4000000000000057
+    },
+    {
+      "text": "The flip side of this is that jobs created from snapshots",
+      "start": 226.22,
+      "duration": 3.0
+    },
+    {
+      "text": "cannot be run with Streaming Engine disabled.",
+      "start": 229.22,
+      "duration": 2.719999999999999
+    },
+    {
+      "text": "Let's see how we use Dataflow snapshots.",
+      "start": 233.58,
+      "duration": 2.9199999999999875
+    },
+    {
+      "text": "We'll cover two snapshot workflows,",
+      "start": 236.5,
+      "duration": 2.1200000000000045
+    },
+    {
+      "text": "creating snapshots and creating a job from a snapshot.",
+      "start": 238.62,
+      "duration": 3.759999999999991
+    },
+    {
+      "text": "We can create a snapshot in the UI or using the CLI.",
+      "start": 242.38,
+      "duration": 5.400000000000006
+    },
+    {
+      "text": "We can navigate to the Job Details page",
+      "start": 247.78,
+      "duration": 2.1200000000000045
+    },
+    {
+      "text": "of the pipeline of interest.",
+      "start": 249.9,
+      "duration": 1.960000000000008
+    },
+    {
+      "text": "You'll see a Create Snapshot button",
+      "start": 251.86,
+      "duration": 1.799999999999983
+    },
+    {
+      "text": "to initiate the snapshot.",
+      "start": 253.66,
+      "duration": 1.5200000000000102
+    },
+    {
+      "text": "After you click on the button,",
+      "start": 256.3,
+      "duration": 1.1599999999999682
+    },
+    {
+      "text": "you'll be prompted to select if your snapshot will",
+      "start": 257.46,
+      "duration": 2.5200000000000387
+    },
+    {
+      "text": "or will not be created with a source snapshot.",
+      "start": 259.98,
+      "duration": 2.8799999999999955
+    },
+    {
+      "text": "If you are using PubSub,",
+      "start": 262.86,
+      "duration": 1.4399999999999977
+    },
+    {
+      "text": "creating a snapshot with source",
+      "start": 264.3,
+      "duration": 2.0
+    },
+    {
+      "text": "will allow you to create a coordinated snapshot",
+      "start": 266.3,
+      "duration": 2.8000000000000114
+    },
+    {
+      "text": "between your unread messages and accumulated state.",
+      "start": 269.1,
+      "duration": 3.079999999999984
+    },
+    {
+      "text": "This makes it easier to roll back your pipeline",
+      "start": 272.18,
+      "duration": 2.0
+    },
+    {
+      "text": "to a known point in time.",
+      "start": 274.18,
+      "duration": 1.8799999999999955
+    },
+    {
+      "text": "The pipeline will pause processing",
+      "start": 276.06,
+      "duration": 1.5600000000000023
+    },
+    {
+      "text": "while the snapshot is being taken.",
+      "start": 277.62,
+      "duration": 1.839999999999975
+    },
+    {
+      "text": "Depending on how much state is buffered,",
+      "start": 279.46,
+      "duration": 1.920000000000016
+    },
+    {
+      "text": "it could take a matter of minutes.",
+      "start": 281.38,
+      "duration": 2.0
+    },
+    {
+      "text": "We recommend planning to take snapshots during periods",
+      "start": 283.38,
+      "duration": 2.519999999999982
+    },
+    {
+      "text": "of the day when latency can be tolerated,",
+      "start": 285.9,
+      "duration": 2.160000000000025
+    },
+    {
+      "text": "such as non-business hours.",
+      "start": 288.06,
+      "duration": 1.7199999999999704
+    },
+    {
+      "text": "You can also create snapshots using the CLI or API.",
+      "start": 290.74,
+      "duration": 3.6399999999999864
+    },
+    {
+      "text": "These methods allow you to automate snapshots",
+      "start": 294.38,
+      "duration": 2.1200000000000045
+    },
+    {
+      "text": "of your Dataflow pipelines,",
+      "start": 296.5,
+      "duration": 1.5199999999999818
+    },
+    {
+      "text": "which lends itself nicely to scheduling snapshots",
+      "start": 298.02,
+      "duration": 2.3600000000000136
+    },
+    {
+      "text": "on a weekly cadence.",
+      "start": 300.38,
+      "duration": 1.3199999999999932
+    },
+    {
+      "text": "To create a job from a snapshot,",
+      "start": 302.82,
+      "duration": 1.6800000000000068
+    },
+    {
+      "text": "we have to pass in two extra parameters,",
+      "start": 304.5,
+      "duration": 2.240000000000009
+    },
+    {
+      "text": "as seen in the sample command here.",
+      "start": 306.74,
+      "duration": 2.680000000000007
+    },
+    {
+      "text": "We have to enable streaming engine",
+      "start": 309.42,
+      "duration": 1.599999999999966
+    },
+    {
+      "text": "with the dash dash enable streaming engine flag.",
+      "start": 311.02,
+      "duration": 3.5600000000000023
+    },
+    {
+      "text": "Secondly, we pass in the snapshot ID",
+      "start": 314.58,
+      "duration": 2.2800000000000296
+    },
+    {
+      "text": "into the create from snapshot parameter.",
+      "start": 316.86,
+      "duration": 2.259999999999991
+    },
+    {
+      "text": "If you're creating a job from the snapshot",
+      "start": 320.14,
+      "duration": 1.8400000000000318
+    },
+    {
+      "text": "for a modified graph,",
+      "start": 321.98,
+      "duration": 1.8799999999999955
+    },
+    {
+      "text": "the new graph must be compatible with the prior job.",
+      "start": 323.86,
+      "duration": 3.519999999999982
+    },
+    {
+      "text": "We'll discuss update compatibility shortly.",
+      "start": 327.38,
+      "duration": 2.340000000000032
+    },
+    {
+      "text": "Now that we've snapshotted our pipeline,",
+      "start": 330.78,
+      "duration": 2.140000000000043
+    },
+    {
+      "text": "we're ready to update our pipeline.",
+      "start": 332.92,
+      "duration": 2.3000000000000114
+    },
+    {
+      "text": "There are various reasons why you might want",
+      "start": 335.22,
+      "duration": 1.919999999999959
+    },
+    {
+      "text": "to update your Dataflow job.",
+      "start": 337.14,
+      "duration": 1.759999999999991
+    },
+    {
+      "text": "One is to enhance",
+      "start": 339.86,
+      "duration": 1.3600000000000136
+    },
+    {
+      "text": "or otherwise improve your pipeline code.",
+      "start": 341.22,
+      "duration": 2.839999999999975
+    },
+    {
+      "text": "Another is to fix bugs in your pipeline code.",
+      "start": 344.06,
+      "duration": 3.3999999999999773
+    },
+    {
+      "text": "You might also want to update your pipeline",
+      "start": 347.46,
+      "duration": 2.2000000000000455
+    },
+    {
+      "text": "to handle changes in the data format.",
+      "start": 349.66,
+      "duration": 2.839999999999975
+    },
+    {
+      "text": "Finally, you might want to change your pipeline",
+      "start": 352.5,
+      "duration": 2.319999999999993
+    },
+    {
+      "text": "to account for version and other changes in your data source.",
+      "start": 354.82,
+      "duration": 4.0
+    },
+    {
+      "text": "To update your pipeline,",
+      "start": 358.82,
+      "duration": 1.0400000000000205
+    },
+    {
+      "text": "you'll need to do a couple of things.",
+      "start": 359.86,
+      "duration": 1.919999999999959
+    },
+    {
+      "text": "First, you need to pass the update",
+      "start": 361.78,
+      "duration": 2.160000000000025
+    },
+    {
+      "text": "and job name options when you submit the new pipeline.",
+      "start": 363.94,
+      "duration": 3.6200000000000045
+    },
+    {
+      "text": "You'll have to set job name",
+      "start": 367.56,
+      "duration": 1.3799999999999955
+    },
+    {
+      "text": "to the name of the existing pipeline,",
+      "start": 368.94,
+      "duration": 1.9599999999999795
+    },
+    {
+      "text": "or else the old job will not be replaced.",
+      "start": 370.9,
+      "duration": 2.7200000000000273
+    },
+    {
+      "text": "This tells Dataflow that you're updating the job",
+      "start": 373.62,
+      "duration": 2.0
+    },
+    {
+      "text": "rather than deploying a new pipeline.",
+      "start": 375.62,
+      "duration": 2.319999999999993
+    },
+    {
+      "text": "Second, if you added, removed,",
+      "start": 377.94,
+      "duration": 1.8000000000000114
+    },
+    {
+      "text": "or changed any transform names,",
+      "start": 379.74,
+      "duration": 1.8799999999999955
+    },
+    {
+      "text": "you'll need to tell Dataflow about these changes",
+      "start": 381.62,
+      "duration": 2.240000000000009
+    },
+    {
+      "text": "by providing a transform name mapping.",
+      "start": 383.86,
+      "duration": 2.6200000000000045
+    },
+    {
+      "text": "The replacement job will preserve",
+      "start": 386.48,
+      "duration": 1.4599999999999795
+    },
+    {
+      "text": "any intermediate state data from the prior job.",
+      "start": 387.94,
+      "duration": 3.0
+    },
+    {
+      "text": "Note, however, that changing the windowing",
+      "start": 390.94,
+      "duration": 1.8799999999999955
+    },
+    {
+      "text": "or triggering strategies will not affect data",
+      "start": 392.82,
+      "duration": 2.160000000000025
+    },
+    {
+      "text": "that's already buffered",
+      "start": 394.98,
+      "duration": 1.3999999999999773
+    },
+    {
+      "text": "or already being processed by the pipeline.",
+      "start": 396.38,
+      "duration": 2.6000000000000227
+    },
+    {
+      "text": "In-flight data will still be processed",
+      "start": 398.98,
+      "duration": 1.759999999999991
+    },
+    {
+      "text": "by the transforms in your new pipeline.",
+      "start": 400.74,
+      "duration": 2.519999999999982
+    },
+    {
+      "text": "Additional transforms that you add",
+      "start": 403.26,
+      "duration": 1.4800000000000182
+    },
+    {
+      "text": "in your replacement pipeline code",
+      "start": 404.74,
+      "duration": 1.759999999999991
+    },
+    {
+      "text": "may or may not take effect,",
+      "start": 406.54,
+      "duration": 1.7199999999999704
+    },
+    {
+      "text": "depending on where the records are buffered.",
+      "start": 408.26,
+      "duration": 2.519999999999982
+    },
+    {
+      "text": "Updates can also be triggered via the API.",
+      "start": 410.78,
+      "duration": 2.8600000000000136
+    },
+    {
+      "text": "This can enable continuous deployment",
+      "start": 413.64,
+      "duration": 1.8400000000000318
+    },
+    {
+      "text": "contingent on other tests passing.",
+      "start": 415.48,
+      "duration": 2.859999999999957
+    },
+    {
+      "text": "When you update your job,",
+      "start": 418.34,
+      "duration": 1.080000000000041
+    },
+    {
+      "text": "the Dataflow service performs a compatibility check",
+      "start": 419.42,
+      "duration": 2.8799999999999955
+    },
+    {
+      "text": "between your currently running job",
+      "start": 422.3,
+      "duration": 1.6399999999999864
+    },
+    {
+      "text": "and your potential replacement job.",
+      "start": 423.94,
+      "duration": 2.1999999999999886
+    },
+    {
+      "text": "The compatibility check ensures",
+      "start": 426.14,
+      "duration": 1.5600000000000023
+    },
+    {
+      "text": "that things like intermediate state information",
+      "start": 427.7,
+      "duration": 2.240000000000009
+    },
+    {
+      "text": "and buffer data can be transferred",
+      "start": 429.94,
+      "duration": 1.759999999999991
+    },
+    {
+      "text": "from your prior job to your replacement job.",
+      "start": 431.7,
+      "duration": 2.400000000000034
+    },
+    {
+      "text": "This means that some changes are not possible",
+      "start": 434.1,
+      "duration": 2.359999999999957
+    },
+    {
+      "text": "with streaming update.",
+      "start": 436.46,
+      "duration": 1.3600000000000136
+    },
+    {
+      "text": "Let's review the most common compatibility breaks.",
+      "start": 437.82,
+      "duration": 3.6000000000000227
+    },
+    {
+      "text": "Modifying your pipeline",
+      "start": 441.42,
+      "duration": 1.3599999999999568
+    },
+    {
+      "text": "without providing a transform mapping",
+      "start": 442.78,
+      "duration": 1.7200000000000273
+    },
+    {
+      "text": "will fail the compatibility check.",
+      "start": 444.5,
+      "duration": 2.079999999999984
+    },
+    {
+      "text": "When you update a job,",
+      "start": 446.58,
+      "duration": 1.400000000000034
+    },
+    {
+      "text": "the Dataflow service tries to match your transforms",
+      "start": 447.98,
+      "duration": 2.519999999999982
+    },
+    {
+      "text": "from your prior job with your new job",
+      "start": 450.5,
+      "duration": 1.920000000000016
+    },
+    {
+      "text": "so that intermediate state data",
+      "start": 452.42,
+      "duration": 1.4799999999999613
+    },
+    {
+      "text": "for each step can be fully processed.",
+      "start": 453.9,
+      "duration": 2.640000000000043
+    },
+    {
+      "text": "If your changes have renamed or removed any steps,",
+      "start": 456.54,
+      "duration": 3.0
+    },
+    {
+      "text": "you will have to provide a transform mapping",
+      "start": 459.54,
+      "duration": 1.8799999999999955
+    },
+    {
+      "text": "so that Dataflow can match the state.",
+      "start": 461.42,
+      "duration": 2.839999999999975
+    },
+    {
+      "text": "Adding a removing side inputs",
+      "start": 464.26,
+      "duration": 1.759999999999991
+    },
+    {
+      "text": "will cause the check to fail.",
+      "start": 466.02,
+      "duration": 1.920000000000016
+    },
+    {
+      "text": "Changing coders.",
+      "start": 467.94,
+      "duration": 1.5400000000000205
+    },
+    {
+      "text": "The Dataflow service isn't able to serialize",
+      "start": 469.48,
+      "duration": 2.2999999999999545
+    },
+    {
+      "text": "or deserialize records if your updated job",
+      "start": 471.78,
+      "duration": 2.680000000000007
+    },
+    {
+      "text": "uses different data encoding.",
+      "start": 474.46,
+      "duration": 1.7200000000000273
+    },
+    {
+      "text": "Running your job with a new zone and a new region",
+      "start": 477.12,
+      "duration": 3.1399999999999864
+    },
+    {
+      "text": "will also cause your compatibility check to fail.",
+      "start": 480.26,
+      "duration": 2.920000000000016
+    },
+    {
+      "text": "Your replacement job must run in the same zone",
+      "start": 483.18,
+      "duration": 2.159999999999968
+    },
+    {
+      "text": "in which you ran your prior job.",
+      "start": 485.34,
+      "duration": 2.2800000000000296
+    },
+    {
+      "text": "Lastly, removing stateful operations.",
+      "start": 487.62,
+      "duration": 2.740000000000009
+    },
+    {
+      "text": "Dataflow fuses multiple steps together for efficiency,",
+      "start": 490.36,
+      "duration": 3.2199999999999704
+    },
+    {
+      "text": "but if you've removed a state dependent operation",
+      "start": 493.58,
+      "duration": 2.640000000000043
+    },
+    {
+      "text": "from within a fused step, the check will fail.",
+      "start": 496.22,
+      "duration": 3.519999999999982
+    },
+    {
+      "text": "If your pipeline requires any of these changes,",
+      "start": 499.74,
+      "duration": 2.5600000000000023
+    },
+    {
+      "text": "we recommend draining your pipeline",
+      "start": 502.3,
+      "duration": 1.8799999999999955
+    },
+    {
+      "text": "then launching a new job with the updated code.",
+      "start": 504.18,
+      "duration": 2.480000000000018
+    },
+    {
+      "text": "Now that we've discussed actions you can take",
+      "start": 507.58,
+      "duration": 1.759999999999991
+    },
+    {
+      "text": "on your streaming pipeline,",
+      "start": 509.34,
+      "duration": 1.32000000000005
+    },
+    {
+      "text": "we'll discuss two ways that you can terminate your pipeline.",
+      "start": 510.66,
+      "duration": 3.2399999999999523
+    },
+    {
+      "text": "First, we start with drain.",
+      "start": 513.9,
+      "duration": 1.9200000000000728
+    },
+    {
+      "text": "Selecting drain will tell the Dataflow service",
+      "start": 515.82,
+      "duration": 2.1200000000000045
+    },
+    {
+      "text": "to stop consuming messages from your source",
+      "start": 517.94,
+      "duration": 2.2399999999998954
+    },
+    {
+      "text": "and finish processing all buffered data.",
+      "start": 520.18,
+      "duration": 2.800000000000068
+    },
+    {
+      "text": "After the last record is processed,",
+      "start": 522.98,
+      "duration": 1.919999999999959
+    },
+    {
+      "text": "the Dataflow workers are torn down.",
+      "start": 524.9,
+      "duration": 2.480000000000018
+    },
+    {
+      "text": "This action is only applicable to streaming pipelines.",
+      "start": 527.38,
+      "duration": 3.6399999999999864
+    },
+    {
+      "text": "Secondly, we can cancel the job.",
+      "start": 531.02,
+      "duration": 2.7000000000000455
+    },
+    {
+      "text": "Using the cancel option ceases all data processing",
+      "start": 533.72,
+      "duration": 2.7799999999999727
+    },
+    {
+      "text": "and drops any intermediate unprocessed data.",
+      "start": 536.5,
+      "duration": 3.6399999999999864
+    },
+    {
+      "text": "We can cancel both batch and streaming jobs.",
+      "start": 540.14,
+      "duration": 3.3999999999999773
+    },
+    {
+      "text": "Let's take a closer look at both of these options.",
+      "start": 543.54,
+      "duration": 2.6000000000000227
+    },
+    {
+      "text": "We can terminate our job from the UI.",
+      "start": 547.2,
+      "duration": 2.5399999999999636
+    },
+    {
+      "text": "When you navigate to the job details page of your job,",
+      "start": 549.74,
+      "duration": 2.9600000000000364
+    },
+    {
+      "text": "you'll find a stop button in the menu bar.",
+      "start": 552.7,
+      "duration": 2.159999999999968
+    },
+    {
+      "text": "You'll be prompted between two options for stopping your job,",
+      "start": 555.82,
+      "duration": 3.67999999999995
+    },
+    {
+      "text": "canceling your job or draining the job.",
+      "start": 559.5,
+      "duration": 2.480000000000018
+    },
+    {
+      "text": "Let's explore each of these options.",
+      "start": 561.98,
+      "duration": 2.759999999999991
+    },
+    {
+      "text": "When we drain the pipeline,",
+      "start": 564.74,
+      "duration": 1.2000000000000455
+    },
+    {
+      "text": "it will stop pulling data from the source",
+      "start": 565.94,
+      "duration": 2.0799999999999272
+    },
+    {
+      "text": "and it will finish processing data",
+      "start": 568.02,
+      "duration": 1.5600000000000591
+    },
+    {
+      "text": "that has already been read into the pipeline.",
+      "start": 569.58,
+      "duration": 2.759999999999991
+    },
+    {
+      "text": "This provides an advantage from canceling your job outright",
+      "start": 572.34,
+      "duration": 2.839999999999918
+    },
+    {
+      "text": "since no record is dropped.",
+      "start": 575.18,
+      "duration": 1.9800000000000182
+    },
+    {
+      "text": "When you relaunch your streaming job,",
+      "start": 577.16,
+      "duration": 1.9800000000000182
+    },
+    {
+      "text": "it'll continue to process unacknowledged messages",
+      "start": 579.14,
+      "duration": 2.6399999999999864
+    },
+    {
+      "text": "from your source.",
+      "start": 581.78,
+      "duration": 1.9200000000000728
+    },
+    {
+      "text": "However, when a streaming pipeline is drained,",
+      "start": 583.7,
+      "duration": 2.7199999999999136
+    },
+    {
+      "text": "the watermark is moved to infinity,",
+      "start": 586.42,
+      "duration": 1.759999999999991
+    },
+    {
+      "text": "which closes all windows.",
+      "start": 588.18,
+      "duration": 2.0400000000000773
+    },
+    {
+      "text": "Closing all the windows in this way",
+      "start": 590.22,
+      "duration": 1.6399999999999864
+    },
+    {
+      "text": "will result in incomplete aggregations",
+      "start": 591.86,
+      "duration": 2.439999999999941
+    },
+    {
+      "text": "since draining the pipeline will not wait",
+      "start": 594.3,
+      "duration": 1.8600000000000136
+    },
+    {
+      "text": "for open windows to be closed",
+      "start": 596.16,
+      "duration": 1.6200000000000045
+    },
+    {
+      "text": "before stopping pulling from the source system.",
+      "start": 597.78,
+      "duration": 3.2000000000000455
+    },
+    {
+      "text": "Consider the impact of incomplete aggregations",
+      "start": 600.98,
+      "duration": 2.519999999999982
+    },
+    {
+      "text": "on downstream systems when draining your pipelines.",
+      "start": 603.5,
+      "duration": 3.480000000000018
+    },
+    {
+      "text": "Beam attaches a pane info object",
+      "start": 606.98,
+      "duration": 2.3999999999999773
+    },
+    {
+      "text": "that provides information about the pane",
+      "start": 609.38,
+      "duration": 2.0
+    },
+    {
+      "text": "an element belongs to,",
+      "start": 611.38,
+      "duration": 1.5199999999999818
+    },
+    {
+      "text": "as every pane is implicitly associated with a window.",
+      "start": 612.9,
+      "duration": 3.6000000000000227
+    },
+    {
+      "text": "You can use pane info to identify incomplete windows",
+      "start": 616.5,
+      "duration": 3.5599999999999454
+    },
+    {
+      "text": "and choose to write that data elsewhere,",
+      "start": 620.06,
+      "duration": 2.1200000000000045
+    },
+    {
+      "text": "which can save you the hassle of reconciling",
+      "start": 622.18,
+      "duration": 2.1200000000000045
+    },
+    {
+      "text": "incomplete aggregations with your production dataset.",
+      "start": 624.3,
+      "duration": 3.2000000000000455
+    },
+    {
+      "text": "When you cancel a job,",
+      "start": 629.1,
+      "duration": 1.3999999999999773
+    },
+    {
+      "text": "Dataflow will immediately begin shutting down",
+      "start": 630.5,
+      "duration": 2.0
+    },
+    {
+      "text": "the resources associated with your job.",
+      "start": 632.5,
+      "duration": 2.6000000000000227
+    },
+    {
+      "text": "The pipeline will stop pulling",
+      "start": 635.1,
+      "duration": 1.3999999999999773
+    },
+    {
+      "text": "and processing data immediately,",
+      "start": 636.5,
+      "duration": 1.8799999999999955
+    },
+    {
+      "text": "which means you may lose any data",
+      "start": 638.38,
+      "duration": 1.7200000000000273
+    },
+    {
+      "text": "that was still being processed",
+      "start": 640.1,
+      "duration": 1.3999999999999773
+    },
+    {
+      "text": "when the pipeline was canceled.",
+      "start": 641.5,
+      "duration": 2.1200000000000045
+    },
+    {
+      "text": "If your use case can tolerate data loss,",
+      "start": 643.62,
+      "duration": 2.2000000000000455
+    },
+    {
+      "text": "then canceling your job will fit your purpose.",
+      "start": 645.82,
+      "duration": 2.4799999999999045
+    },
+    {
+      "text": "So to summarize the life cycle of a streaming pipeline,",
+      "start": 649.42,
+      "duration": 3.080000000000041
+    },
+    {
+      "text": "let's review our deployment options.",
+      "start": 652.5,
+      "duration": 2.6399999999999864
+    },
+    {
+      "text": "First, if it's the first time deploying the pipeline,",
+      "start": 655.14,
+      "duration": 2.560000000000059
+    },
+    {
+      "text": "there's no existing state to consider,",
+      "start": 657.7,
+      "duration": 1.919999999999959
+    },
+    {
+      "text": "so you just deploy the pipeline.",
+      "start": 659.62,
+      "duration": 1.6000000000000227
+    },
+    {
+      "text": "If there's an existing pipeline and you want to update it,",
+      "start": 662.38,
+      "duration": 2.6399999999999864
+    },
+    {
+      "text": "you should take a snapshot of your pipeline.",
+      "start": 665.02,
+      "duration": 2.3600000000000136
+    },
+    {
+      "text": "This ensures that you have a working state",
+      "start": 667.38,
+      "duration": 1.8799999999999955
+    },
+    {
+      "text": "you can revert your pipeline to",
+      "start": 669.26,
+      "duration": 1.6399999999999864
+    },
+    {
+      "text": "if you observe an issue with your new deployment.",
+      "start": 670.9,
+      "duration": 2.759999999999991
+    },
+    {
+      "text": "Once you've taken a snapshot,",
+      "start": 674.58,
+      "duration": 1.4399999999999409
+    },
+    {
+      "text": "you're ready to update your job.",
+      "start": 676.02,
+      "duration": 2.3999999999999773
+    },
+    {
+      "text": "You need to account for any changes",
+      "start": 678.42,
+      "duration": 1.5200000000000955
+    },
+    {
+      "text": "to the names of the pipeline's transformations",
+      "start": 679.94,
+      "duration": 2.199999999999932
+    },
+    {
+      "text": "by providing the mapping from old names to the new.",
+      "start": 682.14,
+      "duration": 3.080000000000041
+    },
+    {
+      "text": "If the updated pipeline is compatible,",
+      "start": 685.22,
+      "duration": 1.8799999999999955
+    },
+    {
+      "text": "the update will succeed",
+      "start": 687.1,
+      "duration": 1.240000000000009
+    },
+    {
+      "text": "and you'll get a new pipeline in place of the old",
+      "start": 688.34,
+      "duration": 2.5599999999999454
+    },
+    {
+      "text": "without losing the state of the previous version",
+      "start": 690.9,
+      "duration": 2.159999999999968
+    },
+    {
+      "text": "of the pipeline.",
+      "start": 693.06,
+      "duration": 0.8400000000000318
+    },
+    {
+      "text": "If the update is not possible,",
+      "start": 694.98,
+      "duration": 1.8799999999999955
+    },
+    {
+      "text": "then you'll need to choose between drain and cancel options.",
+      "start": 696.86,
+      "duration": 3.840000000000032
+    },
+    {
+      "text": "If you can replay the source,",
+      "start": 700.7,
+      "duration": 1.599999999999909
+    },
+    {
+      "text": "then you can choose to cancel the pipeline,",
+      "start": 702.3,
+      "duration": 1.9600000000000364
+    },
+    {
+      "text": "which will drop any in-flight data.",
+      "start": 704.26,
+      "duration": 1.9600000000000364
+    },
+    {
+      "text": "You can then deploy the new pipeline",
+      "start": 707.14,
+      "duration": 1.759999999999991
+    },
+    {
+      "text": "and replay the data from the source.",
+      "start": 708.9,
+      "duration": 2.519999999999982
+    },
+    {
+      "text": "Note that we cannot use a Dataflow snapshot",
+      "start": 711.42,
+      "duration": 2.2800000000000864
+    },
+    {
+      "text": "if the pipeline modifications are not update compatible,",
+      "start": 713.7,
+      "duration": 3.3199999999999363
+    },
+    {
+      "text": "but taking a snapshot of the source",
+      "start": 717.02,
+      "duration": 1.759999999999991
+    },
+    {
+      "text": "with a PubSub snapshot,",
+      "start": 718.78,
+      "duration": 1.8400000000000318
+    },
+    {
+      "text": "you can minimize unnecessary reprocessing.",
+      "start": 720.62,
+      "duration": 2.82000000000005
+    },
+    {
+      "text": "If replay is not possible,",
+      "start": 724.9,
+      "duration": 1.4800000000000182
+    },
+    {
+      "text": "then you can drain the pipeline.",
+      "start": 726.38,
+      "duration": 1.919999999999959
+    },
+    {
+      "text": "This will not lose data,",
+      "start": 728.3,
+      "duration": 1.4400000000000546
+    },
+    {
+      "text": "but you may end up with incomplete aggregations",
+      "start": 729.74,
+      "duration": 2.3600000000000136
+    },
+    {
+      "text": "in your output sync.",
+      "start": 732.1,
+      "duration": 1.759999999999991
+    },
+    {
+      "text": "Your downstream business logic",
+      "start": 733.86,
+      "duration": 1.3600000000000136
+    },
+    {
+      "text": "should inform the appropriate approach to handling this.",
+      "start": 735.22,
+      "duration": 3.240000000000009
+    },
+    {
+      "text": "Once the pipeline has been drained,",
+      "start": 738.46,
+      "duration": 1.6399999999999864
+    },
+    {
+      "text": "you can relaunch the pipeline.",
+      "start": 740.1,
+      "duration": 2.240000000000009
+    },
+    {
+      "text": "This is the end of the module.",
+      "start": 742.34,
+      "duration": 1.9599999999999227
+    },
+    {
+      "text": "You should now be able to execute test approaches",
+      "start": 744.3,
+      "duration": 2.9200000000000728
+    },
+    {
+      "text": "with your Dataflow pipeline,",
+      "start": 747.22,
+      "duration": 1.8399999999999181
+    },
+    {
+      "text": "snapshot and update your Dataflow pipelines",
+      "start": 749.06,
+      "duration": 2.840000000000032
+    },
+    {
+      "text": "and drain and cancel your Dataflow pipelines.",
+      "start": 751.9,
+      "duration": 2.8799999999999955
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

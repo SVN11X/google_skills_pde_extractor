@@ -1,0 +1,40 @@
+[0.1s] First, we start with Compute Engine.
+[2.1s] Compute Engine is the most flexible option for running your applications,
+[6.1s] but it requires the most operational effort to manage.
+[9.1s] With Compute Engine, you create high-performance virtual machines
+[13.1s] and then install and run your applications on them.
+[16.1s] Compute Engine supports predefined machine types for popular configurations,
+[20.1s] but also lets you create custom machine types to customize CPU and memory for your VMs.
+[26.1s] Compute Engine lets you create and attach persistent disks and local SSDs.
+[31.1s] These disks can be accessed like physical disks in a desktop or server.
+[35.1s] Unlike typical physical disks, Compute Engine disks can be increased in size while they're running.
+[42.1s] The performance and throughput of persistent disks increase when they increase in size.
+[48.1s] Compute Engine provides preemptible VMs that are ideal for large compute and batch jobs.
+[54.1s] If capacity must be reclaimed, Google Cloud can terminate preemptible VMs.
+[59.1s] For applications that can handle these interruptions,
+[62.1s] preemptible VMs are available at a discount of at least 60% compared to standard VMs.
+[67.1s] You can run your choice of operating system on your VMs,
+[71.1s] including Debian, Ubuntu, Red Hat Enterprise Linux,
+[75.1s] Rocky Linux, and various other flavors of Linux and Windows.
+[79.1s] You can also use a shared image from the Google Cloud community
+[83.1s] or bring your own operating system. Use Compute Engine when you want full
+[88.6s] control of your infrastructure. Compute Engine enables you to create highly
+[92.7s] customized VMs for specialized applications that have unique compute or
+[96.8s] operating system requirements. You can install and patch software that runs on
+[101.6s] a VM. You can create managed instance groups of VMs based on an instance
+[106.1s] template and configure global load balancing and auto scaling of the
+[109.8s] managed instance groups.
+[112.0s] Compute Engine can perform health checks and replace unhealthy instances in an instance
+[116.4s] group.
+[117.8s] Compute Engine can also auto-scale the number of instances based on the traffic volume in
+[121.8s] specific regions.
+[124.4s] Compute Engine offers you the most flexibility to configure your resources for the specific
+[129.2s] type of application that you need to run.
+[131.9s] You can install and run any third-party license software on Compute Engine.
+[137.1s] You can attach Graphics Processing Units and Tensor Processing Units
+[143.8s] to Compute Engine VMs to accelerate parallel processing and machine learning workloads.
+[150.1s] You can use Compute Engine for applications that require TCP network protocols other than
+[155.1s] HTTP or HTTPS.
+[159.3s] Compute Engine is ideal for lift-and-shift migrations.
+[162.3s] You can move virtual machines from your on-premises data center or another cloud provider to
+[167.1s] to Google Cloud without changing your application.

@@ -1,0 +1,182 @@
+{
+  "language": "en",
+  "language_probability": 0.9998970031738281,
+  "segments": [
+    {
+      "text": "Many applications built using microservices will benefit from an event-driven architecture.",
+      "start": 0.11,
+      "duration": 5.24,
+      "avg_logprob": -0.1624,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "Before we discuss event-driven architecture, we must understand events.",
+      "start": 5.87,
+      "duration": 4.0,
+      "avg_logprob": -0.1624,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "An event is a record of something that has happened.",
+      "start": 10.91,
+      "duration": 2.8,
+      "avg_logprob": -0.1624,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "Examples of events are an employee logging into an application,",
+      "start": 14.51,
+      "duration": 3.38,
+      "avg_logprob": -0.1624,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "or a product being added to a shopping cart.",
+      "start": 18.55,
+      "duration": 2.02,
+      "avg_logprob": -0.1624,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "That definition may seem obvious.",
+      "start": 21.29,
+      "duration": 1.98,
+      "avg_logprob": -0.1624,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "However, when we are discussing event-driven architectures,",
+      "start": 24.19,
+      "duration": 2.72,
+      "avg_logprob": -0.1624,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "there are other important attributes of events.",
+      "start": 26.91,
+      "duration": 2.9,
+      "avg_logprob": -0.1624,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "First, an event is typically treated as an immutable fact.",
+      "start": 30.11,
+      "duration": 6.54,
+      "avg_logprob": -0.1572,
+      "no_speech_prob": 0.0183
+    },
+    {
+      "text": "It's an historical record of an occurrence, and it should not be modified or deleted.",
+      "start": 36.65,
+      "duration": 6.02,
+      "avg_logprob": -0.1572,
+      "no_speech_prob": 0.0183
+    },
+    {
+      "text": "Second, an event can be generated even if it's never consumed.",
+      "start": 42.67,
+      "duration": 6.22,
+      "avg_logprob": -0.1572,
+      "no_speech_prob": 0.0183
+    },
+    {
+      "text": "Many applications that produce events don't know whether the events they generate are",
+      "start": 48.89,
+      "duration": 4.3,
+      "avg_logprob": -0.1572,
+      "no_speech_prob": 0.0183
+    },
+    {
+      "text": "ever consumed.",
+      "start": 53.19,
+      "duration": 1.88,
+      "avg_logprob": -0.1572,
+      "no_speech_prob": 0.0183
+    },
+    {
+      "text": "Third, an event can be persisted indefinitely and can be consumed as many times as necessary.",
+      "start": 55.07,
+      "duration": 7.82,
+      "avg_logprob": -0.0936,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "A single event can be consumed by many services, allowing event processing to occur in parallel.",
+      "start": 62.89,
+      "duration": 6.86,
+      "avg_logprob": -0.0936,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "As discussed earlier, the spider web of point-to-point communication between microservices can be",
+      "start": 69.75,
+      "duration": 5.16,
+      "avg_logprob": -0.0936,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "a challenge.",
+      "start": 74.91,
+      "duration": 1.84,
+      "avg_logprob": -0.0936,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "Each service must know how to communicate with all downstream services.",
+      "start": 76.75,
+      "duration": 5.6,
+      "avg_logprob": -0.0936,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "communication tends to introduce coupling between the microservices. An event-driven",
+      "start": 82.35,
+      "duration": 5.02,
+      "avg_logprob": -0.0934,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "architecture inserts an event intermediary between the services. When a service acts",
+      "start": 87.37,
+      "duration": 5.96,
+      "avg_logprob": -0.0934,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "as an event producer, it sends events to the intermediary. It isn't necessary for the",
+      "start": 93.33,
+      "duration": 5.62,
+      "avg_logprob": -0.0934,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "service to know anything about the services that are consuming the events. A service can",
+      "start": 98.95,
+      "duration": 5.0,
+      "avg_logprob": -0.0934,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "also act as an event consumer, receiving events from the intermediary. Event consumers understand",
+      "start": 103.95,
+      "duration": 6.44,
+      "avg_logprob": -0.0934,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "how to handle an event. The consumers do not have to know any details about the event producer.",
+      "start": 110.39,
+      "duration": 5.52,
+      "avg_logprob": -0.1653,
+      "no_speech_prob": 0.0044
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

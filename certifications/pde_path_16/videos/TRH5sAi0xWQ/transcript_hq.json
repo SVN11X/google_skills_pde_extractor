@@ -1,0 +1,644 @@
+{
+  "language": "en",
+  "language_probability": 0.9999340772628784,
+  "segments": [
+    {
+      "text": "In the previous lesson, I learned how to explore and prepare data using Gemini and BigQuery.",
+      "start": 0.02,
+      "duration": 4.96,
+      "avg_logprob": -0.1625,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "But how can it assist more complex code development, like joining multiple tables?",
+      "start": 5.74,
+      "duration": 4.22,
+      "avg_logprob": -0.1625,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "Think of Gemini and BigQuery as a coding partner.",
+      "start": 10.62,
+      "duration": 2.52,
+      "avg_logprob": -0.1625,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "It aids in every step of code development and troubleshooting.",
+      "start": 13.52,
+      "duration": 2.84,
+      "avg_logprob": -0.1625,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "I've found it particularly helpful recently. Want to hear more?",
+      "start": 16.72,
+      "duration": 2.92,
+      "avg_logprob": -0.1625,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "Absolutely!",
+      "start": 20.34,
+      "duration": 0.54,
+      "avg_logprob": -0.1625,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "In terms of code development, you can prompt with natural language to generate and complete code.",
+      "start": 21.58,
+      "duration": 6.1,
+      "avg_logprob": -0.1625,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "There are multiple ways to access code assistance.",
+      "start": 27.68,
+      "duration": 4.92,
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.0096
+    },
+    {
+      "text": "The first option is to use the SQL Generation Tool button.",
+      "start": 32.6,
+      "duration": 3.98,
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.0096
+    },
+    {
+      "text": "Click the SQL Generation Tool button and type in your natural language prompt in the pop-up",
+      "start": 36.58,
+      "duration": 5.32,
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.0096
+    },
+    {
+      "text": "window.",
+      "start": 41.9,
+      "duration": 1.48,
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.0096
+    },
+    {
+      "text": "You can also use natural language prompts.",
+      "start": 43.38,
+      "duration": 3.3,
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.0096
+    },
+    {
+      "text": "Start a line with a hashtag sign, type natural language prompts directly into the query editor",
+      "start": 46.68,
+      "duration": 6.32,
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.0096
+    },
+    {
+      "text": "and press enter.",
+      "start": 53.0,
+      "duration": 1.52,
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.0096
+    },
+    {
+      "text": "You may need to wait a few seconds.",
+      "start": 54.52,
+      "duration": 2.36,
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.0096
+    },
+    {
+      "text": "code will then be automatically generated. Press tab to accept the generated query.",
+      "start": 56.88,
+      "duration": 4.82,
+      "avg_logprob": -0.1309,
+      "no_speech_prob": 0.0137
+    },
+    {
+      "text": "Note that once the query is generated, you can further modify the code.",
+      "start": 62.52,
+      "duration": 4.32,
+      "avg_logprob": -0.1309,
+      "no_speech_prob": 0.0137
+    },
+    {
+      "text": "You know what else Gemini can do? Explain code. I asked it about group by and SQL,",
+      "start": 67.9,
+      "duration": 5.28,
+      "avg_logprob": -0.1309,
+      "no_speech_prob": 0.0137
+    },
+    {
+      "text": "and it gave me a breakdown of its purpose, how it works in my query, the summary,",
+      "start": 73.18,
+      "duration": 4.9,
+      "avg_logprob": -0.1309,
+      "no_speech_prob": 0.0137
+    },
+    {
+      "text": "the result, and even more examples. It was like having a personal SQL tutor.",
+      "start": 78.44,
+      "duration": 4.58,
+      "avg_logprob": -0.1309,
+      "no_speech_prob": 0.0137
+    },
+    {
+      "text": "This would be extremely helpful.",
+      "start": 84.0,
+      "duration": 2.02,
+      "avg_logprob": -0.1972,
+      "no_speech_prob": 0.0172
+    },
+    {
+      "text": "I'm often hesitant to ask my colleagues for help because they're usually preoccupied,",
+      "start": 86.48,
+      "duration": 3.58,
+      "avg_logprob": -0.1972,
+      "no_speech_prob": 0.0172
+    },
+    {
+      "text": "and I don't want them to question my competence.",
+      "start": 90.2,
+      "duration": 1.92,
+      "avg_logprob": -0.1972,
+      "no_speech_prob": 0.0172
+    },
+    {
+      "text": "Totally.",
+      "start": 92.86,
+      "duration": 0.56,
+      "avg_logprob": -0.1972,
+      "no_speech_prob": 0.0172
+    },
+    {
+      "text": "By the way, how does Gemini handle troubleshooting?",
+      "start": 94.26,
+      "duration": 2.76,
+      "avg_logprob": -0.1972,
+      "no_speech_prob": 0.0172
+    },
+    {
+      "text": "Similar to the code development, you can prompt Gemini to review code,",
+      "start": 97.88,
+      "duration": 3.7,
+      "avg_logprob": -0.1972,
+      "no_speech_prob": 0.0172
+    },
+    {
+      "text": "optimize for better performance, identify errors, and debug code.",
+      "start": 101.98,
+      "duration": 3.84,
+      "avg_logprob": -0.1972,
+      "no_speech_prob": 0.0172
+    },
+    {
+      "text": "Can Gemini help with both SQL and Python in BigQuery?",
+      "start": 106.74,
+      "duration": 3.24,
+      "avg_logprob": -0.1972,
+      "no_speech_prob": 0.0172
+    },
+    {
+      "text": "Yes, it can.",
+      "start": 110.74,
+      "duration": 0.92,
+      "avg_logprob": -0.1972,
+      "no_speech_prob": 0.0172
+    },
+    {
+      "text": "However, please be patient with Python assistance, as Gemini is still learning.",
+      "start": 111.66,
+      "duration": 4.58,
+      "avg_logprob": -0.1994,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "Awesome. Feels like I can use natural language to get anything.",
+      "start": 117.26,
+      "duration": 3.2,
+      "avg_logprob": -0.1994,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "Any tips on how to prompt effectively?",
+      "start": 121.18,
+      "duration": 1.7,
+      "avg_logprob": -0.1994,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "Absolutely, Diane.",
+      "start": 123.92,
+      "duration": 1.18,
+      "avg_logprob": -0.1994,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "Here are a few best practices for prompting Gemini in BigQuery.",
+      "start": 125.56,
+      "duration": 3.4,
+      "avg_logprob": -0.1994,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "First, clarity is key.",
+      "start": 129.58,
+      "duration": 1.78,
+      "avg_logprob": -0.1994,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "Choose precision over ambiguity.",
+      "start": 131.76,
+      "duration": 1.76,
+      "avg_logprob": -0.1994,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "State your request clearly.",
+      "start": 134.02,
+      "duration": 1.34,
+      "avg_logprob": -0.1994,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "For example, instead of prompting, tell me about sales,",
+      "start": 135.82,
+      "duration": 3.66,
+      "avg_logprob": -0.1994,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "a more clear prompt is show me a breakdown of total sales by product category for the last",
+      "start": 139.48,
+      "duration": 5.82,
+      "avg_logprob": -0.0455,
+      "no_speech_prob": 0.0082
+    },
+    {
+      "text": "quarter. Context matters. Provide any relevant background information to help Gemini understand",
+      "start": 145.3,
+      "duration": 5.94,
+      "avg_logprob": -0.0455,
+      "no_speech_prob": 0.0082
+    },
+    {
+      "text": "your request. Instead of using what's the trend, use what's the trend of monthly active users",
+      "start": 151.24,
+      "duration": 6.12,
+      "avg_logprob": -0.0455,
+      "no_speech_prob": 0.0082
+    },
+    {
+      "text": "for our mobile app over the past year. Second, ask direct questions. Ask one question at a time.",
+      "start": 157.36,
+      "duration": 7.52,
+      "avg_logprob": -0.0455,
+      "no_speech_prob": 0.0082
+    },
+    {
+      "text": "be concise. Avoid overloading Gemini with too much information. Third, give explicit instructions.",
+      "start": 164.88,
+      "duration": 7.14,
+      "avg_logprob": -0.0827,
+      "no_speech_prob": 0.0152
+    },
+    {
+      "text": "Explain key terms and algorithms. For example, sales equals the column unit price times the",
+      "start": 172.6,
+      "duration": 5.92,
+      "avg_logprob": -0.0827,
+      "no_speech_prob": 0.0152
+    },
+    {
+      "text": "column quantity. Lay out steps and the order. Fourth, refine and iterate. You may need to",
+      "start": 178.52,
+      "duration": 7.08,
+      "avg_logprob": -0.0827,
+      "no_speech_prob": 0.0152
+    },
+    {
+      "text": "experiment a lot. Learn from feedback. Got it. All in all, practice makes perfect prompts.",
+      "start": 185.6,
+      "duration": 7.26,
+      "avg_logprob": -0.0827,
+      "no_speech_prob": 0.0152
+    },
+    {
+      "text": "True.",
+      "start": 193.34,
+      "duration": 0.32,
+      "avg_logprob": -0.1558,
+      "no_speech_prob": 0.1375
+    },
+    {
+      "text": "In this demo, let's see how Gemini can be used in BigQuery to develop, transform, explain, debug, and troubleshoot code.",
+      "start": 194.78,
+      "duration": 8.3,
+      "avg_logprob": -0.1558,
+      "no_speech_prob": 0.1375
+    },
+    {
+      "text": "Let's say you are interested in finding orders.",
+      "start": 203.42,
+      "duration": 2.68,
+      "avg_logprob": -0.1558,
+      "no_speech_prob": 0.1375
+    },
+    {
+      "text": "Specifically, you want to find the total number of orders for each menu item.",
+      "start": 206.48,
+      "duration": 3.84,
+      "avg_logprob": -0.1558,
+      "no_speech_prob": 0.1375
+    },
+    {
+      "text": "Start by creating a new query using the SQL generation tool with this prompt.",
+      "start": 210.84,
+      "duration": 4.64,
+      "avg_logprob": -0.1558,
+      "no_speech_prob": 0.1375
+    },
+    {
+      "text": "Find the total number of orders for each menu item.",
+      "start": 215.82,
+      "duration": 2.68,
+      "avg_logprob": -0.1558,
+      "no_speech_prob": 0.1375
+    },
+    {
+      "text": "The results include menu item name, price, and size.",
+      "start": 218.5,
+      "duration": 3.9,
+      "avg_logprob": -0.1558,
+      "no_speech_prob": 0.1375
+    },
+    {
+      "text": "Click Generate. Review the generated SQL and click Insert.",
+      "start": 222.86,
+      "duration": 4.0,
+      "avg_logprob": -0.1347,
+      "no_speech_prob": 0.0077
+    },
+    {
+      "text": "Cool! Your query is added to the query workspace and ready to run.",
+      "start": 227.82,
+      "duration": 4.88,
+      "avg_logprob": -0.1347,
+      "no_speech_prob": 0.0077
+    },
+    {
+      "text": "Run the query. Fantastic! You get the results.",
+      "start": 232.7,
+      "duration": 3.6,
+      "avg_logprob": -0.1347,
+      "no_speech_prob": 0.0077
+    },
+    {
+      "text": "These results are helpful, but notice the results aren't in any alphabetical order.",
+      "start": 237.42,
+      "duration": 4.56,
+      "avg_logprob": -0.1347,
+      "no_speech_prob": 0.0077
+    },
+    {
+      "text": "You can fix that using the Transform feature.",
+      "start": 241.98,
+      "duration": 2.64,
+      "avg_logprob": -0.1347,
+      "no_speech_prob": 0.0077
+    },
+    {
+      "text": "Select the query. Click the Gemini button.",
+      "start": 244.62,
+      "duration": 2.32,
+      "avg_logprob": -0.1347,
+      "no_speech_prob": 0.0077
+    },
+    {
+      "text": "Select Transform. In the pop-up, enter",
+      "start": 247.66,
+      "duration": 3.2,
+      "avg_logprob": -0.1347,
+      "no_speech_prob": 0.0077
+    },
+    {
+      "text": "order the results as menu item ascending click generate review the transformed query and",
+      "start": 250.86,
+      "duration": 7.84,
+      "avg_logprob": -0.0726,
+      "no_speech_prob": 0.0199
+    },
+    {
+      "text": "click insert and then run the query awesome your transformed query now alphabetizes the results",
+      "start": 258.7,
+      "duration": 8.16,
+      "avg_logprob": -0.0726,
+      "no_speech_prob": 0.0199
+    },
+    {
+      "text": "you can also use gemini to explain queries or parts of a larger query imagine a teammate",
+      "start": 267.98,
+      "duration": 5.68,
+      "avg_logprob": -0.0726,
+      "no_speech_prob": 0.0199
+    },
+    {
+      "text": "provides you with a custom query they wrote but you don't fully understand it you then select the",
+      "start": 273.66,
+      "duration": 5.2,
+      "avg_logprob": -0.0726,
+      "no_speech_prob": 0.0199
+    },
+    {
+      "text": "query and click the Gemini button. Then you select the explain this query option.",
+      "start": 278.86,
+      "duration": 4.96,
+      "avg_logprob": -0.0784,
+      "no_speech_prob": 0.0343
+    },
+    {
+      "text": "Super! Gemini provides a detailed explanation in the chat window and you get a summary at the",
+      "start": 284.78,
+      "duration": 5.6,
+      "avg_logprob": -0.0784,
+      "no_speech_prob": 0.0343
+    },
+    {
+      "text": "bottom. You can also use Gemini to debug and troubleshoot your code by selecting the code",
+      "start": 290.38,
+      "duration": 5.6,
+      "avg_logprob": -0.0784,
+      "no_speech_prob": 0.0343
+    },
+    {
+      "text": "and using prompts in the chat window. Let's say you're interested in locations and you want to",
+      "start": 295.98,
+      "duration": 5.12,
+      "avg_logprob": -0.0784,
+      "no_speech_prob": 0.0343
+    },
+    {
+      "text": "know the total number of locations in each city and then find the top five cities with the highest",
+      "start": 301.1,
+      "duration": 5.68,
+      "avg_logprob": -0.0784,
+      "no_speech_prob": 0.0343
+    },
+    {
+      "text": "number of locations. You created this SQL code, but you get an error when you run it.",
+      "start": 306.78,
+      "duration": 5.68,
+      "avg_logprob": -0.1206,
+      "no_speech_prob": 0.0128
+    },
+    {
+      "text": "Let's troubleshoot it. Access the Gemini chat panel. Enter the first part of the prompt.",
+      "start": 312.94,
+      "duration": 5.82,
+      "avg_logprob": -0.1206,
+      "no_speech_prob": 0.0128
+    },
+    {
+      "text": "Why am I getting this error? Table location must be qualified with a dataset. Use shift enter or",
+      "start": 319.28,
+      "duration": 6.38,
+      "avg_logprob": -0.1206,
+      "no_speech_prob": 0.0128
+    },
+    {
+      "text": "shift return on Mac to create a new line for the prompt. Copy and paste the query you want to",
+      "start": 325.66,
+      "duration": 6.78,
+      "avg_logprob": -0.1206,
+      "no_speech_prob": 0.0128
+    },
+    {
+      "text": "troubleshoot into this new line and then click send prompt. Excellent. Gemini generates an",
+      "start": 332.44,
+      "duration": 7.52,
+      "avg_logprob": -0.0386,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "explanation of the error, suggests a fix, and provides a key takeaway. You use these to",
+      "start": 339.96,
+      "duration": 6.48,
+      "avg_logprob": -0.0386,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "troubleshoot and resolve the error. This is just a quick overview of the major features. Feel free",
+      "start": 346.44,
+      "duration": 5.36,
+      "avg_logprob": -0.0386,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "to explore more on your own. Impressive. I can't wait to try it out myself. Great. Here's a hands-on",
+      "start": 351.8,
+      "duration": 8.18,
+      "avg_logprob": -0.0386,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "lab where you can practice using Gemini and BigQuery for code development. Up for another",
+      "start": 359.98,
+      "duration": 5.16,
+      "avg_logprob": -0.0818,
+      "no_speech_prob": 0.0509
+    },
+    {
+      "text": "challenge? I'm ready. Which prompt would you use to identify best products in Coffee on Wheels?",
+      "start": 365.14,
+      "duration": 7.06,
+      "avg_logprob": -0.0818,
+      "no_speech_prob": 0.0509
+    },
+    {
+      "text": "A. Find popular products on the market. B. Find top three products. C. Find top three products by",
+      "start": 373.04,
+      "duration": 7.68,
+      "avg_logprob": -0.0818,
+      "no_speech_prob": 0.0509
+    },
+    {
+      "text": "profit, sales minus costs. Or D. Find top three products, worst three trucks, and top three",
+      "start": 380.72,
+      "duration": 7.02,
+      "avg_logprob": -0.0818,
+      "no_speech_prob": 0.0509
+    },
+    {
+      "text": "locations? C for sure. A is too broad and against rule number one. B does not explain the meaning",
+      "start": 387.74,
+      "duration": 10.59,
+      "avg_logprob": -0.0899,
+      "no_speech_prob": 0.0593
+    },
+    {
+      "text": "of top products, which can be different criteria, such as sales, profits, and customer likes.",
+      "start": 398.33,
+      "duration": 5.4,
+      "avg_logprob": -0.0899,
+      "no_speech_prob": 0.0593
+    },
+    {
+      "text": "This is against rule number three, giving explicit instructions. D asks multiple questions in one",
+      "start": 404.37,
+      "duration": 6.36,
+      "avg_logprob": -0.0899,
+      "no_speech_prob": 0.0593
+    },
+    {
+      "text": "prompt, which is against rule number two. It also doesn't explain the exact meaning, which is also",
+      "start": 410.73,
+      "duration": 5.22,
+      "avg_logprob": -0.0899,
+      "no_speech_prob": 0.0593
+    },
+    {
+      "text": "against rule number three. So C is perfect, accurate, and concise. To ensure, I guess I'll",
+      "start": 415.95,
+      "duration": 7.66,
+      "avg_logprob": -0.0506,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "try all of them in the lab to see how Gemini interacts. Good idea. I learned a lot. Thanks,",
+      "start": 423.61,
+      "duration": 6.22,
+      "avg_logprob": -0.0506,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "Tate, for sharing. One more question. I'm a visual thinker, so is it possible to sketch",
+      "start": 429.93,
+      "duration": 5.02,
+      "avg_logprob": -0.0506,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "the workflow visually? That's precisely what data canvas is for. Let's check it out in the next",
+      "start": 434.95,
+      "duration": 5.46,
+      "avg_logprob": -0.0506,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "lesson.",
+      "start": 440.41,
+      "duration": 0.32,
+      "avg_logprob": -0.2771,
+      "no_speech_prob": 0.3311
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

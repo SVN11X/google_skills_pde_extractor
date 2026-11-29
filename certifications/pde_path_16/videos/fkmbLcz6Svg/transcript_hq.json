@@ -1,0 +1,651 @@
+{
+  "language": "en",
+  "language_probability": 0.9998838901519775,
+  "segments": [
+    {
+      "text": "Let's begin with data exploration and preparation.",
+      "start": 0.21,
+      "duration": 3.06,
+      "avg_logprob": -0.1645,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "Starting a new project is exciting, but data exploration can be challenging.",
+      "start": 4.05,
+      "duration": 3.6,
+      "avg_logprob": -0.1645,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "I often feel like a detective with a mountain of clues, but no clear direction.",
+      "start": 8.27,
+      "duration": 3.48,
+      "avg_logprob": -0.1645,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "Let's see how Gemini and BigQuery can help.",
+      "start": 12.37,
+      "duration": 2.48,
+      "avg_logprob": -0.1645,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "Gemini-powered tools like Insights and Table Explorer unlock valuable discoveries from data,",
+      "start": 15.39,
+      "duration": 5.78,
+      "avg_logprob": -0.1645,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "even for non-technical users with no coding experience.",
+      "start": 21.53,
+      "duration": 4.04,
+      "avg_logprob": -0.1645,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "Insights automatically create queries from table metadata,",
+      "start": 25.99,
+      "duration": 3.72,
+      "avg_logprob": -0.1645,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "making data exploration a breeze. Here's how it works. Analyze metadata. Insights first scans",
+      "start": 29.71,
+      "duration": 7.62,
+      "avg_logprob": -0.0766,
+      "no_speech_prob": 0.0079
+    },
+    {
+      "text": "your table's metadata, like column names and descriptions, to grasp the data's essence.",
+      "start": 37.33,
+      "duration": 5.28,
+      "avg_logprob": -0.0766,
+      "no_speech_prob": 0.0079
+    },
+    {
+      "text": "Generate queries. Inspired by this metadata, Insights then creates a list of helpful queries",
+      "start": 43.59,
+      "duration": 5.78,
+      "avg_logprob": -0.0766,
+      "no_speech_prob": 0.0079
+    },
+    {
+      "text": "tailored to your tables. These ready-to-use queries hold the key to unveil the hidden patterns.",
+      "start": 49.37,
+      "duration": 6.34,
+      "avg_logprob": -0.0766,
+      "no_speech_prob": 0.0079
+    },
+    {
+      "text": "Explore and refine.",
+      "start": 56.41,
+      "duration": 0.98,
+      "avg_logprob": -0.2366,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "You dive into these queries and modify them as needed.",
+      "start": 57.95,
+      "duration": 2.98,
+      "avg_logprob": -0.2366,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "Run and analyze.",
+      "start": 61.53,
+      "duration": 1.02,
+      "avg_logprob": -0.2366,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "You run the query, analyze the results, and uncover the insights.",
+      "start": 63.13,
+      "duration": 3.84,
+      "avg_logprob": -0.2366,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "Cool. How about Table Explorer?",
+      "start": 68.47,
+      "duration": 1.56,
+      "avg_logprob": -0.2366,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "Table Explorer is your visual tool to explore individual tables.",
+      "start": 70.71,
+      "duration": 4.2,
+      "avg_logprob": -0.2366,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "Here's the process.",
+      "start": 75.33,
+      "duration": 0.82,
+      "avg_logprob": -0.2366,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "Select fields.",
+      "start": 76.65,
+      "duration": 0.74,
+      "avg_logprob": -0.2366,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "You can choose up to 10 fields in a table to focus on.",
+      "start": 77.39,
+      "duration": 3.26,
+      "avg_logprob": -0.2366,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "Generate interactive cards.",
+      "start": 81.29,
+      "duration": 1.54,
+      "avg_logprob": -0.2366,
+      "no_speech_prob": 0.0043
+    },
+    {
+      "text": "Table Explorer then generates interactive cards, which show the most common values to give you a quick overview.",
+      "start": 82.83,
+      "duration": 7.0,
+      "avg_logprob": -0.1515,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "Explore and Filter. You can click on values to drill down for more specific results.",
+      "start": 91.57,
+      "duration": 5.62,
+      "avg_logprob": -0.1515,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "Create Queries. Table Explorer automatically creates a query based on your actions.",
+      "start": 97.69,
+      "duration": 4.72,
+      "avg_logprob": -0.1515,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "Apply. You can apply the query directly or copy it to the Query Editor for further customization and execution.",
+      "start": 103.27,
+      "duration": 7.16,
+      "avg_logprob": -0.1515,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "Think of both Insights and Table Explorer as tour guides of your data to help you with a cold start, navigate through mountains of information, and discover hidden patterns and paths.",
+      "start": 110.43,
+      "duration": 12.76,
+      "avg_logprob": -0.1063,
+      "no_speech_prob": 0.0081
+    },
+    {
+      "text": "Amazing. This also opens a door for non-technical users like Bea and her team.",
+      "start": 124.71,
+      "duration": 4.86,
+      "avg_logprob": -0.1063,
+      "no_speech_prob": 0.0081
+    },
+    {
+      "text": "Equipped with the tools, they often get deeper insights from the data than we do by leveraging their field expertise.",
+      "start": 130.45,
+      "duration": 5.5,
+      "avg_logprob": -0.1063,
+      "no_speech_prob": 0.0081
+    },
+    {
+      "text": "Aside from the advantages, are there any precautions I should take when using these tools?",
+      "start": 136.27,
+      "duration": 4.14,
+      "avg_logprob": -0.1063,
+      "no_speech_prob": 0.0081
+    },
+    {
+      "text": "Excellent question.",
+      "start": 141.19,
+      "duration": 0.82,
+      "avg_logprob": -0.1947,
+      "no_speech_prob": 0.0163
+    },
+    {
+      "text": "Remember that both tools are limited to working with single tables at a time.",
+      "start": 142.53,
+      "duration": 4.08,
+      "avg_logprob": -0.1947,
+      "no_speech_prob": 0.0163
+    },
+    {
+      "text": "This means, for now, they are not capable of performing complex operations,",
+      "start": 147.07,
+      "duration": 4.14,
+      "avg_logprob": -0.1947,
+      "no_speech_prob": 0.0163
+    },
+    {
+      "text": "such as joining multiple tables together.",
+      "start": 151.59,
+      "duration": 1.98,
+      "avg_logprob": -0.1947,
+      "no_speech_prob": 0.0163
+    },
+    {
+      "text": "Well, that's a great start.",
+      "start": 154.15,
+      "duration": 1.02,
+      "avg_logprob": -0.1947,
+      "no_speech_prob": 0.0163
+    },
+    {
+      "text": "The next real challenge lies in data preparation.",
+      "start": 155.73,
+      "duration": 2.42,
+      "avg_logprob": -0.1947,
+      "no_speech_prob": 0.0163
+    },
+    {
+      "text": "It's a time-consuming and often tedious task that eats up over 60% of my time,",
+      "start": 158.83,
+      "duration": 4.54,
+      "avg_logprob": -0.1947,
+      "no_speech_prob": 0.0163
+    },
+    {
+      "text": "like many other data practitioners.",
+      "start": 163.37,
+      "duration": 1.82,
+      "avg_logprob": -0.1947,
+      "no_speech_prob": 0.0163
+    },
+    {
+      "text": "Can't agree more.",
+      "start": 166.21,
+      "duration": 0.86,
+      "avg_logprob": -0.1947,
+      "no_speech_prob": 0.0163
+    },
+    {
+      "text": "Big Query uses Gemini to build low-code, visual, AI-augmented data preparations.",
+      "start": 167.07,
+      "duration": 6.08,
+      "avg_logprob": -0.1478,
+      "no_speech_prob": 0.0058
+    },
+    {
+      "text": "Let's check out how it can be used for data cleaning and pipeline development.",
+      "start": 173.99,
+      "duration": 3.46,
+      "avg_logprob": -0.1478,
+      "no_speech_prob": 0.0058
+    },
+    {
+      "text": "For data cleaning and transformation, Gemini in Big Query provides two options.",
+      "start": 179.38,
+      "duration": 4.26,
+      "avg_logprob": -0.1478,
+      "no_speech_prob": 0.0058
+    },
+    {
+      "text": "First, it automatically generates suggestions on the sidebar for tasks like filtering, standardizing, and fixing missing data.",
+      "start": 184.12,
+      "duration": 7.1,
+      "avg_logprob": -0.1478,
+      "no_speech_prob": 0.0058
+    },
+    {
+      "text": "You can directly apply the code if desired.",
+      "start": 191.58,
+      "duration": 2.18,
+      "avg_logprob": -0.1478,
+      "no_speech_prob": 0.0058
+    },
+    {
+      "text": "Second, you can direct Gemini to perform certain tasks by using natural language prompts.",
+      "start": 193.76,
+      "duration": 5.9,
+      "avg_logprob": -0.1505,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "For example, ask Gemini to remove duplicate rows or convert data to a specific format.",
+      "start": 200.12,
+      "duration": 5.38,
+      "avg_logprob": -0.1505,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "How about automating a data pipeline?",
+      "start": 206.88,
+      "duration": 1.88,
+      "avg_logprob": -0.1505,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "Gemini and BigQuery dramatically enhances ETL, Extract, Transform, Load.",
+      "start": 209.46,
+      "duration": 5.28,
+      "avg_logprob": -0.1505,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "It uses generative AI and ML to define transformations.",
+      "start": 215.08,
+      "duration": 4.12,
+      "avg_logprob": -0.1505,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "It also ensures data quality with rule-based logic and anomaly detection.",
+      "start": 219.2,
+      "duration": 4.82,
+      "avg_logprob": -0.1401,
+      "no_speech_prob": 0.0102
+    },
+    {
+      "text": "Plus, it visualizes the data pipeline as a graph, making it easy to understand the preparation process.",
+      "start": 224.56,
+      "duration": 5.98,
+      "avg_logprob": -0.1401,
+      "no_speech_prob": 0.0102
+    },
+    {
+      "text": "This speeds up the ETL development workflow.",
+      "start": 230.94,
+      "duration": 2.66,
+      "avg_logprob": -0.1401,
+      "no_speech_prob": 0.0102
+    },
+    {
+      "text": "In this demo, let's see how Insights and Table Explorer in BigQuery can help you explore data.",
+      "start": 235.04,
+      "duration": 6.16,
+      "avg_logprob": -0.1401,
+      "no_speech_prob": 0.0102
+    },
+    {
+      "text": "Let's say you're curious about the order data.",
+      "start": 241.86,
+      "duration": 1.94,
+      "avg_logprob": -0.1401,
+      "no_speech_prob": 0.0102
+    },
+    {
+      "text": "Start by clicking on the table, then select Insights and Generate Insights.",
+      "start": 243.8,
+      "duration": 4.74,
+      "avg_logprob": -0.1401,
+      "no_speech_prob": 0.0102
+    },
+    {
+      "text": "It might take a few minutes for BigQuery to scan the metadata and create insights.",
+      "start": 249.2,
+      "duration": 3.74,
+      "avg_logprob": -0.1372,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "Once it's done, you'll have a list of query questions tailored to this table.",
+      "start": 253.6,
+      "duration": 3.92,
+      "avg_logprob": -0.1372,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "Want to find out most popular menu items by quantity sold?",
+      "start": 258.26,
+      "duration": 3.44,
+      "avg_logprob": -0.1372,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "Check out this automatically generated query code.",
+      "start": 262.18,
+      "duration": 2.26,
+      "avg_logprob": -0.1372,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "Feel free to give it a try by clicking copy to query and then run.",
+      "start": 265.0,
+      "duration": 3.96,
+      "avg_logprob": -0.1372,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "Here are the results.",
+      "start": 269.7,
+      "duration": 1.14,
+      "avg_logprob": -0.1372,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "Want to rank the top three items, however, don't know how to code?",
+      "start": 271.94,
+      "duration": 3.68,
+      "avg_logprob": -0.1372,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "No worries.",
+      "start": 275.92,
+      "duration": 0.54,
+      "avg_logprob": -0.1372,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "Just ask Gemini to do it for you.",
+      "start": 276.78,
+      "duration": 2.22,
+      "avg_logprob": -0.1372,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "Type in the hashtag sign, followed by a simple prompt, find top three items.",
+      "start": 279.2,
+      "duration": 5.34,
+      "avg_logprob": -0.1687,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "Accept the code, and run it.",
+      "start": 285.0,
+      "duration": 4.05,
+      "avg_logprob": -0.1687,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "That's it.",
+      "start": 289.55,
+      "duration": 0.5,
+      "avg_logprob": -0.1687,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "You can bring the tab over to the left pane for a better view.",
+      "start": 292.74,
+      "duration": 3.12,
+      "avg_logprob": -0.1687,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "Feel free to go through all these auto-generated insights, explore them, run them, and modify them to your needs.",
+      "start": 296.6,
+      "duration": 5.9,
+      "avg_logprob": -0.1687,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "Now let's check out the other tool, Table Explorer.",
+      "start": 303.08,
+      "duration": 2.92,
+      "avg_logprob": -0.1687,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "This one helps you dive deeper into each table.",
+      "start": 306.4,
+      "duration": 2.62,
+      "avg_logprob": -0.1687,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "Let's say you're interested in the location table.",
+      "start": 309.46,
+      "duration": 2.18,
+      "avg_logprob": -0.1687,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "Click on the table, then select Table Explorer, and choose the fields you want.",
+      "start": 312.18,
+      "duration": 4.8,
+      "avg_logprob": -0.1481,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "Once you save it, you'll get an interactive card for each field showing the most common values.",
+      "start": 317.72,
+      "duration": 5.74,
+      "avg_logprob": -0.1481,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "If you're interested in certain values, choose them, and BigQuery will automatically generate the query code for you.",
+      "start": 323.58,
+      "duration": 6.4,
+      "avg_logprob": -0.1481,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "Then you can run and modify the code as needed.",
+      "start": 330.44,
+      "duration": 2.5,
+      "avg_logprob": -0.1481,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "This is just a quick overview of the major features of Insights and Table Explorer.",
+      "start": 333.62,
+      "duration": 4.54,
+      "avg_logprob": -0.1481,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "Feel free to explore more on your own.",
+      "start": 338.62,
+      "duration": 2.02,
+      "avg_logprob": -0.1481,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "Cool. Can I try it myself?",
+      "start": 341.64,
+      "duration": 2.26,
+      "avg_logprob": -0.1692,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "Absolutely. Here's a hands-on lab for you to explore tools like Insights and Table Explorer.",
+      "start": 345.28,
+      "duration": 5.58,
+      "avg_logprob": -0.1692,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "Hey, Diane, up for a quick quiz before the lab?",
+      "start": 351.58,
+      "duration": 2.8,
+      "avg_logprob": -0.1692,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "Hit me with it.",
+      "start": 354.8,
+      "duration": 0.86,
+      "avg_logprob": -0.1692,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "What does Insights do in BigQuery?",
+      "start": 356.08,
+      "duration": 1.96,
+      "avg_logprob": -0.1692,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "A. Automatically generates queries to explore data.",
+      "start": 358.48,
+      "duration": 3.24,
+      "avg_logprob": -0.1692,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "B. Visualizes the relationships between tables.",
+      "start": 362.02,
+      "duration": 2.96,
+      "avg_logprob": -0.1692,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "C. Automatically transforms the data format.",
+      "start": 365.4,
+      "duration": 3.02,
+      "avg_logprob": -0.1692,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "or D, generates interactive cards for each table.",
+      "start": 368.42,
+      "duration": 3.62,
+      "avg_logprob": -0.2309,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "Hmm, I think it's A.",
+      "start": 374.96,
+      "duration": 2.64,
+      "avg_logprob": -0.2309,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "You got it.",
+      "start": 378.1,
+      "duration": 0.7,
+      "avg_logprob": -0.2309,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "How can I use the help of Gemini and BigQuery",
+      "start": 379.24,
+      "duration": 2.58,
+      "avg_logprob": -0.2309,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "to write code and solve more complex tasks?",
+      "start": 381.82,
+      "duration": 2.58,
+      "avg_logprob": -0.2309,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "Let's tackle that topic in the next lesson.",
+      "start": 384.92,
+      "duration": 2.18,
+      "avg_logprob": -0.2309,
+      "no_speech_prob": 0.0055
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

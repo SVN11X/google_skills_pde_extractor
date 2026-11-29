@@ -1,0 +1,588 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Congratulations. You've made it to the end of the operations course",
+      "start": 0.75,
+      "duration": 4.32
+    },
+    {
+      "text": "in the final installment of the Dataflow series.",
+      "start": 5.07,
+      "duration": 2.92
+    },
+    {
+      "text": "You're ready to build a modern data platform now?",
+      "start": 7.99,
+      "duration": 3.1999999999999993
+    },
+    {
+      "text": "Before we do that,",
+      "start": 11.19,
+      "duration": 2.200000000000001
+    },
+    {
+      "text": "let's summarize the main concepts we",
+      "start": 13.39,
+      "duration": 2.119999999999999
+    },
+    {
+      "text": "covered in each of the modules in the operations course.",
+      "start": 15.51,
+      "duration": 3.3199999999999985
+    },
+    {
+      "text": "We started this course with the walkthrough",
+      "start": 18.83,
+      "duration": 2.16
+    },
+    {
+      "text": "of the Dataflow monitoring experience.",
+      "start": 20.99,
+      "duration": 2.4400000000000013
+    },
+    {
+      "text": "We learned how to use",
+      "start": 23.43,
+      "duration": 1.4400000000000013
+    },
+    {
+      "text": "the jobs list page to filter for",
+      "start": 24.87,
+      "duration": 1.5599999999999987
+    },
+    {
+      "text": "jobs that we wanted to monitor or investigate.",
+      "start": 26.43,
+      "duration": 2.9200000000000017
+    },
+    {
+      "text": "We looked at how the job graph,",
+      "start": 29.35,
+      "duration": 2.0799999999999983
+    },
+    {
+      "text": "job info, and job metrics tabs",
+      "start": 31.43,
+      "duration": 2.780000000000001
+    },
+    {
+      "text": "collectively provide a comprehensive summary of your Dataflow job.",
+      "start": 34.21,
+      "duration": 4.060000000000002
+    },
+    {
+      "text": "Lastly, we learned how we can use",
+      "start": 38.27,
+      "duration": 2.6799999999999997
+    },
+    {
+      "text": "Dataflow's integration with Metrics Explorer",
+      "start": 40.95,
+      "duration": 2.3599999999999994
+    },
+    {
+      "text": "for creating alerting policies for Dataflow metrics.",
+      "start": 43.31,
+      "duration": 3.280000000000001
+    },
+    {
+      "text": "We explored two important integrations",
+      "start": 46.59,
+      "duration": 2.5999999999999943
+    },
+    {
+      "text": "in the Dataflow operational toolkit,",
+      "start": 49.19,
+      "duration": 1.9600000000000009
+    },
+    {
+      "text": "logging and error reporting.",
+      "start": 51.15,
+      "duration": 1.9600000000000009
+    },
+    {
+      "text": "The logging panel helps you sift through",
+      "start": 53.11,
+      "duration": 1.9600000000000009
+    },
+    {
+      "text": "job and worker logs,",
+      "start": 55.07,
+      "duration": 1.5600000000000023
+    },
+    {
+      "text": "provides a diagnostics tab that surfaces errors.",
+      "start": 56.63,
+      "duration": 3.3999999999999986
+    },
+    {
+      "text": "You can click through to the error reporting interface",
+      "start": 60.03,
+      "duration": 2.759999999999998
+    },
+    {
+      "text": "to investigate the frequency of",
+      "start": 62.79,
+      "duration": 1.4400000000000048
+    },
+    {
+      "text": "these errors and examine",
+      "start": 64.23,
+      "duration": 1.4799999999999898
+    },
+    {
+      "text": "the full stack traces of these errors.",
+      "start": 65.71,
+      "duration": 2.8000000000000114
+    },
+    {
+      "text": "We use the monitoring, logging,",
+      "start": 68.51,
+      "duration": 2.1599999999999966
+    },
+    {
+      "text": "and error reporting capabilities and incorporated them",
+      "start": 70.67,
+      "duration": 2.3999999999999915
+    },
+    {
+      "text": "into our recommended troubleshooting workflow,",
+      "start": 73.07,
+      "duration": 2.480000000000004
+    },
+    {
+      "text": "which leverages Dataflow's integrated error",
+      "start": 75.55,
+      "duration": 2.4000000000000057
+    },
+    {
+      "text": "reporting in jobs metrics tab.",
+      "start": 77.95,
+      "duration": 2.1599999999999966
+    },
+    {
+      "text": "We then reviewed four common modes of failure for Dataflow,",
+      "start": 80.11,
+      "duration": 3.4000000000000057
+    },
+    {
+      "text": "failure to build the pipeline,",
+      "start": 83.51,
+      "duration": 1.8799999999999955
+    },
+    {
+      "text": "failure to start the pipeline on Dataflow,",
+      "start": 85.59,
+      "duration": 2.4399999999999977
+    },
+    {
+      "text": "failure during pipeline execution, and performance issues.",
+      "start": 88.03,
+      "duration": 3.9599999999999937
+    },
+    {
+      "text": "Performance is a key consideration",
+      "start": 91.99,
+      "duration": 1.6400000000000006
+    },
+    {
+      "text": "for any data engineer operating a data processing system.",
+      "start": 93.63,
+      "duration": 3.719999999999999
+    },
+    {
+      "text": "In this module, we review how",
+      "start": 97.35,
+      "duration": 1.8400000000000034
+    },
+    {
+      "text": "pipeline design can impact your performance.",
+      "start": 99.19,
+      "duration": 2.719999999999999
+    },
+    {
+      "text": "The topology, coders, windows,",
+      "start": 101.91,
+      "duration": 3.240000000000009
+    },
+    {
+      "text": "and logging that you implement",
+      "start": 105.15,
+      "duration": 1.3199999999999932
+    },
+    {
+      "text": "can have adverse impacts on your pipeline,",
+      "start": 106.47,
+      "duration": 2.680000000000007
+    },
+    {
+      "text": "performance if not taken into careful consideration.",
+      "start": 109.15,
+      "duration": 3.0
+    },
+    {
+      "text": "The shape of your data,",
+      "start": 112.15,
+      "duration": 1.3199999999999932
+    },
+    {
+      "text": "specifically if your key space is skewed,",
+      "start": 113.47,
+      "duration": 2.519999999999996
+    },
+    {
+      "text": "can cause worker imbalances",
+      "start": 115.99,
+      "duration": 1.7199999999999989
+    },
+    {
+      "text": "and cause underutilization for your pipeline.",
+      "start": 117.71,
+      "duration": 3.160000000000011
+    },
+    {
+      "text": "Your Dataflow pipeline will interact with sources,",
+      "start": 120.87,
+      "duration": 2.3999999999999915
+    },
+    {
+      "text": "syncs, and external systems.",
+      "start": 123.27,
+      "duration": 1.960000000000008
+    },
+    {
+      "text": "A well-tuned pipeline will take the limitations",
+      "start": 125.23,
+      "duration": 2.200000000000003
+    },
+    {
+      "text": "and constraints of these pieces into account.",
+      "start": 127.43,
+      "duration": 2.4000000000000057
+    },
+    {
+      "text": "Lastly, Shuffle and Streaming Engine",
+      "start": 129.83,
+      "duration": 1.799999999999983
+    },
+    {
+      "text": "can help offload data storage from worker attached disks",
+      "start": 131.63,
+      "duration": 3.5200000000000102
+    },
+    {
+      "text": "onto a highly scalable backend",
+      "start": 135.15,
+      "duration": 1.6399999999999864
+    },
+    {
+      "text": "that will deliver performance benefits to your pipeline.",
+      "start": 136.79,
+      "duration": 3.280000000000001
+    },
+    {
+      "text": "As your data requirements evolve,",
+      "start": 140.07,
+      "duration": 1.7199999999999989
+    },
+    {
+      "text": "so do your Dataflow pipelines.",
+      "start": 141.79,
+      "duration": 2.240000000000009
+    },
+    {
+      "text": "A robust Dataflow architecture",
+      "start": 144.03,
+      "duration": 1.5600000000000023
+    },
+    {
+      "text": "implements testing at various abstraction layers,",
+      "start": 145.59,
+      "duration": 3.0
+    },
+    {
+      "text": "starting with the due functions at the lowest level,",
+      "start": 148.59,
+      "duration": 2.719999999999999
+    },
+    {
+      "text": "then P transforms, then pipelines,",
+      "start": 151.31,
+      "duration": 2.4799999999999898
+    },
+    {
+      "text": "and finally for entire end-to-end systems.",
+      "start": 153.79,
+      "duration": 3.1599999999999966
+    },
+    {
+      "text": "Dataflow's continuous integration,",
+      "start": 156.95,
+      "duration": 1.6400000000000148
+    },
+    {
+      "text": "continuous deployment model,",
+      "start": 158.59,
+      "duration": 1.5999999999999943
+    },
+    {
+      "text": "requires using the direct runner",
+      "start": 160.19,
+      "duration": 1.7199999999999989
+    },
+    {
+      "text": "to validate your pipeline in a local environment,",
+      "start": 161.91,
+      "duration": 2.759999999999991
+    },
+    {
+      "text": "followed by testing it on a production runner",
+      "start": 164.67,
+      "duration": 2.0400000000000205
+    },
+    {
+      "text": "before it is pushed to production.",
+      "start": 166.71,
+      "duration": 2.1599999999999966
+    },
+    {
+      "text": "Being provides helpful functions like P-Assert,",
+      "start": 168.87,
+      "duration": 2.8799999999999955
+    },
+    {
+      "text": "test pipeline, and test stream",
+      "start": 171.75,
+      "duration": 2.1200000000000045
+    },
+    {
+      "text": "to help implement this testing architecture.",
+      "start": 173.87,
+      "duration": 3.1599999999999966
+    },
+    {
+      "text": "Dataflow offers features such as update,",
+      "start": 177.03,
+      "duration": 2.0800000000000125
+    },
+    {
+      "text": "drain, snapshots, and cancel",
+      "start": 179.11,
+      "duration": 2.759999999999991
+    },
+    {
+      "text": "so that you can adjust the deployment",
+      "start": 181.87,
+      "duration": 1.5999999999999943
+    },
+    {
+      "text": "of your streaming pipelines as needed.",
+      "start": 183.47,
+      "duration": 1.8400000000000034
+    },
+    {
+      "text": "Next, we discussed how to implement reliability",
+      "start": 186.59,
+      "duration": 2.5200000000000102
+    },
+    {
+      "text": "best practices for your Dataflow pipelines.",
+      "start": 189.11,
+      "duration": 2.799999999999983
+    },
+    {
+      "text": "Monitoring dashboards and alerts",
+      "start": 191.91,
+      "duration": 1.960000000000008
+    },
+    {
+      "text": "can help notify you",
+      "start": 193.87,
+      "duration": 1.3599999999999852
+    },
+    {
+      "text": "when your system is encountering a bottleneck,",
+      "start": 195.23,
+      "duration": 2.3600000000000136
+    },
+    {
+      "text": "and using dead-letter cues and error logging",
+      "start": 197.59,
+      "duration": 2.1999999999999886
+    },
+    {
+      "text": "can prevent pipelines from going down",
+      "start": 199.79,
+      "duration": 2.280000000000001
+    },
+    {
+      "text": "when corrupted data enters the pipeline.",
+      "start": 202.07,
+      "duration": 2.1200000000000045
+    },
+    {
+      "text": "Protecting your pipelines from zonal and regional outages",
+      "start": 205.23,
+      "duration": 3.1200000000000045
+    },
+    {
+      "text": "require thoughtfulness about how you specify",
+      "start": 208.35,
+      "duration": 2.200000000000017
+    },
+    {
+      "text": "the location of your sources, syncs, and Dataflow job,",
+      "start": 210.55,
+      "duration": 4.079999999999984
+    },
+    {
+      "text": "but Dataloss can be mitigated with PubSub",
+      "start": 214.63,
+      "duration": 2.039999999999992
+    },
+    {
+      "text": "and Dataflow snapshots.",
+      "start": 216.67,
+      "duration": 1.8800000000000239
+    },
+    {
+      "text": "High availability can be implemented",
+      "start": 218.55,
+      "duration": 1.5600000000000023
+    },
+    {
+      "text": "by running redundant pipelines",
+      "start": 220.11,
+      "duration": 1.3599999999999852
+    },
+    {
+      "text": "in different zones or regions.",
+      "start": 221.47,
+      "duration": 2.8400000000000034
+    },
+    {
+      "text": "Our last module covers flex templates,",
+      "start": 224.31,
+      "duration": 2.6399999999999864
+    },
+    {
+      "text": "which makes it easy to share",
+      "start": 226.95,
+      "duration": 1.3600000000000136
+    },
+    {
+      "text": "and standardize Dataflow pipelines for your organization.",
+      "start": 228.31,
+      "duration": 3.759999999999991
+    },
+    {
+      "text": "Templates allow you to call Dataflow pipelines",
+      "start": 232.07,
+      "duration": 2.200000000000017
+    },
+    {
+      "text": "by making an API call",
+      "start": 234.27,
+      "duration": 1.9599999999999795
+    },
+    {
+      "text": "without the fuss of installing runtime dependencies",
+      "start": 236.23,
+      "duration": 2.3600000000000136
+    },
+    {
+      "text": "in your development environment.",
+      "start": 238.59,
+      "duration": 2.1200000000000045
+    },
+    {
+      "text": "Google offers a variety of templates",
+      "start": 240.71,
+      "duration": 1.6399999999999864
+    },
+    {
+      "text": "directly in Cloud Console,",
+      "start": 242.35,
+      "duration": 1.7199999999999989
+    },
+    {
+      "text": "which allows you to launch Dataflow jobs",
+      "start": 244.07,
+      "duration": 1.6400000000000148
+    },
+    {
+      "text": "without writing a single line of code.",
+      "start": 245.71,
+      "duration": 2.4399999999999977
+    },
+    {
+      "text": "Flex templates offers advantages",
+      "start": 248.15,
+      "duration": 1.3599999999999852
+    },
+    {
+      "text": "over classic Dataflow templates",
+      "start": 249.51,
+      "duration": 1.920000000000016
+    },
+    {
+      "text": "and are encouraged for all templating needs.",
+      "start": 251.43,
+      "duration": 2.9199999999999875
+    },
+    {
+      "text": "To conclude, Dataflow offers",
+      "start": 255.43,
+      "duration": 1.9599999999999795
+    },
+    {
+      "text": "a whole suite of features that makes it easy",
+      "start": 257.39,
+      "duration": 2.3600000000000136
+    },
+    {
+      "text": "to manage your data processing system.",
+      "start": 259.75,
+      "duration": 2.7200000000000273
+    },
+    {
+      "text": "This operational toolkit will help you focus",
+      "start": 262.47,
+      "duration": 2.159999999999968
+    },
+    {
+      "text": "your efforts on insights, not infrastructure,",
+      "start": 264.63,
+      "duration": 2.8000000000000114
+    },
+    {
+      "text": "and ensure that you can spend your time",
+      "start": 267.43,
+      "duration": 1.6399999999999864
+    },
+    {
+      "text": "creating value for your customers,",
+      "start": 269.07,
+      "duration": 2.0400000000000205
+    },
+    {
+      "text": "not keeping the lights on.",
+      "start": 271.11,
+      "duration": 1.919999999999959
+    },
+    {
+      "text": "We're excited to see what your organization",
+      "start": 273.03,
+      "duration": 1.920000000000016
+    },
+    {
+      "text": "builds on Dataflow.",
+      "start": 274.95,
+      "duration": 1.4800000000000182
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

@@ -1,0 +1,11 @@
+[0.1s] In this section, we'll explore best practices involved in handling JSON data.
+[5.8s] Processing JSON strings in Dataflow is a common need.
+[9.7s] For example, when processing clickstream information captured from web applications.
+[15.8s] To process JSON strings, you often need to convert them into either rows or plain old Java objects,
+[23.2s] also known as POJOs, for the duration of the pipeline processing.
+[26.6s] The Apache Beam built-in transform JSON to row is a good solution for converting JSON strings to rows.
+[35.6s] If you need to convert JSON strings to a POJO using AutoValue, register a schema for the type by using the default schema annotation.
+[46.6s] Then use the convert utility class so you end up with code similar to the following code snippet.
+[55.6s] it. The structure of JSON data may change frequently. Use dead letter pattern to
+[62.0s] handle unsuccessful messages resulting from unexpected structures or schemas.
+[67.3s] For more details, refer to queuing unprocessable data for further analysis.

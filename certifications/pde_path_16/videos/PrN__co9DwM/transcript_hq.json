@@ -1,0 +1,462 @@
+{
+  "language": "en",
+  "language_probability": 0.9998260140419006,
+  "segments": [
+    {
+      "text": "Now that we've gotten the overview of the lifecycle, let's take a look at unit testing in some detail.",
+      "start": 0.21,
+      "duration": 4.56,
+      "avg_logprob": -0.1578,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "Unit tests are fundamental to all software development, and Beam is no exception.",
+      "start": 6.17,
+      "duration": 3.98,
+      "avg_logprob": -0.1578,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "We use unit tests in Beam to assert behavior of one small, testable piece of your production pipeline.",
+      "start": 10.83,
+      "duration": 5.38,
+      "avg_logprob": -0.1578,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "These small portions are usually either individual do-funds or p-transforms.",
+      "start": 17.37,
+      "duration": 4.56,
+      "avg_logprob": -0.1578,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "These tests should complete quickly, and they should run locally with no dependencies on external systems.",
+      "start": 23.39,
+      "duration": 5.38,
+      "avg_logprob": -0.1578,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "To get started with unit testing in Beam Java pipelines, we need a few dependencies.",
+      "start": 30.21,
+      "duration": 4.24,
+      "avg_logprob": -0.1556,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "Beam uses JUnit4 for unit testing, and here you can see an example of the dependency section of a Maven POM for a Beam pipeline.",
+      "start": 35.49,
+      "duration": 7.56,
+      "avg_logprob": -0.1556,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "In a regular Beam pipeline, the Pipeline object represents your pipeline.",
+      "start": 43.89,
+      "duration": 4.1,
+      "avg_logprob": -0.1556,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "TestPipeline is a class included in the Beam SDK specifically for testing transforms.",
+      "start": 49.07,
+      "duration": 4.54,
+      "avg_logprob": -0.1556,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "So when writing tests, use TestPipeline in place of Pipeline, where you would create a pipeline object.",
+      "start": 53.61,
+      "duration": 7.0,
+      "avg_logprob": -0.1062,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "Unlike Pipeline.create, TestPipeline.create handles setting pipeline options internally.",
+      "start": 60.61,
+      "duration": 7.0,
+      "avg_logprob": -0.1062,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "PAssert is another class provided as part of Beam that lets you check the output of your transforms.",
+      "start": 67.61,
+      "duration": 7.47,
+      "avg_logprob": -0.1062,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "Assertions on the contents of a P collection are incorporated into the pipeline.",
+      "start": 75.08,
+      "duration": 5.0,
+      "avg_logprob": -0.1062,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "These assertions can be checked no matter what kind of pipeline runner is used.",
+      "start": 80.08,
+      "duration": 4.0,
+      "avg_logprob": -0.1062,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "used. P-Assert becomes part of your pipeline alongside the transforms. P-Assert works on",
+      "start": 84.08,
+      "duration": 6.32,
+      "avg_logprob": -0.1128,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "both local and production runners. Putting this all together, unit tests help you ensure the",
+      "start": 90.4,
+      "duration": 6.72,
+      "avg_logprob": -0.1128,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "correct functioning of your pipeline. Your pipeline is made up of due fund subclasses",
+      "start": 97.12,
+      "duration": 4.72,
+      "avg_logprob": -0.1128,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "and composite transforms, which might combine multiple due funds. Unit tests let you provide",
+      "start": 101.84,
+      "duration": 5.92,
+      "avg_logprob": -0.1128,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "known input to your due funds and composite transforms, then compare the output of those",
+      "start": 107.76,
+      "duration": 4.64,
+      "avg_logprob": -0.1128,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "transforms with a verified set of expected outputs. The Apache Beam SDK provides a JUnit",
+      "start": 112.4,
+      "duration": 6.16,
+      "avg_logprob": -0.1383,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "rule called TestPipeline for unit testing individual transforms like your DoFund subclasses,",
+      "start": 118.56,
+      "duration": 5.76,
+      "avg_logprob": -0.1383,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "composite transforms like your PTransform subclasses, and entire pipelines. You can use",
+      "start": 124.32,
+      "duration": 6.24,
+      "avg_logprob": -0.1383,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "TestPipeline on a Beam pipeline runner such as the direct runner or the dataflow runner",
+      "start": 130.56,
+      "duration": 4.64,
+      "avg_logprob": -0.1383,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "to apply assertions on the contents of PCollection objects using PAssert as shown in the code",
+      "start": 135.2,
+      "duration": 5.2,
+      "avg_logprob": -0.1383,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "snippet here in this minimal example we instantiate a test pipeline then create a test p collection",
+      "start": 140.4,
+      "duration": 6.8,
+      "avg_logprob": -0.0546,
+      "no_speech_prob": 0.011
+    },
+    {
+      "text": "containing some data then we assert that the p collection contains the data we expect in any",
+      "start": 147.2,
+      "duration": 5.44,
+      "avg_logprob": -0.0546,
+      "no_speech_prob": 0.011
+    },
+    {
+      "text": "order one thing to keep in mind when you're developing your pipeline is that it's an",
+      "start": 152.64,
+      "duration": 5.28,
+      "avg_logprob": -0.0546,
+      "no_speech_prob": 0.011
+    },
+    {
+      "text": "anti-pattern to design your pipeline too much around anonymous subclasses of do fun anonymous",
+      "start": 157.92,
+      "duration": 6.16,
+      "avg_logprob": -0.0546,
+      "no_speech_prob": 0.011
+    },
+    {
+      "text": "subclasses make it impossible to test the correctness of the transform without duplicating",
+      "start": 164.08,
+      "duration": 4.32,
+      "avg_logprob": -0.0546,
+      "no_speech_prob": 0.011
+    },
+    {
+      "text": "the code in the test which will quickly become a challenge to maintain anonymous classes are",
+      "start": 168.4,
+      "duration": 5.44,
+      "avg_logprob": -0.0533,
+      "no_speech_prob": 0.0299
+    },
+    {
+      "text": "also not as reusable as named subclasses would be so prefer named subclasses to anonymous ones",
+      "start": 173.84,
+      "duration": 7.36,
+      "avg_logprob": -0.0533,
+      "no_speech_prob": 0.0299
+    },
+    {
+      "text": "when we compare the right hand code block to the anti-pattern in the left block",
+      "start": 182.08,
+      "duration": 3.76,
+      "avg_logprob": -0.0533,
+      "no_speech_prob": 0.0299
+    },
+    {
+      "text": "we see that the do funds are now named subclasses in other words rather than putting the do fund",
+      "start": 185.84,
+      "duration": 5.44,
+      "avg_logprob": -0.0533,
+      "no_speech_prob": 0.0299
+    },
+    {
+      "text": "code in line in our pardue we create an instance of the transform named subclasses are easily",
+      "start": 191.28,
+      "duration": 7.42,
+      "avg_logprob": -0.0533,
+      "no_speech_prob": 0.0299
+    },
+    {
+      "text": "testable, so we can validate their behavior independently without having to execute the",
+      "start": 198.7,
+      "duration": 4.8,
+      "avg_logprob": -0.0538,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "entire pipeline. In addition to the functionality of our transforms, we can and should test our",
+      "start": 203.5,
+      "duration": 6.02,
+      "avg_logprob": -0.0538,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "assumptions about how windowed transforms will behave. Beam provides a create.timestamped method",
+      "start": 209.52,
+      "duration": 5.48,
+      "avg_logprob": -0.0538,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "which can be used to create timestamped elements in a testing P collection. You can manipulate the",
+      "start": 215.0,
+      "duration": 5.96,
+      "avg_logprob": -0.0538,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "timestamp directly as we do in this example by adding the window duration to the timestamp of",
+      "start": 220.96,
+      "duration": 5.0,
+      "avg_logprob": -0.0538,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "the last element. Then, in the right-hand code block, you can see that we apply fixed windows",
+      "start": 225.96,
+      "duration": 6.02,
+      "avg_logprob": -0.0599,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "of window duration and perform a count on the windowed elements. We can then assert that the",
+      "start": 231.98,
+      "duration": 5.68,
+      "avg_logprob": -0.0599,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "resulting p-collection contains the windowed calculations we expect. Note that windowing",
+      "start": 237.66,
+      "duration": 5.18,
+      "avg_logprob": -0.0599,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "takes place in both batch and streaming pipelines. Testing how your windowed transforms behave is",
+      "start": 242.84,
+      "duration": 5.78,
+      "avg_logprob": -0.0599,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "useful in both types of pipelines. Speaking of streaming pipelines, let's talk about how to test",
+      "start": 248.62,
+      "duration": 6.5,
+      "avg_logprob": -0.0599,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "TestStream is a testing input that generates an unbounded P collection of elements, advancing the watermark and processing time as elements are emitted.",
+      "start": 255.12,
+      "duration": 9.0,
+      "avg_logprob": -0.0916,
+      "no_speech_prob": 0.0154
+    },
+    {
+      "text": "After all of the specified elements are emitted, TestStream stops producing output.",
+      "start": 264.12,
+      "duration": 5.0,
+      "avg_logprob": -0.0916,
+      "no_speech_prob": 0.0154
+    },
+    {
+      "text": "Each call to a TestStream.Builder method will only be reflected in the state of the pipeline after each method before it has completed and no more progress can be made by the pipeline.",
+      "start": 269.12,
+      "duration": 11.0,
+      "avg_logprob": -0.0916,
+      "no_speech_prob": 0.0154
+    },
+    {
+      "text": "A pipeline runner must ensure that no more progress can be made in the pipeline before",
+      "start": 280.12,
+      "duration": 4.52,
+      "avg_logprob": -0.1242,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "advancing the state of the test stream.",
+      "start": 284.64,
+      "duration": 3.52,
+      "avg_logprob": -0.1242,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "For streaming pipeline tests, we'll use TestStream to create a pipeline object that",
+      "start": 288.16,
+      "duration": 4.36,
+      "avg_logprob": -0.1242,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "enables you to model the effect development timings.",
+      "start": 292.52,
+      "duration": 3.3,
+      "avg_logprob": -0.1242,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "Let's take a look at what this looks like in code.",
+      "start": 295.82,
+      "duration": 2.72,
+      "avg_logprob": -0.1242,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "To use TestStream, you first create a TestStream instance.",
+      "start": 298.54,
+      "duration": 4.3,
+      "avg_logprob": -0.1242,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "Then you add timestamped elements to it.",
+      "start": 302.84,
+      "duration": 3.38,
+      "avg_logprob": -0.1242,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "You can manipulate the timestamps in the test stream by adjusting the timestamp object",
+      "start": 306.22,
+      "duration": 5.36,
+      "avg_logprob": -0.1117,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "and manipulate the position of the watermark using an instant object.",
+      "start": 311.58,
+      "duration": 5.14,
+      "avg_logprob": -0.1117,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "Advancing the watermark to infinity closes all windows so that you can perform your windowed",
+      "start": 316.72,
+      "duration": 4.86,
+      "avg_logprob": -0.1117,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "calculation and assert on the result.",
+      "start": 321.58,
+      "duration": 4.24,
+      "avg_logprob": -0.1117,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "Test stream is supported by the direct runner and the data flow runner.",
+      "start": 325.82,
+      "duration": 3.44,
+      "avg_logprob": -0.1117,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "Use both to carry out your streaming pipeline tests.",
+      "start": 329.26,
+      "duration": 4.12,
+      "avg_logprob": -0.1117,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "can also test more complex streaming interactions. In this example we're",
+      "start": 333.38,
+      "duration": 4.74,
+      "avg_logprob": -0.1296,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "asserting on the presence of certain elements in particular panes of a window.",
+      "start": 338.12,
+      "duration": 3.84,
+      "avg_logprob": -0.1296,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "We also ensure that for all the panes none have less than three elements or",
+      "start": 341.96,
+      "duration": 4.98,
+      "avg_logprob": -0.1296,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "more than five.",
+      "start": 346.94,
+      "duration": 2.76,
+      "avg_logprob": -0.1296,
+      "no_speech_prob": 0.0041
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

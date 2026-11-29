@@ -1,0 +1,263 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Hi, I'm Federico Patota, a Cloud Consultant here at Google.",
+      "start": 0.59,
+      "duration": 4.5600000000000005
+    },
+    {
+      "text": "In this module, we will learn how to implement reliability",
+      "start": 5.15,
+      "duration": 3.1999999999999993
+    },
+    {
+      "text": "in data flow pipelines.",
+      "start": 8.35,
+      "duration": 2.360000000000001
+    },
+    {
+      "text": "There are different approaches for reliability",
+      "start": 10.71,
+      "duration": 2.3199999999999985
+    },
+    {
+      "text": "based on the type of pipeline you are running.",
+      "start": 13.03,
+      "duration": 2.8000000000000007
+    },
+    {
+      "text": "Patch jobs are simple.",
+      "start": 15.83,
+      "duration": 1.799999999999999
+    },
+    {
+      "text": "If a patch job does not launch, or if it fails during execution,",
+      "start": 17.63,
+      "duration": 3.8000000000000007
+    },
+    {
+      "text": "you can always rerun the job.",
+      "start": 21.43,
+      "duration": 2.080000000000002
+    },
+    {
+      "text": "Source data is not lost, and partial data written to scenes",
+      "start": 23.51,
+      "duration": 3.1999999999999993
+    },
+    {
+      "text": "can be rewritten if it was written at all.",
+      "start": 26.71,
+      "duration": 3.039999999999999
+    },
+    {
+      "text": "Streaming jobs, on the other hand, are more complex.",
+      "start": 29.75,
+      "duration": 3.3599999999999994
+    },
+    {
+      "text": "Streaming jobs are continuously processing data",
+      "start": 33.11,
+      "duration": 2.719999999999999
+    },
+    {
+      "text": "and behave like a long-lived application.",
+      "start": 35.83,
+      "duration": 2.8800000000000026
+    },
+    {
+      "text": "Thus, reliability is of the utmost importance.",
+      "start": 38.71,
+      "duration": 3.799999999999997
+    },
+    {
+      "text": "You must be vigilant for various failure modes,",
+      "start": 42.51,
+      "duration": 2.6799999999999997
+    },
+    {
+      "text": "and when a failure inevitably occurs,",
+      "start": 45.19,
+      "duration": 2.3200000000000003
+    },
+    {
+      "text": "you must act fast to minimize data loss and downtime.",
+      "start": 47.51,
+      "duration": 4.1200000000000045
+    },
+    {
+      "text": "Most of the reliability best practices",
+      "start": 51.63,
+      "duration": 2.1199999999999974
+    },
+    {
+      "text": "in this specific module are for streaming pipelines.",
+      "start": 53.75,
+      "duration": 3.799999999999997
+    },
+    {
+      "text": "In particular, the second half of this module",
+      "start": 57.55,
+      "duration": 2.6000000000000014
+    },
+    {
+      "text": "focuses on disaster recovery and high availability",
+      "start": 60.15,
+      "duration": 2.9200000000000017
+    },
+    {
+      "text": "configurations.",
+      "start": 63.07,
+      "duration": 1.6000000000000014
+    },
+    {
+      "text": "With that being said, lessons covered",
+      "start": 64.67,
+      "duration": 2.239999999999995
+    },
+    {
+      "text": "in the monitoring and geolocation sections",
+      "start": 66.91,
+      "duration": 2.1200000000000045
+    },
+    {
+      "text": "are also relevant for your batch workloads.",
+      "start": 69.03,
+      "duration": 3.8400000000000034
+    },
+    {
+      "text": "We can classify the pipeline's failures",
+      "start": 72.87,
+      "duration": 2.0
+    },
+    {
+      "text": "in two broad categories, failures related to user",
+      "start": 74.87,
+      "duration": 3.239999999999995
+    },
+    {
+      "text": "coding data shapes, and failures caused by autages.",
+      "start": 78.11,
+      "duration": 4.640000000000001
+    },
+    {
+      "text": "Software bugs are a reality of software engineering,",
+      "start": 82.75,
+      "duration": 3.239999999999995
+    },
+    {
+      "text": "including data processing applications.",
+      "start": 85.99,
+      "duration": 2.960000000000008
+    },
+    {
+      "text": "Transient errors and corrupted data",
+      "start": 88.95,
+      "duration": 2.319999999999993
+    },
+    {
+      "text": "can impact your data processing jobs,",
+      "start": 91.27,
+      "duration": 2.280000000000001
+    },
+    {
+      "text": "so it's important to know how to mitigate the adverse effects",
+      "start": 93.55,
+      "duration": 3.280000000000001
+    },
+    {
+      "text": "that can be produced unintentionally by software bugs.",
+      "start": 96.83,
+      "duration": 3.8400000000000034
+    },
+    {
+      "text": "Dataflow sits at the center of multiple Google Cloud services.",
+      "start": 100.67,
+      "duration": 4.039999999999992
+    },
+    {
+      "text": "That also means that Dataflow is susceptible to various outage",
+      "start": 104.71,
+      "duration": 4.0800000000000125
+    },
+    {
+      "text": "modalities, including service outages,",
+      "start": 108.79,
+      "duration": 2.9599999999999937
+    },
+    {
+      "text": "zonal outages, and regional outages.",
+      "start": 111.75,
+      "duration": 3.6400000000000006
+    },
+    {
+      "text": "If a network service is down, Dataflow",
+      "start": 115.39,
+      "duration": 2.5999999999999943
+    },
+    {
+      "text": "will likely be impacted by it.",
+      "start": 117.99,
+      "duration": 2.1200000000000045
+    },
+    {
+      "text": "Similarly, if compute engine instances",
+      "start": 120.11,
+      "duration": 2.3599999999999994
+    },
+    {
+      "text": "are inaccessible in a particular zone or region",
+      "start": 122.47,
+      "duration": 2.5600000000000023
+    },
+    {
+      "text": "where Dataflow workers are running,",
+      "start": 125.03,
+      "duration": 2.0799999999999983
+    },
+    {
+      "text": "the data processing jobs will be affected.",
+      "start": 127.11,
+      "duration": 3.480000000000004
+    },
+    {
+      "text": "Since Dataflow is often connected between different parts",
+      "start": 130.59,
+      "duration": 3.1999999999999886
+    },
+    {
+      "text": "of a customer application, running on GCP,",
+      "start": 133.79,
+      "duration": 3.280000000000001
+    },
+    {
+      "text": "users need to be especially vigilant for any service",
+      "start": 137.07,
+      "duration": 3.0800000000000125
+    },
+    {
+      "text": "disruptions.",
+      "start": 140.15,
+      "duration": 1.759999999999991
+    },
+    {
+      "text": "In the following modules, we will discuss",
+      "start": 141.91,
+      "duration": 1.960000000000008
+    },
+    {
+      "text": "different strategies to mitigate the risk of these incidents",
+      "start": 143.87,
+      "duration": 3.1999999999999886
+    },
+    {
+      "text": "and increase the reliability of your Dataflow workloads.",
+      "start": 147.07,
+      "duration": 3.960000000000008
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

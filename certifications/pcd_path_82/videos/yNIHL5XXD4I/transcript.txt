@@ -1,0 +1,75 @@
+[0.5s] Let's review the process to build and deploy Cloud Run functions from source
+[4.8s] code. The deployment process takes your function source code and configuration
+[10.1s] settings and builds a runnable image. Cloud Run Functions automatically
+[14.9s] manages the image in order to handle requests to your function. A user
+[19.7s] deploying Cloud Run Functions must have the Cloud Functions developer IAM role
+[24.6s] or a role that includes the same permissions. To deploy Cloud Run Functions
+[29.9s] a user must also be assigned the service account user IAM role on the cloud run
+[35.8s] functions runtime service account. You can deploy a function from the Google
+[40.6s] Cloud console using cloud build using cloud code or with the gcloud CLI. To
+[47.5s] deploy cloud run functions specify the gen2 flag. The region flag specifies the
+[52.7s] region in which to deploy your function. The runtime flag specifies the language
+[57.2s] runtime of your function. The source flag specifies the location of your function
+[61.6s] source code. The function can be located on your local machine, in cloud storage,
+[66.7s] or in a source repository. Specify a function or class name in your source
+[71.5s] code as the entry point of your cloud function with the entry point flag. The
+[76.5s] function or class code is executed when your function runs. Cloud code is a tool
+[81.8s] that simplifies the development and deployment of cloud run functions. It
+[86.6s] It allows you to create, deploy, and invoke functions directly within your IDE, making
+[91.8s] the process more efficient.
+[94.0s] To specify the type of trigger and related configuration for your function, provide trigger
+[98.5s] flags.
+[99.8s] Refer to the Gcloud Functions Deploy Command documentation for more details.
+[104.9s] You can specify the location of your function's source code for deployment with the source
+[108.7s] flag.
+[109.8s] You can deploy your function from a local machine.
+[112.7s] The value of the source flag is a local file system path to the root directory of the function
+[117.5s] source code.
+[118.8s] Optionally, use the stage bucket flag to specify a cloud storage bucket to upload your source
+[124.5s] code to as part of deployment.
+[127.2s] You can exclude unnecessary files with the .gcloudignore file.
+[132.6s] Cloud Storage The value of the source flag is the cloud
+[135.8s] storage path to the bucket that contains the function source code, packaged as a zip file.
+[141.9s] The function's source files must be located at the root of the zip file.
+[146.2s] In Cloud Run Functions' first generation, the account performing the deployment needs
+[150.6s] permission to read from the bucket.
+[153.0s] In Cloud Run Functions, the Cloud Run Functions service agent needs permission to read from
+[157.7s] the bucket.
+[159.7s] Source Repository The value of the source flag is a source
+[163.1s] repository reference to the location of your function's source code.
+[167.6s] You can deploy a function source code from a revision in your repository by specifying
+[171.9s] a revision-slash-revision name in the source repository path.
+[176.4s] To specify the location of the source code other than the repository root, append the
+[180.6s] path-slash-source-underscore-directory-underscore-path to the source repository path.
+[186.9s] The Cloud Run function service agent must have the source repository reader role-slash-source-dot-reader
+[193.7s] IAM role on the repository.
+[196.5s] from cloud source repositories also enables you to deploy code hosted in a
+[200.7s] GitHub or Bitbucket repository. You can also write and deploy a function
+[205.8s] directly from the Google Cloud Console using the provided inline editor. The
+[210.8s] editor contains a left pane to view and select source files and the right pane
+[215.8s] to edit a source file. Let's review the build process for Cloud Run functions.
+[221.2s] When you deploy a function source code to Cloud Run functions, that source is
+[226.0s] stored in a Cloud Storage bucket.
+[228.6s] Cloud Build is a service that executes builds on Google Cloud
+[231.8s] infrastructure.
+[233.2s] Cloud Build automatically builds your function source code
+[236.0s] into a container image and pushes that image
+[239.1s] to Artifact Registry.
+[241.2s] Cloud Run Functions then accesses this image
+[244.0s] when it needs to run the container
+[245.4s] to execute your function.
+[247.8s] The process of building the image is entirely automatic
+[251.3s] and requires no direct input from you.
+[254.5s] the Cloud Build API must be enabled for your project.
+[258.1s] All the resources used in the build process
+[261.1s] execute in your own user project,
+[263.6s] and you have access to all the build logs
+[266.1s] through Cloud Logging.
+[268.3s] Cloud Run Functions uses Artifact Registry
+[271.4s] to store the images built from your function's source code.
+[275.1s] Artifact Registry is a service that
+[277.3s] is used to store and manage software artifacts
+[279.7s] in private repositories, including container images
+[282.7s] and language packages.
+[284.8s] Artifact Registry integrates with Cloud Build
+[287.2s] to store the packages from your bills.

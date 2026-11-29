@@ -1,0 +1,196 @@
+{
+  "language": "en",
+  "language_probability": 0.9991858601570129,
+  "segments": [
+    {
+      "text": "In this video, we look at the Dataflow streaming engine.",
+      "start": 0.16,
+      "duration": 3.36,
+      "avg_logprob": -0.1402,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "Just like the shuffle component in batch,",
+      "start": 3.52,
+      "duration": 2.2,
+      "avg_logprob": -0.1402,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "the streaming engine offloads the window state storage",
+      "start": 5.72,
+      "duration": 2.86,
+      "avg_logprob": -0.1402,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "from the persistent disks attached to worker VMs",
+      "start": 8.58,
+      "duration": 2.98,
+      "avg_logprob": -0.1402,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "to a backend service.",
+      "start": 11.56,
+      "duration": 1.8,
+      "avg_logprob": -0.1402,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "It also implements an efficient shuffle for streaming cases.",
+      "start": 13.36,
+      "duration": 4.34,
+      "avg_logprob": -0.1402,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "Luckily, no code changes are required.",
+      "start": 17.7,
+      "duration": 2.7,
+      "avg_logprob": -0.1402,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "Worker nodes continue running your user code",
+      "start": 20.4,
+      "duration": 2.48,
+      "avg_logprob": -0.1402,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "that implements data transforms",
+      "start": 22.88,
+      "duration": 1.4,
+      "avg_logprob": -0.1402,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "and transparently communicate with the streaming engine",
+      "start": 24.28,
+      "duration": 2.44,
+      "avg_logprob": -0.1402,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "to source state.",
+      "start": 26.72,
+      "duration": 1.6,
+      "avg_logprob": -0.1402,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "With the Dataflow streaming engine,",
+      "start": 28.32,
+      "duration": 1.64,
+      "avg_logprob": -0.1402,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "you will have a reduction in consumed CPU, memory,",
+      "start": 29.96,
+      "duration": 3.06,
+      "avg_logprob": -0.1249,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "and persistent disk storage resources on the worker VMs.",
+      "start": 33.02,
+      "duration": 3.66,
+      "avg_logprob": -0.1249,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "Streaming Engine works best with smaller worker machine types,",
+      "start": 36.68,
+      "duration": 3.12,
+      "avg_logprob": -0.1249,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "like N1 standard 2, and does not require persistent disks",
+      "start": 39.8,
+      "duration": 3.36,
+      "avg_logprob": -0.1249,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "beyond a smaller worker boot disk.",
+      "start": 43.16,
+      "duration": 3.08,
+      "avg_logprob": -0.1249,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "This leads to a lower resource and quota consumption.",
+      "start": 46.24,
+      "duration": 3.82,
+      "avg_logprob": -0.1249,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "With Streaming Engine, your pipeline",
+      "start": 50.06,
+      "duration": 1.9,
+      "avg_logprob": -0.1249,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "will be more responsive to variations in incoming data",
+      "start": 51.96,
+      "duration": 2.66,
+      "avg_logprob": -0.1249,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "volume.",
+      "start": 54.62,
+      "duration": 1.54,
+      "avg_logprob": -0.1249,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "Finally, you will have improved supportability,",
+      "start": 56.16,
+      "duration": 2.8,
+      "avg_logprob": -0.1249,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "since you don't need to redeploy your pipelines",
+      "start": 58.96,
+      "duration": 2.26,
+      "avg_logprob": -0.1703,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "to apply in service updates.",
+      "start": 61.22,
+      "duration": 2.04,
+      "avg_logprob": -0.1703,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "To activate Dataflow Streaming Engine,",
+      "start": 63.26,
+      "duration": 2.3,
+      "avg_logprob": -0.1703,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "see Dataflow official documentation.",
+      "start": 65.56,
+      "duration": 2.16,
+      "avg_logprob": -0.1703,
+      "no_speech_prob": 0.0026
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

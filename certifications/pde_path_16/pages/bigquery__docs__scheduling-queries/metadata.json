@@ -1,0 +1,896 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/scheduling-queries",
+  "title": "Scheduling queries Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Shows how to set up, update, and delete scheduled queries in BigQuery, and describes configuration options, quotas, pricing, and supported regions for scheduled queries.",
+  "extracted_at": "2026-11-04T12:38:10+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-definition-language",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/data-manipulation-language",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/dts-introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/enable-transfer-service",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/customer-managed-encryption",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/access-control",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/parameterized-queries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/bq-cli-reference",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-types",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/partitioned-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/datatransfer/rest/v1/projects.locations.transferConfigs.runs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/functions-and-operators",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/querying-wildcard-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/authentication",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/scheduling-queries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/working-with-transfers",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/pipeline-connection-page",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/datatransfer/rest/v1/projects.locations.transferConfigs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/use-cloud-assist",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/transfer-run-notifications",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/datatransfer/rest/v1/projects.locations.transferConfigs/create",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/quickstarts/quickstart-client-libraries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/datatransfer/rest/v1/projects.locations.transferConfigs/list",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/datatransfer/rest/v1/projects.transferConfigs/patch",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/external-data-drive",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/datatransfer/rest/v1/projects.locations.transferConfigs/scheduleRuns",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/create-alert-scheduled-query",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/running-queries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/quotas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/table-snapshots-scheduled",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax",
+      "kind": "link",
+      "label": "GoogleSQL",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-definition-language",
+      "kind": "link",
+      "label": "Using data definition language statements",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/data-manipulation-language",
+      "kind": "link",
+      "label": "data manipulation language (DML)",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/dts-introduction",
+      "kind": "link",
+      "label": "BigQuery Data Transfer Service",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/enable-transfer-service",
+      "kind": "link",
+      "label": "Enabling BigQuery Data Transfer Service",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/customer-managed-encryption",
+      "kind": "link",
+      "label": "key resource ID",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/iam",
+      "kind": "link",
+      "label": "IAM Service Account User",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/access-control",
+      "kind": "link",
+      "label": "Predefined roles and permissions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/service-account-permissions",
+      "kind": "link",
+      "label": "Service Account user role",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/parameterized-queries",
+      "kind": "link",
+      "label": "query parameters",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/bq-cli-reference",
+      "kind": "link",
+      "label": "bq mk --transfer_run",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-types",
+      "kind": "link",
+      "label": "DATETIME",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery?p=bigquery-public-data&d=hacker_news&page=dataset",
+      "kind": "link",
+      "label": "hacker_news.stories",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/partitioned-tables",
+      "kind": "link",
+      "label": "Ingestion time partitioning",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/datatransfer/rest/v1/projects.locations.transferConfigs.runs",
+      "kind": "link",
+      "label": "TransferRun.runTime",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/functions-and-operators",
+      "kind": "link",
+      "label": "formatting datetime elements",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/querying-wildcard-tables",
+      "kind": "link",
+      "label": "groups these tables together",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/authentication",
+      "kind": "link",
+      "label": "Set up authentication for client libraries",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/workforce-identity-federation",
+      "kind": "link",
+      "label": "federated identity",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/principals-overview",
+      "kind": "link",
+      "label": "Google Account",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/kms/docs/cmek",
+      "kind": "link",
+      "label": "customer-managed encryption keys (CMEKs)",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/scheduling-queries",
+      "kind": "link",
+      "label": "scheduled queries",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/working-with-transfers",
+      "kind": "link",
+      "label": "bq ls --transfer_config --transfer_location= location",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/pipeline-connection-page",
+      "kind": "link",
+      "label": "Pipelines & Connections page",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/products/",
+      "kind": "link",
+      "label": "preview",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/appengine/docs/flexible/python/scheduling-jobs-with-cron-yaml",
+      "kind": "link",
+      "label": "Formatting the schedule",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/datatransfer/rest/v1/projects.locations.transferConfigs",
+      "kind": "link",
+      "label": "TransferConfig",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/use-cloud-assist",
+      "kind": "link",
+      "label": "use Gemini Cloud Assist to schedule a query",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery",
+      "kind": "link",
+      "label": "Go to BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/new-scheduled-query-top-console.png",
+      "kind": "image",
+      "label": "New scheduled query pane.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/custom-scheduled-query.png",
+      "kind": "image",
+      "label": "Formatting a custom scheduled query.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/new-scheduled-query-destination-console.png",
+      "kind": "image",
+      "label": "New scheduled query destination.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/new-scheduled-query-advanced-console.png",
+      "kind": "image",
+      "label": "Scheduled query advanced options.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/transfer-run-notifications",
+      "kind": "link",
+      "label": "Send email notifications",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/overview",
+      "kind": "link",
+      "label": "topic",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/new-scheduled-query-console-DDL.png",
+      "kind": "image",
+      "label": "New scheduled query DDL and DML.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/datatransfer/rest/v1/projects.locations.transferConfigs/create",
+      "kind": "link",
+      "label": "projects.locations.transferConfigs.create",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/quickstarts/quickstart-client-libraries",
+      "kind": "link",
+      "label": "BigQuery quickstart using\n            client libraries",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/overview",
+      "kind": "link",
+      "label": "BigQuery Java API\n    reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/gax/latest/com.google.api.gax.rpc.ApiException.html",
+      "kind": "link",
+      "label": "ApiException",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquerydatatransfer/latest/com.google.cloud.bigquery.datatransfer.v1.CreateTransferConfigRequest.html",
+      "kind": "link",
+      "label": "CreateTransferConfigRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquerydatatransfer/latest/com.google.cloud.bigquery.datatransfer.v1.DataTransferServiceClient.html",
+      "kind": "link",
+      "label": "DataTransferServiceClient",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquerydatatransfer/latest/com.google.cloud.bigquery.datatransfer.v1.ProjectName.html",
+      "kind": "link",
+      "label": "toString",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquerydatatransfer/latest/com.google.cloud.bigquery.datatransfer.v1.TransferConfig.html",
+      "kind": "link",
+      "label": "TransferConfig",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/protobuf/latest/com.google.protobuf.Struct.html",
+      "kind": "link",
+      "label": "Struct",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/protobuf/latest/com.google.protobuf.Value.html",
+      "kind": "link",
+      "label": "Value",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/protobuf/latest/com.google.protobuf.Struct.Builder.html",
+      "kind": "link",
+      "label": "putAllFields",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/python/docs/reference/bigquery/latest",
+      "kind": "link",
+      "label": "BigQuery Python API\n    reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquerydatatransfer/latest/google.cloud.bigquery_datatransfer_v1.services.data_transfer_service.DataTransferServiceClient.html",
+      "kind": "link",
+      "label": "delete_transfer_config",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquerydatatransfer/latest/google.cloud.bigquery_datatransfer_v1.types.TransferConfig.html",
+      "kind": "link",
+      "label": "TransferConfig",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquerydatatransfer/latest/google.cloud.bigquery_datatransfer_v1.types.CreateTransferConfigRequest.html",
+      "kind": "link",
+      "label": "CreateTransferConfigRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/datatransfer/rest/v1/projects.locations.transferConfigs/list",
+      "kind": "link",
+      "label": "projects.locations.transferConfigs.list",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquerydatatransfer/latest/com.google.cloud.bigquery.datatransfer.v1.ListTransferConfigsRequest.html",
+      "kind": "link",
+      "label": "ListTransferConfigsRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquerydatatransfer/latest",
+      "kind": "link",
+      "label": "bigquery_datatransfer_v1",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/edit-scheduled-query-details.png",
+      "kind": "image",
+      "label": "Edit scheduled query details.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/datatransfer/rest/v1/projects.transferConfigs/patch",
+      "kind": "link",
+      "label": "projects.transferConfigs.patch",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquerydatatransfer/latest/com.google.cloud.bigquery.datatransfer.v1.UpdateTransferConfigRequest.html",
+      "kind": "link",
+      "label": "UpdateTransferConfigRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/protobuf/latest/com.google.protobuf.FieldMask.html",
+      "kind": "link",
+      "label": "FieldMask",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/protobuf/latest/com.google.protobuf.util.FieldMaskUtil.html",
+      "kind": "link",
+      "label": "FieldMaskUtil",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquerydatatransfer/latest/com.google.cloud.bigquery.datatransfer.v1.UpdateTransferConfigRequest.Builder.html",
+      "kind": "link",
+      "label": "setUpdateMask",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquerydatatransfer/latest/google.cloud.bigquery_datatransfer_v1.types.html",
+      "kind": "link",
+      "label": "types",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/external-data-drive",
+      "kind": "link",
+      "label": "query Google Drive data",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/update-scheduled-query-credentials.png",
+      "kind": "image",
+      "label": "Update scheduled query credentials.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/scheduled-query-manual-run-button-console.png",
+      "kind": "image",
+      "label": "Schedule backfill button.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/scheduling-historic-runs-console.png",
+      "kind": "image",
+      "label": "set historic dates",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/datatransfer/rest/v1/projects.locations.transferConfigs/scheduleRuns",
+      "kind": "link",
+      "label": "projects.locations.transferConfigs.scheduleRun",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquerydatatransfer/latest/com.google.cloud.bigquery.datatransfer.v1.ScheduleTransferRunsRequest.html",
+      "kind": "link",
+      "label": "ScheduleTransferRunsRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquerydatatransfer/latest/com.google.cloud.bigquery.datatransfer.v1.ScheduleTransferRunsResponse.html",
+      "kind": "link",
+      "label": "getRunsCount",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/protobuf/latest/com.google.protobuf.Timestamp.html",
+      "kind": "link",
+      "label": "Timestamp",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquerydatatransfer/latest/google.cloud.bigquery_datatransfer_v1.types.StartManualTransferRunsRequest.html",
+      "kind": "link",
+      "label": "StartManualTransferRunsRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquerydatatransfer/latest/google.cloud.bigquery_datatransfer_v1.types.StartManualTransferRunsRequest.TimeRange.html",
+      "kind": "link",
+      "label": "TimeRange",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/create-alert-scheduled-query",
+      "kind": "link",
+      "label": "Set up alerts with scheduled queries",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/delete-scheduled-query.png",
+      "kind": "image",
+      "label": "Delete a scheduled query on the Scheduled queries page.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/delete-scheduled-query-scheduling-page.png",
+      "kind": "image",
+      "label": "Delete a scheduled query on the Scheduling page.",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquerydatatransfer/latest/com.google.cloud.bigquery.datatransfer.v1.DeleteTransferConfigRequest.html",
+      "kind": "link",
+      "label": "DeleteTransferConfigRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/bigquerydatatransfer/latest/google.cloud.bigquery_datatransfer_v1.types.DeleteTransferConfigRequest.html",
+      "kind": "link",
+      "label": "DeleteTransferConfigRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/disable-scheduled-query-scheduling-page.png",
+      "kind": "image",
+      "label": "Disable a scheduled query on the Scheduling page.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/running-queries",
+      "kind": "link",
+      "label": "batch query jobs",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/quotas",
+      "kind": "link",
+      "label": "quotas and limits",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "kind": "link",
+      "label": "BigQuery queries",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sustainability/region-carbon/gleaf.svg",
+      "kind": "image",
+      "label": "leaf icon",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/sustainability/region-carbon",
+      "kind": "link",
+      "label": "Low CO 2",
+      "tag": "a"
+    },
+    {
+      "url": "https://europa.eu/european-union/about-eu/countries_en",
+      "kind": "link",
+      "label": "member states",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/table-snapshots-scheduled",
+      "kind": "link",
+      "label": "Creating table snapshots with a scheduled query",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/new-scheduled-query-top-console.png",
+      "kind": "image",
+      "label": "New scheduled query pane.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/custom-scheduled-query.png",
+      "kind": "image",
+      "label": "Formatting a custom scheduled query.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/new-scheduled-query-destination-console.png",
+      "kind": "image",
+      "label": "New scheduled query destination.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/new-scheduled-query-advanced-console.png",
+      "kind": "image",
+      "label": "Scheduled query advanced options.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/new-scheduled-query-console-DDL.png",
+      "kind": "image",
+      "label": "New scheduled query DDL and DML.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/edit-scheduled-query-details.png",
+      "kind": "image",
+      "label": "Edit scheduled query details.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/update-scheduled-query-credentials.png",
+      "kind": "image",
+      "label": "Update scheduled query credentials.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/scheduled-query-manual-run-button-console.png",
+      "kind": "image",
+      "label": "Schedule backfill button.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/scheduling-historic-runs-console.png",
+      "kind": "image",
+      "label": "set historic dates",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/delete-scheduled-query.png",
+      "kind": "image",
+      "label": "Delete a scheduled query on the Scheduled queries page.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/delete-scheduled-query-scheduling-page.png",
+      "kind": "image",
+      "label": "Delete a scheduled query on the Scheduling page.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/disable-scheduled-query-scheduling-page.png",
+      "kind": "image",
+      "label": "Disable a scheduled query on the Scheduling page.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/sustainability/region-carbon/gleaf.svg",
+      "kind": "image",
+      "label": "leaf icon",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 71229
+}

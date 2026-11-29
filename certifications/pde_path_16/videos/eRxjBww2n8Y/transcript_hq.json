@@ -1,0 +1,154 @@
+{
+  "language": "en",
+  "language_probability": 0.9999593496322632,
+  "segments": [
+    {
+      "text": "Another security feature you can use with Dataflow is disabling external IP usage.",
+      "start": 0.0,
+      "duration": 5.56,
+      "avg_logprob": -0.1176,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "This blocks the workers from accessing the internet, thus securing your data processing infrastructure.",
+      "start": 6.42,
+      "duration": 5.86,
+      "avg_logprob": -0.1176,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "By not using public IP addresses for your Dataflow workers,",
+      "start": 12.88,
+      "duration": 3.66,
+      "avg_logprob": -0.1176,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "you also lower the number of public IP addresses you consume against your in-use IP address quota.",
+      "start": 16.54,
+      "duration": 6.84,
+      "avg_logprob": -0.1176,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "With public IPs turned off, you can still perform administrative and monitoring tasks.",
+      "start": 24.0,
+      "duration": 5.72,
+      "avg_logprob": -0.1176,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "on Dataflow.",
+      "start": 30.0,
+      "duration": 1.94,
+      "avg_logprob": -0.0921,
+      "no_speech_prob": 0.0059
+    },
+    {
+      "text": "By default, the Dataflow service assigns workers both public and private IP addresses.",
+      "start": 31.94,
+      "duration": 6.14,
+      "avg_logprob": -0.0921,
+      "no_speech_prob": 0.0059
+    },
+    {
+      "text": "When you turn off public IP addresses, the Dataflow pipeline can access resources only",
+      "start": 38.08,
+      "duration": 5.4,
+      "avg_logprob": -0.0921,
+      "no_speech_prob": 0.0059
+    },
+    {
+      "text": "in the following places.",
+      "start": 43.48,
+      "duration": 2.22,
+      "avg_logprob": -0.0921,
+      "no_speech_prob": 0.0059
+    },
+    {
+      "text": "Another instance in the same VPC network, a shared VPC network, or a network with VPC",
+      "start": 45.7,
+      "duration": 7.06,
+      "avg_logprob": -0.0921,
+      "no_speech_prob": 0.0059
+    },
+    {
+      "text": "network peering enabled.",
+      "start": 52.76,
+      "duration": 2.36,
+      "avg_logprob": -0.0921,
+      "no_speech_prob": 0.0059
+    },
+    {
+      "text": "If your pipeline is communicating with other Google services and APIs and is in a custom",
+      "start": 55.12,
+      "duration": 6.0,
+      "avg_logprob": -0.1035,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "network, private Google access must be enabled for the subnetwork your worker will be launched",
+      "start": 61.12,
+      "duration": 5.5,
+      "avg_logprob": -0.1035,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "in.",
+      "start": 66.62,
+      "duration": 1.0,
+      "avg_logprob": -0.1035,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "If you disable private Google access and have no other way of reaching the internet, such",
+      "start": 67.62,
+      "duration": 5.0,
+      "avg_logprob": -0.1035,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "as Cloud NAT, the VM instances can no longer reach Google Cloud APIs and services.",
+      "start": 72.62,
+      "duration": 7.18,
+      "avg_logprob": -0.1035,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "To use private IPs only, two flags need to be added.",
+      "start": 79.8,
+      "duration": 4.0,
+      "avg_logprob": -0.1035,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "The first flag to specify is either the network or sub-network the workers should run in.",
+      "start": 83.8,
+      "duration": 5.64,
+      "avg_logprob": -0.1517,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "The second flag, no use public IPs, lets Dataflow know that you want to launch the workers with",
+      "start": 89.44,
+      "duration": 6.32,
+      "avg_logprob": -0.1517,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "internal IP addresses only.",
+      "start": 95.76,
+      "duration": 2.04,
+      "avg_logprob": -0.1517,
+      "no_speech_prob": 0.0024
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

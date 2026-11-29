@@ -1,0 +1,248 @@
+{
+  "url": "https://cloud.google.com/dataflow/docs/guides/troubleshoot-streaming-stragglers",
+  "title": "Troubleshoot stragglers in streaming jobs Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "",
+  "extracted_at": "2026-11-04T13:01:20+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/concepts/beam-programming-model",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/troubleshoot-batch-stragglers",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/concepts/execution-details",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/using-dataflow-insights",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/common-errors",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/tutorials/ecommerce-java",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/docs/quotas/overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/updating-a-pipeline",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/using-monitoring-intf",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "kind": "link",
+      "label": "Cloud Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/overview",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/concepts/beam-programming-model",
+      "kind": "link",
+      "label": "watermark",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/troubleshoot-batch-stragglers",
+      "kind": "link",
+      "label": "Troubleshoot stragglers in batch\njobs",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/concepts/execution-details",
+      "kind": "link",
+      "label": "Execution details",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/dataflow/jobs",
+      "kind": "link",
+      "label": "Jobs",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/streaming-straggler-stage-progress.png",
+      "kind": "image",
+      "label": "A screenshot of the stage progress view.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/streaming-straggler-details.png",
+      "kind": "image",
+      "label": "A screenshot of the straggler details card.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/streaming-straggler-stage-workflow.png",
+      "kind": "image",
+      "label": "A screenshot of the stage workflow view.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/using-dataflow-insights",
+      "kind": "link",
+      "label": "Dataflow insights",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/common-errors",
+      "kind": "link",
+      "label": "stuck DoFns",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/tutorials/ecommerce-java",
+      "kind": "link",
+      "label": "batch calls to external services",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/docs/quotas/overview",
+      "kind": "link",
+      "label": "Cloud Quotas documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/documentation/io/connectors/",
+      "kind": "link",
+      "label": "I/O Connector",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/updating-a-pipeline",
+      "kind": "link",
+      "label": "update your pipeline",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/using-monitoring-intf",
+      "kind": "link",
+      "label": "Dataflow monitoring interface",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/streaming-straggler-stage-progress.png",
+      "kind": "image",
+      "label": "A screenshot of the stage progress view.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/streaming-straggler-details.png",
+      "kind": "image",
+      "label": "A screenshot of the straggler details card.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/streaming-straggler-stage-workflow.png",
+      "kind": "image",
+      "label": "A screenshot of the stage workflow view.",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 4475
+}

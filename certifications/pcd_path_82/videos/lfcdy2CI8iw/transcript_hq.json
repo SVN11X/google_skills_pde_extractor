@@ -1,0 +1,98 @@
+{
+  "language": "en",
+  "language_probability": 0.9987446069717407,
+  "segments": [
+    {
+      "text": "Welcome to Developing Applications with Google Cloud, Foundations, Module 2,",
+      "start": 0.0,
+      "duration": 4.46,
+      "avg_logprob": -0.169,
+      "no_speech_prob": 0.0133
+    },
+    {
+      "text": "Getting Started with Google Cloud Development.",
+      "start": 4.94,
+      "duration": 2.0,
+      "avg_logprob": -0.169,
+      "no_speech_prob": 0.0133
+    },
+    {
+      "text": "Google Cloud provides many platforms that you can use to build your applications.",
+      "start": 7.56,
+      "duration": 3.52,
+      "avg_logprob": -0.169,
+      "no_speech_prob": 0.0133
+    },
+    {
+      "text": "Your apps can benefit from many powerful services provided by Google Cloud.",
+      "start": 11.78,
+      "duration": 3.88,
+      "avg_logprob": -0.169,
+      "no_speech_prob": 0.0133
+    },
+    {
+      "text": "In this module, you learn how to access these services for your apps and scripts.",
+      "start": 17.7,
+      "duration": 4.14,
+      "avg_logprob": -0.169,
+      "no_speech_prob": 0.0133
+    },
+    {
+      "text": "You learn about Cloud APIs and the Google Cloud SDK,",
+      "start": 22.52,
+      "duration": 3.08,
+      "avg_logprob": -0.169,
+      "no_speech_prob": 0.0133
+    },
+    {
+      "text": "which let you programmatically include these features in your apps.",
+      "start": 26.02,
+      "duration": 2.82,
+      "avg_logprob": -0.169,
+      "no_speech_prob": 0.0133
+    },
+    {
+      "text": "Cloud client libraries provide an optimized developer experience",
+      "start": 28.84,
+      "duration": 4.0,
+      "avg_logprob": -0.1171,
+      "no_speech_prob": 0.0134
+    },
+    {
+      "text": "by using the natural conventions and styles of each supported language.",
+      "start": 32.84,
+      "duration": 4.0,
+      "avg_logprob": -0.1171,
+      "no_speech_prob": 0.0134
+    },
+    {
+      "text": "You also learn about cloud code,",
+      "start": 36.84,
+      "duration": 2.0,
+      "avg_logprob": -0.1171,
+      "no_speech_prob": 0.0134
+    },
+    {
+      "text": "which will help you develop your Google Cloud applications",
+      "start": 38.84,
+      "duration": 3.0,
+      "avg_logprob": -0.1171,
+      "no_speech_prob": 0.0134
+    },
+    {
+      "text": "within integrated development environments.",
+      "start": 41.84,
+      "duration": 3.0,
+      "avg_logprob": -0.1171,
+      "no_speech_prob": 0.0134
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

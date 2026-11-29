@@ -1,0 +1,91 @@
+{
+  "language": "en",
+  "language_probability": 0.9989309906959534,
+  "segments": [
+    {
+      "text": "Cloud Run functions allow you to execute code in response to various Google Cloud events.",
+      "start": 0.59,
+      "duration": 6.0,
+      "avg_logprob": -0.1453,
+      "no_speech_prob": 0.0164
+    },
+    {
+      "text": "These events can originate from sources like HTTP requests, PubSub messages,",
+      "start": 6.59,
+      "duration": 7.35,
+      "avg_logprob": -0.1453,
+      "no_speech_prob": 0.0164
+    },
+    {
+      "text": "cloud storage changes, Firestore updates, or custom events through EventArc.",
+      "start": 13.94,
+      "duration": 6.0,
+      "avg_logprob": -0.1453,
+      "no_speech_prob": 0.0164
+    },
+    {
+      "text": "When triggered, a Cloud Run function provides a serverless execution environment where your code runs,",
+      "start": 19.94,
+      "duration": 6.0,
+      "avg_logprob": -0.1453,
+      "no_speech_prob": 0.0164
+    },
+    {
+      "text": "supporting multiple programming languages for flexibility.",
+      "start": 25.94,
+      "duration": 3.0,
+      "avg_logprob": -0.1453,
+      "no_speech_prob": 0.0164
+    },
+    {
+      "text": "Cloud Run functions easily automate routine tasks on Google Cloud.",
+      "start": 28.94,
+      "duration": 6.47,
+      "avg_logprob": -0.0965,
+      "no_speech_prob": 0.0345
+    },
+    {
+      "text": "In the example code, a managed service for Apache Spark workflow template is triggered after a file is uploaded to Cloud Storage.",
+      "start": 35.41,
+      "duration": 8.0,
+      "avg_logprob": -0.0965,
+      "no_speech_prob": 0.0345
+    },
+    {
+      "text": "A Cloud Run function is used to capture the Cloud Storage new file event and call the Dataproc API.",
+      "start": 43.41,
+      "duration": 6.0,
+      "avg_logprob": -0.0965,
+      "no_speech_prob": 0.0345
+    },
+    {
+      "text": "The Dataproc API then executes the specified workflow template, using the uploaded file as an input parameter.",
+      "start": 49.41,
+      "duration": 7.0,
+      "avg_logprob": -0.0965,
+      "no_speech_prob": 0.0345
+    },
+    {
+      "text": "parameter.",
+      "start": 56.41,
+      "duration": 1.0,
+      "avg_logprob": -0.178,
+      "no_speech_prob": 0.0566
+    },
+    {
+      "text": "The final result of the workflow execution is stored in cloud storage.",
+      "start": 57.41,
+      "duration": 3.62,
+      "avg_logprob": -0.178,
+      "no_speech_prob": 0.0566
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

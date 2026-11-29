@@ -1,0 +1,496 @@
+{
+  "video_id": "beCKFkK5dzI",
+  "language": "en",
+  "segments": [
+    {
+      "text": "SPEAKER: Managed\nService for Apache Spark",
+      "start": 0.68,
+      "duration": 2.4
+    },
+    {
+      "text": "allows you to seamlessly run\nyour Apache Hadoop and Spark",
+      "start": 3.08,
+      "duration": 3.24
+    },
+    {
+      "text": "workloads on Google Cloud.",
+      "start": 6.32,
+      "duration": 3.6
+    },
+    {
+      "text": "You can leverage HDFS data\nstored on Cloud Storage,",
+      "start": 9.92,
+      "duration": 3.68
+    },
+    {
+      "text": "and use managed service\nfor Apache Spark",
+      "start": 13.6,
+      "duration": 2.28
+    },
+    {
+      "text": "to perform transformations\nwith Spark jobs.",
+      "start": 15.88,
+      "duration": 2.84
+    },
+    {
+      "text": "The results can then\nbe easily stored",
+      "start": 18.72,
+      "duration": 2.0
+    },
+    {
+      "text": "in various destinations like\nCloud Storage, BigQuery,",
+      "start": 20.72,
+      "duration": 3.82
+    },
+    {
+      "text": "or NoSQL databases like\nBigtable, all within the Google",
+      "start": 24.54,
+      "duration": 3.42
+    },
+    {
+      "text": "Cloud ecosystem.",
+      "start": 27.96,
+      "duration": 3.08
+    },
+    {
+      "text": "Managed Service for Apache\nSpark is Google Cloud's managed",
+      "start": 31.04,
+      "duration": 3.64
+    },
+    {
+      "text": "service for data processing\nusing Hadoop and Spark.",
+      "start": 34.68,
+      "duration": 3.44
+    },
+    {
+      "text": "It offers flexibility with\nruntimes on Compute Engine, GKE,",
+      "start": 38.12,
+      "duration": 4.0
+    },
+    {
+      "text": "and Serverless Spark, and\nprovides a rich open source",
+      "start": 42.12,
+      "duration": 3.24
+    },
+    {
+      "text": "ecosystem.",
+      "start": 45.36,
+      "duration": 1.44
+    },
+    {
+      "text": "Managed Service for Apache Spark\nsimplifies cluster management",
+      "start": 46.8,
+      "duration": 3.52
+    },
+    {
+      "text": "with workflow\ntemplates, autoscaling,",
+      "start": 50.32,
+      "duration": 2.38
+    },
+    {
+      "text": "and the option for both\npermanent and ephemeral",
+      "start": 52.7,
+      "duration": 2.46
+    },
+    {
+      "text": "clusters.",
+      "start": 55.16,
+      "duration": 1.12
+    },
+    {
+      "text": "It also integrates seamlessly\nwith other Google Cloud Storage",
+      "start": 56.28,
+      "duration": 2.96
+    },
+    {
+      "text": "services, eliminating the\nneed for disk-based HDFS.",
+      "start": 59.24,
+      "duration": 5.46
+    },
+    {
+      "text": "Managed Service for Apache\nSpark clusters on Compute Engine",
+      "start": 64.7,
+      "duration": 3.52
+    },
+    {
+      "text": "offer flexible storage options.",
+      "start": 68.22,
+      "duration": 2.28
+    },
+    {
+      "text": "Clusters can utilize\nHDFS on persistent disks",
+      "start": 70.5,
+      "duration": 3.24
+    },
+    {
+      "text": "for cluster storage, or leverage\nother Google Cloud Storage",
+      "start": 73.74,
+      "duration": 3.28
+    },
+    {
+      "text": "services, like Cloud\nStorage for persistent data.",
+      "start": 77.02,
+      "duration": 3.48
+    },
+    {
+      "text": "Additionally, Managed\nService for Apache Spark",
+      "start": 80.5,
+      "duration": 2.8
+    },
+    {
+      "text": "integrates with BigQuery and\nBigtable using connectors,",
+      "start": 83.3,
+      "duration": 3.54
+    },
+    {
+      "text": "enabling seamless interaction\nwith these data stores.",
+      "start": 86.84,
+      "duration": 3.14
+    },
+    {
+      "text": "This setup allows users to\nchoose the most suitable storage",
+      "start": 89.98,
+      "duration": 2.96
+    },
+    {
+      "text": "solution for their\nspecific needs,",
+      "start": 92.94,
+      "duration": 2.06
+    },
+    {
+      "text": "while taking\nadvantage of Managed",
+      "start": 95.0,
+      "duration": 1.38
+    },
+    {
+      "text": "Service for Apache Spark's\nprocessing capabilities.",
+      "start": 96.38,
+      "duration": 4.56
+    },
+    {
+      "text": "Managed Service for Apache\nSpark workflow templates",
+      "start": 100.94,
+      "duration": 3.16
+    },
+    {
+      "text": "allow you to define\nand manage complex data",
+      "start": 104.1,
+      "duration": 2.8
+    },
+    {
+      "text": "processing workflows with\ndependencies between jobs.",
+      "start": 106.9,
+      "duration": 3.48
+    },
+    {
+      "text": "You can specify these\nworkflows in a YAML file,",
+      "start": 110.38,
+      "duration": 2.9
+    },
+    {
+      "text": "providing details about the\njobs like Hadoop or Spark,",
+      "start": 113.28,
+      "duration": 3.3
+    },
+    {
+      "text": "their order of execution,\nand any required parameters.",
+      "start": 116.58,
+      "duration": 3.66
+    },
+    {
+      "text": "These templates can then be\nsubmitted to Google Cloud using",
+      "start": 120.24,
+      "duration": 2.92
+    },
+    {
+      "text": "the gcloud command line tool,\nwhere they will be executed",
+      "start": 123.16,
+      "duration": 2.88
+    },
+    {
+      "text": "on either a managed ephemeral\ncluster or an existing",
+      "start": 126.04,
+      "duration": 3.159
+    },
+    {
+      "text": "predefined cluster.",
+      "start": 129.199,
+      "duration": 3.041
+    },
+    {
+      "text": "Apache Spark is a versatile\nframework for data processing,",
+      "start": 132.24,
+      "duration": 3.96
+    },
+    {
+      "text": "offering various capabilities\nthrough its components",
+      "start": 136.2,
+      "duration": 2.88
+    },
+    {
+      "text": "like Spark SQL for\nstructured data,",
+      "start": 139.08,
+      "duration": 2.68
+    },
+    {
+      "text": "Spark Streaming\nfor real-time data,",
+      "start": 141.76,
+      "duration": 2.48
+    },
+    {
+      "text": "MLlib for machine learning, and\nGraphX for graph processing.",
+      "start": 144.24,
+      "duration": 4.72
+    },
+    {
+      "text": "Spark supports multiple\nlanguages, including",
+      "start": 148.96,
+      "duration": 2.88
+    },
+    {
+      "text": "R, SQL, Python, Scala,\nand Java, making",
+      "start": 151.84,
+      "duration": 4.08
+    },
+    {
+      "text": "it accessible to a\nwide range of users.",
+      "start": 155.92,
+      "duration": 2.92
+    },
+    {
+      "text": "With these features,\nSpark excels",
+      "start": 158.84,
+      "duration": 2.28
+    },
+    {
+      "text": "in tasks like data engineering,\nmachine learning, analytics,",
+      "start": 161.12,
+      "duration": 3.9
+    },
+    {
+      "text": "and many more.",
+      "start": 165.02,
+      "duration": 2.78
+    },
+    {
+      "text": "Managed Service for\nApache Spark Serverless",
+      "start": 167.8,
+      "duration": 3.0
+    },
+    {
+      "text": "simplifies Spark\nworkload execution",
+      "start": 170.8,
+      "duration": 2.28
+    },
+    {
+      "text": "by eliminating\ncluster management.",
+      "start": 173.08,
+      "duration": 2.32
+    },
+    {
+      "text": "It offers automatic\nscaling cost efficiency",
+      "start": 175.4,
+      "duration": 2.72
+    },
+    {
+      "text": "with pay per execution\npricing, faster deployment,",
+      "start": 178.12,
+      "duration": 3.13
+    },
+    {
+      "text": "and no resource contention.",
+      "start": 181.25,
+      "duration": 2.28
+    },
+    {
+      "text": "Users can focus solely\non writing and executing",
+      "start": 183.53,
+      "duration": 2.88
+    },
+    {
+      "text": "their code, making it\nideal for various Spark use",
+      "start": 186.41,
+      "duration": 3.16
+    },
+    {
+      "text": "cases, like batch processing,\ninteractive notebooks,",
+      "start": 189.57,
+      "duration": 3.46
+    },
+    {
+      "text": "and Gemini Enterprise\nAgent platform pipelines.",
+      "start": 193.03,
+      "duration": 4.66
+    },
+    {
+      "text": "Managed Service for\nApache Spark Serverless",
+      "start": 197.69,
+      "duration": 2.96
+    },
+    {
+      "text": "offers two main\nexecution modes--",
+      "start": 200.65,
+      "duration": 2.48
+    },
+    {
+      "text": "Serverless for\nbatches and Serverless",
+      "start": 203.13,
+      "duration": 2.24
+    },
+    {
+      "text": "for interactive\nnotebook sessions.",
+      "start": 205.37,
+      "duration": 2.32
+    },
+    {
+      "text": "Batches are submitted using\nthe gcloud command line tool",
+      "start": 207.69,
+      "duration": 3.36
+    },
+    {
+      "text": "and are ideal for automated\nor scheduled jobs.",
+      "start": 211.05,
+      "duration": 3.36
+    },
+    {
+      "text": "Interactive sessions leverage\nJupyterLab, either locally",
+      "start": 214.41,
+      "duration": 3.52
+    },
+    {
+      "text": "or within the Google\nCloud environment,",
+      "start": 217.93,
+      "duration": 2.04
+    },
+    {
+      "text": "for interactive development\nand exploration.",
+      "start": 219.97,
+      "duration": 3.0
+    },
+    {
+      "text": "The platform also\nsupports features",
+      "start": 222.97,
+      "duration": 1.76
+    },
+    {
+      "text": "like BigQuery, external\nprocedures, templates,",
+      "start": 224.73,
+      "duration": 3.22
+    },
+    {
+      "text": "custom containers, and a\npay as you go pricing model.",
+      "start": 227.95,
+      "duration": 4.62
+    },
+    {
+      "text": "Managed Service for\nApache Spark Serverless",
+      "start": 232.57,
+      "duration": 3.0
+    },
+    {
+      "text": "seamlessly integrates with\nvarious Google Cloud services,",
+      "start": 235.57,
+      "duration": 3.44
+    },
+    {
+      "text": "enhancing its functionality\nand usability.",
+      "start": 239.01,
+      "duration": 2.78
+    },
+    {
+      "text": "It leverages Managed Service\nfor Apache Spark history server",
+      "start": 241.79,
+      "duration": 3.68
+    },
+    {
+      "text": "and Dataproc Metastore for\npersistent storage and metadata",
+      "start": 245.47,
+      "duration": 3.48
+    },
+    {
+      "text": "management.",
+      "start": 248.95,
+      "duration": 1.08
+    },
+    {
+      "text": "It interacts with BigQuery for\ndata warehousing and analytics,",
+      "start": 250.03,
+      "duration": 3.86
+    },
+    {
+      "text": "and with Gemini Enterprise\nAgent Platform Workbench",
+      "start": 253.89,
+      "duration": 2.819
+    },
+    {
+      "text": "for machine learning tasks.",
+      "start": 256.709,
+      "duration": 1.921
+    },
+    {
+      "text": "Additionally, it\nutilizes Cloud Storage",
+      "start": 258.63,
+      "duration": 2.519
+    },
+    {
+      "text": "and other storage services for\ndata storage and retrieval.",
+      "start": 261.149,
+      "duration": 3.361
+    },
+    {
+      "text": "Behind the scenes, it creates\nand manages ephemeral clusters",
+      "start": 264.51,
+      "duration": 3.6
+    },
+    {
+      "text": "for efficient job execution.",
+      "start": 268.11,
+      "duration": 3.56
+    },
+    {
+      "text": "The life cycle of an\ninteractive notebook session",
+      "start": 271.67,
+      "duration": 2.6
+    },
+    {
+      "text": "begins with its creation,\nwhere various configurations",
+      "start": 274.27,
+      "duration": 3.24
+    },
+    {
+      "text": "like runtime version and\nnetwork = are defined.",
+      "start": 277.51,
+      "duration": 3.24
+    },
+    {
+      "text": "Once active, the session\nallows for code development",
+      "start": 280.75,
+      "duration": 2.76
+    },
+    {
+      "text": "and execution, with the\nkernel transitioning",
+      "start": 283.51,
+      "duration": 2.32
+    },
+    {
+      "text": "between idle and busy states.",
+      "start": 285.83,
+      "duration": 2.4
+    },
+    {
+      "text": "The session eventually reaches a\nshutdown phase, either manually",
+      "start": 288.23,
+      "duration": 3.32
+    },
+    {
+      "text": "triggered or due to\ninactivity, leading",
+      "start": 291.55,
+      "duration": 2.24
+    },
+    {
+      "text": "to the kernel being shut down\nand its state becoming unknown.",
+      "start": 293.79,
+      "duration": 3.71
+    }
+  ]
+}

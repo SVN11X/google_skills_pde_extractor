@@ -1,0 +1,663 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-remote-model-open",
+  "title": "The CREATE MODEL statement for\nself-deployed open models Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Use the CREATE MODEL statement for creating remote models in BigQuery over open models deployed to [Gemini Enterprise Agent Platform](/gemini-enterprise-agent-platform/overview).",
+  "extracted_at": "2026-11-04T13:32:09+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/quotas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-generate-embedding",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-generate-text",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/create-cloud-resource-connection",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/locations",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/working-with-connections",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/default-connections",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-remote-model-open",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-alter-model",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/lexical",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/time-travel",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/generate-text",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/generate-text-embedding",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/generate-text-tutorial-gemma",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/generate-text-embedding-tutorial-open-models",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/generate-video-embedding",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/e2e-journey",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/quotas",
+      "kind": "link",
+      "label": "Reference",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/gemini-enterprise-agent-platform/overview",
+      "kind": "link",
+      "label": "Gemini Enterprise Agent Platform",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/model-garden/self-deployed-models",
+      "kind": "link",
+      "label": "Overview of self-deployed models",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/open-models/choose-serving-option",
+      "kind": "link",
+      "label": "when to use self-deployed models",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-generate-embedding",
+      "kind": "link",
+      "label": "AI.GENERATE_EMBEDDING",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-generate-text",
+      "kind": "link",
+      "label": "AI.GENERATE_TEXT",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/create-cloud-resource-connection",
+      "kind": "link",
+      "label": "Cloud resource connection",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/locations",
+      "kind": "link",
+      "label": "Locations for remote models",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/working-with-connections",
+      "kind": "link",
+      "label": "view the connection details",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/default-connections",
+      "kind": "link",
+      "label": "default\n  connection",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/aiplatform",
+      "kind": "link",
+      "label": "Agent Platform User role",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/granting-changing-revoking-access",
+      "kind": "link",
+      "label": "Grant or revoke a single IAM role",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-remote-model-open",
+      "kind": "link",
+      "label": "CREATE MODEL statement",
+      "tag": "a"
+    },
+    {
+      "url": "https://huggingface.co/docs/hub/en/security-tokens",
+      "kind": "link",
+      "label": "User Access Token",
+      "tag": "a"
+    },
+    {
+      "url": "https://huggingface.co/docs/hub/en/models-gated",
+      "kind": "link",
+      "label": "gated",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vertex-ai/docs/predictions/configure-compute",
+      "kind": "link",
+      "label": "Machine types",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/compute/docs/instances/reservations-overview",
+      "kind": "link",
+      "label": "Compute Engine reservations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vertex-ai/docs/predictions/use-reservations",
+      "kind": "link",
+      "label": "Allow a reservation to be consumed",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/compute/docs/instances/reservations-consume",
+      "kind": "link",
+      "label": "configured for specifically targeted consumption",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/compute/docs/instances/reservations-view",
+      "kind": "link",
+      "label": "View reservations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-alter-model",
+      "kind": "link",
+      "label": "ALTER MODEL statement",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/lexical",
+      "kind": "link",
+      "label": "interval literal",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vertex-ai/docs/predictions/choose-endpoint-type",
+      "kind": "link",
+      "label": "shared public endpoint",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/model-garden/explore-models",
+      "kind": "link",
+      "label": "Agent Platform Model Garden",
+      "tag": "a"
+    },
+    {
+      "url": "https://huggingface.co/",
+      "kind": "link",
+      "label": "Hugging Face",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/publishers/google/model-garden/gemma3n",
+      "kind": "link",
+      "label": "Gemma 3n",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/publishers/google/model-garden/gemma3",
+      "kind": "link",
+      "label": "Gemma 3",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/publishers/google/model-garden/gemma2",
+      "kind": "link",
+      "label": "Gemma 2",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/publishers/google/model-garden/codegemma",
+      "kind": "link",
+      "label": "CodeGemma",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/publishers/google/model-garden/medgemma",
+      "kind": "link",
+      "label": "MedGemma",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/publishers/google/model-garden/txgemma",
+      "kind": "link",
+      "label": "TxGemma",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/publishers/deepseek-ai/model-garden/deepseek-r1",
+      "kind": "link",
+      "label": "DeepSeek R1",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/publishers/deepseek-ai/model-garden/deepseek-v3",
+      "kind": "link",
+      "label": "DeepSeek V3",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/publishers/openai/model-garden/gpt-oss",
+      "kind": "link",
+      "label": "GPT OSS",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/publishers/moonshotai/model-garden/kimi-k2-5",
+      "kind": "link",
+      "label": "Kimi-K2.5",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/publishers/meta/model-garden/llama4",
+      "kind": "link",
+      "label": "Llama 4",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/publishers/meta/model-garden/llama3-3",
+      "kind": "link",
+      "label": "Llama 3.3",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/publishers/meta/model-garden/llama3-2",
+      "kind": "link",
+      "label": "Llama 3.2",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/publishers/meta/model-garden/llama3_1",
+      "kind": "link",
+      "label": "Llama 3.1",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/publishers/meta/model-garden/llama-guard",
+      "kind": "link",
+      "label": "Llama Guard",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/publishers/meta/model-garden/llama3",
+      "kind": "link",
+      "label": "Llama 3",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/publishers/meta/model-garden/llama2",
+      "kind": "link",
+      "label": "Llama 2",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/publishers/meta/model-garden/llama-2-quantized",
+      "kind": "link",
+      "label": "Llama 2 (Quantized)",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/publishers/meta/model-garden/codellama-7b-hf",
+      "kind": "link",
+      "label": "Code Llama",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/publishers/minimaxai/model-garden/minimax-m2",
+      "kind": "link",
+      "label": "MiniMax-M2.5",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/publishers/mistral-ai/model-garden/mistral",
+      "kind": "link",
+      "label": "Mistral Self-host (7B & Nemo)",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/publishers/mistral-ai/model-garden/mixtral",
+      "kind": "link",
+      "label": "Mixtral",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/publishers/tiiuae/model-garden/falcon-instruct-7b-peft",
+      "kind": "link",
+      "label": "Falcon-instruct (PEFT)",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/publishers/microsoft/model-garden/phi4",
+      "kind": "link",
+      "label": "Phi-4",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/publishers/microsoft/model-garden/phi3",
+      "kind": "link",
+      "label": "Phi-3",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/publishers/qwen/model-garden/qwq",
+      "kind": "link",
+      "label": "QwQ",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/publishers/qwen/model-garden/qwen3-5",
+      "kind": "link",
+      "label": "Qwen3.5",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/publishers/qwen/model-garden/qwen3-next",
+      "kind": "link",
+      "label": "Qwen3-Next",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/publishers/qwen/model-garden/qwen2",
+      "kind": "link",
+      "label": "Qwen2",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/publishers/lmsys/model-garden/lmsys-vicuna-7b",
+      "kind": "link",
+      "label": "Vicuna",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/publishers/intfloat/model-garden/e5",
+      "kind": "link",
+      "label": "E5 Text Embedding",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/publishers/qwen/model-garden/qwen3-embedding",
+      "kind": "link",
+      "label": "Qwen3 Embedding",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/publishers/google/model-garden/embeddinggemma",
+      "kind": "link",
+      "label": "EmbeddingGemma",
+      "tag": "a"
+    },
+    {
+      "url": "https://huggingface.github.io/text-embeddings-inference/",
+      "kind": "link",
+      "label": "Text Embeddings Inference API",
+      "tag": "a"
+    },
+    {
+      "url": "https://huggingface.github.io/text-generation-inference/",
+      "kind": "link",
+      "label": "Text Generation Inference API",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/model-garden/use-models",
+      "kind": "link",
+      "label": "deploy the open model",
+      "tag": "a"
+    },
+    {
+      "url": "https://huggingface.co/models?other=text-embeddings-inference",
+      "kind": "link",
+      "label": "Text Embeddings Inference",
+      "tag": "a"
+    },
+    {
+      "url": "https://huggingface.co/models?other=text-generation-inference",
+      "kind": "link",
+      "label": "Text Generation Inference",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/model-garden",
+      "kind": "link",
+      "label": "Agent Platform Model Garden",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/deployable-hugging-face-model.png",
+      "kind": "image",
+      "label": "A green check circle appears if the Hugging Face model is deployable.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/vertex-ai/docs/predictions/create-public-endpoint",
+      "kind": "link",
+      "label": "shared public endpoint",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/gemini-enterprise-agent-platform/machine-learning/predictions/use-reservations",
+      "kind": "link",
+      "label": "Use reservations with inference",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/products",
+      "kind": "link",
+      "label": "Preview",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/hugging-face-notebook-deployment.png",
+      "kind": "image",
+      "label": "Open a notebook to deploy a Hugging Face model.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/gemini-enterprise-agent-platform/machine-learning/predictions/undeploy-model",
+      "kind": "link",
+      "label": "undeploy the model",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/time-travel",
+      "kind": "link",
+      "label": "Time travel",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/generate-text",
+      "kind": "link",
+      "label": "generating text using your data",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/generate-text-embedding",
+      "kind": "link",
+      "label": "generating text embeddings using your data",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/generate-text-tutorial-gemma",
+      "kind": "link",
+      "label": "generating text with Gemma",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/generate-text-embedding-tutorial-open-models",
+      "kind": "link",
+      "label": "generating text embeddings with an open model",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/generate-video-embedding",
+      "kind": "link",
+      "label": "generating video embeddings using your data",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/e2e-journey",
+      "kind": "link",
+      "label": "End-to-end user journey for each model",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/deployable-hugging-face-model.png",
+      "kind": "image",
+      "label": "A green check circle appears if the Hugging Face model is deployable.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/hugging-face-notebook-deployment.png",
+      "kind": "image",
+      "label": "Open a notebook to deploy a Hugging Face model.",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 27980
+}

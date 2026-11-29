@@ -1,0 +1,210 @@
+{
+  "source_url": "https://www.skills.google/paths/16/course_templates/54/documents/631456",
+  "rise_lesson_id": "rbqqzD2eRBcswMaS1gi0-lak-oHw4w03",
+  "rise_lesson_route": "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-DLAKES-I/V3.0/T-DLAKES-I/content/index.html#/lessons/rbqqzD2eRBcswMaS1gi0-lak-oHw4w03",
+  "lesson_title": "Introducing Lakehouse and external tables",
+  "block_count_initial": 16,
+  "blocks_visited": 16,
+  "controls_detected": 0,
+  "controls_safe": 0,
+  "controls_activated": 0,
+  "new_text_states": 0,
+  "screenshots_saved": 0,
+  "visible_image_references": 6,
+  "images_saved": 6,
+  "images_failed": 0,
+  "images_limit_reached": false,
+  "blocks": [
+    {
+      "block_id": "cmf41vwl905r207hd0zcg5fah",
+      "visible_initial_text_characters": 262,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf41vwl905r307hd7gnccm2o",
+      "visible_initial_text_characters": 0,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-DLAKES-I/V3.0/T-DLAKES-I/content/assets/Banner_plain_NOPROCESS_-01-9.png"
+      ]
+    },
+    {
+      "block_id": "cmf41vwl905r407hd3uqt2kiz",
+      "visible_initial_text_characters": 844,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf41vwl905r507hd76l2gltn",
+      "visible_initial_text_characters": 0,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-DLAKES-I/V3.0/T-DLAKES-I/content/assets/Banner_plain_NOPROCESS_%20[Recovered]-05-6.png"
+      ]
+    },
+    {
+      "block_id": "cmf41vwl905r707hdernrancu",
+      "visible_initial_text_characters": 361,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf41vwl905r807hd82ai4yxf",
+      "visible_initial_text_characters": 0,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-DLAKES-I/V3.0/T-DLAKES-I/content/assets/Banner_plain_NOPROCESS_-02-2.png"
+      ]
+    },
+    {
+      "block_id": "cmf41vwl905ra07hd67mgernh",
+      "visible_initial_text_characters": 364,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf41vw89003k07bj2hezchhb",
+      "visible_initial_text_characters": 0,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-DLAKES-I/V3.0/T-DLAKES-I/content/assets/Banner_plain_NOPROCESS_-03-5.png"
+      ]
+    },
+    {
+      "block_id": "cmf4f17ye01p207l586eu8u3m",
+      "visible_initial_text_characters": 39,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf4f35j1008a3j7dz56u5fwa",
+      "visible_initial_text_characters": 708,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf4f7p3x00s83j7dcibdhsil",
+      "visible_initial_text_characters": 0,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-DLAKES-I/V3.0/T-DLAKES-I/content/assets/Banner_plain_NOPROCESS_-04-5.png"
+      ]
+    },
+    {
+      "block_id": "cmf4fjo2s018k3j7d78z2zxz9",
+      "visible_initial_text_characters": 304,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf4fk0ti019b3j7d3zxihg1p",
+      "visible_initial_text_characters": 0,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf4fle2401a33j7d6fnjj98b",
+      "visible_initial_text_characters": 567,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf4f17re003808e8aakdde2s",
+      "visible_initial_text_characters": 0,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-DLAKES-I/V3.0/T-DLAKES-I/content/assets/Banner_plain_NOPROCESS_-01-8.png"
+      ]
+    },
+    {
+      "block_id": "cmf4fmv6201bf3j7dy1zf37qc",
+      "visible_initial_text_characters": 8,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    }
+  ],
+  "limitations": [],
+  "verified_full_coverage": false,
+  "note": "Verificación de ruta Rise y observaciones visibles, no garantía de cobertura exhaustiva."
+}

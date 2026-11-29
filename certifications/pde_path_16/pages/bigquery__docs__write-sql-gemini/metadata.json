@@ -1,0 +1,466 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/write-sql-gemini",
+  "title": "Write queries with Gemini assistance Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "How to use Gemini in BigQuery to generate, complete, and explain SQL queries.",
+  "extracted_at": "2026-11-04T02:00:45+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/gemini-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/write-sql-gemini",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/programmatic-analysis",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/gemini-set-up",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/access-control",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/schemas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/dataframes-quickstart",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/use-bigquery-dataframes",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/locations",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/gemini-locations",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/data-insights",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/gemini-overview",
+      "kind": "link",
+      "label": "How Gemini in BigQuery uses your data",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery?walkthrough_id=bigquery--write-sql-gemini&start_index=1",
+      "kind": "link",
+      "label": "Guide me",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/gemini/docs/discover/data-governance",
+      "kind": "link",
+      "label": "how Gemini for Google Cloud uses your data",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/products/",
+      "kind": "link",
+      "label": "Preview",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/write-sql-gemini",
+      "kind": "link",
+      "label": "Help improve suggestions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/programmatic-analysis",
+      "kind": "link",
+      "label": "notebooks and programmatic analysis tools",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/gemini-set-up",
+      "kind": "link",
+      "label": "Turn off Gemini in BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/cloud-assist/overview",
+      "kind": "link",
+      "label": "Gemini Cloud Assist",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/cloud-assist/set-up-gemini",
+      "kind": "link",
+      "label": "Set up Gemini Cloud Assist",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/colab/docs/gemini-in-colab/set-up-gemini",
+      "kind": "link",
+      "label": "Set up Gemini in Colab Enterprise for a project",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/granting-changing-revoking-access",
+      "kind": "link",
+      "label": "Revoke a single IAM role",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/projectselector2/home/dashboard",
+      "kind": "link",
+      "label": "Go to project selector",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery",
+      "kind": "link",
+      "label": "Go to BigQuery Studio",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/duet-ai-assistant-link.png",
+      "kind": "image",
+      "label": "Gemini button in the BigQuery toolbar.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/cloudaicompanion",
+      "kind": "link",
+      "label": "Gemini for Google Cloud User",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/creating-custom-roles",
+      "kind": "link",
+      "label": "custom roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-overview",
+      "kind": "link",
+      "label": "predefined roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/access-control",
+      "kind": "link",
+      "label": "Introduction to IAM",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/gemini/docs/discover/responsible-ai",
+      "kind": "link",
+      "label": "Gemini for Google Cloud and responsible AI",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/help-me-code.png",
+      "kind": "image",
+      "label": "SQL generation tool button in the BigQuery query editor.",
+      "tag": "img"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery?ws=!1m5!1m4!4m3!1sbigquery-public-data!2saustin_bikeshare!3sbikeshare_trips",
+      "kind": "link",
+      "label": "bigquery-public-data.austin_bikeshare.bikeshare_trips table",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/terms/service-terms",
+      "kind": "link",
+      "label": "Service Specific\n        Terms",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/cloud-assist/chat-panel",
+      "kind": "link",
+      "label": "Cloud Assist panel",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/gemini-spark.png",
+      "kind": "image",
+      "label": "Gemini button in the BigQuery toolbar.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/schemas",
+      "kind": "link",
+      "label": "Column descriptions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/gemini/images/gemini-assistant-link-disabled.png",
+      "kind": "image",
+      "label": "SQL assistant link in BigQuery query editor.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/gemini-bq-editor.png",
+      "kind": "image",
+      "label": "Gemini icon highlighted near the selected text in the BigQuery query editor.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/navigate-sql-suggestions.png",
+      "kind": "image",
+      "label": "Navigation buttons for SQL suggestions.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/gemini-explain.png",
+      "kind": "image",
+      "label": "The Explain this query icon and text highlighted in the\nBigQuery query editor.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/dataframes-quickstart",
+      "kind": "link",
+      "label": "BigQuery DataFrames",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/use-bigquery-dataframes",
+      "kind": "link",
+      "label": "BigQuery DataFrames permissions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/explorer-tab.png",
+      "kind": "image",
+      "label": "Highlighted button for the Explorer pane.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/dataproc-metastore/docs/data-catalog-sync",
+      "kind": "link",
+      "label": "Data Catalog sync",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/datacatalog",
+      "kind": "link",
+      "label": "DataCatalog.Viewer role",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/service-usage/docs/enable-disable",
+      "kind": "link",
+      "label": "Disabling services",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/trusted-tester/gemini-for-google-cloud-preview",
+      "kind": "link",
+      "label": "Gemini\nfor Google Cloud Trusted Tester Program",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/terms/data-processing-addendum",
+      "kind": "link",
+      "label": "Customer Data",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/locations",
+      "kind": "link",
+      "label": "BigQuery locations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/gemini-locations",
+      "kind": "link",
+      "label": "Where Gemini\nin BigQuery processes your data",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/products/gemini/pricing",
+      "kind": "link",
+      "label": "Gemini in BigQuery pricing overview",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/gemini/docs/overview",
+      "kind": "link",
+      "label": "Gemini for Google Cloud overview",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/data-insights",
+      "kind": "link",
+      "label": "explore your data by generating data insights",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Google+Symbols",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/duet-ai-assistant-link.png",
+      "kind": "image",
+      "label": "Gemini button in the BigQuery toolbar.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/help-me-code.png",
+      "kind": "image",
+      "label": "SQL generation tool button in the BigQuery query editor.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/gemini-spark.png",
+      "kind": "image",
+      "label": "Gemini button in the BigQuery toolbar.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/gemini/images/gemini-assistant-link-disabled.png",
+      "kind": "image",
+      "label": "SQL assistant link in BigQuery query editor.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/gemini-bq-editor.png",
+      "kind": "image",
+      "label": "Gemini icon highlighted near the selected text in the BigQuery query editor.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/navigate-sql-suggestions.png",
+      "kind": "image",
+      "label": "Navigation buttons for SQL suggestions.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/gemini-explain.png",
+      "kind": "image",
+      "label": "The Explain this query icon and text highlighted in the\nBigQuery query editor.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/explorer-tab.png",
+      "kind": "image",
+      "label": "Highlighted button for the Explorer pane.",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 34481
+}

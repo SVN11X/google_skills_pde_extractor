@@ -1,0 +1,252 @@
+{
+  "language": "en",
+  "language_probability": 0.999502420425415,
+  "segments": [
+    {
+      "text": "Hey there!",
+      "start": 0.16,
+      "duration": 1.0,
+      "avg_logprob": -0.1324,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "My name is Omar Ismail, a Solutions Developer at Google Cloud.",
+      "start": 1.16,
+      "duration": 4.52,
+      "avg_logprob": -0.1324,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "In this module, we learn how to troubleshoot and debug Dataflow pipelines.",
+      "start": 5.68,
+      "duration": 7.41,
+      "avg_logprob": -0.1324,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "We will begin by looking at the general troubleshooting workflow for Dataflow.",
+      "start": 13.09,
+      "duration": 5.2,
+      "avg_logprob": -0.1324,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "The general troubleshooting workflow involves two steps.",
+      "start": 18.29,
+      "duration": 3.56,
+      "avg_logprob": -0.1324,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "First, checking for errors in the job, and second, looking for anomalies in the Job Metrics",
+      "start": 21.85,
+      "duration": 6.0,
+      "avg_logprob": -0.1324,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "tab.",
+      "start": 27.85,
+      "duration": 1.0,
+      "avg_logprob": -0.1324,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "Let us begin by looking at how to check for errors in a job.",
+      "start": 28.85,
+      "duration": 4.58,
+      "avg_logprob": -0.0649,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "The most common first step is to look in the Dataflow jobs page and notice the status of",
+      "start": 33.43,
+      "duration": 4.72,
+      "avg_logprob": -0.0649,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "the job in question.",
+      "start": 38.15,
+      "duration": 2.02,
+      "avg_logprob": -0.0649,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "If the job is in the failed state, we can then click into the job and dive deeper into",
+      "start": 40.17,
+      "duration": 4.92,
+      "avg_logprob": -0.0649,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "the root cause.",
+      "start": 45.09,
+      "duration": 1.56,
+      "avg_logprob": -0.0649,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "It is also important to note that not all problematic jobs will be in a failed state.",
+      "start": 46.65,
+      "duration": 4.98,
+      "avg_logprob": -0.0649,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "It is possible that certain problematic jobs are still in the running state.",
+      "start": 51.63,
+      "duration": 4.86,
+      "avg_logprob": -0.0649,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "In the job graph view page, the most common place to look for errors is the error notification",
+      "start": 56.49,
+      "duration": 5.2,
+      "avg_logprob": -0.0986,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "above the job graph.",
+      "start": 61.69,
+      "duration": 2.28,
+      "avg_logprob": -0.0986,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "If the job failed then, you will also see the individual step in the job graph that",
+      "start": 63.97,
+      "duration": 4.64,
+      "avg_logprob": -0.0986,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "failed.",
+      "start": 68.61,
+      "duration": 1.74,
+      "avg_logprob": -0.0986,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "More detailed error messages can be found by expanding the logs section as shown below.",
+      "start": 70.35,
+      "duration": 5.7,
+      "avg_logprob": -0.0986,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "Click the open icon to view the full logs in Cloud Logging.",
+      "start": 76.05,
+      "duration": 4.76,
+      "avg_logprob": -0.0986,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "Job logging provides a simple UI to filter and search for logs within the job.",
+      "start": 80.81,
+      "duration": 6.12,
+      "avg_logprob": -0.0911,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "The next part of this section involves looking for anomalies in the job using the Job Metrics",
+      "start": 86.93,
+      "duration": 4.48,
+      "avg_logprob": -0.0911,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "tab.",
+      "start": 91.41,
+      "duration": 1.08,
+      "avg_logprob": -0.0911,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "Data freshness and system latency are good indicators of the performance of a streaming",
+      "start": 92.49,
+      "duration": 4.12,
+      "avg_logprob": -0.0911,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "data flow job.",
+      "start": 96.61,
+      "duration": 2.04,
+      "avg_logprob": -0.0911,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "Increasing data freshness indicates that the pipeline workers are unable to keep up with",
+      "start": 98.65,
+      "duration": 3.92,
+      "avg_logprob": -0.0911,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "the data being ingested into the pipeline.",
+      "start": 102.57,
+      "duration": 3.72,
+      "avg_logprob": -0.0911,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "system latency indicates that a certain work item within the pipeline is taking a long",
+      "start": 106.29,
+      "duration": 5.14,
+      "avg_logprob": -0.0751,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "time to get processed.",
+      "start": 111.43,
+      "duration": 1.9,
+      "avg_logprob": -0.0751,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "For all dataflow jobs, the CPU utilization graph is a good indicator of the parallelism",
+      "start": 113.33,
+      "duration": 5.3,
+      "avg_logprob": -0.0751,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "in a job and can also indicate if a job is CPU bound.",
+      "start": 118.63,
+      "duration": 3.92,
+      "avg_logprob": -0.0751,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "The latter half of the CPU graph shown here is a good example of limited parallelism in",
+      "start": 122.55,
+      "duration": 5.24,
+      "avg_logprob": -0.0751,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "a pipeline where only one or few workers have a high CPU utilization, with others close",
+      "start": 127.79,
+      "duration": 5.66,
+      "avg_logprob": -0.0751,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "to zero.",
+      "start": 133.45,
+      "duration": 0.62,
+      "avg_logprob": -0.4369,
+      "no_speech_prob": 0.0782
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

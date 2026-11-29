@@ -1,0 +1,78 @@
+[0.0s] Finally, we discuss Secret Manager.
+[3.9s] To authenticate with other services and applications, many applications require credentials such
+[9.0s] as API keys, passwords, or certificates.
+[13.1s] These credentials must be stored securely.
+[16.0s] Developers often think about storing the credentials in flat files.
+[19.5s] Access becomes incredibly easy, but security can be difficult.
+[23.4s] Not everyone should be able to see this information, so you'd have to use the file operating
+[27.4s] system to restrict access.
+[29.4s] However, using flat files can lead to secrets being scattered across your organization's
+[34.4s] cloud and on-premises infrastructure.
+[37.4s] Secret Manager provides a secure and convenient way to store sensitive information.
+[42.2s] You can store, manage, and access secrets as binary blobs or text strings.
+[47.7s] Only users and applications with the appropriate permissions can access the secret.
+[51.9s] Keeping all of your secrets in a single place and using IAM to determine who has access
+[57.1s] Simplify secure management of your secrets.
+[60.0s] Now we take a quick look
+[61.6s] at some of the features of Secret Manager.
+[64.1s] The name of a secret stored in Secret Manager is global,
+[67.3s] but the secret data can optionally be stored
+[69.5s] in a specified region.
+[71.2s] Secrets can be versioned.
+[73.0s] Each version can have different secret data.
+[76.1s] There is no limit on the number of versions
+[78.0s] that can be stored.
+[79.3s] Versions cannot be modified, but they can be deleted.
+[82.7s] Service Manager also follows
+[84.5s] the principle of least privilege.
+[86.6s] Secrets are created at the project level,
+[88.8s] and only project owners start with permission
+[91.1s] to create and access secrets within the project.
+[94.7s] Other roles must be explicitly granted IAM permissions
+[97.8s] to access secrets.
+[99.3s] When cloud audit logs are enabled,
+[101.6s] every interaction with Secret Manager,
+[103.5s] including reads and updates, generates an audit entry.
+[107.3s] This auditing lets you verify
+[109.3s] that only the appropriate users and apps
+[111.5s] are accessing your secrets.
+[113.3s] Secret Manager manages server-side encryption keys
+[116.0s] on your behalf by using the same hardened key management
+[119.6s] systems used for Google's own encrypted data.
+[122.9s] Secret Manager also integrates with Cloud Key Management
+[125.6s] Service, or Cloud KMS.
+[127.7s] You can have Cloud KMS encrypt the version for a secret
+[130.7s] before storing it.
+[131.9s] After retrieving the version, Cloud KMS
+[134.2s] will also be needed to decrypt it.
+[137.0s] Next, we look at how Secret Manager works.
+[139.7s] First, we create a secret.
+[142.3s] You can use the Google Cloud Console, the G Cloud CLI,
+[145.4s] or code to create the secret.
+[147.8s] In this example, we create the secret
+[149.4s] by using a gcloud command.
+[151.5s] The command shown here creates a secret named my secret.
+[155.2s] The data file parameter takes the secret
+[157.3s] from standard input, passed in using the piped echo command.
+[162.1s] The replication policy is set to automatic,
+[164.7s] which lets the secret payload be stored in any region.
+[168.7s] A replication policy of user managed
+[171.3s] lets you specify the regions where
+[172.8s] the secret might be stored.
+[174.6s] You can also retrieve secrets using the Google Cloud
+[176.8s] console, the G Cloud CLI, or code.
+[180.6s] In this example, we use Python code to retrieve the secret.
+[184.5s] The secret manager Python SDK can
+[186.6s] be used to create, update, delete, or access secrets.
+[191.7s] The first step is to import the secret manager library
+[194.7s] and create a client.
+[196.8s] Secrets are accessed by resource name,
+[199.3s] which includes the project ID, the ID or name of the secret,
+[203.2s] and the version you want to access.
+[206.0s] Versions are ordinal numbers, one, two, three, and so on.
+[210.7s] You can also use the keyword latest
+[213.0s] to access the latest version for the secret.
+[216.7s] Retrieving the secret is as easy as passing the name
+[219.4s] to the library function and decoding the payload.
+[222.4s] This process provides a secure method
+[224.7s] for using sensitive data within your applications.

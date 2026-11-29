@@ -1,0 +1,2352 @@
+{
+  "url": "https://cloud.google.com/pubsub/docs/samples",
+  "title": "All Pub/Sub code samples  |  Google Cloud Documentation",
+  "description": "",
+  "extracted_at": "2026-11-04T13:29:57+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-quickstart-create-topic?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-create-topic?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-list-schema-revisions?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-optimistic-subscribe?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-publish-avro-records?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-delete-subscription?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-list-schema-revisions?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-rollback-schema?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-delete-topic?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-resume-publish-with-ordering-keys?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-create-subscription-with-exactly-once-delivery?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-create-topic-with-aws-msk-ingestion?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-update-reservation?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-commit-avro-schema?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-subscriber-sync-pull-with-lease?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-publish-avro-records?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-quickstart-publisher?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-publish-with-error-handler?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-publisher-retry-settings?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-test-topic-permissions?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-use-emulator?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-get-subscription?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-set-subscription-policy?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-publisher-with-compression?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-get-schema-revision?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-dead-letter-delivery-attempt?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-to-gcs?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-create-pubsub-export-subscription?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-create-reservation?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-list-schemas?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-quickstart-publisher?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-subscribe-avro-records-with-revisions?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-set-topic-policy?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-publish-with-ordering-keys?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-dead-letter-remove?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-update-topic-type?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-create-proto-schema?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-create-topic-with-kinesis-ingestion?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-list-topics?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-publisher-with-compression?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-publisher-concurrency-control?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-publish-with-error-handler?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-update-topic-schema?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-publish-custom-attributes?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-list-topics?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-publish-ordering-key?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-spark-streaming-from-pubsublite?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-publish-otel-tracing?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-create-subscription-with-exactly-once-delivery?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-publisher-flow-control?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-create-topic?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-test-subscription-permissions?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-subscriber-sync-pull?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-create-cloud-storage-subscription?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-dead-letter-create-subscription?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-delete-schema-revision?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-subscriber-concurrency-control?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-subscriber-flow-settings?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-list-reservations?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-detach-subscription?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-subscribe-otel-tracing?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-create-topic-with-schema-revisions?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-quickstart-create-topic?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-publish-with-ordering-keys?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-quickstart-subscriber?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-update-topic?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-commit-proto-schema?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-spring-cloud-stream-input-binder?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-subscriber-concurrency-control?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-create-topic?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-enable-subscription-ordering?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-create-avro-schema?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-update-topic-type?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-quickstart-publisher?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-subscribe-avro-records?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-kafka-consumer?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-get-schema?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-enable-subscription-ordering?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-delete-schema-revision?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-commit-avro-schema?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-to-gcs?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-create-subscription?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-commit-proto-schema?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-get-topic-policy?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-spark-streaming-to-pubsublite?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-create-pull-subscription?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-create-subscription-with-filter?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-seek-subscription?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-publish-custom-attributes?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-get-schema-revision?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-list-topics?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-create-topic-with-schema?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-delete-topic?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-list-subscriptions-in-topic?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-subscriber-async-pull?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-subscribe-avro-records?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-subscriber-exactly-once?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-detach-subscription?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-delete-schema?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-get-subscription-policy?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-create-push-subscription?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-create-topic-with-schema?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-delete-schema?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-create-pull-subscription?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-publish-hedging-settings?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-list-subscriptions?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-quickstart-subscriber?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-list-subscriptions-in-project?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-create-cloud-storage-subscription?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-subscriber-sync-pull?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-subscriber-error-listener?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-publisher-batch-settings?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-create-bigquery-subscription?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-get-topic?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-create-push-subscription?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-subscriber-async-pull-custom-attributes?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-get-schema?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-subscriber-async-pull-custom-attributes?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-subscriber-exactly-once?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-publish-custom-attributes?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-set-subscription-policy?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-subscribe-otel-tracing?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-create-proto-schema?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-publish-otel-tracing?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-get-subscription-policy?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-dead-letter-delivery-attempt?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-create-topic-with-kinesis-ingestion?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-delete-reservation?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-get-topic-policy?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-create-topic-with-cloud-storage-ingestion?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-list-topic-subscriptions?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-quickstart-subscriber?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-create-subscription-with-filter?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-subscribe-proto-messages?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-resume-publish-with-ordering-keys?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-rollback-schema?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-publisher-concurrency-control?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-subscriber-error-listener?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-publisher-retry-settings?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-update-subscription?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-update-topic-schema?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-list-subscriptions?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-delete-subscription?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-set-topic-policy?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-publish-proto-messages?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-create-unwrapped-push-subscription?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-create-bigquery-subscription?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-dead-letter-remove?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-list-schemas?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-test-topic-permissions?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-publisher-batch-settings?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-publisher-flow-control?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-create-topic-with-cloud-storage-ingestion?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-update-push-configuration?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-dead-letter-update-subscription?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-dead-letter-create-subscription?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-publish-batch?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-list-topic-subscriptions?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-create-topic-with-confluent-cloud-ingestion?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-create-topic-with-azure-event-hubs-ingestion?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-get-reservation?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-delete-subscription?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-publish-proto-messages?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-kafka-producer?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-subscribe-proto-messages?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-delete-topic?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-subscriber-async-pull?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-create-unwrapped-push-subscription?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-test-subscription-permissions?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-subscriber-flow-settings?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-create-topic-with-schema-revisions?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-subscribe-avro-records-with-revisions?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-update-push-configuration?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-dead-letter-update-subscription?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-create-avro-schema?hl=en",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/docs/samples",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs",
+      "kind": "link",
+      "label": "Pub/Sub",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples",
+      "kind": "link",
+      "label": "Samples",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-quickstart-create-topic?hl=en",
+      "kind": "link",
+      "label": " - Create topic quickstart",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-create-topic?hl=en",
+      "kind": "link",
+      "label": " - Create topic",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-list-schema-revisions?hl=en",
+      "kind": "link",
+      "label": " - List the revisions for a schema",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-optimistic-subscribe?hl=en",
+      "kind": "link",
+      "label": " - Optimistically subscribe without creating a subscription first",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-publish-avro-records?hl=en",
+      "kind": "link",
+      "label": " - Publish messages of Avro schema type",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-delete-subscription?hl=en",
+      "kind": "link",
+      "label": " - Delete Lite subscription",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-list-schema-revisions?hl=en",
+      "kind": "link",
+      "label": " - v1 List the revisions for a schema (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-rollback-schema?hl=en",
+      "kind": "link",
+      "label": " - v1 Rollback to a schema revision (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-delete-topic?hl=en",
+      "kind": "link",
+      "label": " - Delete topic",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-resume-publish-with-ordering-keys?hl=en",
+      "kind": "link",
+      "label": " - v1 Resume publishing with ordering keys (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-create-subscription-with-exactly-once-delivery?hl=en",
+      "kind": "link",
+      "label": " - Create subscription with exactly once delivery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-create-topic-with-aws-msk-ingestion?hl=en",
+      "kind": "link",
+      "label": " - Create topic with AWS MSK ingestion",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-update-reservation?hl=en",
+      "kind": "link",
+      "label": " - Update Lite Reservation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-commit-avro-schema?hl=en",
+      "kind": "link",
+      "label": " - v1 Commit a revision for an Avro schema (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-subscriber-sync-pull-with-lease?hl=en",
+      "kind": "link",
+      "label": " - Subscribe with synchronous pull and lease management",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-publish-avro-records?hl=en",
+      "kind": "link",
+      "label": " - v1 Publish messages of Avro schema type (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-quickstart-publisher?hl=en",
+      "kind": "link",
+      "label": " - Publish quickstart",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-publish-with-error-handler?hl=en",
+      "kind": "link",
+      "label": " - v1 Publish with error handling (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-publisher-retry-settings?hl=en",
+      "kind": "link",
+      "label": " - v1 Publish with retry settings (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-test-topic-permissions?hl=en",
+      "kind": "link",
+      "label": " - Test permissions for topic",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-use-emulator?hl=en",
+      "kind": "link",
+      "label": " - Use emulator",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-get-subscription?hl=en",
+      "kind": "link",
+      "label": " - Get Lite subscription",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-set-subscription-policy?hl=en",
+      "kind": "link",
+      "label": " - Set subscription policy",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-publisher-with-compression?hl=en",
+      "kind": "link",
+      "label": " - v1 Publish messages with compression rate (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-get-schema-revision?hl=en",
+      "kind": "link",
+      "label": " - v1 Get a schema revision (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-dead-letter-delivery-attempt?hl=en",
+      "kind": "link",
+      "label": " - Receive messages with delivery attempts",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-to-gcs?hl=en",
+      "kind": "link",
+      "label": " - Stream Pub/Sub Lite to Cloud Storage using Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-create-pubsub-export-subscription?hl=en",
+      "kind": "link",
+      "label": " - Create a Lite subscription that writes messages to a Pub/Sub topic",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-create-reservation?hl=en",
+      "kind": "link",
+      "label": " - Create Lite Reservation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-list-schemas?hl=en",
+      "kind": "link",
+      "label": " - List schemas",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-quickstart-publisher?hl=en",
+      "kind": "link",
+      "label": " - v1 Publish quickstart (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-subscribe-avro-records-with-revisions?hl=en",
+      "kind": "link",
+      "label": " - Receive messages that could be for different schema revisions",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-set-topic-policy?hl=en",
+      "kind": "link",
+      "label": " - v1 Set topic policy (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-publish-with-ordering-keys?hl=en",
+      "kind": "link",
+      "label": " - Publish with ordering keys",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-dead-letter-remove?hl=en",
+      "kind": "link",
+      "label": " - v1 Remove dead letter policy on subscription (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-update-topic-type?hl=en",
+      "kind": "link",
+      "label": " - Change the type of a topic",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-create-proto-schema?hl=en",
+      "kind": "link",
+      "label": " - Create Proto-typed schema",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-create-topic-with-kinesis-ingestion?hl=en",
+      "kind": "link",
+      "label": " - Create a topic that ingests messages from Kinesis",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-list-topics?hl=en",
+      "kind": "link",
+      "label": " - List topics in project",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-publisher-with-compression?hl=en",
+      "kind": "link",
+      "label": " - Publish messages with compression rate",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-publisher-concurrency-control?hl=en",
+      "kind": "link",
+      "label": " - v1 Publish with concurrency control (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-publish-with-error-handler?hl=en",
+      "kind": "link",
+      "label": " - Publish with error handling",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-update-topic-schema?hl=en",
+      "kind": "link",
+      "label": " - v1 Update the topic schema (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-publish-custom-attributes?hl=en",
+      "kind": "link",
+      "label": " - Publish with custom attributes",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-list-topics?hl=en",
+      "kind": "link",
+      "label": " - v1 List topics in project (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-publish-ordering-key?hl=en",
+      "kind": "link",
+      "label": " - Publish with ordering keys",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-spark-streaming-from-pubsublite?hl=en",
+      "kind": "link",
+      "label": " - Read from Pub/Sub Lite from Spark (streaming)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-publish-otel-tracing?hl=en",
+      "kind": "link",
+      "label": " - Publish a message with OpenTelemetry tracing enabled",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-create-subscription-with-exactly-once-delivery?hl=en",
+      "kind": "link",
+      "label": " - v1 Create subscription with exactly once delivery (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-publisher-flow-control?hl=en",
+      "kind": "link",
+      "label": " - v1 Publish messages with flow control settings (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-create-topic?hl=en",
+      "kind": "link",
+      "label": " - v1 Create topic (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-test-subscription-permissions?hl=en",
+      "kind": "link",
+      "label": " - Test permissions for subscription",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-subscriber-sync-pull?hl=en",
+      "kind": "link",
+      "label": " - Subscribe with synchronous pull",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-create-cloud-storage-subscription?hl=en",
+      "kind": "link",
+      "label": " - Create a Cloud Storage subscription",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-dead-letter-create-subscription?hl=en",
+      "kind": "link",
+      "label": " - v1 Create subscription with dead letter policy (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-delete-schema-revision?hl=en",
+      "kind": "link",
+      "label": " - Delete a revision from a schema",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-subscriber-concurrency-control?hl=en",
+      "kind": "link",
+      "label": " - v1 Subscribe with concurrency control (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-subscriber-flow-settings?hl=en",
+      "kind": "link",
+      "label": " - Subscribe with flow control",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-list-reservations?hl=en",
+      "kind": "link",
+      "label": " - List Lite Reservations",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-detach-subscription?hl=en",
+      "kind": "link",
+      "label": " - v1 Detach subscription from topic (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-subscribe-otel-tracing?hl=en",
+      "kind": "link",
+      "label": " - v1 Create a subscriber application with OpenTelemetry enabled (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-create-topic-with-schema-revisions?hl=en",
+      "kind": "link",
+      "label": " - Edit a topic to associate a schema",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-quickstart-create-topic?hl=en",
+      "kind": "link",
+      "label": " - v1 Create topic quickstart (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-publish-with-ordering-keys?hl=en",
+      "kind": "link",
+      "label": " - v1 Publish with ordering keys (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-quickstart-subscriber?hl=en",
+      "kind": "link",
+      "label": " - v1 Subscribe quickstart (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-update-topic?hl=en",
+      "kind": "link",
+      "label": " - Update Lite topic",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-commit-proto-schema?hl=en",
+      "kind": "link",
+      "label": " - Commit a revision for a Protocol Buffer schema",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-spring-cloud-stream-input-binder?hl=en",
+      "kind": "link",
+      "label": " - Receive messages in Spring Cloud Stream applications",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-subscriber-concurrency-control?hl=en",
+      "kind": "link",
+      "label": " - Subscribe with concurrency control",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-create-topic?hl=en",
+      "kind": "link",
+      "label": " - Create Lite topic",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-enable-subscription-ordering?hl=en",
+      "kind": "link",
+      "label": " - v1 Enable ordering on subscription (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-create-avro-schema?hl=en",
+      "kind": "link",
+      "label": " - v1 Create Avro-typed schema (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-update-topic-type?hl=en",
+      "kind": "link",
+      "label": " - v1 Change the type of a topic (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-quickstart-publisher?hl=en",
+      "kind": "link",
+      "label": " - Publish",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-subscribe-avro-records?hl=en",
+      "kind": "link",
+      "label": " - Receive messages of Avro schema type",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-kafka-consumer?hl=en",
+      "kind": "link",
+      "label": " - Receive messages in Apache Kafka",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-get-schema?hl=en",
+      "kind": "link",
+      "label": " - v1 Get schema (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-enable-subscription-ordering?hl=en",
+      "kind": "link",
+      "label": " - Enable ordering on subscription",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-delete-schema-revision?hl=en",
+      "kind": "link",
+      "label": " - v1 Delete a revision from a schema (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-commit-avro-schema?hl=en",
+      "kind": "link",
+      "label": " - Commit a revision for an Avro schema",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-to-gcs?hl=en",
+      "kind": "link",
+      "label": " - Pub/Sub to Cloud Storage using Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-create-subscription?hl=en",
+      "kind": "link",
+      "label": " - Create Lite subscription",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-commit-proto-schema?hl=en",
+      "kind": "link",
+      "label": " - v1 Commit a revision for a Protocol Buffer schema (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-get-topic-policy?hl=en",
+      "kind": "link",
+      "label": " - v1 Get topic policy (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-spark-streaming-to-pubsublite?hl=en",
+      "kind": "link",
+      "label": " - Write to Pub/Sub Lite from Spark (streaming)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-create-pull-subscription?hl=en",
+      "kind": "link",
+      "label": " - v1 Create pull subscription (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-create-subscription-with-filter?hl=en",
+      "kind": "link",
+      "label": " - Create subscription with filter",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-seek-subscription?hl=en",
+      "kind": "link",
+      "label": " - Seek to a location in a Pub/Sub Lite subscription",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-publish-custom-attributes?hl=en",
+      "kind": "link",
+      "label": " - v1 Publish with custom attributes (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-get-schema-revision?hl=en",
+      "kind": "link",
+      "label": " - Get a schema revision",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-list-topics?hl=en",
+      "kind": "link",
+      "label": " - List Lite topics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-create-topic-with-schema?hl=en",
+      "kind": "link",
+      "label": " - Create a schema when you create a topic",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-delete-topic?hl=en",
+      "kind": "link",
+      "label": " - v1 Delete topic (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-list-subscriptions-in-topic?hl=en",
+      "kind": "link",
+      "label": " - List Lite subscriptions in topic",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-subscriber-async-pull?hl=en",
+      "kind": "link",
+      "label": " - Subscribe with asynchronous pull",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-subscribe-avro-records?hl=en",
+      "kind": "link",
+      "label": " - v1 Receive messages of Avro schema type (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-subscriber-exactly-once?hl=en",
+      "kind": "link",
+      "label": " - v1 Subscribe with exactly once delivery (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-detach-subscription?hl=en",
+      "kind": "link",
+      "label": " - Detach subscription from topic",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-delete-schema?hl=en",
+      "kind": "link",
+      "label": " - v1 Delete schema (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-get-subscription-policy?hl=en",
+      "kind": "link",
+      "label": " - Get subscription policy",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-create-push-subscription?hl=en",
+      "kind": "link",
+      "label": " - Create push subscription",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-create-topic-with-schema?hl=en",
+      "kind": "link",
+      "label": " - v1 Create a schema when you create a topic (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-delete-schema?hl=en",
+      "kind": "link",
+      "label": " - Delete schema",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-create-pull-subscription?hl=en",
+      "kind": "link",
+      "label": " - Create pull subscription",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-publish-hedging-settings?hl=en",
+      "kind": "link",
+      "label": " - Publish with hedging settings",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-list-subscriptions?hl=en",
+      "kind": "link",
+      "label": " - v1 List subscriptions in project (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-quickstart-subscriber?hl=en",
+      "kind": "link",
+      "label": " - Subscribe quickstart",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-list-subscriptions-in-project?hl=en",
+      "kind": "link",
+      "label": " - List Lite subscriptions in project",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-create-cloud-storage-subscription?hl=en",
+      "kind": "link",
+      "label": " - v1 Create a Cloud Storage subscription (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-subscriber-sync-pull?hl=en",
+      "kind": "link",
+      "label": " - v1 Subscribe with synchronous pull (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-subscriber-error-listener?hl=en",
+      "kind": "link",
+      "label": " - Subscribe with error listener",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-publisher-batch-settings?hl=en",
+      "kind": "link",
+      "label": " - v1 Publish with batching settings (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-create-bigquery-subscription?hl=en",
+      "kind": "link",
+      "label": " - Create a BigQuery subscription",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-get-topic?hl=en",
+      "kind": "link",
+      "label": " - Get Lite topic",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-create-push-subscription?hl=en",
+      "kind": "link",
+      "label": " - v1 Create push subscription (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-subscriber-async-pull-custom-attributes?hl=en",
+      "kind": "link",
+      "label": " - Subscribe with custom attributes",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-get-schema?hl=en",
+      "kind": "link",
+      "label": " - Get schema",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-subscriber-async-pull-custom-attributes?hl=en",
+      "kind": "link",
+      "label": " - v1 Subscribe with custom attributes (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-subscriber-exactly-once?hl=en",
+      "kind": "link",
+      "label": " - Subscribe with exactly once delivery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-publish-custom-attributes?hl=en",
+      "kind": "link",
+      "label": " - Publish with custom attributes",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-set-subscription-policy?hl=en",
+      "kind": "link",
+      "label": " - v1 Set subscription policy (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-subscribe-otel-tracing?hl=en",
+      "kind": "link",
+      "label": " - Create a subscriber application with OpenTelemetry enabled",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-create-proto-schema?hl=en",
+      "kind": "link",
+      "label": " - v1 Create Proto-typed schema (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-publish-otel-tracing?hl=en",
+      "kind": "link",
+      "label": " - v1 Publish a message with OpenTelemetry tracing enabled (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-get-subscription-policy?hl=en",
+      "kind": "link",
+      "label": " - v1 Get subscription policy (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-dead-letter-delivery-attempt?hl=en",
+      "kind": "link",
+      "label": " - v1 Receive messages with delivery attempts (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-create-topic-with-kinesis-ingestion?hl=en",
+      "kind": "link",
+      "label": " - v1 Create a topic that ingest messages with Kinesis (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-delete-reservation?hl=en",
+      "kind": "link",
+      "label": " - Delete Lite Reservation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-get-topic-policy?hl=en",
+      "kind": "link",
+      "label": " - Get topic policy",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-create-topic-with-cloud-storage-ingestion?hl=en",
+      "kind": "link",
+      "label": " - Create topic with Cloud Storage ingestion",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-list-topic-subscriptions?hl=en",
+      "kind": "link",
+      "label": " - List subscriptions in topic",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-quickstart-subscriber?hl=en",
+      "kind": "link",
+      "label": " - Subscribe",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-create-subscription-with-filter?hl=en",
+      "kind": "link",
+      "label": " - v1 Create subscription with filter (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-subscribe-proto-messages?hl=en",
+      "kind": "link",
+      "label": " - v1 Receive messages of Proto schema type (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-resume-publish-with-ordering-keys?hl=en",
+      "kind": "link",
+      "label": " - Resume publishing with ordering keys",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-rollback-schema?hl=en",
+      "kind": "link",
+      "label": " - Rollback to a schema revision",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-publisher-concurrency-control?hl=en",
+      "kind": "link",
+      "label": " - Publish with concurrency control",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-subscriber-error-listener?hl=en",
+      "kind": "link",
+      "label": " - v1 Subscribe with error listener (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-publisher-retry-settings?hl=en",
+      "kind": "link",
+      "label": " - Publish with retry settings",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-update-subscription?hl=en",
+      "kind": "link",
+      "label": " - Update Lite subscription",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-update-topic-schema?hl=en",
+      "kind": "link",
+      "label": " - Update the topic schema",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-list-subscriptions?hl=en",
+      "kind": "link",
+      "label": " - List subscriptions in project",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-delete-subscription?hl=en",
+      "kind": "link",
+      "label": " - v1 Delete subscription (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-set-topic-policy?hl=en",
+      "kind": "link",
+      "label": " - Set topic policy",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-publish-proto-messages?hl=en",
+      "kind": "link",
+      "label": " - Publish messages of protobuf schema type",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-create-unwrapped-push-subscription?hl=en",
+      "kind": "link",
+      "label": " - Create a push subscription with payload unwrapping enabled.",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-create-bigquery-subscription?hl=en",
+      "kind": "link",
+      "label": " - v1 Create a BigQuery subscription (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-dead-letter-remove?hl=en",
+      "kind": "link",
+      "label": " - Remove `DeadLetterPolicy` on subscription",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-list-schemas?hl=en",
+      "kind": "link",
+      "label": " - v1 List schemas (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-test-topic-permissions?hl=en",
+      "kind": "link",
+      "label": " - v1 Test permissions for topic (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-publisher-batch-settings?hl=en",
+      "kind": "link",
+      "label": " - Publish with batching settings",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-publisher-flow-control?hl=en",
+      "kind": "link",
+      "label": " - Publish messages with flow control settings",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-create-topic-with-cloud-storage-ingestion?hl=en",
+      "kind": "link",
+      "label": " - v1 Create topic with Cloud Storage ingestion (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-update-push-configuration?hl=en",
+      "kind": "link",
+      "label": " - v1 Update subscription push configuration (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-dead-letter-update-subscription?hl=en",
+      "kind": "link",
+      "label": " - Update `DeadLetterPolicy` on subscription",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-dead-letter-create-subscription?hl=en",
+      "kind": "link",
+      "label": " - Create subscription with `DeadLetterPolicy`",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-publish-batch?hl=en",
+      "kind": "link",
+      "label": " - Publish with batch settings",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-list-topic-subscriptions?hl=en",
+      "kind": "link",
+      "label": " - v1 List subscriptions in topic (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-create-topic-with-confluent-cloud-ingestion?hl=en",
+      "kind": "link",
+      "label": " - Create topic with Confluent Cloud ingestion",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-create-topic-with-azure-event-hubs-ingestion?hl=en",
+      "kind": "link",
+      "label": " - Create topic with Azure Event Hubs ingestion",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-get-reservation?hl=en",
+      "kind": "link",
+      "label": " - Get Lite Reservation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-delete-subscription?hl=en",
+      "kind": "link",
+      "label": " - Delete subscription",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-publish-proto-messages?hl=en",
+      "kind": "link",
+      "label": " - v1 Publish messages of protobuf schema type (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-kafka-producer?hl=en",
+      "kind": "link",
+      "label": " - Publish messages from Apache Kafka",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-subscribe-proto-messages?hl=en",
+      "kind": "link",
+      "label": " - Receive messages of Proto schema type",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/lite/docs/samples/pubsublite-delete-topic?hl=en",
+      "kind": "link",
+      "label": " - Delete Lite topic",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-subscriber-async-pull?hl=en",
+      "kind": "link",
+      "label": " - v1 Subscribe with asynchronous pull (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-create-unwrapped-push-subscription?hl=en",
+      "kind": "link",
+      "label": " - v1 Create a push subscription with payload unwrapping enabled (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-test-subscription-permissions?hl=en",
+      "kind": "link",
+      "label": " - v1 Test permissions for subscription (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-subscriber-flow-settings?hl=en",
+      "kind": "link",
+      "label": " - v1 Subscribe with flow control (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-create-topic-with-schema-revisions?hl=en",
+      "kind": "link",
+      "label": " - v1 Create and associate a schema when you create a topic (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-subscribe-avro-records-with-revisions?hl=en",
+      "kind": "link",
+      "label": " - v1 Receive messages that could be for different schema revisions (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-update-push-configuration?hl=en",
+      "kind": "link",
+      "label": " - Update subscription",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-old-version-dead-letter-update-subscription?hl=en",
+      "kind": "link",
+      "label": " - v1 Update dead letter policy on subscription (DEPRECATED)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/samples/pubsub-create-avro-schema?hl=en",
+      "kind": "link",
+      "label": " - Create Avro-typed schema",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/docs/samples",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "text_length": 24639
+}

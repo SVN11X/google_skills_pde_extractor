@@ -1,0 +1,42 @@
+{
+  "language": "en",
+  "language_probability": 0.9992783665657043,
+  "segments": [
+    {
+      "text": "In this lab, storing application data in Firestore and Cloud Storage,",
+      "start": 0.08,
+      "duration": 4.16,
+      "avg_logprob": -0.1135,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "you create a bookshelf application written in Python.",
+      "start": 4.24,
+      "duration": 2.72,
+      "avg_logprob": -0.1135,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "You update the application to use cloud client libraries to store book data in a Firestore",
+      "start": 7.52,
+      "duration": 4.96,
+      "avg_logprob": -0.1135,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "database. You also use cloud client libraries to upload book cover images to a cloud storage bucket.",
+      "start": 12.48,
+      "duration": 17.36,
+      "avg_logprob": -0.1135,
+      "no_speech_prob": 0.0025
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

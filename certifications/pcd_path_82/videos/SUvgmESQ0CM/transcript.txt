@@ -1,0 +1,11 @@
+[0.4s] This is an optional lab that teaches you how to connect Cloud Run functions to resources in a VPC network.
+[7.4s] In this lab, you create a serverless VPC access connector to connect Cloud Run functions to a memory store for Redis instance and to a VM instance in your VPC network.
+[19.4s] Memory store is a fully managed in-memory data store service for Redis and Memcached on Google Cloud.
+[26.3s] You first create a memory store instance for Redis.
+[30.4s] next you create a serverless vpc access connector a connector enables your cloud
+[35.6s] run functions to connect to resources in a vpc network then you write and deploy an event driven
+[41.8s] function that receives a message from a pub sub topic and using the connector stores the message
+[48.1s] data in the memory store for redis datastore you also write an http function to fetch the message
+[54.7s] data from the Redis data store using the connector and return the data in an HTTP response.
+[61.8s] You then create a VM with a simple web server in your network and write an HTTP function
+[66.6s] to access the web server using the serverless VPC access connector.

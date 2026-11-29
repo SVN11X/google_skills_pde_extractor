@@ -1,0 +1,454 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-generate-text",
+  "title": "The AI. GENERATE_ TEXT function Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Generate text and analyze unstructured data with the BigQuery ML`AI.GENERATE_TEXT` function and Gemini Enterprise Agent Platform models.",
+  "extracted_at": "2026-11-04T13:31:59+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/quotas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/tables-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/object-table-introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-remote-model",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-remote-model-open",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/work-with-objectref",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/objectref_functions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/string_functions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/locations",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/quotas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/control-genai-costs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/iterate-generate-text-calls",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/generate-text-tutorial",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/generate-text",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/tune-evaluate",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/generative-ai-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/ai-application-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/e2e-journey-genai",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/quotas",
+      "kind": "link",
+      "label": "Reference",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/tables-intro",
+      "kind": "link",
+      "label": "standard tables",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/object-table-introduction",
+      "kind": "link",
+      "label": "object table",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-remote-model",
+      "kind": "link",
+      "label": "The CREATE MODEL statement for remote models over LLMs",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/models",
+      "kind": "link",
+      "label": "preview",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/partner-models/use-claude",
+      "kind": "link",
+      "label": "Anthropic Claude models",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/partner-models/mistral",
+      "kind": "link",
+      "label": "Mistral AI models",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/partner-models/llama",
+      "kind": "link",
+      "label": "Llama models",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-remote-model-open",
+      "kind": "link",
+      "label": "Remote models over supported open models",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/prompts/introduction-prompt-design",
+      "kind": "link",
+      "label": "Introduction to prompting",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/gemini-enterprise-agent-platform/models/capabilities/design-multimodal-prompts",
+      "kind": "link",
+      "label": "Design multimodal prompts",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/work-with-objectref",
+      "kind": "link",
+      "label": "ObjectRef",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/objectref_functions",
+      "kind": "link",
+      "label": "OBJ.MAKE_REF function",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/gemini",
+      "kind": "link",
+      "label": "mimeType parameter",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/models/gemini/2-5-flash",
+      "kind": "link",
+      "label": "technical specifications",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/thinking",
+      "kind": "link",
+      "label": "thinking process",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/string_functions",
+      "kind": "link",
+      "label": "CONCAT",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax",
+      "kind": "link",
+      "label": "LIMIT\n  and OFFSET clause",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/grounding/overview",
+      "kind": "link",
+      "label": "Grounding\n  with Google Search",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/multimodal/configure-safety-attributes",
+      "kind": "link",
+      "label": "Restricted",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/dynamic-shared-quota",
+      "kind": "link",
+      "label": "dynamic shared\n    quota (DSQ)",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/reference/rest/v1/projects.locations.endpoints/generateContent",
+      "kind": "link",
+      "label": "generateContent request body",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/multimodal/configure-safety-filters",
+      "kind": "link",
+      "label": "blocking threshold",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/context-cache/context-cache-overview",
+      "kind": "link",
+      "label": "context caching",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/provisioned-throughput/overview",
+      "kind": "link",
+      "label": "Agent Platform Provisioned Throughput",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/provisioned-throughput/supported-models",
+      "kind": "link",
+      "label": "supported Gemini model",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/provisioned-throughput/measure-provisioned-throughput",
+      "kind": "link",
+      "label": "calculate your Provisioned Throughput requirements",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/provisioned-throughput/purchase-provisioned-throughput",
+      "kind": "link",
+      "label": "purchase Provisioned Throughput",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/vertex-ai/provisioned-throughput",
+      "kind": "link",
+      "label": "Orders",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/locations",
+      "kind": "link",
+      "label": "region or multi-region",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/locations",
+      "kind": "link",
+      "label": "Google Cloud partner model endpoint locations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/quotas",
+      "kind": "link",
+      "label": "Generative AI functions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/control-genai-costs",
+      "kind": "link",
+      "label": "Control costs with token quotas",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/bigquery-ml-utils/tree/master/sql_scripts/remote_inference",
+      "kind": "link",
+      "label": "BigQuery remote inference SQL scripts",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/dataform-co/dataform-bqml",
+      "kind": "link",
+      "label": "BigQuery remote inference pipeline Dataform package",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/iterate-generate-text-calls",
+      "kind": "link",
+      "label": "Handle quota errors by calling AI.GENERATE_TEXT iteratively",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/generate-text-tutorial",
+      "kind": "link",
+      "label": "a tutorial on generating text using a public dataset",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/generate-text",
+      "kind": "link",
+      "label": "generate text",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/tune-evaluate",
+      "kind": "link",
+      "label": "generate text",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/generative-ai-overview",
+      "kind": "link",
+      "label": "Generative AI overview",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/ai-application-overview",
+      "kind": "link",
+      "label": "AI application overview",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/e2e-journey-genai",
+      "kind": "link",
+      "label": "End-to-end user journeys for generative AI models",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "text_length": 46101
+}

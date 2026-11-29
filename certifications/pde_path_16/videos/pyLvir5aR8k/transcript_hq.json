@@ -1,0 +1,420 @@
+{
+  "language": "en",
+  "language_probability": 0.9998286962509155,
+  "segments": [
+    {
+      "text": "With support for procedural language, BigQuery allows the execution of multiple SQL statements in sequence with shared state.",
+      "start": 1.84,
+      "duration": 7.0,
+      "avg_logprob": -0.0911,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "This enables the automation of tasks like table creation, implementation of complex logic using constructs like if and while,",
+      "start": 8.84,
+      "duration": 8.0,
+      "avg_logprob": -0.0911,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "and the use of transactions for data integrity.",
+      "start": 16.84,
+      "duration": 3.0,
+      "avg_logprob": -0.0911,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "You can also declare variables and reference system variables within your procedural code.",
+      "start": 19.84,
+      "duration": 5.0,
+      "avg_logprob": -0.0911,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "BigQuery supports user-defined functions, or UDS, for custom data transformations using SQL or JavaScript.",
+      "start": 24.84,
+      "duration": 7.0,
+      "avg_logprob": -0.1321,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "These UDS can be persistent or temporary, and it is recommended to use SQL UDS when possible.",
+      "start": 31.84,
+      "duration": 7.0,
+      "avg_logprob": -0.1321,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "JavaScript UDS offer the flexibility to use external libraries, and community-contributed UDS are available for reuse.",
+      "start": 38.84,
+      "duration": 8.0,
+      "avg_logprob": -0.1321,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "Stored procedures are precompiled SQL statement collections,",
+      "start": 46.84,
+      "duration": 4.0,
+      "avg_logprob": -0.1321,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "streamlining database operations by encapsulating complex logic for enhanced performance and maintainability.",
+      "start": 50.84,
+      "duration": 6.5,
+      "avg_logprob": -0.1276,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "Benefits include reusability, parameterization for flexible input, and transaction handling.",
+      "start": 57.34,
+      "duration": 6.4,
+      "avg_logprob": -0.1276,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "Stored procedures are called from applications or within SQL scripts, promoting modular design.",
+      "start": 63.74,
+      "duration": 6.1,
+      "avg_logprob": -0.1276,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "BigQuery supports running stored procedures for Apache Spark.",
+      "start": 69.84,
+      "duration": 3.54,
+      "avg_logprob": -0.1276,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "Apache Spark stored procedures on BigQuery can be defined in the BigQuery PySpark editor",
+      "start": 73.38,
+      "duration": 5.42,
+      "avg_logprob": -0.1276,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "or using the create procedure statement with Python, Java,",
+      "start": 78.8,
+      "duration": 3.42,
+      "avg_logprob": -0.1381,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "or Scala code.",
+      "start": 82.22,
+      "duration": 1.86,
+      "avg_logprob": -0.1381,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "The code can be stored in a cloud storage file",
+      "start": 84.08,
+      "duration": 2.32,
+      "avg_logprob": -0.1381,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "or defined inline within the BigQuery SQL editor.",
+      "start": 86.4,
+      "duration": 4.54,
+      "avg_logprob": -0.1381,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "Remote functions extend BigQuery's capabilities",
+      "start": 90.94,
+      "duration": 2.74,
+      "avg_logprob": -0.1381,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "by integrating with Cloud Run functions.",
+      "start": 93.68,
+      "duration": 2.36,
+      "avg_logprob": -0.1381,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "This enables complex data transformations",
+      "start": 96.04,
+      "duration": 2.28,
+      "avg_logprob": -0.1381,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "using Python code.",
+      "start": 98.32,
+      "duration": 1.74,
+      "avg_logprob": -0.1381,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "You define a remote function in BigQuery,",
+      "start": 100.06,
+      "duration": 2.4,
+      "avg_logprob": -0.1381,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "specifying the connection and endpoint to your Cloud Run",
+      "start": 102.46,
+      "duration": 2.72,
+      "avg_logprob": -0.1381,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "function.",
+      "start": 105.18,
+      "duration": 1.12,
+      "avg_logprob": -0.1381,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "This function can then be called directly",
+      "start": 106.3,
+      "duration": 1.92,
+      "avg_logprob": -0.1381,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "within your SQL queries, similar to a UDF,",
+      "start": 108.22,
+      "duration": 3.18,
+      "avg_logprob": -0.1109,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "allowing for seamless integration of custom logic.",
+      "start": 111.4,
+      "duration": 3.3,
+      "avg_logprob": -0.1109,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "The example here shows a Python function",
+      "start": 114.7,
+      "duration": 1.96,
+      "avg_logprob": -0.1109,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "that gets a list of signed URLs pointing to cloud storage",
+      "start": 116.66,
+      "duration": 2.96,
+      "avg_logprob": -0.1109,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "objects and returns the length for these objects.",
+      "start": 119.62,
+      "duration": 3.36,
+      "avg_logprob": -0.1109,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "In BigQuery, we just need to register the function.",
+      "start": 122.98,
+      "duration": 3.06,
+      "avg_logprob": -0.1109,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "We call it object length.",
+      "start": 126.04,
+      "duration": 1.44,
+      "avg_logprob": -0.1109,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "Then we can use it as is in SQL.",
+      "start": 127.48,
+      "duration": 3.64,
+      "avg_logprob": -0.1109,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "Jupyter notebooks coupled with BigQuery data frames",
+      "start": 131.12,
+      "duration": 2.84,
+      "avg_logprob": -0.1109,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "facilitate efficient data exploration and transformation.",
+      "start": 133.96,
+      "duration": 4.04,
+      "avg_logprob": -0.1109,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "This integration emphasizes the ability to handle large data",
+      "start": 138.0,
+      "duration": 3.06,
+      "avg_logprob": -0.1063,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "sets that exceed runtime memory, perform complex data",
+      "start": 141.06,
+      "duration": 3.48,
+      "avg_logprob": -0.1063,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "manipulations using SQL or Python,",
+      "start": 144.54,
+      "duration": 2.72,
+      "avg_logprob": -0.1063,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "and schedule notebook executions.",
+      "start": 147.26,
+      "duration": 2.3,
+      "avg_logprob": -0.1063,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "The seamless integration of BigQuery data frames",
+      "start": 149.56,
+      "duration": 2.6,
+      "avg_logprob": -0.1063,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "and popular visualization libraries",
+      "start": 152.16,
+      "duration": 1.98,
+      "avg_logprob": -0.1063,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "further stringlines the entire process.",
+      "start": 154.14,
+      "duration": 3.58,
+      "avg_logprob": -0.1063,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "BigQuery offers the option to save and schedule",
+      "start": 157.72,
+      "duration": 2.36,
+      "avg_logprob": -0.1063,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "queries for repeated use.",
+      "start": 160.08,
+      "duration": 1.8,
+      "avg_logprob": -0.1063,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "You can save queries, manage versions,",
+      "start": 161.88,
+      "duration": 1.92,
+      "avg_logprob": -0.1063,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "and share them with others.",
+      "start": 163.8,
+      "duration": 1.5,
+      "avg_logprob": -0.1063,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "Scheduling allows you to automate query execution",
+      "start": 165.3,
+      "duration": 2.44,
+      "avg_logprob": -0.1063,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "by setting frequency, start and end times, and result",
+      "start": 167.74,
+      "duration": 3.22,
+      "avg_logprob": -0.1027,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "destinations.",
+      "start": 170.96,
+      "duration": 1.28,
+      "avg_logprob": -0.1027,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "Dataform is recommended for more complex SQL workflows.",
+      "start": 172.24,
+      "duration": 5.46,
+      "avg_logprob": -0.1027,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "Often there are needs to perform additional tasks",
+      "start": 177.7,
+      "duration": 2.28,
+      "avg_logprob": -0.1027,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "after a scheduled query is executed in BigQuery.",
+      "start": 179.98,
+      "duration": 3.24,
+      "avg_logprob": -0.1027,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "These include tasks such as triggering subsequent SQL",
+      "start": 183.22,
+      "duration": 2.78,
+      "avg_logprob": -0.1027,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "scripts, running data quality tests on the output,",
+      "start": 186.0,
+      "duration": 3.1,
+      "avg_logprob": -0.1027,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "or configuring security measures.",
+      "start": 189.1,
+      "duration": 2.22,
+      "avg_logprob": -0.1027,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "In an ideal situation, these actions",
+      "start": 191.32,
+      "duration": 2.12,
+      "avg_logprob": -0.1027,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "can be automated, ensuring data pipelines remain",
+      "start": 193.44,
+      "duration": 2.72,
+      "avg_logprob": -0.1027,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "efficient and reliable.",
+      "start": 196.16,
+      "duration": 1.24,
+      "avg_logprob": -0.4946,
+      "no_speech_prob": 0.0165
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

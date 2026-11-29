@@ -1,0 +1,33 @@
+[0.0s] Hi there, my name is David Sabate-Tinter and I work as Outbound Product Manager for Data Analytics at Google Cloud.
+[7.0s] In this module, I'm going to introduce BIM Schemas and also provide some code examples.
+[12.0s] This module about Schemas is part of the Dataflow Developing Pipelines course.
+[18.0s] Let's start introducing Schemas before we look at some examples.
+[22.0s] A peak collection must consist of elements of the same type.
+[26.0s] For example, it could consist of many JSON objects or of other available object types like byte string,
+[34.0s] also known as plaintext, afro, or protocol buffer.
+[39.0s] To BIM, these collections of types are blobs that are passed between transforms.
+[45.0s] However, to support distributed processing, BIM needs to be able to encode each individual element,
+[51.0s] for example, as a byte string, so elements can be read and passed around to distributed workers.
+[58.0s] Common BIM sources can produce JSON, afro, protobuf, or database raw objects.
+[66.0s] All of these types have well-defined structures, structures that can often be determined by examining the type.
+[73.0s] Even within an SDK pipeline, simple Java pojos or equivalent structures in other languages
+[81.0s] are often used as intermediate types.
+[85.0s] These also have a clear structure that you can infer by applying a custom coder and inspecting the class.
+[93.0s] As we have seen in our previous slide, the types of records being processed typically have an op-use structure.
+[100.0s] By understanding the structure of a pipeline's records, we can provide much more concise APIs for data processing.
+[109.0s] And, actually, database folks have known this since the 70s using schemas.
+[116.0s] Schemas to the rescue.
+[118.0s] Most structure records share some common characteristics which can be represented as schemas.
+[126.0s] They can be subdivided into separate name fields and values.
+[131.0s] Fields usually have string names, but sometimes, as in the case of indexed tuples, have numerical indices instead.
+[141.0s] There is a finite list of primitive types that a field can have.
+[146.0s] These often match primitive types in most programming languages, int, long, string, and so on.
+[154.0s] Often, a field type can be marked as optional, sometimes referred to as nullable or required.
+[162.0s] Often records have a nested structure.
+[165.0s] A nested structure occurs when a field itself has fields, so the type of the field itself has a schema.
+[173.0s] These structure records have some commonly featured array or map type fields.
+[179.0s] Now, in order to take advantage of a schemas, your P-collection must have a schema attached to it.
+[186.0s] Often, the source itself will attach a schema to the P-collection.
+[190.0s] For example, when using Avro.io to read Avro files, the source can automatically infer a beam schema from the Avro schema and attach that to the Beam P-collection.
+[202.0s] However, not all sources produce schemas.
+[206.0s] In addition, beam pipelines often have intermediate stages and types, and those also can benefit from the expressiveness of schemas.

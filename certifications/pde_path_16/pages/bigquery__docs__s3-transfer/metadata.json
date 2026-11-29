@@ -1,0 +1,618 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/s3-transfer",
+  "title": "Load Amazon S3 data into BigQuery Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Schedule recurring data transfers from Amazon Simple Storage Service (Amazon S3) into BigQuery by using the BigQuery Data Transfer Service.",
+  "extracted_at": "2026-11-04T12:36:55+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/quotas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/dts-introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/s3-transfer-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/omni-introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/loading-data-cloud-storage-csv",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/loading-data-cloud-storage-json",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/nested-repeated",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/enable-transfer-service",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/datasets",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/s3-transfer-parameters",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/iceberg-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/transfer-run-notifications",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/customer-managed-encryption",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/working-with-transfers",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/Job",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-types",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/use-service-accounts",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/s3-transfer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/datatransfer/rest/v1/projects.locations.transferConfigs/create",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/datatransfer/rest/v1/projects.locations.transferConfigs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/quickstarts/quickstart-client-libraries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/authentication",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/transfer-troubleshooting",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/load-data-using-cross-cloud-transfer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/quotas",
+      "kind": "link",
+      "label": "Reference",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/dts-introduction",
+      "kind": "link",
+      "label": "Introduction to BigQuery Data Transfer Service",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/s3-transfer-intro",
+      "kind": "link",
+      "label": "Amazon Simple Storage Service (Amazon S3)",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/omni-introduction",
+      "kind": "link",
+      "label": "BigQuery Omni locations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/loading-data-cloud-storage-csv",
+      "kind": "link",
+      "label": "CSV options",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/loading-data-cloud-storage-json",
+      "kind": "link",
+      "label": "JSON limitations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/nested-repeated",
+      "kind": "link",
+      "label": "Limitations on nested and repeated data",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage-transfer/docs/source-amazon-s3",
+      "kind": "link",
+      "label": "Supported regions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/enable-transfer-service",
+      "kind": "link",
+      "label": "Grant bigquery.admin access",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/datasets",
+      "kind": "link",
+      "label": "Create a BigQuery dataset",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/tables",
+      "kind": "link",
+      "label": "table naming rules",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/s3-transfer-parameters",
+      "kind": "link",
+      "label": "parameters",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/iceberg-tables",
+      "kind": "link",
+      "label": "create Iceberg managed table",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.aws.amazon.com/general/latest/gr/managing-aws-access-keys.html",
+      "kind": "link",
+      "label": "AWS documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/transfer-run-notifications",
+      "kind": "link",
+      "label": "notifications",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/customer-managed-encryption",
+      "kind": "link",
+      "label": "project default keys",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/bigquery",
+      "kind": "link",
+      "label": "BigQuery Admin",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/granting-changing-revoking-access",
+      "kind": "link",
+      "label": "Manage access to projects, folders, and organizations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/creating-custom-roles",
+      "kind": "link",
+      "label": "custom roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-overview",
+      "kind": "link",
+      "label": "predefined roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_manage.html",
+      "kind": "link",
+      "label": "AmazonS3ReadOnlyAccess",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery/transfers",
+      "kind": "link",
+      "label": "Go to Data transfers",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/s3-transfer-source.png",
+      "kind": "image",
+      "label": "Transfer source",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/transfer-name.png",
+      "kind": "image",
+      "label": "Transfer name",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/working-with-transfers",
+      "kind": "link",
+      "label": "Working with transfers",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/transfer-dataset.png",
+      "kind": "image",
+      "label": "Transfer dataset",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/Job",
+      "kind": "link",
+      "label": "JobConfigurationLoad",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/s3-source-details.png",
+      "kind": "image",
+      "label": "S3 source details",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-types",
+      "kind": "link",
+      "label": "BIGNUMERIC",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/transfer-options-all-format.png",
+      "kind": "image",
+      "label": "Transfer options all format",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/ignore-unknowns.png",
+      "kind": "image",
+      "label": "Ignore unknown values",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/csv-options.png",
+      "kind": "image",
+      "label": "CSV options",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/service-account-overview",
+      "kind": "link",
+      "label": "service account",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/use-service-accounts",
+      "kind": "link",
+      "label": "Use service accounts",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/workforce-identity-federation",
+      "kind": "link",
+      "label": "federated identity",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/principals-overview",
+      "kind": "link",
+      "label": "Google Account",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/s3-transfer",
+      "kind": "link",
+      "label": "required permissions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/overview",
+      "kind": "link",
+      "label": "topic",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/datatransfer/rest/v1/projects.locations.transferConfigs/create",
+      "kind": "link",
+      "label": "projects.locations.transferConfigs.create",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/datatransfer/rest/v1/projects.locations.transferConfigs",
+      "kind": "link",
+      "label": "TransferConfig",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/quickstarts/quickstart-client-libraries",
+      "kind": "link",
+      "label": "BigQuery quickstart using\n            client libraries",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/overview",
+      "kind": "link",
+      "label": "BigQuery Java API\n    reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/authentication",
+      "kind": "link",
+      "label": "Set up authentication for client libraries",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/gax/latest/com.google.api.gax.rpc.ApiException.html",
+      "kind": "link",
+      "label": "ApiException",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquerydatatransfer/latest/com.google.cloud.bigquery.datatransfer.v1.CreateTransferConfigRequest.html",
+      "kind": "link",
+      "label": "CreateTransferConfigRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquerydatatransfer/latest/com.google.cloud.bigquery.datatransfer.v1.DataTransferServiceClient.html",
+      "kind": "link",
+      "label": "DataTransferServiceClient",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquerydatatransfer/latest/com.google.cloud.bigquery.datatransfer.v1.ProjectName.html",
+      "kind": "link",
+      "label": "toString",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquerydatatransfer/latest/com.google.cloud.bigquery.datatransfer.v1.TransferConfig.html",
+      "kind": "link",
+      "label": "getName",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/protobuf/latest/com.google.protobuf.Struct.html",
+      "kind": "link",
+      "label": "Struct",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/protobuf/latest/com.google.protobuf.Value.html",
+      "kind": "link",
+      "label": "Value",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/protobuf/latest/com.google.protobuf.Struct.Builder.html",
+      "kind": "link",
+      "label": "putAllFields",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/kms/docs/cmek",
+      "kind": "link",
+      "label": "customer-managed encryption keys (CMEKs)",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/transfer-troubleshooting",
+      "kind": "link",
+      "label": "Amazon S3 transfer issues",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/load-data-using-cross-cloud-transfer",
+      "kind": "link",
+      "label": "load data with BigQuery Omni operations",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/s3-transfer-source.png",
+      "kind": "image",
+      "label": "Transfer source",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/transfer-name.png",
+      "kind": "image",
+      "label": "Transfer name",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/transfer-dataset.png",
+      "kind": "image",
+      "label": "Transfer dataset",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/s3-source-details.png",
+      "kind": "image",
+      "label": "S3 source details",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/transfer-options-all-format.png",
+      "kind": "image",
+      "label": "Transfer options all format",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/ignore-unknowns.png",
+      "kind": "image",
+      "label": "Ignore unknown values",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/csv-options.png",
+      "kind": "image",
+      "label": "CSV options",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 20892
+}

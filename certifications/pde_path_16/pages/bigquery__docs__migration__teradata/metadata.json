@@ -1,0 +1,552 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/migration/teradata",
+  "title": "Migrate schema and data from Teradata Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Provides step-by-step instructions for using BigQuery Data Transfer Service to migrate schema and data from Teradata to BigQuery.",
+  "extracted_at": "2026-11-04T12:38:46+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/quotas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/docs/authentication/external/externally-sourced-credentials",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/datasets",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/migration/teradata-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/docs/authentication/set-up-adc-local-dev-environment",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/use-service-accounts",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/transfer-run-notifications",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/bq-cli-reference",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/datatransfer/rest/v1/projects.locations.transferConfigs/create",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/datatransfer/rest/v1/projects.locations.transferConfigs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/quickstarts/quickstart-client-libraries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/authentication",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/views-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-types",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/migration/teradata",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/release-notes",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/migration/teradata-tutorial",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/dts-introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/batch-sql-translator",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/quotas",
+      "kind": "link",
+      "label": "Reference",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/freetrial",
+      "kind": "link",
+      "label": "create an account",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/granting-changing-revoking-access",
+      "kind": "link",
+      "label": "Learn how to grant\n      roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/projectselector2/home/dashboard",
+      "kind": "link",
+      "label": "Go to project selector",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/billing/docs/how-to/verify-billing-enabled",
+      "kind": "link",
+      "label": "Verify that billing is enabled for your Google Cloud project",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/apis/enableflow?apiid=bigquery.googleapis.com,bigquerydatatransfer.googleapis.com,storage-component.googleapis.com,pubsub.googleapis.com",
+      "kind": "link",
+      "label": "Enable the APIs",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/projectselector/iam-admin/serviceaccounts/create?supportedpurview=project",
+      "kind": "link",
+      "label": "Go to Create service account",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/best-practices-for-managing-service-account-keys",
+      "kind": "link",
+      "label": "Best practices for managing service account keys",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/resource-manager/docs/secure-by-default-organizations",
+      "kind": "link",
+      "label": "Managing secure-by-default organization resources",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/docs/authentication/external/externally-sourced-credentials",
+      "kind": "link",
+      "label": "Security requirements for externally sourced credentials",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/creating-custom-roles",
+      "kind": "link",
+      "label": "custom role",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/datasets",
+      "kind": "link",
+      "label": "Create a BigQuery dataset",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/creating-buckets",
+      "kind": "link",
+      "label": "Create a Cloud Storage bucket",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/migration/teradata-overview",
+      "kind": "link",
+      "label": "Extraction method",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.teradata.com/r/Teradata-Parallel-Transporter-Reference/July-2017/Teradata-PT-Utility-Commands/Command-Syntax/tbuild",
+      "kind": "link",
+      "label": "tbuild",
+      "tag": "a"
+    },
+    {
+      "url": "https://downloads.teradata.com/download/connectivity/jdbc-driver",
+      "kind": "link",
+      "label": "Download",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/docs/authentication/set-up-adc-local-dev-environment",
+      "kind": "link",
+      "label": "Set the environment variable GOOGLE_APPLICATION_CREDENTIALS",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vpc-service-controls/docs/ingress-egress-rules",
+      "kind": "link",
+      "label": "egress rule",
+      "tag": "a"
+    },
+    {
+      "url": "https://storage.googleapis.com/data_transfer_agent/latest/mirroring-agent.jar",
+      "kind": "link",
+      "label": "Download the migration agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/keys-create-delete",
+      "kind": "link",
+      "label": "created a service account key",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery",
+      "kind": "link",
+      "label": "Go to the BigQuery page",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/teradata-migration-general-console.png",
+      "kind": "image",
+      "label": "New Teradata migration general.",
+      "tag": "img"
+    },
+    {
+      "url": "https://github.com/google/re2/wiki/Syntax",
+      "kind": "link",
+      "label": "re2 library",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/products/",
+      "kind": "link",
+      "label": "Preview",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/service-account-overview",
+      "kind": "link",
+      "label": "service account",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/use-service-accounts",
+      "kind": "link",
+      "label": "Use service accounts",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/workforce-identity-federation",
+      "kind": "link",
+      "label": "federated identity",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/principals-overview",
+      "kind": "link",
+      "label": "Google Account",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/transfer-run-notifications",
+      "kind": "link",
+      "label": "BigQuery Data Transfer Service notifications",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/overview",
+      "kind": "link",
+      "label": "topic",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/bq-cli-reference",
+      "kind": "link",
+      "label": "bq mk",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/datatransfer/rest/v1/projects.locations.transferConfigs/create",
+      "kind": "link",
+      "label": "projects.locations.transferConfigs.create",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/datatransfer/rest/v1/projects.locations.transferConfigs",
+      "kind": "link",
+      "label": "TransferConfig",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/quickstarts/quickstart-client-libraries",
+      "kind": "link",
+      "label": "BigQuery quickstart using\n            client libraries",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/java/docs/reference/google-cloud-bigquery/latest/overview",
+      "kind": "link",
+      "label": "BigQuery Java API\n    reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/authentication",
+      "kind": "link",
+      "label": "Set up authentication for client libraries",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/gax/latest/com.google.api.gax.rpc.ApiException.html",
+      "kind": "link",
+      "label": "ApiException",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquerydatatransfer/latest/com.google.cloud.bigquery.datatransfer.v1.CreateTransferConfigRequest.html",
+      "kind": "link",
+      "label": "CreateTransferConfigRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquerydatatransfer/latest/com.google.cloud.bigquery.datatransfer.v1.DataTransferServiceClient.html",
+      "kind": "link",
+      "label": "DataTransferServiceClient",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquerydatatransfer/latest/com.google.cloud.bigquery.datatransfer.v1.ProjectName.html",
+      "kind": "link",
+      "label": "toString",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-bigquerydatatransfer/latest/com.google.cloud.bigquery.datatransfer.v1.TransferConfig.html",
+      "kind": "link",
+      "label": "getName",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/protobuf/latest/com.google.protobuf.Struct.html",
+      "kind": "link",
+      "label": "Struct",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/protobuf/latest/com.google.protobuf.Value.html",
+      "kind": "link",
+      "label": "Value",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/protobuf/latest/com.google.protobuf.Struct.Builder.html",
+      "kind": "link",
+      "label": "putAllFields",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/secret-manager",
+      "kind": "link",
+      "label": "SecretManager",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/views-intro",
+      "kind": "link",
+      "label": "BigQuery Views",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.teradata.com/r/tRbhWsU75TDpkqzyEZReyA/2gbczYmS%7EPRXRVKD0Dngtg",
+      "kind": "link",
+      "label": "disadvantages of NoSpool",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-types",
+      "kind": "link",
+      "label": "TIMESTAMP",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/migration/teradata",
+      "kind": "link",
+      "label": "credentials file",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/access-control/using-iam-permissions",
+      "kind": "link",
+      "label": "IAM roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/teradata-migration-status.png",
+      "kind": "image",
+      "label": "Migration status",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/release-notes",
+      "kind": "link",
+      "label": "release notes",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/migration/teradata-tutorial",
+      "kind": "link",
+      "label": "test migration",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/dts-introduction",
+      "kind": "link",
+      "label": "BigQuery Data Transfer Service",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/batch-sql-translator",
+      "kind": "link",
+      "label": "Batch SQL translation",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/teradata-migration-general-console.png",
+      "kind": "image",
+      "label": "New Teradata migration general.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/teradata-migration-status.png",
+      "kind": "image",
+      "label": "Migration status",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 50329
+}

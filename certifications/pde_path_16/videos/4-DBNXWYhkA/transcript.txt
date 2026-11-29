@@ -1,0 +1,216 @@
+[0.0s] SPEAKER: Dataform is
+a serverless framework
+[2.8s] that simplifies the
+development and management
+[5.4s] of ELT pipelines using SQL.
+[10.0s] Dataform enables data
+transformation within BigQuery,
+[13.8s] ensuring data quality and
+providing documentation.
+[17.2s] This approach
+streamlines the process
+[19.3s] of moving data
+from source systems
+[21.2s] to production
+tables in BigQuery,
+[23.5s] making operations more
+efficient and manageable.
+[28.0s] Dataform streamlines data
+operations in BigQuery
+[31.4s] by unifying transformation,
+assertion, and automation.
+[35.6s] Without Dataform, tasks like
+defining tables, managing code,
+[40.1s] testing data quality,
+and scheduling pipelines
+[42.9s] would be time-consuming
+and prone to errors.
+[45.7s] They could also involve multiple
+tools and manual processes.
+[49.7s] Dataform simplifies these
+tasks within BigQuery,
+[52.9s] improving efficiency
+and data reliability.
+[57.4s] Dataform and BigQuery
+work together
+[59.9s] to manage SQL workflows.
+[62.0s] With Dataform, developers
+create and compile SQL workflows
+[65.8s] using SQL and JavaScript.
+[68.2s] Dataform then performs
+real time compilation,
+[71.2s] including dependency
+checks and error handling.
+[74.1s] Finally, the compiled
+SQL workflows
+[76.4s] are executed within BigQuery,
+enabling SQL transformations
+[80.1s] and materialization
+either on demand
+[82.7s] or through scheduled runs.
+[86.0s] Development using
+Dataform utilizes
+[88.4s] workspaces containing
+default files and folders.
+[91.9s] Key folders include
+"definitions" for sqlx files,
+[95.5s] and "includes" for
+JavaScript files.
+[98.5s] The .gitignore file is used
+for managing Git commits.
+[102.8s] Developers may also
+use package.json
+[105.8s] and package-lock.json
+for handling JavaScript
+[108.8s] dependencies.
+[110.4s] The workflow_settings.yaml
+file stores project compilation
+[114.4s] settings, and custom files like
+README.md can also be added.
+[121.0s] The sqlx file structure
+provides a clear framework
+[124.3s] for organizing SQL code
+and associated tasks.
+[128.0s] It begins with a config block
+for metadata and data quality
+[131.6s] tests, followed by a js block
+to define reusable JavaScript
+[135.8s] functions.
+[137.0s] The pre_operations block
+handles SQL statements
+[139.9s] executed before the main SQL
+body, which defines the core SQL
+[144.0s] logic.
+[145.1s] Finally, the
+post_operations block
+[147.3s] contains SQL statements to be
+run after the main execution,
+[151.0s] ensuring a structured
+and efficient workflow.
+[155.5s] Sqlx development
+streamlines SQL code
+[158.7s] by replacing repetitive patterns
+with concise definitions.
+[162.8s] The code example demonstrates
+how a complex case statement
+[166.2s] for categorizing
+countries can be replaced
+[168.7s] with a simple function call--
+[170.5s] $(mapping.region("country")).
+[174.0s] This approach improves code
+readability and maintainability
+[177.6s] by reducing boilerplate code
+and promoting reusability.
+[183.1s] With Dataform,
+"table" and "view"
+[185.2s] definitions should be created in
+a specific manner so that they
+[188.6s] can be compiled
+into SQL statements.
+[191.2s] Key configuration
+types are "declaration"
+[194.1s] for referencing existing
+BigQuery tables, "table"
+[197.7s] for creating or replacing
+tables with a select statement,
+[201.5s] "incremental" for creating
+tables and updating them with
+[204.4s] new data, and "view" for
+creating or replacing views,
+[208.7s] which can optionally
+be materialized.
+[212.8s] Dataform offers
+assertions to define data
+[215.7s] quality tests, ensuring data
+consistency and accuracy.
+[219.9s] Assertions can be written
+in SQL or JavaScript,
+[223.0s] providing flexibility
+for complex checks.
+[225.9s] Operations allow you to
+run custom SQL statements
+[228.8s] before, after, or during
+pipeline execution.
+[232.5s] These two options enable
+custom data transformations,
+[235.7s] data quality checks, and other
+tasks within your workflows.
+[239.4s] By combining assertions
+and operations,
+[242.1s] Dataform empowers you to
+create robust and reliable data
+[245.5s] pipelines in BigQuery.
+[248.8s] Dataform provides
+two methods to manage
+[251.4s] dependencies
+implicit declaration
+[253.7s] and explicit declaration.
+[256.1s] Implicit declaration is when
+you reference tables or views
+[259.4s] directly within your SQL
+using the "ref" function.
+[263.1s] Explicit declaration is
+when you list dependencies
+[265.9s] within a config block using
+the dependencies array.
+[269.4s] It is also possible to use the
+resolve function to reference
+[272.5s] without creating a dependency.
+[276.1s] Dataform allows you to compile
+user-defined table definitions
+[280.3s] into executable SQL scripts.
+[283.1s] The sample code shows a
+customer details table
+[285.9s] being created or replaced based
+on a customer source table,
+[290.0s] using a select statement.
+[292.1s] Dataform manages
+the dependencies
+[294.1s] between these tables and
+orchestrates their execution
+[297.1s] within a workflow.
+[298.8s] This process streamlines
+data transformation
+[301.6s] and ensures efficient
+data pipeline management.
+[306.0s] Dataform SQL workflows are best
+visualized in graph format.
+[310.8s] The sample workflow
+starts with a declaration
+[313.2s] of customer_source, followed by
+a customer_intermediate table,
+[317.5s] likely derived from a SOAR
+system as a pre-processed data
+[320.8s] source.
+[321.7s] Next, customer_rowCon
+applies assertions
+[325.2s] for data quality checks.
+[327.2s] The graph then splits
+into two paths.
+[329.9s] In one path, an operation named
+customer_ml_training is invoked.
+[334.5s] It performs operations
+on the validated data.
+[337.5s] In the other path, a view named
+customer_prod_view is created.
+[343.4s] There are several scheduling
+and execution mechanisms
+[346.5s] for data form SQL workflows.
+[348.8s] One path is through
+internal triggers.
+[351.5s] These include manual
+execution in the Dataform UI,
+[354.8s] or scheduled configurations
+within Dataform itself.
+[358.3s] The other path is through
+external triggers.
+[360.9s] These include tools
+like Cloud Scheduler
+[363.2s] and managed service
+for Apache airflow,
+[365.6s] commonly referred to
+as Managed Airflow.
+[368.5s] Ultimately, all workflows
+are executed within BigQuery,
+[372.2s] showcasing its central
+role in this process.

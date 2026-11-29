@@ -1,0 +1,61 @@
+[2.2s] There are several key products on Google Cloud that are used by data engineers.
+[7.2s] One main product is cloud storage.
+[10.2s] Unstructured data is usually well suited to be stored in cloud storage.
+[14.2s] Within cloud storage, objects are accessed by using HTTP requests,
+[20.2s] including range gets to retrieve portions of the data.
+[23.2s] The only key is the object name.
+[26.2s] There is object metadata, but the object itself is treated as unstructured bytes.
+[31.2s] The scale of the system allows for serving large static content and accepting user-uploaded
+[37.4s] content including videos, photos, and files.
+[41.6s] Objects can be up to 5 terabytes each.
+[44.3s] Cloud Storage is built for availability, durability, scalability, and consistency.
+[50.4s] It's an ideal solution for hosting static websites and storing images, videos, objects
+[56.1s] and blobs, and any unstructured data.
+[59.7s] storage has four primary storage classes standard storage near line storage cold
+[66.2s] line storage and archive storage the classes are differentiated by the
+[71.2s] expected period of object access you have a full range of cost-effective
+[77.8s] storage services for structured data to choose from when developing with Google
+[82.2s] cloud no one-size-fits-all and your choice of storage and database solutions
+[87.6s] will depend on your application and workload.
+[90.9s] Cloud SQL is Google Cloud's managed relational database service.
+[95.6s] AlloyDB is a fully managed, high-performance, post-press SQL database service from Google
+[101.1s] Cloud.
+[102.6s] Spanner is Google Cloud's fully managed relational database service that offers both strong consistency
+[108.7s] and horizontal scalability.
+[111.0s] Firestore is a fast, fully managed, serverless, no-SQL document database built for automatic
+[117.6s] scaling high performance and ease of application development big query is a
+[123.2s] fully managed serverless enterprise data warehouse for analytics big table is a
+[128.7s] high performance no sequel database service big table is built for fast key
+[133.7s] value lookup and supports consistent sub 10 millisecond latency
+[139.6s] the two key concepts in data engineering are that of the data lake and the data
+[144.5s] warehouse a data lake is a vast repository for storing raw unprocessed data in various formats
+[151.8s] including unstructured semi-structured and structured it serves as a centralized storage
+[157.5s] solution for diverse data types enabling flexible use cases like data science applications and
+[164.1s] business decision making a data warehouse is a structured repository designed for storing
+[170.2s] pre-processed and aggregated data from multiple sources.
+[174.2s] Primarily used for long-term business analysis,
+[177.4s] it enables efficient querying and reporting
+[179.9s] for informed decision-making.
+[182.1s] Data warehouses often operate as standalone systems,
+[186.0s] independent of other data storage solutions.
+[191.0s] BigQuery is a fully managed, serverless enterprise data
+[194.9s] warehouse for analytics.
+[196.9s] BigQuery has built-in features like machine learning,
+[200.2s] geospatial analysis, and business intelligence.
+[203.7s] BigQuery can scan terabytes in seconds
+[206.7s] and petabytes in minutes.
+[208.6s] BigQuery is a great solution for online analytical processing
+[212.7s] or OLAP workloads for big data exploration and processing.
+[217.3s] BigQuery is also well-suited for reporting with business
+[220.7s] intelligence tools.
+[224.2s] BigQuery has several easy-to-use options for accessing data.
+[229.2s] The first is via the Google Cloud Console SQL editor.
+[233.1s] The second is via the BQ command line tool, which is part of the Google Cloud SDK.
+[239.0s] The last is via a robust REST API, which supports calls in seven programming languages.
+[247.0s] BigQuery organizes data tables into units called datasets.
+[251.5s] These datasets are scoped to your Google Cloud project.
+[255.1s] When you reference a table from the command line in SQL queries or in code, you refer
+[260.2s] to it by using the construct, project dataset table.
+[265.9s] Access control is through IAN and is at the dataset table, view, or column level.
+[272.3s] In order to query data in a table or view, you need at least read permissions on the
+[277.0s] table or view.

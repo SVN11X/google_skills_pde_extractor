@@ -1,0 +1,91 @@
+{
+  "language": "en",
+  "language_probability": 0.9995321035385132,
+  "segments": [
+    {
+      "text": "Bigtable is a scalable NoSQL database serviced by Google.",
+      "start": 0.08,
+      "duration": 4.24,
+      "avg_logprob": -0.0881,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "Both Bigtable and Dataflow are designed for high throughput and scalability.",
+      "start": 5.2,
+      "duration": 4.32,
+      "avg_logprob": -0.0881,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "Bigtable.io serves as the module that will communicate between Bigtable and Dataflow.",
+      "start": 10.96,
+      "duration": 4.96,
+      "avg_logprob": -0.0881,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "You are able to include a row filter when reading from Bigtable.",
+      "start": 16.64,
+      "duration": 3.68,
+      "avg_logprob": -0.0881,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "This allows you to filter out rows based on criteria.",
+      "start": 21.12,
+      "duration": 2.96,
+      "avg_logprob": -0.0881,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "You can invoke this with the row filter clause and pass in the filter criteria.",
+      "start": 25.12,
+      "duration": 4.72,
+      "avg_logprob": -0.0881,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "Another important aspect of NoSQL databases is the ability to use the index.",
+      "start": 30.0,
+      "duration": 6.0,
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.0198
+    },
+    {
+      "text": "WithKeyRange will allow you to enable a prefix scan on the index to quickly arrive at the desired prefix.",
+      "start": 36.0,
+      "duration": 8.0,
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.0198
+    },
+    {
+      "text": "There are times where you will want to continue on a pipeline after a sync write has completed.",
+      "start": 44.0,
+      "duration": 5.0,
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.0198
+    },
+    {
+      "text": "Bigtable.io has this ability by triggering the waitOn function in Beam by sending a signal to the wait function.",
+      "start": 49.0,
+      "duration": 9.0,
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.0198
+    },
+    {
+      "text": "This enables you to continue with an additional transformation after upright has completed",
+      "start": 58.0,
+      "duration": 5.26,
+      "avg_logprob": -0.1916,
+      "no_speech_prob": 0.0097
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

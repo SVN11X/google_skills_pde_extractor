@@ -1,0 +1,245 @@
+{
+  "language": "en",
+  "language_probability": 0.999796450138092,
+  "segments": [
+    {
+      "text": "Now we discuss some other authentication and authorization methods for applications.",
+      "start": 0.0,
+      "duration": 6.0,
+      "avg_logprob": -0.1157,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "Your applications might need to access resources on behalf of a user.",
+      "start": 6.0,
+      "duration": 5.0,
+      "avg_logprob": -0.1157,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "Examples of use cases where you might want to access resources on behalf of a user include",
+      "start": 11.0,
+      "duration": 5.0,
+      "avg_logprob": -0.1157,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "your application needs access to BigQuery datasets that belong to your application users,",
+      "start": 16.0,
+      "duration": 4.0,
+      "avg_logprob": -0.1157,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "or your application needs to authenticate as a user to create projects or resources on their behalf.",
+      "start": 20.0,
+      "duration": 7.0,
+      "avg_logprob": -0.1157,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "You can use the OAuth 2.0 protocol to access resources on behalf of a user.",
+      "start": 27.0,
+      "duration": 5.0,
+      "avg_logprob": -0.0981,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "When your application requests access to the resources, the user is prompted for consent.",
+      "start": 32.0,
+      "duration": 6.0,
+      "avg_logprob": -0.0981,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "If consent is provided, the application can then request credentials from an authorization server.",
+      "start": 38.0,
+      "duration": 5.0,
+      "avg_logprob": -0.0981,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "The application can use those credentials to access resources on behalf of the user.",
+      "start": 43.0,
+      "duration": 5.0,
+      "avg_logprob": -0.0981,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "Another way to provide access to users is to use Identity Aware Proxy, or IAP.",
+      "start": 48.0,
+      "duration": 6.0,
+      "avg_logprob": -0.0981,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "IAP controls access to your cloud applications running in your Google Cloud project.",
+      "start": 54.0,
+      "duration": 5.64,
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "IAP verifies a user's identity and determines whether that user should be given access to the application based on configuration.",
+      "start": 59.64,
+      "duration": 8.06,
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "The developer does not need to write code to control access.",
+      "start": 67.7,
+      "duration": 3.8,
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "IAP lets you establish a central authorization layer for applications accessed by HTTPS.",
+      "start": 71.5,
+      "duration": 6.7,
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "IAP helps you adopt an application-level access control model instead of relying on VPNs,",
+      "start": 78.2,
+      "duration": 6.32,
+      "avg_logprob": -0.1132,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "network-level firewalls, or complex authorization code in your applications.",
+      "start": 84.52,
+      "duration": 5.8,
+      "avg_logprob": -0.1132,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "Firebase is an app development platform that helps you build mobile applications.",
+      "start": 90.32,
+      "duration": 5.5,
+      "avg_logprob": -0.1132,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "Firebase Authentication provides features to help you add authentication and identity",
+      "start": 95.82,
+      "duration": 4.04,
+      "avg_logprob": -0.1132,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "management to your mobile apps.",
+      "start": 99.86,
+      "duration": 2.92,
+      "avg_logprob": -0.1132,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "Firebase Auth supports authentication using passwords, phone numbers, and popular federated",
+      "start": 102.78,
+      "duration": 5.2,
+      "avg_logprob": -0.1132,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "identity providers like Google, Apple, and GitHub.",
+      "start": 107.98,
+      "duration": 4.28,
+      "avg_logprob": -0.1379,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "Firebase Auth provides drop-in auth components that handle UI flows for sign-up and signing-in",
+      "start": 112.26,
+      "duration": 5.72,
+      "avg_logprob": -0.1379,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "in edge cases like account recovery.",
+      "start": 117.98,
+      "duration": 2.68,
+      "avg_logprob": -0.1379,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "SDKs and ready-made UI libraries make development easy.",
+      "start": 120.66,
+      "duration": 5.42,
+      "avg_logprob": -0.1379,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "After a successful login, you can access the user's profile and use the provided token",
+      "start": 126.08,
+      "duration": 5.14,
+      "avg_logprob": -0.1379,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "in OAuth 2.0 and OpenID Connect flows for backend services.",
+      "start": 131.22,
+      "duration": 4.96,
+      "avg_logprob": -0.1379,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "Identity Platform and Firebase Authentication offer similar functionality.",
+      "start": 136.18,
+      "duration": 4.54,
+      "avg_logprob": -0.1448,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "Both let you easily sign in users to your apps by providing back-end services, SDKs,",
+      "start": 140.72,
+      "duration": 5.06,
+      "avg_logprob": -0.1448,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "and UI libraries.",
+      "start": 145.78,
+      "duration": 1.64,
+      "avg_logprob": -0.1448,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "However, Identity Platform offers additional capabilities designed for enterprise customers.",
+      "start": 147.42,
+      "duration": 6.54,
+      "avg_logprob": -0.1448,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "Identity Platform supports signing in with OpenID Connect and SAML authentication.",
+      "start": 153.96,
+      "duration": 5.16,
+      "avg_logprob": -0.1448,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "Other enterprise features, such as multi-factor authentication and integration with Identity",
+      "start": 159.12,
+      "duration": 4.86,
+      "avg_logprob": -0.1448,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "Proxy are also supported.",
+      "start": 163.98,
+      "duration": 3.9,
+      "avg_logprob": -0.473,
+      "no_speech_prob": 0.0056
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

@@ -1,0 +1,118 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "We have reached the final section of our module, Google Provided Templates.",
+      "start": 0.05,
+      "duration": 5.0
+    },
+    {
+      "text": "Google readily provides a large collection of templates to data flow users.",
+      "start": 5.05,
+      "duration": 4.000000000000001
+    },
+    {
+      "text": "The good news is that you can use them without writing a single line of code.",
+      "start": 9.05,
+      "duration": 5.0
+    },
+    {
+      "text": "These templates can be used for transferring data between different systems.",
+      "start": 14.05,
+      "duration": 5.0
+    },
+    {
+      "text": "You can also add simple transformations through a JavaScript user defined function.",
+      "start": 19.05,
+      "duration": 5.0
+    },
+    {
+      "text": "Google has also open sourced all the templates with the full code available on GitHub.",
+      "start": 24.05,
+      "duration": 6.0
+    },
+    {
+      "text": "This repository also serves as a starting point for data flow developers to learn best practices for writing and testing beam pipelines.",
+      "start": 30.05,
+      "duration": 8.999999999999996
+    },
+    {
+      "text": "With active community support, we encourage you to contribute either new templates or enhancements to existing templates.",
+      "start": 39.05,
+      "duration": 10.0
+    },
+    {
+      "text": "Similar to user developed templates, Google provided templates can be launched through console, gcloud, REST API or scheduler.",
+      "start": 49.05,
+      "duration": 10.0
+    },
+    {
+      "text": "You can create a job using one of the templates by clicking on create job from template option on the data flow job screen.",
+      "start": 59.05,
+      "duration": 10.0
+    },
+    {
+      "text": "Choose the appropriate template, provide the pipeline options and run the job.",
+      "start": 69.05,
+      "duration": 13.269999999999996
+    },
+    {
+      "text": "You can also find usage instructions in the information pane on the right hand side by clicking on open tutorial.",
+      "start": 83.32,
+      "duration": 8.0
+    },
+    {
+      "text": "When you select a template, you can also view the graph on the right hand side for all classic templates.",
+      "start": 91.32,
+      "duration": 10.050000000000011
+    },
+    {
+      "text": "For flex templates, the graph is not rendered as the final graph might change based on the user options.",
+      "start": 101.37,
+      "duration": 7.0
+    },
+    {
+      "text": "Based on whether graph is displayed or not, you can also determine if the template is a classic template or a flex template.",
+      "start": 108.37,
+      "duration": 8.0
+    },
+    {
+      "text": "Google provided templates are classified into streaming, batch and utility templates.",
+      "start": 116.37,
+      "duration": 6.0
+    },
+    {
+      "text": "The list provided here represents a sample of available templates.",
+      "start": 122.37,
+      "duration": 5.0
+    },
+    {
+      "text": "Some of the popular streaming templates are PubSubto BigQuery and data masking using DLP.",
+      "start": 127.37,
+      "duration": 7.0
+    },
+    {
+      "text": "Whereas in batch, the templates like BigQuery export to parquet and Spanner export to cloud storage are widely used.",
+      "start": 135.37,
+      "duration": 8.0
+    },
+    {
+      "text": "Utility templates like streaming data generator are helpful to generate synthetic records used during proof of concept or for evaluating performance benchmarks.",
+      "start": 143.37,
+      "duration": 11.0
+    },
+    {
+      "text": "You reached the end of flex templates module.",
+      "start": 155.37,
+      "duration": 4.0
+    },
+    {
+      "text": "Now you are ready to convert any data flow pipeline into a flex template and share with others.",
+      "start": 159.37,
+      "duration": 7.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

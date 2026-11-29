@@ -1,0 +1,737 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/dts-introduction?hl=en",
+  "title": "Introduction to the BigQuery Data Transfer Service Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Gives an overview of the BigQuery Data Transfer Service, a service that automates data movement into BigQuery.",
+  "extracted_at": "2026-11-04T12:55:30+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/copying-datasets",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/scheduling-queries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/bigquery-web-ui",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/bq-cli-reference",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/datatransfer/rest",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/pipeline-connection-page",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/s3-transfer-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/blob-storage-transfer-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/cloud-storage-transfer-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/migration/redshift",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/hdfs-data-lake-transfer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/sqlserver-transfer-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/mysql-transfer-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/oracle-transfer-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/postgresql-transfer-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/migration/snowflake-transfer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/migration/teradata",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/doubleclick-campaign-transfer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/css-center-transfer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/display-video-transfer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/doubleclick-publisher-transfer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/google-ads-transfer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/google-analytics-4-transfer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/merchant-center-transfer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/play-transfer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/search-ads-transfer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/youtube-channel-transfer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/youtube-content-owner-transfer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/facebook-ads-transfer-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/hubspot-transfer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/klaviyo-transfer-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/mailchimp-transfer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/paypal-transfer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/shopify-transfer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/stripe-transfer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/salesforce-transfer-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/sfmc-transfer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/servicenow-transfer",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/sla?e=48754805",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/docs/geography-and-regions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/datasets",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/dts-locations",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/locations",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reservations-workload-management",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/managing-datasets",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/quotas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/transfer-troubleshooting",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/introduction",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/copying-datasets",
+      "kind": "link",
+      "label": "dataset copies",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/scheduling-queries",
+      "kind": "link",
+      "label": "scheduled queries",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/bigquery-web-ui",
+      "kind": "link",
+      "label": "Google Cloud console",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/bq-cli-reference",
+      "kind": "link",
+      "label": "bq command-line tool",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/datatransfer/rest",
+      "kind": "link",
+      "label": "BigQuery Data Transfer Service API",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/pipeline-connection-page",
+      "kind": "link",
+      "label": "streamlined workflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/products/",
+      "kind": "link",
+      "label": "preview",
+      "tag": "a"
+    },
+    {
+      "url": "https://groups.google.com/g/bigquery-dts-announcements",
+      "kind": "link",
+      "label": "BigQuery DTS announcements\ngroup",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/s3-transfer-intro",
+      "kind": "link",
+      "label": "Amazon Simple Storage Service (Amazon S3)",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/blob-storage-transfer-intro",
+      "kind": "link",
+      "label": "Azure Blob Storage",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/cloud-storage-transfer-overview",
+      "kind": "link",
+      "label": "Cloud Storage",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/migration/redshift",
+      "kind": "link",
+      "label": "Amazon Redshift",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/hdfs-data-lake-transfer",
+      "kind": "link",
+      "label": "Apache Hive Metastore",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/sqlserver-transfer-intro",
+      "kind": "link",
+      "label": "Microsoft SQL Server",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/products",
+      "kind": "link",
+      "label": "Preview",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/mysql-transfer-intro",
+      "kind": "link",
+      "label": "MySQL",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/oracle-transfer-intro",
+      "kind": "link",
+      "label": "Oracle",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/postgresql-transfer-intro",
+      "kind": "link",
+      "label": "PostgreSQL",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/migration/snowflake-transfer",
+      "kind": "link",
+      "label": "Snowflake",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/migration/teradata",
+      "kind": "link",
+      "label": "Teradata",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/doubleclick-campaign-transfer",
+      "kind": "link",
+      "label": "Campaign Manager",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/css-center-transfer",
+      "kind": "link",
+      "label": "Comparison Shopping Service (CSS) Center",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/display-video-transfer",
+      "kind": "link",
+      "label": "Display & Video 360",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/doubleclick-publisher-transfer",
+      "kind": "link",
+      "label": "Google Ad Manager",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/google-ads-transfer",
+      "kind": "link",
+      "label": "Google Ads",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/google-analytics-4-transfer",
+      "kind": "link",
+      "label": "Google Analytics 4",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/merchant-center-transfer",
+      "kind": "link",
+      "label": "Google Merchant Center",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/play-transfer",
+      "kind": "link",
+      "label": "Google Play",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/search-ads-transfer",
+      "kind": "link",
+      "label": "Search Ads 360",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/youtube-channel-transfer",
+      "kind": "link",
+      "label": "YouTube Channel",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/youtube-content-owner-transfer",
+      "kind": "link",
+      "label": "YouTube Content Owner",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/facebook-ads-transfer-intro",
+      "kind": "link",
+      "label": "Facebook Ads",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/hubspot-transfer",
+      "kind": "link",
+      "label": "HubSpot",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/klaviyo-transfer-intro",
+      "kind": "link",
+      "label": "Klaviyo",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/mailchimp-transfer",
+      "kind": "link",
+      "label": "Mailchimp",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/paypal-transfer",
+      "kind": "link",
+      "label": "PayPal",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/shopify-transfer",
+      "kind": "link",
+      "label": "Shopify",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/stripe-transfer",
+      "kind": "link",
+      "label": "Stripe",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/salesforce-transfer-intro",
+      "kind": "link",
+      "label": "Salesforce",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/sfmc-transfer",
+      "kind": "link",
+      "label": "Salesforce Marketing Cloud",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/servicenow-transfer",
+      "kind": "link",
+      "label": "ServiceNow",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/sla?e=48754805",
+      "kind": "link",
+      "label": "Data Delivery SLO",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/docs/geography-and-regions",
+      "kind": "link",
+      "label": "multi-regional resource",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/datasets",
+      "kind": "link",
+      "label": "create a destination dataset",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/dts-locations",
+      "kind": "link",
+      "label": "Dataset locations and transfers",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/locations",
+      "kind": "link",
+      "label": "Dataset locations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reservations-workload-management",
+      "kind": "link",
+      "label": "job types",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/managing-datasets",
+      "kind": "link",
+      "label": "copy datasets",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "kind": "link",
+      "label": "query",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/quotas",
+      "kind": "link",
+      "label": "Quotas and limits",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/transfer-troubleshooting",
+      "kind": "link",
+      "label": "Troubleshoot transfer configurations",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "text_length": 5266
+}

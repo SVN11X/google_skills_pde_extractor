@@ -1,0 +1,206 @@
+{
+  "video_id": "lrzednWGMmM",
+  "language": "en",
+  "segments": [
+    {
+      "text": "The ingest stage of",
+      "start": 2.27,
+      "duration": 2.11
+    },
+    {
+      "text": "a data pipeline is\nthe point where data",
+      "start": 4.38,
+      "duration": 2.2
+    },
+    {
+      "text": "becomes a data source and is",
+      "start": 6.58,
+      "duration": 1.62
+    },
+    {
+      "text": "available for usage downstream.",
+      "start": 8.2,
+      "duration": 2.295
+    },
+    {
+      "text": "Think of a data source as",
+      "start": 10.495,
+      "duration": 1.965
+    },
+    {
+      "text": "the starting point of\nyour data journey.",
+      "start": 12.46,
+      "duration": 2.04
+    },
+    {
+      "text": "It is raw, unprocessed data",
+      "start": 14.5,
+      "duration": 2.3
+    },
+    {
+      "text": "waiting to be transformed\ninto valuable insights.",
+      "start": 16.8,
+      "duration": 3.02
+    },
+    {
+      "text": "Any system, application,",
+      "start": 19.82,
+      "duration": 2.245
+    },
+    {
+      "text": "or platform that creates,",
+      "start": 22.065,
+      "duration": 1.65
+    },
+    {
+      "text": "stores, or shares data can\nbe considered a data source.",
+      "start": 23.715,
+      "duration": 4.205
+    },
+    {
+      "text": "Two examples of\nGoogle Cloud products",
+      "start": 27.92,
+      "duration": 2.41
+    },
+    {
+      "text": "used in the ingest phase\nare Cloud storage,",
+      "start": 30.33,
+      "duration": 2.75
+    },
+    {
+      "text": "a data lake holding various\ntypes of data sources,",
+      "start": 33.08,
+      "duration": 3.16
+    },
+    {
+      "text": "and Pub/Sub, an asynchronous\nmessaging system",
+      "start": 36.24,
+      "duration": 3.28
+    },
+    {
+      "text": "delivering data from\nexternal systems.",
+      "start": 39.52,
+      "duration": 2.47
+    },
+    {
+      "text": "The transform stage\nof a data pipeline",
+      "start": 41.99,
+      "duration": 2.73
+    },
+    {
+      "text": "represents action taken on\na data source to adjust,",
+      "start": 44.72,
+      "duration": 3.22
+    },
+    {
+      "text": "modify, join, or customize\na data source so that",
+      "start": 47.94,
+      "duration": 3.92
+    },
+    {
+      "text": "it matches a specific",
+      "start": 51.86,
+      "duration": 1.24
+    },
+    {
+      "text": "downstream data or\nreporting requirement.",
+      "start": 53.1,
+      "duration": 3.12
+    },
+    {
+      "text": "There are three main\ntransformation patterns:",
+      "start": 56.22,
+      "duration": 2.79
+    },
+    {
+      "text": "extract and load,",
+      "start": 59.01,
+      "duration": 1.97
+    },
+    {
+      "text": "extract, load, and transform,",
+      "start": 60.98,
+      "duration": 2.88
+    },
+    {
+      "text": "and extract,\ntransform, and load.",
+      "start": 63.86,
+      "duration": 3.28
+    },
+    {
+      "text": "You explore each of\nthese patterns in",
+      "start": 67.14,
+      "duration": 2.12
+    },
+    {
+      "text": "their own modules\nlater in the course.",
+      "start": 69.26,
+      "duration": 2.65
+    },
+    {
+      "text": "The store stage of a\ndata pipeline represents",
+      "start": 71.91,
+      "duration": 3.43
+    },
+    {
+      "text": "the last step when we deposit\ndata in its final form.",
+      "start": 75.34,
+      "duration": 3.76
+    },
+    {
+      "text": "A data sync is the final\nstop in the data journey.",
+      "start": 79.1,
+      "duration": 3.46
+    },
+    {
+      "text": "It's where processed\nand transformed data",
+      "start": 82.56,
+      "duration": 2.48
+    },
+    {
+      "text": "is stored for future use,",
+      "start": 85.04,
+      "duration": 1.54
+    },
+    {
+      "text": "analysis, and decision-making.",
+      "start": 86.58,
+      "duration": 2.16
+    },
+    {
+      "text": "Think of it as the reservoir\nat the end of the river,",
+      "start": 88.74,
+      "duration": 3.16
+    },
+    {
+      "text": "where valuable information is",
+      "start": 91.9,
+      "duration": 1.74
+    },
+    {
+      "text": "collected and readily available.",
+      "start": 93.64,
+      "duration": 2.14
+    },
+    {
+      "text": "Two examples of\nGoogle Cloud products",
+      "start": 95.78,
+      "duration": 2.58
+    },
+    {
+      "text": "used in the store\nphase are BigQuery,",
+      "start": 98.36,
+      "duration": 2.24
+    },
+    {
+      "text": "a serverless data warehouse,",
+      "start": 100.6,
+      "duration": 2.0
+    },
+    {
+      "text": "and Bigtable, a highly\nscalable no SQL database.",
+      "start": 102.6,
+      "duration": 5.0
+    }
+  ]
+}

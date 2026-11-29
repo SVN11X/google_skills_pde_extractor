@@ -1,0 +1,84 @@
+[0.4s] Managed service for Apache Spark allows you to seamlessly run your Apache Hadoop and Spark workloads on Google Cloud.
+[8.0s] You can leverage HDFS data stored on cloud storage and use managed service for Apache Spark to perform transformations with Spark jobs.
+[18.8s] The results can then be easily stored in various destinations like cloud storage, BigQuery, or NoSQL databases like Bigtable, all within the Google Cloud ecosystem.
+[31.0s] Managed Service for Apache Spark is Google Cloud's managed service for data processing
+[36.2s] using Hadoop and Spark. It offers flexibility with runtimes on Compute Engine, GKE,
+[42.1s] and Serverless Spark, and provides a rich open-source ecosystem.
+[46.8s] Managed Service for Apache Spark simplifies cluster management with workflow templates,
+[51.6s] autoscaling, and the option for both permanent and ephemeral clusters. It also integrates
+[57.2s] seamlessly with other Google Cloud Storage services,
+[60.1s] eliminating the need for disk-based HDFS.
+[64.7s] Managed service for Apache Spark clusters on Compute Engine
+[68.2s] offer flexible storage options.
+[70.5s] Clusters can utilize HDFS on persistent disks
+[73.8s] for cluster storage or leverage other Google Cloud Storage
+[77.0s] services, like Cloud Storage for persistent data.
+[80.6s] Additionally, managed service for Apache Spark
+[83.3s] integrates with BigQuery and Bigtable using connectors,
+[86.8s] enabling seamless interaction with these data stores.
+[90.0s] This setup allows users to choose
+[91.7s] the most suitable storage solution for their specific needs
+[95.0s] while taking advantage of Managed Service
+[96.8s] for Apache Spark's processing capabilities.
+[101.0s] Managed Service for Apache Spark workflow templates
+[104.1s] allow you to define and manage
+[106.0s] complex data processing workflows
+[108.2s] with dependencies between jobs.
+[110.4s] You can specify these workflows in a YAML file,
+[113.3s] providing details about the jobs like Hadoop or Spark,
+[116.6s] their order of execution, and any required parameters.
+[120.2s] These templates can then be submitted to Google Cloud
+[122.7s] using the gcloud command line tool,
+[124.9s] where they will be executed
+[126.1s] on either a managed ephemeral cluster
+[128.4s] or an existing predefined cluster.
+[132.3s] Apache Spark is a versatile framework for data processing,
+[136.2s] offering various capabilities through its components
+[139.1s] like Spark SQL for structured data,
+[141.7s] Spark Streaming for real-time data,
+[144.2s] MLlib for machine learning,
+[146.3s] and GraphX for graph processing.
+[149.0s] Spark supports multiple languages,
+[151.2s] including R, SQL, Python, Scala, and Java,
+[155.6s] making it accessible to a wide range of users.
+[158.9s] With these features, Spark excels in tasks
+[161.8s] like data engineering, machine learning,
+[164.2s] analytics, and many more.
+[167.9s] Managed service for Apache Spark Serverless
+[170.7s] simplifies Spark workload execution
+[173.1s] by eliminating cluster management.
+[175.4s] It offers automatic scaling, cost efficiency
+[178.2s] with pay-per-execution pricing, faster deployment,
+[181.2s] and no resource contention.
+[183.5s] Users can focus solely on writing and executing their code,
+[187.3s] making it ideal for various Spark use cases,
+[190.3s] like batch processing, interactive notebooks,
+[192.8s] and Gemini Enterprise Agent Platform pipelines.
+[197.8s] Managed service for Apache Spark Serverless
+[200.7s] offers two main execution modes,
+[203.1s] serverless for batches
+[204.6s] and serverless for interactive notebook sessions.
+[207.8s] Batches are submitted using the gcloud command line tool
+[210.9s] and are ideal for automated or scheduled jobs.
+[214.4s] Interactive sessions leverage JupyterLab,
+[217.1s] either locally or within the Google Cloud environment,
+[220.0s] for interactive development and exploration.
+[223.0s] The platform also supports features
+[224.8s] like BigQuery external procedures, templates,
+[227.9s] custom containers, and a pay-as-you-go pricing model.
+[232.7s] Managed service for Apache Spark serverless
+[235.5s] It seamlessly integrates with various Google Cloud services, enhancing its functionality
+[240.2s] and usability.
+[241.9s] It leverages managed service for Apache Spark History Server and Dataproc Metastore for
+[247.0s] persistent storage and metadata management.
+[250.2s] It interacts with BigQuery for data warehousing and analytics, and with Gemini Enterprise
+[255.3s] Agent Platform Workbench for machine learning tasks.
+[258.5s] Additionally, it utilizes cloud storage and other storage services for data storage and
+[263.5s] retrieval.
+[264.5s] Behind the scenes, it creates and manages ephemeral clusters for efficient job execution.
+[271.8s] The lifecycle of an interactive notebook session begins with its creation, where various configurations
+[277.4s] like runtime version and network settings are defined.
+[281.0s] Once active, the session allows for code development and execution, with the kernel transitioning
+[285.8s] between idle and busy states.
+[288.3s] The session eventually reaches a shutdown phase, either manually triggered or due to
+[292.4s] inactivity, leading to the kernel being shut down and its state becoming unknown.

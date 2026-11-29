@@ -1,0 +1,65 @@
+[2.3s] The ingest stage of
+[4.4s] a data pipeline is
+the point where data
+[6.6s] becomes a data source and is
+[8.2s] available for usage downstream.
+[10.5s] Think of a data source as
+[12.5s] the starting point of
+your data journey.
+[14.5s] It is raw, unprocessed data
+[16.8s] waiting to be transformed
+into valuable insights.
+[19.8s] Any system, application,
+[22.1s] or platform that creates,
+[23.7s] stores, or shares data can
+be considered a data source.
+[27.9s] Two examples of
+Google Cloud products
+[30.3s] used in the ingest phase
+are Cloud storage,
+[33.1s] a data lake holding various
+types of data sources,
+[36.2s] and Pub/Sub, an asynchronous
+messaging system
+[39.5s] delivering data from
+external systems.
+[42.0s] The transform stage
+of a data pipeline
+[44.7s] represents action taken on
+a data source to adjust,
+[47.9s] modify, join, or customize
+a data source so that
+[51.9s] it matches a specific
+[53.1s] downstream data or
+reporting requirement.
+[56.2s] There are three main
+transformation patterns:
+[59.0s] extract and load,
+[61.0s] extract, load, and transform,
+[63.9s] and extract,
+transform, and load.
+[67.1s] You explore each of
+these patterns in
+[69.3s] their own modules
+later in the course.
+[71.9s] The store stage of a
+data pipeline represents
+[75.3s] the last step when we deposit
+data in its final form.
+[79.1s] A data sync is the final
+stop in the data journey.
+[82.6s] It's where processed
+and transformed data
+[85.0s] is stored for future use,
+[86.6s] analysis, and decision-making.
+[88.7s] Think of it as the reservoir
+at the end of the river,
+[91.9s] where valuable information is
+[93.6s] collected and readily available.
+[95.8s] Two examples of
+Google Cloud products
+[98.4s] used in the store
+phase are BigQuery,
+[100.6s] a serverless data warehouse,
+[102.6s] and Bigtable, a highly
+scalable no SQL database.

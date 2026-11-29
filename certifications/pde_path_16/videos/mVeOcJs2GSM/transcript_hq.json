@@ -1,0 +1,301 @@
+{
+  "language": "en",
+  "language_probability": 0.9998095631599426,
+  "segments": [
+    {
+      "text": "Now that we've gotten through the overview of unit testing,",
+      "start": 0.53,
+      "duration": 3.1,
+      "avg_logprob": -0.0906,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "let's take a look at integration testing in some detail.",
+      "start": 3.63,
+      "duration": 3.72,
+      "avg_logprob": -0.0906,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "An actual pipeline reads from two data sources",
+      "start": 7.35,
+      "duration": 2.5,
+      "avg_logprob": -0.0906,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "and writes to BigQuery.",
+      "start": 9.85,
+      "duration": 2.64,
+      "avg_logprob": -0.0906,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "Integration tests create a smaller amount of data",
+      "start": 12.49,
+      "duration": 2.82,
+      "avg_logprob": -0.0906,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "and assert that the output of the transforms",
+      "start": 15.31,
+      "duration": 1.92,
+      "avg_logprob": -0.0906,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "are what we expect.",
+      "start": 17.23,
+      "duration": 1.54,
+      "avg_logprob": -0.0906,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "For large integration tests, we work with data",
+      "start": 18.77,
+      "duration": 2.46,
+      "avg_logprob": -0.0906,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "on closer to a production scale.",
+      "start": 21.23,
+      "duration": 2.8,
+      "avg_logprob": -0.0906,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "To do this, we can clone data from a production project",
+      "start": 24.03,
+      "duration": 2.64,
+      "avg_logprob": -0.0906,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "to a non-production project.",
+      "start": 26.67,
+      "duration": 2.34,
+      "avg_logprob": -0.0906,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "This diagram looks at a batch pipeline reading from two",
+      "start": 29.01,
+      "duration": 2.56,
+      "avg_logprob": -0.1151,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "sources on Cloud Storage and writing to BigQuery.",
+      "start": 31.57,
+      "duration": 3.54,
+      "avg_logprob": -0.1151,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "We can use a storage transfer service",
+      "start": 35.11,
+      "duration": 1.64,
+      "avg_logprob": -0.1151,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "to copy Cloud Storage data.",
+      "start": 36.75,
+      "duration": 2.38,
+      "avg_logprob": -0.1151,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "We can copy a BigQuery data set or even",
+      "start": 39.13,
+      "duration": 2.14,
+      "avg_logprob": -0.1151,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "work with the production data set as read-only.",
+      "start": 41.27,
+      "duration": 3.88,
+      "avg_logprob": -0.1151,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "Let's take a look at large integration testing",
+      "start": 45.15,
+      "duration": 2.0,
+      "avg_logprob": -0.1151,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "for streaming pipelines.",
+      "start": 47.15,
+      "duration": 2.5,
+      "avg_logprob": -0.1151,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "One of the nice things about streaming data sources",
+      "start": 49.65,
+      "duration": 2.08,
+      "avg_logprob": -0.1151,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "like Cloud PubSub is that you can easily",
+      "start": 51.73,
+      "duration": 2.24,
+      "avg_logprob": -0.1151,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "attach extra subscriptions to a topic.",
+      "start": 53.97,
+      "duration": 3.2,
+      "avg_logprob": -0.1151,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "This comes at an extra cost, but for any major updates,",
+      "start": 57.17,
+      "duration": 3.0,
+      "avg_logprob": -0.0907,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "you should consider cloning the production environment",
+      "start": 60.17,
+      "duration": 2.28,
+      "avg_logprob": -0.0907,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "and running through the various lifecycle events.",
+      "start": 62.45,
+      "duration": 3.12,
+      "avg_logprob": -0.0907,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "To clone the PubSub stream, you can simply",
+      "start": 65.57,
+      "duration": 2.28,
+      "avg_logprob": -0.0907,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "create a new subscription against the production topic.",
+      "start": 67.85,
+      "duration": 3.54,
+      "avg_logprob": -0.0907,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "You may also consider doing this activity on a regular cadence,",
+      "start": 71.39,
+      "duration": 3.16,
+      "avg_logprob": -0.0907,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "such as after you have had a certain number of minor updates",
+      "start": 74.55,
+      "duration": 3.08,
+      "avg_logprob": -0.0907,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "to your pipelines.",
+      "start": 77.63,
+      "duration": 2.18,
+      "avg_logprob": -0.0907,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "The other option this brings is the ability",
+      "start": 79.81,
+      "duration": 1.78,
+      "avg_logprob": -0.0907,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "to carry out A-B testing.",
+      "start": 81.59,
+      "duration": 2.28,
+      "avg_logprob": -0.0907,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "This can be dependent on the pipeline and on the update,",
+      "start": 83.87,
+      "duration": 2.54,
+      "avg_logprob": -0.0907,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "But if the data you're streaming can be split, for example on entry to the topic,",
+      "start": 86.41,
+      "duration": 3.94,
+      "avg_logprob": -0.1373,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "and the sinks can tolerate different versions of the transforms,",
+      "start": 90.35,
+      "duration": 3.2,
+      "avg_logprob": -0.1373,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "then this gives you a great way to ensure everything goes smoothly in production.",
+      "start": 93.55,
+      "duration": 5.5,
+      "avg_logprob": -0.1373,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "In integration tests, we typically test the entire pipeline without sources and sinks.",
+      "start": 99.05,
+      "duration": 5.8,
+      "avg_logprob": -0.1373,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "In this example, we see a PTransform subclass called WeatherStatsPipeline",
+      "start": 104.85,
+      "duration": 4.42,
+      "avg_logprob": -0.1373,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "that summarizes integers representing weather data.",
+      "start": 109.27,
+      "duration": 3.8,
+      "avg_logprob": -0.1373,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "We create a test pipeline instance and test WeatherStats pipeline by creating a p-collection of integers",
+      "start": 113.07,
+      "duration": 5.5,
+      "avg_logprob": -0.2163,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "and asserting that the results of the pipeline transformations match the data we expect.",
+      "start": 118.57,
+      "duration": 5.24,
+      "avg_logprob": -0.2163,
+      "no_speech_prob": 0.0007
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

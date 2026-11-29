@@ -1,0 +1,40 @@
+[0.1s] Google Cloud's Workflows platform can be used to implement the service orchestration pattern.
+[5.6s] Workflows is a fully managed orchestration platform which acts as the central orchestrator
+[11.2s] for the service orchestration pattern. You design and deploy workflows which orchestrate
+[16.2s] Google Cloud services and API calls to build stateful, automated processes.
+[21.6s] A workflow provides a central source of truth for the application flow.
+[25.3s] Each execution of a workflow is logged and is observable, which makes it easier to understand the current state of the workflow and troubleshoot any issues.
+[34.3s] A workflow can hold state, retry, pull, or wait for up to a year.
+[40.3s] This flexibility allows for creation of long-running business processes.
+[45.3s] Here's an example product ordering workflow.
+[48.3s] The first step in the workflow process is to check the Firestore inventory database for availability of the ordered products.
+[57.3s] If the items are available, they are locked.
+[60.3s] The workflow follows one of two paths, depending on whether any of the items are out of stock.
+[66.3s] The out-of-stock Boolean condition is available throughout the workflow, and is also used at the end of the process.
+[73.3s] If every item in the order is available,
+[75.5s] the workflow calls a Cloud Run function
+[77.8s] to prepare the order confirmation message.
+[80.9s] If one or more items is out of stock,
+[83.0s] a Cloud Run service is triggered
+[84.7s] to request more inventory from the relevant suppliers.
+[88.1s] After the Cloud Run service is called,
+[90.2s] a we're sorry message is prepared for the customer.
+[94.3s] Next, the inventory and order details are updated
+[97.4s] in the Firestore databases.
+[99.9s] The customer is then sent an email
+[101.5s] indicating whether the order was successful or not.
+[105.1s] Finally, if one or more items is out of stock,
+[107.7s] a Slack message is posted to notify the sales rep.
+[111.8s] Each workflow execution, which handles a single transaction,
+[115.3s] is logged for troubleshooting or tracing.
+[118.6s] The workflow handles retries or exceptions thrown by APIs,
+[122.1s] improving the reliability of the entire process.
+[126.8s] Workflows is an excellent choice
+[128.5s] when you want to chain HTTP-based microservices
+[131.9s] into durable and stateful workflows.
+[134.6s] Workflows lets you implement long running processes
+[137.2s] and maintain observability for each execution.
+[140.6s] Workflows is also a great choice for performing operations
+[143.7s] on a set of items or batch data.
+[146.4s] Robust error handling can guarantee
+[148.4s] that each item is processed correctly.

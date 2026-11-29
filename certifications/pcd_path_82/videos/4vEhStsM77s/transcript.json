@@ -1,0 +1,112 @@
+{
+  "language": "en",
+  "language_probability": 0.9996867179870605,
+  "segments": [
+    {
+      "text": "The services in Google Cloud Observability",
+      "start": 0.11,
+      "duration": 2.94,
+      "avg_logprob": -0.1508,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "help you manage your running services and applications.",
+      "start": 3.05,
+      "duration": 4.3,
+      "avg_logprob": -0.1508,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "Cloud monitoring can identify trends",
+      "start": 7.35,
+      "duration": 2.54,
+      "avg_logprob": -0.1508,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "and help you fix issues in your applications.",
+      "start": 9.89,
+      "duration": 3.64,
+      "avg_logprob": -0.1508,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "It's recommended that you monitor the four golden signals",
+      "start": 13.53,
+      "duration": 2.98,
+      "avg_logprob": -0.1508,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "for your applications, latency, traffic, errors,",
+      "start": 16.51,
+      "duration": 4.74,
+      "avg_logprob": -0.1508,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "and saturation.",
+      "start": 21.25,
+      "duration": 2.0,
+      "avg_logprob": -0.1508,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "Logs in Cloud Logging can help you",
+      "start": 23.25,
+      "duration": 1.86,
+      "avg_logprob": -0.1508,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "to understand the current state of your application.",
+      "start": 25.11,
+      "duration": 3.4,
+      "avg_logprob": -0.1508,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "You can use error reporting to analyze and aggregate",
+      "start": 28.51,
+      "duration": 2.74,
+      "avg_logprob": -0.1661,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "the crashes in your running cloud services.",
+      "start": 31.25,
+      "duration": 3.22,
+      "avg_logprob": -0.1661,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "Cloud Trace and Cloud Profiler are",
+      "start": 34.47,
+      "duration": 2.2,
+      "avg_logprob": -0.1661,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "used to analyze and improve the performance of your applications",
+      "start": 36.67,
+      "duration": 3.48,
+      "avg_logprob": -0.1661,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "in production environments.",
+      "start": 40.15,
+      "duration": 1.72,
+      "avg_logprob": -0.1661,
+      "no_speech_prob": 0.0012
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": false,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

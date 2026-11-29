@@ -1,0 +1,90 @@
+[0.0s] In the previous lesson, I learned how to explore and prepare data using Gemini and BigQuery.
+[5.7s] But how can it assist more complex code development, like joining multiple tables?
+[10.6s] Think of Gemini and BigQuery as a coding partner.
+[13.5s] It aids in every step of code development and troubleshooting.
+[16.7s] I've found it particularly helpful recently. Want to hear more?
+[20.3s] Absolutely!
+[21.6s] In terms of code development, you can prompt with natural language to generate and complete code.
+[27.7s] There are multiple ways to access code assistance.
+[32.6s] The first option is to use the SQL Generation Tool button.
+[36.6s] Click the SQL Generation Tool button and type in your natural language prompt in the pop-up
+[41.9s] window.
+[43.4s] You can also use natural language prompts.
+[46.7s] Start a line with a hashtag sign, type natural language prompts directly into the query editor
+[53.0s] and press enter.
+[54.5s] You may need to wait a few seconds.
+[56.9s] code will then be automatically generated. Press tab to accept the generated query.
+[62.5s] Note that once the query is generated, you can further modify the code.
+[67.9s] You know what else Gemini can do? Explain code. I asked it about group by and SQL,
+[73.2s] and it gave me a breakdown of its purpose, how it works in my query, the summary,
+[78.4s] the result, and even more examples. It was like having a personal SQL tutor.
+[84.0s] This would be extremely helpful.
+[86.5s] I'm often hesitant to ask my colleagues for help because they're usually preoccupied,
+[90.2s] and I don't want them to question my competence.
+[92.9s] Totally.
+[94.3s] By the way, how does Gemini handle troubleshooting?
+[97.9s] Similar to the code development, you can prompt Gemini to review code,
+[102.0s] optimize for better performance, identify errors, and debug code.
+[106.7s] Can Gemini help with both SQL and Python in BigQuery?
+[110.7s] Yes, it can.
+[111.7s] However, please be patient with Python assistance, as Gemini is still learning.
+[117.3s] Awesome. Feels like I can use natural language to get anything.
+[121.2s] Any tips on how to prompt effectively?
+[123.9s] Absolutely, Diane.
+[125.6s] Here are a few best practices for prompting Gemini in BigQuery.
+[129.6s] First, clarity is key.
+[131.8s] Choose precision over ambiguity.
+[134.0s] State your request clearly.
+[135.8s] For example, instead of prompting, tell me about sales,
+[139.5s] a more clear prompt is show me a breakdown of total sales by product category for the last
+[145.3s] quarter. Context matters. Provide any relevant background information to help Gemini understand
+[151.2s] your request. Instead of using what's the trend, use what's the trend of monthly active users
+[157.4s] for our mobile app over the past year. Second, ask direct questions. Ask one question at a time.
+[164.9s] be concise. Avoid overloading Gemini with too much information. Third, give explicit instructions.
+[172.6s] Explain key terms and algorithms. For example, sales equals the column unit price times the
+[178.5s] column quantity. Lay out steps and the order. Fourth, refine and iterate. You may need to
+[185.6s] experiment a lot. Learn from feedback. Got it. All in all, practice makes perfect prompts.
+[193.3s] True.
+[194.8s] In this demo, let's see how Gemini can be used in BigQuery to develop, transform, explain, debug, and troubleshoot code.
+[203.4s] Let's say you are interested in finding orders.
+[206.5s] Specifically, you want to find the total number of orders for each menu item.
+[210.8s] Start by creating a new query using the SQL generation tool with this prompt.
+[215.8s] Find the total number of orders for each menu item.
+[218.5s] The results include menu item name, price, and size.
+[222.9s] Click Generate. Review the generated SQL and click Insert.
+[227.8s] Cool! Your query is added to the query workspace and ready to run.
+[232.7s] Run the query. Fantastic! You get the results.
+[237.4s] These results are helpful, but notice the results aren't in any alphabetical order.
+[242.0s] You can fix that using the Transform feature.
+[244.6s] Select the query. Click the Gemini button.
+[247.7s] Select Transform. In the pop-up, enter
+[250.9s] order the results as menu item ascending click generate review the transformed query and
+[258.7s] click insert and then run the query awesome your transformed query now alphabetizes the results
+[268.0s] you can also use gemini to explain queries or parts of a larger query imagine a teammate
+[273.7s] provides you with a custom query they wrote but you don't fully understand it you then select the
+[278.9s] query and click the Gemini button. Then you select the explain this query option.
+[284.8s] Super! Gemini provides a detailed explanation in the chat window and you get a summary at the
+[290.4s] bottom. You can also use Gemini to debug and troubleshoot your code by selecting the code
+[296.0s] and using prompts in the chat window. Let's say you're interested in locations and you want to
+[301.1s] know the total number of locations in each city and then find the top five cities with the highest
+[306.8s] number of locations. You created this SQL code, but you get an error when you run it.
+[312.9s] Let's troubleshoot it. Access the Gemini chat panel. Enter the first part of the prompt.
+[319.3s] Why am I getting this error? Table location must be qualified with a dataset. Use shift enter or
+[325.7s] shift return on Mac to create a new line for the prompt. Copy and paste the query you want to
+[332.4s] troubleshoot into this new line and then click send prompt. Excellent. Gemini generates an
+[340.0s] explanation of the error, suggests a fix, and provides a key takeaway. You use these to
+[346.4s] troubleshoot and resolve the error. This is just a quick overview of the major features. Feel free
+[351.8s] to explore more on your own. Impressive. I can't wait to try it out myself. Great. Here's a hands-on
+[360.0s] lab where you can practice using Gemini and BigQuery for code development. Up for another
+[365.1s] challenge? I'm ready. Which prompt would you use to identify best products in Coffee on Wheels?
+[373.0s] A. Find popular products on the market. B. Find top three products. C. Find top three products by
+[380.7s] profit, sales minus costs. Or D. Find top three products, worst three trucks, and top three
+[387.7s] locations? C for sure. A is too broad and against rule number one. B does not explain the meaning
+[398.3s] of top products, which can be different criteria, such as sales, profits, and customer likes.
+[404.4s] This is against rule number three, giving explicit instructions. D asks multiple questions in one
+[410.7s] prompt, which is against rule number two. It also doesn't explain the exact meaning, which is also
+[415.9s] against rule number three. So C is perfect, accurate, and concise. To ensure, I guess I'll
+[423.6s] try all of them in the lab to see how Gemini interacts. Good idea. I learned a lot. Thanks,
+[429.9s] Tate, for sharing. One more question. I'm a visual thinker, so is it possible to sketch
+[434.9s] the workflow visually? That's precisely what data canvas is for. Let's check it out in the next
+[440.4s] lesson.

@@ -1,0 +1,91 @@
+{
+  "language": "en",
+  "language_probability": 0.9995607733726501,
+  "segments": [
+    {
+      "text": "Welcome to Developing Applications with Google Cloud Foundations, Module 6, Deploying Applications.",
+      "start": 0.32,
+      "duration": 7.44,
+      "avg_logprob": -0.0764,
+      "no_speech_prob": 0.0071
+    },
+    {
+      "text": "To run reliable services, you must have reliable release processes.",
+      "start": 7.76,
+      "duration": 4.56,
+      "avg_logprob": -0.0764,
+      "no_speech_prob": 0.0071
+    },
+    {
+      "text": "When you have many engineers building separate application components, it's crucial that",
+      "start": 12.32,
+      "duration": 4.44,
+      "avg_logprob": -0.0764,
+      "no_speech_prob": 0.0071
+    },
+    {
+      "text": "they are able to run unit tests, integration tests, and other tests quickly.",
+      "start": 16.76,
+      "duration": 5.44,
+      "avg_logprob": -0.0764,
+      "no_speech_prob": 0.0071
+    },
+    {
+      "text": "With most user-facing software, teams want to release software often with new features",
+      "start": 22.2,
+      "duration": 5.44,
+      "avg_logprob": -0.0764,
+      "no_speech_prob": 0.0071
+    },
+    {
+      "text": "and bug fixes.",
+      "start": 27.64,
+      "duration": 2.2,
+      "avg_logprob": -0.0764,
+      "no_speech_prob": 0.0071
+    },
+    {
+      "text": "To enable high release velocity, build, test, and release processes must be automated as",
+      "start": 29.84,
+      "duration": 6.5,
+      "avg_logprob": -0.0903,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "much as possible.",
+      "start": 36.34,
+      "duration": 3.74,
+      "avg_logprob": -0.0903,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "In this module, you learn the components of a continuous integration and delivery pipeline.",
+      "start": 40.08,
+      "duration": 5.64,
+      "avg_logprob": -0.0903,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "You also learn how to build container images for your application by using Cloud Build,",
+      "start": 45.72,
+      "duration": 4.84,
+      "avg_logprob": -0.0903,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "and how to push your images to Artifact Registry.",
+      "start": 50.56,
+      "duration": 3.0,
+      "avg_logprob": -0.2701,
+      "no_speech_prob": 0.0052
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": false,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

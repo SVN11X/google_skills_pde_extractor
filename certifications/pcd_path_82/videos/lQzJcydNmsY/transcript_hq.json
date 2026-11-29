@@ -1,0 +1,196 @@
+{
+  "language": "en",
+  "language_probability": 0.9995037317276001,
+  "segments": [
+    {
+      "text": "Google Cloud has a rich set of services to enable you to store, query, and manage different types of application data.",
+      "start": 0.0,
+      "duration": 7.0,
+      "avg_logprob": -0.0822,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "Cloud Storage is a managed service for storing unstructured data.",
+      "start": 7.0,
+      "duration": 4.0,
+      "avg_logprob": -0.0822,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "It's ideal for hosting static websites and storing large objects like videos or photos.",
+      "start": 11.0,
+      "duration": 5.0,
+      "avg_logprob": -0.0822,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "Firestore is a fully managed, scalable, and serverless document database that scales to meet any demand.",
+      "start": 16.0,
+      "duration": 7.0,
+      "avg_logprob": -0.0822,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "It offers a great developer experience for mobile and web applications,",
+      "start": 23.0,
+      "duration": 4.0,
+      "avg_logprob": -0.0822,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "with support for live synchronization, offline support, and transactions.",
+      "start": 27.0,
+      "duration": 4.32,
+      "avg_logprob": -0.1101,
+      "no_speech_prob": 0.0105
+    },
+    {
+      "text": "Bigtable is a high-performance NoSQL database service, ideal for fast access to very large",
+      "start": 32.84,
+      "duration": 5.52,
+      "avg_logprob": -0.1101,
+      "no_speech_prob": 0.0105
+    },
+    {
+      "text": "amounts of data with high read and write throughput. It's ideal for large analytical",
+      "start": 38.36,
+      "duration": 5.04,
+      "avg_logprob": -0.1101,
+      "no_speech_prob": 0.0105
+    },
+    {
+      "text": "and operational workloads. Cloud SQL is a fully managed database service that helps you set up,",
+      "start": 43.4,
+      "duration": 5.2,
+      "avg_logprob": -0.1101,
+      "no_speech_prob": 0.0105
+    },
+    {
+      "text": "maintain, manage, and administer your MySQL, PostgreSQL, and SQL Server databases.",
+      "start": 48.6,
+      "duration": 6.24,
+      "avg_logprob": -0.1101,
+      "no_speech_prob": 0.0105
+    },
+    {
+      "text": "It's very useful for migrating existing applications to Google Cloud",
+      "start": 55.48,
+      "duration": 3.76,
+      "avg_logprob": -0.1116,
+      "no_speech_prob": 0.0146
+    },
+    {
+      "text": "without having to refactor all of your data access.",
+      "start": 59.24,
+      "duration": 2.88,
+      "avg_logprob": -0.1116,
+      "no_speech_prob": 0.0146
+    },
+    {
+      "text": "AlloyDB is a fully managed, high-performance PostgreSQL database service",
+      "start": 62.12,
+      "duration": 5.04,
+      "avg_logprob": -0.1116,
+      "no_speech_prob": 0.0146
+    },
+    {
+      "text": "that is useful for applications that require a mix of transactional and analytical processing.",
+      "start": 67.16,
+      "duration": 5.04,
+      "avg_logprob": -0.1116,
+      "no_speech_prob": 0.0146
+    },
+    {
+      "text": "Spanner is Google Cloud's fully managed relational database service,",
+      "start": 73.88,
+      "duration": 3.76,
+      "avg_logprob": -0.1116,
+      "no_speech_prob": 0.0146
+    },
+    {
+      "text": "offering both strong consistency and horizontal scalability.",
+      "start": 77.64,
+      "duration": 3.76,
+      "avg_logprob": -0.1116,
+      "no_speech_prob": 0.0146
+    },
+    {
+      "text": "It's ideal for low-latency transactional systems,",
+      "start": 81.4,
+      "duration": 2.96,
+      "avg_logprob": -0.1116,
+      "no_speech_prob": 0.0146
+    },
+    {
+      "text": "especially those systems with global scale.",
+      "start": 84.36,
+      "duration": 2.5,
+      "avg_logprob": -0.1278,
+      "no_speech_prob": 0.0072
+    },
+    {
+      "text": "BigQuery is Google Cloud's serverless enterprise data",
+      "start": 86.86,
+      "duration": 3.0,
+      "avg_logprob": -0.1278,
+      "no_speech_prob": 0.0072
+    },
+    {
+      "text": "warehouse that scales with your data.",
+      "start": 89.86,
+      "duration": 2.0,
+      "avg_logprob": -0.1278,
+      "no_speech_prob": 0.0072
+    },
+    {
+      "text": "It's a great solution for OLAP workloads.",
+      "start": 91.86,
+      "duration": 3.0,
+      "avg_logprob": -0.1278,
+      "no_speech_prob": 0.0072
+    },
+    {
+      "text": "MemoryStore is a fully managed, scalable, secure,",
+      "start": 94.86,
+      "duration": 3.5,
+      "avg_logprob": -0.1278,
+      "no_speech_prob": 0.0072
+    },
+    {
+      "text": "and highly available in-memory service",
+      "start": 98.36,
+      "duration": 2.0,
+      "avg_logprob": -0.1278,
+      "no_speech_prob": 0.0072
+    },
+    {
+      "text": "for caching application data.",
+      "start": 100.36,
+      "duration": 2.5,
+      "avg_logprob": -0.1278,
+      "no_speech_prob": 0.0072
+    },
+    {
+      "text": "With all of these options, you can find managed services",
+      "start": 102.86,
+      "duration": 3.0,
+      "avg_logprob": -0.1278,
+      "no_speech_prob": 0.0072
+    },
+    {
+      "text": "to handle all of your application's data needs.",
+      "start": 105.86,
+      "duration": 3.0,
+      "avg_logprob": -0.1278,
+      "no_speech_prob": 0.0072
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

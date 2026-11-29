@@ -1,0 +1,175 @@
+{
+  "language": "en",
+  "language_probability": 0.998816967010498,
+  "segments": [
+    {
+      "text": "Hi, my name is Ajay. I'm a strategic cloud engineer at Google.",
+      "start": 0.16,
+      "duration": 3.84,
+      "avg_logprob": -0.1824,
+      "no_speech_prob": 0.0105
+    },
+    {
+      "text": "Till now, you have covered different building blocks of a data flow pipeline",
+      "start": 4.64,
+      "duration": 3.84,
+      "avg_logprob": -0.1824,
+      "no_speech_prob": 0.0105
+    },
+    {
+      "text": "like beam basic concepts, windows, watermarks, and triggers, and their usage in creating data",
+      "start": 9.04,
+      "duration": 8.72,
+      "avg_logprob": -0.1824,
+      "no_speech_prob": 0.0105
+    },
+    {
+      "text": "processing pipelines, different sources and sinks supported in data flow, beam schemas",
+      "start": 17.76,
+      "duration": 8.8,
+      "avg_logprob": -0.1824,
+      "no_speech_prob": 0.0105
+    },
+    {
+      "text": "for processing structured data pipeline state and timers in this chapter we will take a deep dive",
+      "start": 26.56,
+      "duration": 8.0,
+      "avg_logprob": -0.0629,
+      "no_speech_prob": 0.0175
+    },
+    {
+      "text": "into some of the best practices involved in data flow we will begin with introduction of",
+      "start": 34.56,
+      "duration": 6.24,
+      "avg_logprob": -0.0629,
+      "no_speech_prob": 0.0175
+    },
+    {
+      "text": "beam schemas we will explore how using schemas we can process structured data more efficiently",
+      "start": 40.8,
+      "duration": 8.32,
+      "avg_logprob": -0.0629,
+      "no_speech_prob": 0.0175
+    },
+    {
+      "text": "then we will explore best practices for handling unprocessable or erroneous records in a pipeline",
+      "start": 49.68,
+      "duration": 6.72,
+      "avg_logprob": -0.0629,
+      "no_speech_prob": 0.0175
+    },
+    {
+      "text": "We will also cover some best practices around error handling and generation of POJOs, also",
+      "start": 56.56,
+      "duration": 7.02,
+      "avg_logprob": -0.1921,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "known as plain old Java objects.",
+      "start": 63.58,
+      "duration": 2.54,
+      "avg_logprob": -0.1921,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "We will wrap up this section with an overview of DAG optimization and ways to exploit the",
+      "start": 66.12,
+      "duration": 6.7,
+      "avg_logprob": -0.1921,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "lifecycle of DoFER to do batch processing.",
+      "start": 72.82,
+      "duration": 4.06,
+      "avg_logprob": -0.1921,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "Let's start by looking into beam schemas.",
+      "start": 76.88,
+      "duration": 3.18,
+      "avg_logprob": -0.1921,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "As we have discussed in previous chapters, a schema describes a type in terms of fields",
+      "start": 80.06,
+      "duration": 5.36,
+      "avg_logprob": -0.1921,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "and values. Each field is named and has a type. Schemas can be nested arbitrarily",
+      "start": 85.42,
+      "duration": 6.88,
+      "avg_logprob": -0.1108,
+      "no_speech_prob": 0.0256
+    },
+    {
+      "text": "and can contain repeated or complex fields as well. When you use schemas in Dataflow jobs,",
+      "start": 92.3,
+      "duration": 7.12,
+      "avg_logprob": -0.1108,
+      "no_speech_prob": 0.0256
+    },
+    {
+      "text": "you make your code more readable and easier to manage.",
+      "start": 100.06,
+      "duration": 3.84,
+      "avg_logprob": -0.1108,
+      "no_speech_prob": 0.0256
+    },
+    {
+      "text": "Also, it allows the Dataflow service to make optimizations behind the scenes as it is aware",
+      "start": 105.26,
+      "duration": 6.4,
+      "avg_logprob": -0.1108,
+      "no_speech_prob": 0.0256
+    },
+    {
+      "text": "of the type and structure of data being processed for example the data flow service optimizes the",
+      "start": 111.66,
+      "duration": 6.56,
+      "avg_logprob": -0.0605,
+      "no_speech_prob": 0.0111
+    },
+    {
+      "text": "encoder and decoder required for serialization and deserialization of data as it moves from",
+      "start": 118.22,
+      "duration": 6.8,
+      "avg_logprob": -0.0605,
+      "no_speech_prob": 0.0111
+    },
+    {
+      "text": "one phase to another here is an example of using schemas in java and python sdk each code snippet",
+      "start": 125.02,
+      "duration": 7.52,
+      "avg_logprob": -0.0605,
+      "no_speech_prob": 0.0111
+    },
+    {
+      "text": "shows an example of a class with the name purchase and in java and python respectively it has five",
+      "start": 132.54,
+      "duration": 7.44,
+      "avg_logprob": -0.0605,
+      "no_speech_prob": 0.0111
+    },
+    {
+      "text": "fields, user ID, item ID, shipping address, cost sense, and transactions.",
+      "start": 139.98,
+      "duration": 5.6,
+      "avg_logprob": -0.4557,
+      "no_speech_prob": 0.0074
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

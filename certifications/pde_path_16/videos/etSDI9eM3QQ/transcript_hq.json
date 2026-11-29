@@ -1,0 +1,539 @@
+{
+  "language": "en",
+  "language_probability": 0.9997183680534363,
+  "segments": [
+    {
+      "text": "Have you ever wished you could instantly understand the true sentiments of your customers and use that feedback to create a recipe for success?",
+      "start": 0.0,
+      "duration": 8.16,
+      "avg_logprob": -0.1472,
+      "no_speech_prob": 0.0083
+    },
+    {
+      "text": "Are you eager to leverage cutting-edge generative AI technologies like Gemini models to uncover hidden trends,",
+      "start": 9.0,
+      "duration": 6.94,
+      "avg_logprob": -0.1472,
+      "no_speech_prob": 0.0083
+    },
+    {
+      "text": "optimize your marketing strategies, and ultimately brew up a more profitable business?",
+      "start": 16.52,
+      "duration": 4.38,
+      "avg_logprob": -0.1472,
+      "no_speech_prob": 0.0083
+    },
+    {
+      "text": "If so, you're in the right place.",
+      "start": 21.4,
+      "duration": 1.88,
+      "avg_logprob": -0.1472,
+      "no_speech_prob": 0.0083
+    },
+    {
+      "text": "This course starts with a use case involving social media sentiment analysis,",
+      "start": 24.06,
+      "duration": 4.66,
+      "avg_logprob": -0.1472,
+      "no_speech_prob": 0.0083
+    },
+    {
+      "text": "highlighting the common challenges faced in everyday work.",
+      "start": 28.72,
+      "duration": 4.0,
+      "avg_logprob": -0.1152,
+      "no_speech_prob": 0.0187
+    },
+    {
+      "text": "It then introduces the fundamental concepts and workflow for leveraging AI and ML models like Gemini to tackle these challenges.",
+      "start": 32.72,
+      "duration": 10.0,
+      "avg_logprob": -0.1152,
+      "no_speech_prob": 0.0187
+    },
+    {
+      "text": "The course concludes by showcasing solutions using Gemini models in BigQuery with both SQL and Python notebooks.",
+      "start": 42.72,
+      "duration": 8.0,
+      "avg_logprob": -0.1152,
+      "no_speech_prob": 0.0187
+    },
+    {
+      "text": "This caters to different user profiles, including data analysts and data scientists.",
+      "start": 50.72,
+      "duration": 6.0,
+      "avg_logprob": -0.1152,
+      "no_speech_prob": 0.0187
+    },
+    {
+      "text": "Let's embark on this learning journey.",
+      "start": 56.72,
+      "duration": 2.48,
+      "avg_logprob": -0.1041,
+      "no_speech_prob": 0.0536
+    },
+    {
+      "text": "Diane is a data analyst, while Tate is a data scientist.",
+      "start": 59.2,
+      "duration": 5.14,
+      "avg_logprob": -0.1041,
+      "no_speech_prob": 0.0536
+    },
+    {
+      "text": "They both work for DataBeans, a digital native company which leverages data and AI technologies",
+      "start": 64.34,
+      "duration": 6.22,
+      "avg_logprob": -0.1041,
+      "no_speech_prob": 0.0536
+    },
+    {
+      "text": "to solve business challenges for its clients.",
+      "start": 70.56,
+      "duration": 3.7,
+      "avg_logprob": -0.1041,
+      "no_speech_prob": 0.0536
+    },
+    {
+      "text": "They have a new client called Coffee on Wheels, which sells coffee on food trucks.",
+      "start": 74.26,
+      "duration": 5.64,
+      "avg_logprob": -0.1041,
+      "no_speech_prob": 0.0536
+    },
+    {
+      "text": "It's an international company operating in metropolitan cities like London, New York,",
+      "start": 79.9,
+      "duration": 5.14,
+      "avg_logprob": -0.1041,
+      "no_speech_prob": 0.0536
+    },
+    {
+      "text": "San Francisco, and Tokyo. As a modern food provider, Coffee on Wheels relies heavily on",
+      "start": 85.04,
+      "duration": 6.02,
+      "avg_logprob": -0.0548,
+      "no_speech_prob": 0.1729
+    },
+    {
+      "text": "the internet, particularly on social media, to grow its customer base, gain insights into consumer",
+      "start": 91.06,
+      "duration": 5.68,
+      "avg_logprob": -0.0548,
+      "no_speech_prob": 0.1729
+    },
+    {
+      "text": "preferences, and customize marketing campaigns. However, the abundance and fast-paced nature of",
+      "start": 96.74,
+      "duration": 6.68,
+      "avg_logprob": -0.0548,
+      "no_speech_prob": 0.1729
+    },
+    {
+      "text": "data from diverse sources makes this process complex and time-intensive. The company is facing",
+      "start": 103.42,
+      "duration": 6.66,
+      "avg_logprob": -0.0548,
+      "no_speech_prob": 0.1729
+    },
+    {
+      "text": "a big challenge on how to manage customer relationships in an efficient and scalable",
+      "start": 110.08,
+      "duration": 5.16,
+      "avg_logprob": -0.2279,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "way.",
+      "start": 115.24,
+      "duration": 0.46,
+      "avg_logprob": -0.2279,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "To begin with, Diane and Tate need to understand the business requirements.",
+      "start": 116.56,
+      "duration": 3.98,
+      "avg_logprob": -0.2279,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "They met with Bea, the manager at Coffee on Wheels.",
+      "start": 121.5,
+      "duration": 2.9,
+      "avg_logprob": -0.2279,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "The trio collaboratively analyzed the overarching challenge and broke it down into smaller,",
+      "start": 125.02,
+      "duration": 5.08,
+      "avg_logprob": -0.2279,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "manageable subtasks, forming a streamlined workflow.",
+      "start": 130.58,
+      "duration": 3.14,
+      "avg_logprob": -0.2279,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "First is data ingestion.",
+      "start": 134.42,
+      "duration": 2.0,
+      "avg_logprob": -0.2279,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "Gather customer reviews across social media platforms and process data in",
+      "start": 136.42,
+      "duration": 5.1,
+      "avg_logprob": -0.1244,
+      "no_speech_prob": 0.0363
+    },
+    {
+      "text": "multiple modalities like text and images. Second is model creation. Locate and",
+      "start": 141.52,
+      "duration": 6.42,
+      "avg_logprob": -0.1244,
+      "no_speech_prob": 0.0363
+    },
+    {
+      "text": "connect pre-trained AI models that are right for the job. Third is data analysis.",
+      "start": 147.94,
+      "duration": 6.02,
+      "avg_logprob": -0.1244,
+      "no_speech_prob": 0.0363
+    },
+    {
+      "text": "Extract keywords, analyze sentiment, and examine images and audio from feedback.",
+      "start": 153.96,
+      "duration": 5.64,
+      "avg_logprob": -0.1244,
+      "no_speech_prob": 0.0363
+    },
+    {
+      "text": "Summarize results to inform business decisions. Last is actions. Generate",
+      "start": 159.6,
+      "duration": 6.56,
+      "avg_logprob": -0.1244,
+      "no_speech_prob": 0.0363
+    },
+    {
+      "text": "suitable responses to customer reviews and develop a marketing campaign based on the insights with a",
+      "start": 166.16,
+      "duration": 6.72,
+      "avg_logprob": -0.0592,
+      "no_speech_prob": 0.0547
+    },
+    {
+      "text": "clearly defined target the next step is to find the right tool diane and tate outlined several",
+      "start": 172.88,
+      "duration": 6.48,
+      "avg_logprob": -0.0592,
+      "no_speech_prob": 0.0547
+    },
+    {
+      "text": "critical features that the development platform must support cloud-based infrastructure seamless",
+      "start": 179.36,
+      "duration": 6.8,
+      "avg_logprob": -0.0592,
+      "no_speech_prob": 0.0547
+    },
+    {
+      "text": "data to ai integration generative ai capabilities multi-modal data handling sql and python support",
+      "start": 186.16,
+      "duration": 8.4,
+      "avg_logprob": -0.0592,
+      "no_speech_prob": 0.0547
+    },
+    {
+      "text": "for both users after exploring various data and ai development platforms diane and tate become",
+      "start": 194.56,
+      "duration": 7.28,
+      "avg_logprob": -0.0562,
+      "no_speech_prob": 0.1051
+    },
+    {
+      "text": "interested in google cloud's tools particularly bigquery and the gemini models bigquery is",
+      "start": 201.84,
+      "duration": 7.36,
+      "avg_logprob": -0.0562,
+      "no_speech_prob": 0.1051
+    },
+    {
+      "text": "google's data warehouse providing two services in one it's a fully managed storage facility to",
+      "start": 209.2,
+      "duration": 6.32,
+      "avg_logprob": -0.0562,
+      "no_speech_prob": 0.1051
+    },
+    {
+      "text": "ingest store and optimize data and a fast sql based analytical engine and gemini is google's",
+      "start": 215.52,
+      "duration": 7.84,
+      "avg_logprob": -0.0562,
+      "no_speech_prob": 0.1051
+    },
+    {
+      "text": "most intelligent ai it understands and creates text code images audio and video gemini models",
+      "start": 223.36,
+      "duration": 10.16,
+      "avg_logprob": -0.0621,
+      "no_speech_prob": 0.0947
+    },
+    {
+      "text": "were first introduced in may 2023 and now gemini has a family of models coming in different sizes",
+      "start": 233.52,
+      "duration": 6.32,
+      "avg_logprob": -0.0621,
+      "no_speech_prob": 0.0947
+    },
+    {
+      "text": "for different needs from small and efficient like gemini nano to large and powerful like gemini pro",
+      "start": 239.84,
+      "duration": 6.32,
+      "avg_logprob": -0.0621,
+      "no_speech_prob": 0.0947
+    },
+    {
+      "text": "and gemini ultra gemini flash is the newest member of the family characterized by its low latency",
+      "start": 246.16,
+      "duration": 7.12,
+      "avg_logprob": -0.0621,
+      "no_speech_prob": 0.0947
+    },
+    {
+      "text": "and cost effectiveness to stay up to date on the latest google models and their versions",
+      "start": 253.28,
+      "duration": 5.6,
+      "avg_logprob": -0.0551,
+      "no_speech_prob": 0.1185
+    },
+    {
+      "text": "check out the google models list in the reading material how can you leverage the combined power",
+      "start": 258.88,
+      "duration": 5.68,
+      "avg_logprob": -0.0551,
+      "no_speech_prob": 0.1185
+    },
+    {
+      "text": "of bigquery and gemini models to drive your data and ai applications beyond its robust data",
+      "start": 264.56,
+      "duration": 6.8,
+      "avg_logprob": -0.0551,
+      "no_speech_prob": 0.1185
+    },
+    {
+      "text": "analytics capabilities bigquery extends its reach to artificial intelligence ai and machine learning",
+      "start": 271.36,
+      "duration": 7.2,
+      "avg_logprob": -0.0551,
+      "no_speech_prob": 0.1185
+    },
+    {
+      "text": "through a built-in feature called BigQuery Machine Learning .",
+      "start": 278.56,
+      "duration": 4.56,
+      "avg_logprob": -0.1745,
+      "no_speech_prob": 0.0468
+    },
+    {
+      "text": "This tool enables users to train and run AI and ML models within BigQuery.",
+      "start": 283.12,
+      "duration": 6.0,
+      "avg_logprob": -0.1745,
+      "no_speech_prob": 0.0468
+    },
+    {
+      "text": "It also allows access to the remote generative AI",
+      "start": 289.12,
+      "duration": 4.24,
+      "avg_logprob": -0.1745,
+      "no_speech_prob": 0.0468
+    },
+    {
+      "text": "models on Agent Platform, Google's AI platform.",
+      "start": 293.36,
+      "duration": 3.92,
+      "avg_logprob": -0.1745,
+      "no_speech_prob": 0.0468
+    },
+    {
+      "text": "This means you can perform GenAI tasks in BigQuery by using pre-trained",
+      "start": 297.28,
+      "duration": 4.96,
+      "avg_logprob": -0.1745,
+      "no_speech_prob": 0.0468
+    },
+    {
+      "text": "foundation models like Gemini, which is capable of processing",
+      "start": 302.24,
+      "duration": 3.68,
+      "avg_logprob": -0.1745,
+      "no_speech_prob": 0.0468
+    },
+    {
+      "text": "multimodal data and generating content you can also leverage google cloud ai services through",
+      "start": 305.92,
+      "duration": 6.24,
+      "avg_logprob": -0.0635,
+      "no_speech_prob": 0.0208
+    },
+    {
+      "text": "apis such as cloud natural language cloud translation and document ai they assist in",
+      "start": 312.16,
+      "duration": 7.12,
+      "avg_logprob": -0.0635,
+      "no_speech_prob": 0.0208
+    },
+    {
+      "text": "solving tasks related to language understanding translation and document analysis an additional",
+      "start": 319.28,
+      "duration": 6.72,
+      "avg_logprob": -0.0635,
+      "no_speech_prob": 0.0208
+    },
+    {
+      "text": "benefit is that bigquery offers both sql and python development environments allowing diane",
+      "start": 326.0,
+      "duration": 6.16,
+      "avg_logprob": -0.0635,
+      "no_speech_prob": 0.0208
+    },
+    {
+      "text": "and tate to use their preferred programming languages having checked all the boxes and",
+      "start": 332.16,
+      "duration": 5.28,
+      "avg_logprob": -0.0554,
+      "no_speech_prob": 0.2266
+    },
+    {
+      "text": "identified bigquery and gemini as suitable tools for development diane and tate worked",
+      "start": 337.44,
+      "duration": 5.2,
+      "avg_logprob": -0.0554,
+      "no_speech_prob": 0.2266
+    },
+    {
+      "text": "together to create a demo now it's showtime in london business is booming with exceptional",
+      "start": 342.64,
+      "duration": 7.28,
+      "avg_logprob": -0.0554,
+      "no_speech_prob": 0.2266
+    },
+    {
+      "text": "revenue figures and solid truck performance however customer loyalty needs attention",
+      "start": 349.92,
+      "duration": 5.6,
+      "avg_logprob": -0.0554,
+      "no_speech_prob": 0.2266
+    },
+    {
+      "text": "let's dive deeper powered by gen ai technologies and gemini models this app is a game changer",
+      "start": 355.52,
+      "duration": 6.88,
+      "avg_logprob": -0.0656,
+      "no_speech_prob": 0.0323
+    },
+    {
+      "text": "real-time positive and negative reviews appear on the left sourced from various social media",
+      "start": 363.04,
+      "duration": 4.72,
+      "avg_logprob": -0.0656,
+      "no_speech_prob": 0.0323
+    },
+    {
+      "text": "platforms approximately 10 of the reviews are negative so let's focus on those to understand",
+      "start": 367.76,
+      "duration": 6.08,
+      "avg_logprob": -0.0656,
+      "no_speech_prob": 0.0323
+    },
+    {
+      "text": "customer pain points bad service and long wait time are common complaints ouch that stings",
+      "start": 373.84,
+      "duration": 8.0,
+      "avg_logprob": -0.0656,
+      "no_speech_prob": 0.0323
+    },
+    {
+      "text": "The app extracts keywords like bad service and long wait time, providing suggested responses",
+      "start": 382.8,
+      "duration": 5.44,
+      "avg_logprob": -0.0776,
+      "no_speech_prob": 0.0895
+    },
+    {
+      "text": "to address these concerns. If not thrilled, simply refresh for alternatives till you're",
+      "start": 388.24,
+      "duration": 5.36,
+      "avg_logprob": -0.0776,
+      "no_speech_prob": 0.0895
+    },
+    {
+      "text": "happy with it. But that's not all! Curious about the performance of individual trucks?",
+      "start": 393.6,
+      "duration": 5.6,
+      "avg_logprob": -0.0776,
+      "no_speech_prob": 0.0895
+    },
+    {
+      "text": "Click on a truck to reveal its menu. If you spot an underperforming coffee item like Mocha Magic,",
+      "start": 399.2,
+      "duration": 5.84,
+      "avg_logprob": -0.0776,
+      "no_speech_prob": 0.0895
+    },
+    {
+      "text": "you can replace it with something new with just a few clicks.",
+      "start": 405.04,
+      "duration": 2.72,
+      "avg_logprob": -0.0776,
+      "no_speech_prob": 0.0895
+    },
+    {
+      "text": "And now for the most exciting part.",
+      "start": 408.56,
+      "duration": 1.92,
+      "avg_logprob": -0.1856,
+      "no_speech_prob": 0.0294
+    },
+    {
+      "text": "The app can even create a marketing campaign and post it to your target audience.",
+      "start": 410.86,
+      "duration": 3.94,
+      "avg_logprob": -0.1856,
+      "no_speech_prob": 0.0294
+    },
+    {
+      "text": "Isn't that incredible?",
+      "start": 415.2,
+      "duration": 0.82,
+      "avg_logprob": -0.1856,
+      "no_speech_prob": 0.0294
+    },
+    {
+      "text": "Want to know how Diane and Tate built such a data-to-AI solution with Gemini and BigQuery?",
+      "start": 417.28,
+      "duration": 5.48,
+      "avg_logprob": -0.1856,
+      "no_speech_prob": 0.0294
+    },
+    {
+      "text": "Find out the details in the lessons that follow.",
+      "start": 423.46,
+      "duration": 2.4,
+      "avg_logprob": -0.1856,
+      "no_speech_prob": 0.0294
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.m4a",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

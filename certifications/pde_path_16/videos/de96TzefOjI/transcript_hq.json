@@ -1,0 +1,266 @@
+{
+  "language": "en",
+  "language_probability": 0.9998123049736023,
+  "segments": [
+    {
+      "text": "Now let's focus on what we see on the job graph.",
+      "start": 0.14,
+      "duration": 3.04,
+      "avg_logprob": -0.1406,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "In the middle of the page, we see a visual representation of the steps from my Beam code.",
+      "start": 3.9,
+      "duration": 4.74,
+      "avg_logprob": -0.1406,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "I am running a batch pipeline that reads data from a BigQuery table, reshuffles it, and writes it to a cloud storage bucket in TensorFlow record format.",
+      "start": 9.38,
+      "duration": 10.1,
+      "avg_logprob": -0.1406,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "The records are split across training, validation, and test sets.",
+      "start": 20.24,
+      "duration": 3.7,
+      "avg_logprob": -0.1406,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "In Beam, some steps are made up of substeps.",
+      "start": 24.72,
+      "duration": 3.38,
+      "avg_logprob": -0.1406,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "we can see these by expanding each step as this is a batch job steps are executed sequentially",
+      "start": 28.82,
+      "duration": 6.96,
+      "avg_logprob": -0.0664,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "the next part should not start until the one before it finishes dataflow optimizes your",
+      "start": 35.78,
+      "duration": 5.36,
+      "avg_logprob": -0.0664,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "pipeline for both streaming and batch pipelines part of the optimization includes fusing multiple",
+      "start": 41.14,
+      "duration": 5.84,
+      "avg_logprob": -0.0664,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "steps in your pipeline into single steps if we press on any step we can see how dataflow splits",
+      "start": 46.98,
+      "duration": 6.56,
+      "avg_logprob": -0.0664,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "each stage into a number of optimized stages some stages will be shared between different steps",
+      "start": 53.54,
+      "duration": 6.32,
+      "avg_logprob": -0.0474,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "for example if i press on the record to example step and view its stages and then press on",
+      "start": 59.86,
+      "duration": 6.08,
+      "avg_logprob": -0.0474,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "reshuffle results and view its stages we can see they share a common stage when that stage starts",
+      "start": 65.94,
+      "duration": 6.88,
+      "avg_logprob": -0.0474,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "the ui will show both record to example and reshuffle results running if we were running",
+      "start": 73.46,
+      "duration": 6.8,
+      "avg_logprob": -0.0474,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "a streaming job, all the stages and steps would run concurrently. Pressing on each step not only",
+      "start": 80.26,
+      "duration": 6.96,
+      "avg_logprob": -0.0644,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "shows us the optimized stages, but also throughput info for each step across time. Below that,",
+      "start": 87.22,
+      "duration": 7.36,
+      "avg_logprob": -0.0644,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "we see the total number of elements added and the estimated size. Another metric available at each",
+      "start": 94.58,
+      "duration": 7.2,
+      "avg_logprob": -0.0644,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "step and sub-step is the wall time. This shows the total amount of time by the assigned workers",
+      "start": 101.78,
+      "duration": 6.16,
+      "avg_logprob": -0.0644,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "to run each step. This can be a useful metric to look at when you want to see where your workers",
+      "start": 107.94,
+      "duration": 5.92,
+      "avg_logprob": -0.0436,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "are spending the most amount of time. Eventually, the batch job will complete.",
+      "start": 113.86,
+      "duration": 5.44,
+      "avg_logprob": -0.0436,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "In batch jobs, as we are dealing with a known amount of data, jobs do get completed. Once a",
+      "start": 119.86,
+      "duration": 6.16,
+      "avg_logprob": -0.0436,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "job finishes, all steps should be marked with a green checkmark, as shown here. If a job fails,",
+      "start": 126.02,
+      "duration": 6.56,
+      "avg_logprob": -0.0436,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "The steps that failed will be shown in red with an error symbol.",
+      "start": 132.58,
+      "duration": 3.92,
+      "avg_logprob": -0.0811,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "As streaming jobs process unbounded collections,",
+      "start": 136.5,
+      "duration": 3.28,
+      "avg_logprob": -0.0811,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "there is no completion time for the job unless you cancel or drain it.",
+      "start": 139.78,
+      "duration": 4.08,
+      "avg_logprob": -0.0811,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "Beam lets you set custom metrics for your pipeline.",
+      "start": 144.42,
+      "duration": 3.28,
+      "avg_logprob": -0.0811,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "The metrics class has three methods that can be used.",
+      "start": 147.7,
+      "duration": 2.96,
+      "avg_logprob": -0.0811,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "Counter, Distribution, and Gauge.",
+      "start": 151.3,
+      "duration": 2.4,
+      "avg_logprob": -0.0811,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "The counter method lets you increment and decrement",
+      "start": 154.42,
+      "duration": 2.72,
+      "avg_logprob": -0.0811,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "any variable or event you are interested in tracking.",
+      "start": 157.14,
+      "duration": 2.96,
+      "avg_logprob": -0.0811,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "The distribution method is not a histogram, but tracks for you the count, minimum, maximum,",
+      "start": 160.74,
+      "duration": 6.0,
+      "avg_logprob": -0.1014,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "and the mean. The gauge method lets you see the latest value of their variable",
+      "start": 166.74,
+      "duration": 5.2,
+      "avg_logprob": -0.1014,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "you set it to track. Please review our public docs to see which custom metric types are supported in",
+      "start": 171.94,
+      "duration": 6.0,
+      "avg_logprob": -0.1014,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "Dataflow. The Dataflow UI displays any custom metric on the right pane of the job graph page.",
+      "start": 177.94,
+      "duration": 6.88,
+      "avg_logprob": -0.1014,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "For example, this is a pipeline run of the Beam Java word count example.",
+      "start": 184.82,
+      "duration": 4.88,
+      "avg_logprob": -0.18,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "On the Dataflow UI, we see the custom metrics associated with the job here.",
+      "start": 190.5,
+      "duration": 4.72,
+      "avg_logprob": -0.18,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "We count the number of empty lines and the length distribution of each line.",
+      "start": 195.94,
+      "duration": 5.28,
+      "avg_logprob": -0.18,
+      "no_speech_prob": 0.0001
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

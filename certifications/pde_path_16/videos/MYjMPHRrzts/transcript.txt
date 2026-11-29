@@ -1,0 +1,46 @@
+[0.0s] Text.io and File.io are used for sources and syncs when you need to work with text or files respectively.
+[7.0s] Let's dive into an example in Java for Text.io.
+[11.0s] This is a simple read using Text.io.
+[15.0s] There are various different read methods available for Text.io.
+[20.0s] Now let's take a look at a couple of Python examples.
+[25.0s] In the first example, you provide a file name as the first step and pass that into the second step,
+[31.0s] which uses the file name to read from a file.
+[34.0s] This is an example where the second step is also a source and not necessarily the first step.
+[41.0s] For the second example, you're reading from a file by passing in the file name.
+[47.0s] Use the method that best suits your needs.
+[50.0s] Here's an example of File.io in Java using a file match pattern.
+[58.0s] The match keyword and the argument file pattern will allow you to search for a pattern as seen here.
+[66.9s] You're able to use the file name and other metadata as part of the read.
+[71.9s] In the Python example shown here, you're mapping the file to the variable x
+[76.9s] and using the object to access the contents and the metadata.
+[81.9s] File pattern matching is useful when you need to grab a range of files.
+[85.9s] Beam file.io is also able to continuously monitor a location for a particular pattern.
+[94.6s] This Java example will monitor the location every 30 seconds for an hour
+[99.6s] to see if new files match the pattern provided.
+[103.6s] This pattern is useful for times when you have files flowing in
+[107.6s] but have a sliding in the window in which they will arrive.
+[111.6s] Here's another example.
+[113.6s] But rather than providing the file names, you read off a message queue
+[117.6s] such as PubSub using PubSub.io.
+[120.6s] Certain systems like Google Cloud Storage have the native ability
+[124.6s] to trigger a message to PubSub on metadata changes.
+[128.6s] The message is then parsed to return the file name for the subsequent step
+[133.6s] that can now target a file for a read.
+[137.6s] This method lets you read a stream of files.
+[142.2s] Contextual.io provides many mechanisms to enhance the behavior of text reading.
+[147.2s] Historically, when more complicated text.io's reads are required,
+[152.2s] you are relegated to using file.io.
+[155.2s] Contextual.io lets you use text.io for those use cases.
+[159.2s] For example, you are able to return things such as ordinal position
+[164.2s] or read multi-line CSV records.
+[167.2s] This is an example of a sync written in Java using text.io to write your output to a file.
+[175.4s] You can write to many different file systems and object stores.
+[180.4s] Here is another example of a simple write using text.io, this time in Python.
+[186.4s] Dynamic destinations allow you to determine the sync destination at runtime.
+[193.4s] You can invoke this with the write dynamic function in Java.
+[198.4s] This example allows you to use the transaction type to determine the file name.
+[204.4s] In this Python example, you take the dynamic destinations a step further
+[209.4s] by writing to different syncs depending on the characteristics of the data.
+[214.4s] In this example, the record type determines the destination file type.
+[219.4s] Dynamic destinations are useful when you are unsure of the specific destination at runtime.
+[225.4s] In these examples, you can expand the range of your destinations without altering the code.

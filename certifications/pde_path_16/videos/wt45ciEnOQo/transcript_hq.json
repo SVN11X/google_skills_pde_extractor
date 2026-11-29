@@ -1,0 +1,84 @@
+{
+  "language": "en",
+  "language_probability": 0.9995762705802917,
+  "segments": [
+    {
+      "text": "Let's start with automation patterns and options for pipelines.",
+      "start": 0.36,
+      "duration": 5.84,
+      "avg_logprob": -0.1187,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "On Google Cloud, ELT and ETL workloads can be automated for recurring execution.",
+      "start": 6.2,
+      "duration": 6.32,
+      "avg_logprob": -0.1187,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "For example, in a scheduled ELT, a defined schedule triggers data extraction from BigQuery,",
+      "start": 12.52,
+      "duration": 6.12,
+      "avg_logprob": -0.1187,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "transformation via dataform, and loading back into BigQuery.",
+      "start": 18.64,
+      "duration": 3.8,
+      "avg_logprob": -0.1187,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "Meanwhile, in the example shown for an event-driven ETL, a file upload to cloud storage initiates",
+      "start": 22.44,
+      "duration": 6.12,
+      "avg_logprob": -0.1187,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "batch process using managed service for Apache Spark, culminating in data landing in cloud storage.",
+      "start": 28.56,
+      "duration": 5.52,
+      "avg_logprob": -0.0686,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "Google Cloud offers a suite of services to automate and orchestrate your workloads.",
+      "start": 36.08,
+      "duration": 5.28,
+      "avg_logprob": -0.0686,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "For scheduled tasks or one-off jobs, you can leverage Cloud Scheduler and Managed Airflow.",
+      "start": 41.36,
+      "duration": 5.68,
+      "avg_logprob": -0.0686,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "If your workflows require orchestration, Managed Airflow is the ideal choice.",
+      "start": 47.6,
+      "duration": 4.8,
+      "avg_logprob": -0.0686,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "To trigger actions based on events, consider using Cloud Run Functions or EventArc.",
+      "start": 52.4,
+      "duration": 5.92,
+      "avg_logprob": -0.2838,
+      "no_speech_prob": 0.0209
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

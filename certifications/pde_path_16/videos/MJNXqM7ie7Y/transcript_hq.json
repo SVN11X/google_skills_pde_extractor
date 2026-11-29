@@ -1,0 +1,84 @@
+{
+  "language": "en",
+  "language_probability": 0.9994297623634338,
+  "segments": [
+    {
+      "text": "now let's talk about flexible resource scheduling or in short flexrs flexrs helps you reduce the",
+      "start": 0.4,
+      "duration": 7.36,
+      "avg_logprob": -0.0817,
+      "no_speech_prob": 0.0048
+    },
+    {
+      "text": "cost of your batch processing pipelines because you can use advanced scheduling techniques",
+      "start": 7.76,
+      "duration": 4.88,
+      "avg_logprob": -0.0817,
+      "no_speech_prob": 0.0048
+    },
+    {
+      "text": "and the dataflow shuffle service and leverage a mix of preemptible and normal virtual machines",
+      "start": 12.64,
+      "duration": 4.88,
+      "avg_logprob": -0.0817,
+      "no_speech_prob": 0.0048
+    },
+    {
+      "text": "when you submit a flexrs job the dataflow service places the job into a queue and submits it for",
+      "start": 18.4,
+      "duration": 5.92,
+      "avg_logprob": -0.0817,
+      "no_speech_prob": 0.0048
+    },
+    {
+      "text": "execution within six hours from job creation. This makes FlexRS suitable for workloads that",
+      "start": 24.32,
+      "duration": 6.16,
+      "avg_logprob": -0.0967,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "are not time critical such as daily or weekly jobs that can be completed within a certain time window.",
+      "start": 30.48,
+      "duration": 5.92,
+      "avg_logprob": -0.0967,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "As soon as you submit your FlexRS job, Dataflow reports a job ID and performs an early validation",
+      "start": 37.28,
+      "duration": 6.56,
+      "avg_logprob": -0.0967,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "run to verify execution parameters, configurations, quota, and permissions. In case of failure,",
+      "start": 43.84,
+      "duration": 7.2,
+      "avg_logprob": -0.0967,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "The error is reported immediately and you don't have to wait for a delayed execution.",
+      "start": 51.04,
+      "duration": 4.64,
+      "avg_logprob": -0.2053,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "To enable FlexRS, please refer to Dataflow official documentation.",
+      "start": 56.56,
+      "duration": 4.72,
+      "avg_logprob": -0.2053,
+      "no_speech_prob": 0.0039
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

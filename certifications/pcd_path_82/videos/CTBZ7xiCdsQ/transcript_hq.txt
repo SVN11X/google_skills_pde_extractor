@@ -1,0 +1,32 @@
+[0.0s] Next, we discuss the cloud client libraries.
+[2.7s] Using a cloud client library is easier than making direct API calls.
+[7.1s] The cloud client libraries are the recommended method
+[9.9s] for accessing Google Cloud resources from your applications.
+[13.6s] The cloud client libraries provide an optimized developer experience
+[17.1s] by handling low-level communication with the server,
+[19.7s] including authentication.
+[21.2s] They also provide retry logic for transient network failures.
+[25.2s] These libraries use the natural conventions and style
+[28.4s] for each of the supported languages.
+[30.4s] Many libraries also give you performance benefits
+[33.2s] by automatically calling the gRPC Cloud APIs.
+[36.6s] Cloud client libraries are available
+[38.2s] for many of the most popular programming languages.
+[41.0s] Supported languages include Python, Node.js, Java, Go,
+[46.5s] PHP, Ruby, C++, and the .NET languages including C Sharp.
+[53.5s] If your application uses any of these languages,
+[56.0s] you will probably want to use
+[57.4s] corresponding cloud client library. Here's an example of using the Python cloud client library
+[62.6s] to create a cloud storage bucket. Every package provides a client that interacts with an API.
+[68.8s] Your application runs with a particular identity, which is typically a service account.
+[73.2s] This example imports the cloud storage client library, instantiates the client by using the
+[78.7s] default credentials provided by the service account, and creates a cloud bucket. The cloud
+[83.9s] Cloud Client Libraries let you easily manage your Google Cloud resources by using the natural
+[88.5s] style of the language you have chosen.
+[90.6s] You can download and install the Google Cloud SDK on Linux, Mac OS, and Windows.
+[97.3s] The Google Cloud SDK is initialized by running gcloud init.
+[101.6s] After it's initialized, you can immediately start using the Google Cloud SDK.
+[106.2s] You can install and manage SDK components and use the gcloud-cli-interactive shell, which
+[111.6s] which provides prompt completion and suggests command options.
+[115.1s] You can also script gcloud CLI commands
+[117.6s] to automate your processes.

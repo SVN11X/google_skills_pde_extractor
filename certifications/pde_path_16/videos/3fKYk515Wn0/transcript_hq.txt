@@ -1,0 +1,19 @@
+[0.0s] Doofens play an important role in data flow pipelines.
+[3.4s] They allow users to transform each input element.
+[7.0s] In this section, we'll explore how we can leverage
+[10.4s] the lifecycle of Doofen objects for micro-batching if required.
+[15.2s] It's common to invoke external APIs as part of your pipeline.
+[20.4s] While working on big data use cases,
+[23.0s] it is easy to overwhelm an external service endpoint if you
+[28.0s] make a single call for each element flowing through the system, especially if you haven't
+[34.9s] applied any reducing functions. If you remember what we covered in the Beam Concepts review module,
+[43.5s] you will remember this is what the lifecycle of a DOFUN looks like. We recommend batching calls
+[50.9s] to external systems by leveraging start bundle and finish bundle lifecycle elements.
+[59.0s] The code snippets here shows pseudocode to override start bundle and finish bundle functions
+[65.6s] of Doofen. For micro-batching, you can initialize or reset the batch in start bundle and commit it
+[74.1s] in the finishBundle function.
+[77.9s] Remember, depending on runner implementation,
+[81.1s] startBundle and finishBundle may be called multiple times.
+[85.5s] To process more than one bundle,
+[88.5s] it is important to reset variables appropriately
+[92.7s] while using lifecycle functions of DoFn.

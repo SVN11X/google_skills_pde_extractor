@@ -1,0 +1,122 @@
+[0.1s] In the previous lesson, you learned
+how to use Gemini in BigQuery with SQL.
+[5.2s] In this lesson, Tate
+[6.8s] wants to demonstrate how to write Python
+to perform the similar tasks.
+[11.3s] BigQuery integrates
+Colab Enterprise notebooks, enabling
+[15.1s] developers to use Python directly
+within BigQuery,
+[18.4s] without switching to a separate
+development environment.
+[21.7s] How do you decide
+between using SQL queries
+[24.7s] or Python notebooks,
+besides personal preferences?
+[28.8s] Similarities: Both methods can accomplish
+similar tasks in BigQuery.
+[34.2s] They both have the features offered
+by Google Cloud and BigQuery,
+[38.1s] such as code assistance with Gemini,
+autocomplete, and code management.
+[42.9s] Despite their similarities,
+each tool has its own unique advantages.
+[47.6s] Skillset: SQL queries:
+SQL-only users. Python notebook:
+[53.5s] Python users can also code in SQL
+with the imported BigQuery library.
+[58.9s] Flexibility: Python offers greater
+flexibility with extensive libraries.
+[64.4s] Workflow automation: Python
+has more control for end-to-end workflow
+[69.2s] automation.
+[70.5s] Performance:
+SQL is highly optimized
+[73.9s] for large-scale data processing.
+[76.9s] Recommendation: SQL
+for straightforward data analysis.
+[82.1s] Python for complex
+tasks and pipeline automation.
+[86.3s] Combine both in a Python notebook for data
+[89.1s] analysis and pipeline automation.
+[92.4s] Let’s dive into the code.
+[94.5s] After installing the required packages,
+[97.1s] the first step is to import
+the Python libraries you use.
+[101.0s] from google.cloud import
+bigquery for querying data.
+[105.9s] from google.cloud import storage
+for uploading, downloading,
+[109.9s] and managing files
+in Google Cloud Storage.
+[113.0s] from vertexai.generative_models
+[116.7s] import GenerativeModel for interacting
+with Gen AI models, and import Part
+[122.5s] for accessing a section of the input
+or output for a Gen AI model.
+[127.0s] import other libraries
+if needed, like matplotlib.pyplot
+[131.7s] as plt for data visualization.
+[134.4s] You can use similar SQL code
+from the previous lab to build a dataset,
+[138.8s] create remote models,
+and analyze sentiment in the Python
+[142.5s] notebook. Tate wants to demonstrate
+a new task, audio analysis,
+[147.0s] by trying Gemini Flash,
+a new member of the Gemini family.
+[150.9s] First, create the model of Gemini Flash.
+[154.2s] Second, prompt to convert audio
+to scripts,
+[157.4s] summarize, decide sentiment,
+and generate a response.
+[161.4s] And yes,
+you can do all these in one prompt.
+[164.6s] Make sure to draft the prompt as specific,
+clear, and concise as possible.
+[169.7s] Finally, use the function
+mode.generate_content()
+[174.0s] to get the results
+and save them in a JSON file.
+[177.3s] The result contains the transcript,
+summary, sentiment,
+[180.8s] and response as key-value pairs
+in a JSON file.
+[185.3s] Recap time!
+[186.7s] In this course,
+you joined Diane, Tate, and Bea
+[190.0s] on their journey
+to solve a business challenge.
+[193.0s] They showed you how to manage customer
+relationships efficiently and at scale.
+[198.1s] They unlocked the secret workflow
+and chose Gemini models
+[201.7s] and BigQuery on Google Cloud
+as their development tools.
+[205.5s] They followed a two-stage
+journey, model creation, and model
+[209.6s] use when they developed the
+AI application in BigQuery.
+[214.1s] To create a
+[214.8s] model, they used the SQL statement
+CREATE MODEL.
+[218.0s] The specific syntax of this statement
+varies depending on the type of model
+[222.1s] being created, such as local, remote,
+or imported models.
+[226.7s] When it comes to using a generative
+AI model, they had several options,
+[231.0s] with ML.generate_text
+being the primary one.
+[235.4s] They specified the prompt
+[236.9s] and adjusted a few hyperparameters
+to tune the results as needed.
+[241.2s] It’s time for an exciting Python adventure
+in BigQuery!
+[244.7s] Let’s dive into a hands-on lab,
+using the Gemini models
+[248.4s] to analyze customer reviews and gain
+valuable insights.
+[252.8s] We hope you enjoyed this course!
+[254.8s] Be sure to check out other Google
+Cloud courses for continued learning.

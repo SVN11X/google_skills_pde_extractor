@@ -1,0 +1,434 @@
+{
+  "language": "en",
+  "language_probability": 0.9992045760154724,
+  "segments": [
+    {
+      "text": "Let's now discuss how you can use Workflows to connect cloud-run functions and link a",
+      "start": 0.0,
+      "duration": 5.32,
+      "avg_logprob": -0.1386,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "series of services together.",
+      "start": 5.32,
+      "duration": 3.04,
+      "avg_logprob": -0.1386,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "What is Workflows?",
+      "start": 8.36,
+      "duration": 3.0,
+      "avg_logprob": -0.1386,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "Workflows is a fully managed, serverless orchestration platform that executes services in an order",
+      "start": 11.36,
+      "duration": 6.02,
+      "avg_logprob": -0.1386,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "that you define, a workflow.",
+      "start": 17.38,
+      "duration": 2.94,
+      "avg_logprob": -0.1386,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "It acts as the central orchestrator for the service orchestration pattern.",
+      "start": 20.32,
+      "duration": 4.26,
+      "avg_logprob": -0.1386,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "design and deploy workflows which orchestrate and combine Google Cloud services and API calls.",
+      "start": 24.58,
+      "duration": 5.92,
+      "avg_logprob": -0.0895,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "To build stateful automated processes, workflows can include custom services or functions",
+      "start": 31.14,
+      "duration": 6.16,
+      "avg_logprob": -0.0895,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "that are hosted on Cloud Run. A workflow provides a central source of truth for the application flow.",
+      "start": 37.3,
+      "duration": 7.28,
+      "avg_logprob": -0.0895,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "Each execution of a workflow is logged and is observable, which makes it easier to understand",
+      "start": 45.62,
+      "duration": 7.12,
+      "avg_logprob": -0.0895,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "the current state of the workflow and troubleshoot any issues. A workflow can hold state, retry,",
+      "start": 52.74,
+      "duration": 7.84,
+      "avg_logprob": -0.0703,
+      "no_speech_prob": 0.0088
+    },
+    {
+      "text": "poll or wait for up to a year. This flexibility allows for creation of long-running business",
+      "start": 61.38,
+      "duration": 7.04,
+      "avg_logprob": -0.0703,
+      "no_speech_prob": 0.0088
+    },
+    {
+      "text": "processes. You can use workflows to connect a series of services together that include",
+      "start": 68.42,
+      "duration": 6.24,
+      "avg_logprob": -0.0703,
+      "no_speech_prob": 0.0088
+    },
+    {
+      "text": "HTTP services built with Cloud Run functions, external APIs and other cloud services like Cloud",
+      "start": 74.66,
+      "duration": 6.96,
+      "avg_logprob": -0.0703,
+      "no_speech_prob": 0.0088
+    },
+    {
+      "text": "Run. With this approach, you can create a flexible serverless application. The first step to build a",
+      "start": 81.62,
+      "duration": 7.2,
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.0068
+    },
+    {
+      "text": "workflow is to enable the required Google APIs for Cloud Run functions, Cloud Run workflows,",
+      "start": 88.82,
+      "duration": 6.16,
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.0068
+    },
+    {
+      "text": "and any other services that you use. You may also need to create any service accounts that are",
+      "start": 94.98,
+      "duration": 5.84,
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.0068
+    },
+    {
+      "text": "required to access these services. Next, write and deploy the functions. These functions are HTTP",
+      "start": 100.82,
+      "duration": 7.68,
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.0068
+    },
+    {
+      "text": "functions with HTTP triggers that generate URL endpoints that are used to invoke the functions.",
+      "start": 108.5,
+      "duration": 6.96,
+      "avg_logprob": -0.0729,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "Test the functions individually with curl or any other HTTP client.",
+      "start": 115.46,
+      "duration": 3.84,
+      "avg_logprob": -0.0729,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "It's also a best practice to test the functions locally before deployment.",
+      "start": 120.34,
+      "duration": 3.84,
+      "avg_logprob": -0.0729,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "You then create the workflow that connects the Cloud Run functions.",
+      "start": 125.22,
+      "duration": 3.28,
+      "avg_logprob": -0.0729,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "After the workflow is created, you deploy and execute it.",
+      "start": 129.3,
+      "duration": 3.44,
+      "avg_logprob": -0.0729,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "A workflow is made up of a series of steps that are described using the workflow's syntax.",
+      "start": 132.74,
+      "duration": 7.66,
+      "avg_logprob": -0.1391,
+      "no_speech_prob": 0.0141
+    },
+    {
+      "text": "The set of steps is the workflow definition and can be written in either YAML or JSON",
+      "start": 140.4,
+      "duration": 5.3,
+      "avg_logprob": -0.1391,
+      "no_speech_prob": 0.0141
+    },
+    {
+      "text": "format.",
+      "start": 145.7,
+      "duration": 1.0,
+      "avg_logprob": -0.1391,
+      "no_speech_prob": 0.0141
+    },
+    {
+      "text": "In the sample workflow definition, the Cloud Run function's steps cfn1 and cfn2 are invoked",
+      "start": 146.7,
+      "duration": 8.26,
+      "avg_logprob": -0.1391,
+      "no_speech_prob": 0.0141
+    },
+    {
+      "text": "from the workflow through an HTTP request using the GET and POST methods, respectively.",
+      "start": 154.96,
+      "duration": 6.64,
+      "avg_logprob": -0.1391,
+      "no_speech_prob": 0.0141
+    },
+    {
+      "text": "The URLs to the functions are provided as arguments in the function definition.",
+      "start": 161.6,
+      "duration": 5.62,
+      "avg_logprob": -0.1159,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "The result generated by the first Cloud Function is provided as input to the second Cloud Function.",
+      "start": 167.22,
+      "duration": 6.78,
+      "avg_logprob": -0.1159,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "The workflow definition also includes the configuration to connect to an external REST",
+      "start": 174.0,
+      "duration": 5.52,
+      "avg_logprob": -0.1159,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "API endpoint with the result of the second Cloud Function passed in a query parameter,",
+      "start": 179.52,
+      "duration": 7.6,
+      "avg_logprob": -0.1159,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "and configuration that connects a Cloud Run service in the workflow.",
+      "start": 187.12,
+      "duration": 5.08,
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.0067
+    },
+    {
+      "text": "The result generated by the Cloud Run service is the result of the workflow.",
+      "start": 192.2,
+      "duration": 5.9,
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.0067
+    },
+    {
+      "text": "In this section, we discuss how you can connect Cloud Run functions to resources in a VPC",
+      "start": 198.1,
+      "duration": 5.42,
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.0067
+    },
+    {
+      "text": "network.",
+      "start": 203.52,
+      "duration": 1.88,
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.0067
+    },
+    {
+      "text": "You use serverless VPC access to connect Cloud Run functions directly to your VPC network.",
+      "start": 205.4,
+      "duration": 6.76,
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.0067
+    },
+    {
+      "text": "A virtual private cloud VPC network is a virtual version of a physical network implemented",
+      "start": 212.16,
+      "duration": 5.5,
+      "avg_logprob": -0.1397,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "inside Google's production network.",
+      "start": 217.66,
+      "duration": 2.66,
+      "avg_logprob": -0.1397,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "It's a global resource that consists of a list of regional virtual subnetworks or subnets",
+      "start": 220.32,
+      "duration": 6.02,
+      "avg_logprob": -0.1397,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "in data centers, all connected by a global wide area network.",
+      "start": 226.34,
+      "duration": 4.86,
+      "avg_logprob": -0.1397,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "With serverless VPC access, you can connect Cloud Run functions directly to your VPC network",
+      "start": 231.2,
+      "duration": 5.4,
+      "avg_logprob": -0.1397,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "and enable access to compute-engined VM instances, memory store, and other resources with an internal IP address.",
+      "start": 236.6,
+      "duration": 7.8,
+      "avg_logprob": -0.1974,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "With Serverless VPC Access, you can send requests and receive responses to and from your VPC network",
+      "start": 245.4,
+      "duration": 6.5,
+      "avg_logprob": -0.1974,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "using internal DNS and internal IP addresses so that traffic is not exposed to the Internet.",
+      "start": 252.3,
+      "duration": 5.6,
+      "avg_logprob": -0.1974,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "To configure Serverless VPC Access, you enable the Serverless VPC Access API,",
+      "start": 259.0,
+      "duration": 5.8,
+      "avg_logprob": -0.1974,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "Create a Serverless VPC Access Connector in your Google Cloud project.",
+      "start": 264.8,
+      "duration": 5.0,
+      "avg_logprob": -0.1278,
+      "no_speech_prob": 0.0077
+    },
+    {
+      "text": "A Serverless VPC Access Connector is a resource that handles traffic between your Serverless Cloud Run Functions environment and your VPC network.",
+      "start": 269.8,
+      "duration": 10.0,
+      "avg_logprob": -0.1278,
+      "no_speech_prob": 0.0077
+    },
+    {
+      "text": "Attach the connector to a VPC network and region.",
+      "start": 279.8,
+      "duration": 3.0,
+      "avg_logprob": -0.1278,
+      "no_speech_prob": 0.0077
+    },
+    {
+      "text": "The region that is configured for the connector must match the region where your Cloud Run Functions are deployed.",
+      "start": 282.8,
+      "duration": 7.0,
+      "avg_logprob": -0.1278,
+      "no_speech_prob": 0.0077
+    },
+    {
+      "text": "A subnet, or CIDR range, must be configured exclusively for use by the connector.",
+      "start": 289.8,
+      "duration": 6.0,
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "After you have created a serverless VPC access connector,",
+      "start": 295.8,
+      "duration": 4.0,
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "you must configure each function that you want to connect to your VPC network.",
+      "start": 299.8,
+      "duration": 4.0,
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "You can configure a function to use the connector from the Google Cloud Console or the G-Cloud CLI.",
+      "start": 303.8,
+      "duration": 7.0,
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "You can also restrict your connector's access to resources in your VPC network",
+      "start": 310.8,
+      "duration": 5.0,
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "by using firewall rules",
+      "start": 315.8,
+      "duration": 2.1,
+      "avg_logprob": -0.1951,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "and connect Cloud Run Functions to resources in a shared VPC network.",
+      "start": 317.9,
+      "duration": 4.5,
+      "avg_logprob": -0.1951,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "For more information on configuring serverless VPC access connectors,",
+      "start": 322.94,
+      "duration": 4.12,
+      "avg_logprob": -0.1951,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "refer to the reading document provided with this course",
+      "start": 327.98,
+      "duration": 2.68,
+      "avg_logprob": -0.1951,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "and the Cloud Run Functions website documentation.",
+      "start": 330.66,
+      "duration": 3.06,
+      "avg_logprob": -0.1951,
+      "no_speech_prob": 0.0022
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": false,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

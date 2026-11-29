@@ -1,0 +1,79 @@
+[0.0s] Además de la API de Estado, puedes usar timers en tus transformaciones estatales.
+[5.9s] La combinación de ambos timers y estatales
+[8.4s] te ayudará a obtener las transformaciones estatales ricas y complexas.
+[12.1s] Veamos cómo los timers y estatales trabajan juntos.
+[16.0s] Timers utilizan combinaciones con variables estatales
+[19.0s] para asegurar que el estado esté claro en intervalos regulares de tiempo.
+[23.8s] Como con el caso de Windows y Triggers, podemos definir timers
+[28.0s] en event-time o processing-time.
+[31.0s] Event-time timers dependen de la valor de los watermarks.
+[35.0s] Processing-time timers dependen de la hora de los trabajadores
+[39.0s] y no en cualquier timestamp, incluidos en las noticias que están en proceso.
+[44.0s] Con el timer podemos resolver el problema de estado,
+[47.0s] siendo mantenido indefinitamente.
+[49.0s] Cuando la función de los dos es procesar las noticias del último bundle,
+[54.0s] es probable que el último buffer no llegará a la valor de los thresholds en el código.
+[60.0s] También, si las noticias vienen suavemente,
+[63.0s] puede llevar mucho tiempo para el buffer a cumplir.
+[67.0s] En todas las situaciones, probablemente querrás producir unos resultados
+[71.0s] en vez de esperar por mucho tiempo hasta que más noticias aparecen.
+[75.0s] Timers son útiles para eso.
+[78.0s] Veamos nuestro ejemplo,
+[80.0s] pero ahora vamos a agregar un timer para tener el estado de tiempo indefinitamente.
+[85.0s] Este ejemplo es en Python.
+[88.0s] La logica para el estado es lo mismo como en los exámenes.
+[92.0s] Pero ahora la función de los dos también tiene un event-time timer.
+[96.0s] Cuando el marker de los watermarks supone la valor de la latitud,
+[100.0s] el timer expirá.
+[102.0s] Luego, el estado será procesado y claro,
+[105.0s] incluso si el buffer no llegará a la valor del límite.
+[110.0s] Para usar un timer,
+[112.0s] asegúrate que el estado no se mantiene indefinitamente
+[115.0s] y que la función de los dos fina,
+[117.0s] incluso si no hay nuevas noticias,
+[119.0s] sin el timer,
+[121.0s] la función de los dos tendrá que esperar indefinitamente
+[124.0s] hasta que el tamaño del buffer llegue al límite.
+[127.0s] Note que necesitas agregar un método expiriente
+[131.0s] y anotarlo con el timer.
+[133.0s] Este es el método que se llama cuando el timer expira.
+[138.0s] Este es el mismo ejemplo, pero en Java.
+[141.0s] Necesitas usar la anotación de los timer ID
+[144.0s] para crear el timer
+[145.0s] y la anotación de los timer on timer
+[147.0s] para el método que se llama cuando el timer expira.
+[150.0s] La logica es lo mismo como en el ejemplo de Python.
+[153.0s] El método expiriente de los timer
+[155.0s] asegura que las banderas están procesadas
+[158.0s] incluso si el valor no llegará al límite.
+[162.0s] o si las noticias están llegando muy lentamente.
+[166.0s] En general,
+[168.0s] esta es la función de los dos implementados en los ejámenes.
+[171.0s] Además de los dos variables estados,
+[173.0s] la función de los dos tiene ahora un timer
+[175.0s] que se llama cuando el marco de agua
+[177.0s] cae sobre una cierta valor de la latitud.
+[181.0s] Este es el patrón típico
+[183.0s] combinando el variable estados y el timer.
+[186.0s] Recuerda que tienes dos opciones para los timers.
+[189.0s] El tiempo de evento y el tiempo de procesamiento.
+[191.0s] Debes usar el tiempo de evento
+[193.0s] cuando quieres hacer el callback
+[195.0s] basado en el marco de agua
+[196.0s] y los timestamps de tu data.
+[198.0s] Eso es, cuando la data se estale.
+[201.0s] El tiempo de evento
+[203.0s] será influenciado por el precio
+[205.0s] de el progreso de la data de la input.
+[207.0s] El tiempo de procesamiento
+[209.0s] expirará a pesar de el progreso
+[211.0s] de tu data.
+[212.0s] El tiempo de procesamiento
+[213.0s] se traerá a los intervalos regulares.
+[215.0s] O sea, el tiempo de procesamiento
+[217.0s] o el tiempo de procesamiento
+[219.0s] es usado para el ejemplo que ha hecho en los slides previos.
+[221.0s] Debes decidir si quieres
+[223.0s] siempre acceder a intervalos regulares
+[225.0s] o a pesar de los progreso de tu data
+[227.0s] y usar los timers de acuerdo.

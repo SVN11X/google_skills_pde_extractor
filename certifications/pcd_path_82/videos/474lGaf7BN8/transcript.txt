@@ -1,0 +1,262 @@
+[0.0s] SPEAKER: Caching content can
+improve application performance
+[3.6s] and lower network latency,
+cache application data that
+[7.1s] is frequently accessed, or that
+is computationally intensive
+[10.6s] to calculate each time.
+[12.6s] When a user requests data,
+the application component
+[15.8s] should check the cache first.
+[18.0s] If data exists in the
+cache, the application
+[20.5s] should return the
+previously cached data.
+[22.8s] If the data is not in
+the cache or has expired,
+[26.0s] the application should
+retrieve the data
+[28.0s] from backend data sources
+and recompute results.
+[31.7s] The application should
+also update the cache
+[33.6s] with the new value.
+[35.7s] Memorystore is Google Cloud's
+fully managed, in-memory service
+[39.4s] for caching using
+Redis or Memcached.
+[43.7s] In addition to caching
+application data in a cache,
+[47.0s] you can also use a Content
+Delivery Network, or CDN,
+[50.5s] to cache web content.
+[53.1s] Cloud CDN uses Google's
+global Edge network
+[55.9s] to serve content closer to
+users, which accelerates
+[59.1s] your websites and applications.
+[62.2s] Static content can be served
+from cloud storage buckets,
+[65.3s] services and functions
+running on Cloud Run,
+[67.9s] or Compute Engine virtual
+machine instance groups.
+[72.5s] Implement API gateways to make
+backend functionality available
+[76.3s] to consumer applications.
+[78.7s] Apigee is a platform for
+developing and managing APIs.
+[82.4s] By fronting services
+with a proxy layer,
+[85.4s] Apigee acts as a facade
+for your backend service
+[87.9s] APIs and provides security,
+rate limiting, quota, analytics,
+[93.0s] and more.
+[94.0s] If you have legacy applications
+that cannot be refactor
+[97.3s] and moved to the cloud,
+consider implementing APIs.
+[101.4s] Each consumer can then
+invoke these modern APIs
+[104.3s] to retrieve information from the
+backend instead of implementing
+[107.4s] functionality to communicate
+by using outdated protocols
+[110.9s] and disparate interfaces.
+[114.2s] You can minimize your effort
+for a user administration
+[116.9s] by delegating
+identity management.
+[119.2s] You can delegate
+user authentication
+[120.8s] to Google or other
+external providers
+[122.8s] like Facebook or GitHub.
+[124.8s] Identity Platform provides
+a drop-in, customizable
+[128.0s] authentication service for
+user sign-up and sign-in.
+[131.6s] In addition to
+external providers,
+[133.7s] Identity Platform supports
+other authentication methods,
+[136.6s] like email/password,
+SAML, OpenID Connect,
+[140.4s] and multi-factor authentication.
+[143.0s] Firebase authentication
+with Identity Platform
+[145.5s] provides backend services,
+easy-to-use SDKs,
+[149.4s] and ready-made UI libraries to
+authenticate users to your app.
+[154.3s] With federated
+identity management,
+[156.5s] you do not need to
+implement, secure, and scale
+[159.2s] a proprietary solution
+for authenticating users.
+[163.4s] Treat your logs
+as event streams.
+[165.7s] Logs constitute a
+continuous stream
+[167.9s] of events that keep occurring
+as long as the application is
+[171.5s] running.
+[172.5s] Do not manage log files
+in your application.
+[176.1s] Instead, write to
+an event stream,
+[178.1s] like standard out, and let
+the underlying infrastructure
+[181.3s] collate all events for
+later analysis and storage.
+[185.3s] With this approach, you can
+set up logs-based metrics
+[188.3s] and trace requests
+across different services
+[191.3s] in your application.
+[193.1s] Logging by writing to standard
+out works especially well
+[195.9s] for serverless compute
+options, like Cloud Run.
+[199.7s] With Google Cloud
+Observability, you
+[201.8s] can set up error reporting,
+logging and logs-based metrics,
+[206.0s] and monitor applications running
+in a multi-cloud environment.
+[211.6s] Implement a strong DevOps
+model with automation
+[214.2s] by using CI/CD pipelines.
+[216.9s] Automation helps you
+increase release velocity
+[219.3s] and reliability.
+[221.5s] With a robust
+CI/CD pipeline, you
+[224.0s] can test and roll out
+changes incrementally
+[226.4s] instead of making large
+releases with multiple changes.
+[230.6s] This approach enables you to
+lower the risk of regressions,
+[233.8s] debug issues quickly, and
+roll back to the last stable
+[237.2s] build if necessary.
+[239.7s] CI is Continuous Integration.
+[242.4s] And CD is Continuous Delivery
+or Continuous Deployment.
+[247.9s] In a continuous
+integration system,
+[250.0s] developers can make code changes
+made in their own feature branch
+[253.4s] into a shared branch
+in a code repository.
+[257.1s] When an update is made, the
+application build is triggered.
+[260.3s] And automated testing
+confirms that the new update
+[262.8s] hasn't broken existing
+unit in integration tests.
+[267.5s] In a continuous delivery
+system, the code change
+[270.2s] validated during
+continuous integration
+[272.6s] is automatically stored
+in a code repository.
+[275.6s] This validated code
+base is ready to be
+[278.4s] deployed to production
+by the operations team.
+[282.2s] Continuous deployment
+takes this one step further
+[285.3s] by automatically deploying the
+validated changes to production.
+[289.8s] Only a failed test
+prevents the change
+[291.9s] from being deployed
+to production.
+[294.6s] Continuous deployment means
+that changes and fixes are
+[297.8s] available in production faster,
+and automated deployments
+[301.6s] reduce the work of
+your operations team.
+[305.1s] There is no manual process
+for validating the release
+[307.6s] to production, though.
+[308.9s] So your application,
+tests, and CI/CD pipeline
+[313.0s] must be well-designed to
+prevent issues in production.
+[316.9s] When you create a CI/CD
+pipeline in Google Cloud,
+[320.0s] Cloud Build can detect
+repository commits,
+[323.4s] trigger a build,
+and run unit tests.
+[327.1s] The build system produces
+deployment artifacts that can
+[330.2s] be stored in Artifact Registry.
+[333.1s] Cloud Deploy can automatically
+trigger the deployment
+[335.6s] of builds to test environments
+or directly to production.
+[340.1s] You can automatically execute
+integration, security,
+[343.6s] and performance tests and
+then deploy successful
+[346.6s] builds to your
+production environment.
+[349.9s] When rolling out builds to
+the production environment,
+[352.6s] consider performing blue/green
+deployments or canary testing.
+[357.2s] These types of
+deployment strategies
+[358.9s] help ensure that unexpected
+issues with the new
+[361.1s] build do not affect most users.
+[364.6s] Consider using the
+strangler pattern
+[366.6s] when re-architecting or
+migrating large applications.
+[370.2s] In the early phases
+of migration,
+[372.5s] you might replace smaller
+components of the legacy
+[375.1s] application with newer
+application components
+[378.0s] or services.
+[379.6s] You can incrementally
+replace more features
+[381.8s] of the original application
+with new services.
+[384.7s] A strangler facade can receive
+requests and direct them
+[388.2s] to the old application
+or new services.
+[391.0s] As your implementation
+evolves, the legacy application
+[394.3s] is strangled by the new
+services and no longer required.
+[398.3s] This approach minimizes
+risk by allowing
+[400.8s] you to learn from each
+service implementation
+[403.2s] without affecting
+business-critical operations.
+[406.0s] The term "strangler" comes
+from strangler vines.
+[409.4s] The vines seed and start
+growing on the upper branches
+[412.1s] of fig trees, gradually
+enveloping the tree.
+[415.5s] As you create your own
+applications in the cloud,
+[418.0s] always consider
+these best practices.
+[420.6s] By following best practices
+of cloud development,
+[423.3s] you will set up your
+applications for success.

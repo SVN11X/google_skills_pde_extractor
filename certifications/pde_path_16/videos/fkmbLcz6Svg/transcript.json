@@ -1,0 +1,508 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Let's begin with data exploration and preparation.",
+      "start": 0.21,
+      "duration": 3.44
+    },
+    {
+      "text": "Starting a new project is exciting, but data exploration can be challenging.",
+      "start": 3.65,
+      "duration": 4.279999999999999
+    },
+    {
+      "text": "I often feel like a detective with a mountain of clues, but no clear direction.",
+      "start": 7.93,
+      "duration": 4.120000000000001
+    },
+    {
+      "text": "Let's see how Gemini and BigQuery can help.",
+      "start": 12.05,
+      "duration": 2.8999999999999986
+    },
+    {
+      "text": "Gemini-powered tools like Insights and Table Explorer",
+      "start": 14.95,
+      "duration": 3.6999999999999993
+    },
+    {
+      "text": "unlock valuable discoveries from data, even for non-technical users",
+      "start": 18.65,
+      "duration": 4.920000000000002
+    },
+    {
+      "text": "with no coding experience. Insights",
+      "start": 23.57,
+      "duration": 3.2399999999999984
+    },
+    {
+      "text": "automatically create queries from table metadata,",
+      "start": 26.81,
+      "duration": 3.080000000000002
+    },
+    {
+      "text": "making data exploration a breeze. Here's how it works.",
+      "start": 30.05,
+      "duration": 3.2799999999999976
+    },
+    {
+      "text": "Analyze metadata. Insights first scans your table's metadata,",
+      "start": 33.33,
+      "duration": 5.359999999999999
+    },
+    {
+      "text": "like column names and descriptions, to grasp the data's",
+      "start": 38.69,
+      "duration": 3.480000000000004
+    },
+    {
+      "text": "essence. Generate queries. Inspired by this metadata,",
+      "start": 42.17,
+      "duration": 4.280000000000001
+    },
+    {
+      "text": "Insights then creates a list of helpful queries",
+      "start": 46.45,
+      "duration": 3.0799999999999983
+    },
+    {
+      "text": "tailored to your tables. These ready-to-use queries",
+      "start": 49.53,
+      "duration": 3.1999999999999957
+    },
+    {
+      "text": "hold the key to unveil the hidden patterns.",
+      "start": 52.73,
+      "duration": 3.200000000000003
+    },
+    {
+      "text": "Explore and refine. You dive into these queries and modify them as needed.",
+      "start": 56.33,
+      "duration": 4.719999999999999
+    },
+    {
+      "text": "Run and analyze. You run the query, analyze the results,",
+      "start": 61.05,
+      "duration": 4.439999999999998
+    },
+    {
+      "text": "and uncover the Insights. Cool!",
+      "start": 65.49,
+      "duration": 3.440000000000012
+    },
+    {
+      "text": "How about Table Explorer? Table Explorer",
+      "start": 68.93,
+      "duration": 3.0
+    },
+    {
+      "text": "is your visual tool to explore individual tables.",
+      "start": 71.93,
+      "duration": 3.279999999999987
+    },
+    {
+      "text": "Here's the process. Select fields. You can choose up to",
+      "start": 75.21,
+      "duration": 3.480000000000004
+    },
+    {
+      "text": "10 fields in a table to focus on. Generate interactive cards.",
+      "start": 78.69,
+      "duration": 4.280000000000001
+    },
+    {
+      "text": "Table Explorer then generates interactive cards,",
+      "start": 83.17,
+      "duration": 3.239999999999995
+    },
+    {
+      "text": "which show the most common values to give you a quick overview.",
+      "start": 86.41,
+      "duration": 3.5600000000000023
+    },
+    {
+      "text": "Explore and filter. You can click on values to",
+      "start": 89.97,
+      "duration": 4.960000000000008
+    },
+    {
+      "text": "drill down for more specific results. Create queries.",
+      "start": 94.93,
+      "duration": 3.6399999999999864
+    },
+    {
+      "text": "Table Explorer automatically creates a query based on your actions.",
+      "start": 98.57,
+      "duration": 4.0
+    },
+    {
+      "text": "Apply. You can apply the query directly,",
+      "start": 102.57,
+      "duration": 3.760000000000005
+    },
+    {
+      "text": "or copy it to the query editor for further customization",
+      "start": 106.33,
+      "duration": 3.3200000000000074
+    },
+    {
+      "text": "and execution. Think of both Insights and Table Explorer",
+      "start": 109.69,
+      "duration": 5.0
+    },
+    {
+      "text": "as tour guides of your data to help you with a cold start,",
+      "start": 114.69,
+      "duration": 3.4000000000000057
+    },
+    {
+      "text": "navigate through mountains of information, and discover hidden patterns",
+      "start": 118.09,
+      "duration": 4.3999999999999915
+    },
+    {
+      "text": "and paths. Amazing!",
+      "start": 122.49,
+      "duration": 3.0799999999999983
+    },
+    {
+      "text": "This also opens a door for non-technical users like B",
+      "start": 125.57,
+      "duration": 3.4399999999999977
+    },
+    {
+      "text": "and her team. Equipped with the tools, they often get deeper insights from the",
+      "start": 129.01,
+      "duration": 4.280000000000001
+    },
+    {
+      "text": "data than we do",
+      "start": 133.29,
+      "duration": 0.960000000000008
+    },
+    {
+      "text": "by leveraging their field expertise. Aside from the advantages,",
+      "start": 134.25,
+      "duration": 3.719999999999999
+    },
+    {
+      "text": "are there any precautions I should take when using these tools?",
+      "start": 138.09,
+      "duration": 2.5600000000000023
+    },
+    {
+      "text": "Excellent question. Remember that both tools are limited to working with single",
+      "start": 140.65,
+      "duration": 5.0
+    },
+    {
+      "text": "tables at a time.",
+      "start": 145.65,
+      "duration": 1.039999999999992
+    },
+    {
+      "text": "This means for now they are not capable of performing complex operations",
+      "start": 146.69,
+      "duration": 4.759999999999991
+    },
+    {
+      "text": "such as joining multiple tables together. Well, that's a great start!",
+      "start": 151.45,
+      "duration": 3.920000000000016
+    },
+    {
+      "text": "The next real challenge lies in data preparation.",
+      "start": 155.37,
+      "duration": 3.079999999999984
+    },
+    {
+      "text": "It's a time-consuming and often tedious task that eats up over 60% of my time,",
+      "start": 158.45,
+      "duration": 5.0400000000000205
+    },
+    {
+      "text": "like many other data practitioners. Can't agree more.",
+      "start": 163.49,
+      "duration": 3.719999999999999
+    },
+    {
+      "text": "BigQuery uses Gemini to build low-code, visual, AI augmented data preparations.",
+      "start": 167.41,
+      "duration": 6.1200000000000045
+    },
+    {
+      "text": "Let's check out how it can be used for data cleaning and pipeline development.",
+      "start": 173.53,
+      "duration": 4.0800000000000125
+    },
+    {
+      "text": "For data cleaning and transformation, Gemini and BigQuery provides two options.",
+      "start": 177.61,
+      "duration": 6.25
+    },
+    {
+      "text": "First, it automatically generates suggestions on the sidebar",
+      "start": 183.86,
+      "duration": 3.4399999999999977
+    },
+    {
+      "text": "for tasks like filtering, standardizing, and fixing missing data.",
+      "start": 187.3,
+      "duration": 4.039999999999992
+    },
+    {
+      "text": "You can directly apply the code if desired. Second, you can direct Gemini to",
+      "start": 191.34,
+      "duration": 4.680000000000007
+    },
+    {
+      "text": "perform certain tasks by using natural language prompts.",
+      "start": 196.1,
+      "duration": 3.960000000000008
+    },
+    {
+      "text": "For example, ask Gemini to remove duplicate rows or convert data to a specific format.",
+      "start": 200.06,
+      "duration": 5.47999999999999
+    },
+    {
+      "text": "How about automating a data pipeline?",
+      "start": 206.82,
+      "duration": 2.5999999999999943
+    },
+    {
+      "text": "Gemini and BigQuery dramatically enhances ETL, Extract, Transform, Load.",
+      "start": 209.42,
+      "duration": 5.760000000000019
+    },
+    {
+      "text": "It uses generative AI and ML to define transformations.",
+      "start": 215.18,
+      "duration": 4.639999999999986
+    },
+    {
+      "text": "It also ensures data quality with rule-based logic and anomaly detection.",
+      "start": 219.82,
+      "duration": 4.760000000000019
+    },
+    {
+      "text": "Plus, it visualizes the data pipeline as a graph,",
+      "start": 224.62,
+      "duration": 2.960000000000008
+    },
+    {
+      "text": "making it easy to understand the preparation process.",
+      "start": 227.58,
+      "duration": 3.519999999999982
+    },
+    {
+      "text": "This speeds up the ETL development workflow.",
+      "start": 231.1,
+      "duration": 2.5999999999999943
+    },
+    {
+      "text": "In this demo, let's see how insights and table explorer in BigQuery",
+      "start": 235.62,
+      "duration": 4.240000000000009
+    },
+    {
+      "text": "can help you explore data.",
+      "start": 239.86,
+      "duration": 2.119999999999976
+    },
+    {
+      "text": "Let's say you're curious about the order data.",
+      "start": 241.98,
+      "duration": 2.3200000000000216
+    },
+    {
+      "text": "Start by clicking on the table, then select Insights and Generate Insights.",
+      "start": 244.3,
+      "duration": 4.9599999999999795
+    },
+    {
+      "text": "It might take a few minutes for BigQuery to scan the metadata and create insights.",
+      "start": 249.26,
+      "duration": 4.400000000000006
+    },
+    {
+      "text": "Once it's done, you'll have a list of query questions tailored to this table.",
+      "start": 253.7,
+      "duration": 4.600000000000023
+    },
+    {
+      "text": "Want to find out most popular menu items by quantity sold?",
+      "start": 258.3,
+      "duration": 4.0
+    },
+    {
+      "text": "Check out this automatically generated query code.",
+      "start": 262.3,
+      "duration": 2.7199999999999704
+    },
+    {
+      "text": "Feel free to give it a try by clicking Copy to Query and then Run.",
+      "start": 265.02,
+      "duration": 3.9600000000000364
+    },
+    {
+      "text": "Here are the results.",
+      "start": 270.1,
+      "duration": 0.8799999999999955
+    },
+    {
+      "text": "Want to rank the top three items however don't know how to code?",
+      "start": 272.34,
+      "duration": 3.640000000000043
+    },
+    {
+      "text": "No worries, just ask Gemini to do it for you.",
+      "start": 275.98,
+      "duration": 3.4399999999999977
+    },
+    {
+      "text": "Type in the hashtag sign followed by a simple prompt, find top three items.",
+      "start": 279.42,
+      "duration": 5.599999999999966
+    },
+    {
+      "text": "Accept the code and run it, that's it.",
+      "start": 285.02,
+      "duration": 7.800000000000011
+    },
+    {
+      "text": "You can bring the tab over to the left pane for a better view.",
+      "start": 292.82,
+      "duration": 3.840000000000032
+    },
+    {
+      "text": "Feel free to go through all these auto-generated insights, explore them,",
+      "start": 296.66,
+      "duration": 3.67999999999995
+    },
+    {
+      "text": "run them, and modify them to your needs.",
+      "start": 300.34,
+      "duration": 3.160000000000025
+    },
+    {
+      "text": "Now let's check out the other tool, Table Explorer.",
+      "start": 303.5,
+      "duration": 3.0400000000000205
+    },
+    {
+      "text": "This one helps you dive deeper into each table.",
+      "start": 306.54,
+      "duration": 3.0
+    },
+    {
+      "text": "Let's say you're interested in the location table.",
+      "start": 309.54,
+      "duration": 2.680000000000007
+    },
+    {
+      "text": "Click on the table, then select Table Explorer and choose the fields you want.",
+      "start": 312.22,
+      "duration": 5.599999999999966
+    },
+    {
+      "text": "Once you save it, you'll get an interactive card for each field showing the most common values.",
+      "start": 317.82,
+      "duration": 6.240000000000009
+    },
+    {
+      "text": "If you're interested in certain values, choose them and",
+      "start": 324.06,
+      "duration": 2.920000000000016
+    },
+    {
+      "text": "BigQuery will automatically generate the query code for you.",
+      "start": 326.98,
+      "duration": 3.5600000000000023
+    },
+    {
+      "text": "Then you can run and modify the code as needed.",
+      "start": 330.54,
+      "duration": 3.1999999999999886
+    },
+    {
+      "text": "This is just a quick overview of the major features of Insights and Table Explorer.",
+      "start": 333.74,
+      "duration": 4.9599999999999795
+    },
+    {
+      "text": "Feel free to explore more on your own.",
+      "start": 338.7,
+      "duration": 1.920000000000016
+    },
+    {
+      "text": "Cool. Can I try it myself?",
+      "start": 341.58,
+      "duration": 2.640000000000043
+    },
+    {
+      "text": "Absolutely. Here's a hands-on lab for you to explore tools like Insights and Table Explorer.",
+      "start": 345.22,
+      "duration": 6.0
+    },
+    {
+      "text": "Hey Diane, up for a quick quiz before the lab?",
+      "start": 351.22,
+      "duration": 3.3999999999999773
+    },
+    {
+      "text": "Hit me with it.",
+      "start": 354.62,
+      "duration": 1.1999999999999886
+    },
+    {
+      "text": "What does Insights do in BigQuery?",
+      "start": 355.82,
+      "duration": 2.400000000000034
+    },
+    {
+      "text": "A. Automatically generates queries to explore data.",
+      "start": 358.22,
+      "duration": 3.599999999999966
+    },
+    {
+      "text": "B. Visualizes the relationships between tables.",
+      "start": 361.82,
+      "duration": 3.400000000000034
+    },
+    {
+      "text": "C. Automatically transforms the data format.",
+      "start": 365.22,
+      "duration": 3.3999999999999773
+    },
+    {
+      "text": "Or D. Generates interactive cards for each table.",
+      "start": 368.62,
+      "duration": 6.139999999999986
+    },
+    {
+      "text": "Hmm, I think it's A.",
+      "start": 374.76,
+      "duration": 3.1999999999999886
+    },
+    {
+      "text": "You got it.",
+      "start": 377.96,
+      "duration": 1.400000000000034
+    },
+    {
+      "text": "How can I use the help of Gemini in BigQuery to write code and solve more complex tasks?",
+      "start": 379.36,
+      "duration": 5.399999999999977
+    },
+    {
+      "text": "Let's tackle that topic in the next lesson.",
+      "start": 384.76,
+      "duration": 3.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

@@ -1,0 +1,318 @@
+{
+  "url": "https://partner.skills.google/paths/82/course_templates/530/labs/620168",
+  "title": "Overview",
+  "description": "In this lab, you create and deploy a containerized application on Cloud Run.",
+  "extracted_at": "2026-11-28T13:54:41+00:00",
+  "activities": [
+    {
+      "title": "Creating and Running Docker Containers",
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910628/labs/620160",
+      "description": "In this lab, you create Docker containers and run them locally in Cloud Shell. You also publish a container image to Artifact Registry.",
+      "is_locked": false,
+      "id": "620160"
+    },
+    {
+      "title": "Creating a Containerized Application with Buildpacks",
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910628/labs/620162",
+      "description": "In this lab, you build a containerized application with the CLI tool pack, and the Google Cloud Buildpacks builder.",
+      "is_locked": false,
+      "id": "620162"
+    },
+    {
+      "title": "Deploying a Containerized Application on Cloud Run",
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910628/labs/620168",
+      "description": "In this lab, you create and deploy a containerized application on Cloud Run.",
+      "is_locked": false,
+      "id": "620168"
+    },
+    {
+      "title": "",
+      "url": "https://partner.skills.google/paths/82/course_templates/530",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api2/anchor?ar=1&k=6LeOI8IUAAAAAPkHlMAE9NReCD_1WD81iYlBlCnV&co=aHR0cHM6Ly9wYXJ0bmVyLnNraWxscy5nb29nbGU6NDQz&hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=normal&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=tney677dkdo6",
+      "kind": "media",
+      "label": "",
+      "tag": "iframe"
+    },
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api/fallback?k=6LeOI8IUAAAAAPkHlMAE9NReCD_1WD81iYlBlCnV",
+      "kind": "media",
+      "label": "",
+      "tag": "iframe"
+    },
+    {
+      "url": "https://partner.skills.google/focuses/923266895/resume_on_desktop_email?parent=course_session",
+      "kind": "link",
+      "label": "",
+      "tag": "ql-button"
+    },
+    {
+      "url": "https://cloud.google.com/run",
+      "kind": "link",
+      "label": "Managed Cloud Run",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud",
+      "kind": "link",
+      "label": "gcloud CLI overview guide",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/run/docs/gke/setup",
+      "kind": "link",
+      "label": "Cloud Run on Anthos",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/build/docs/overview",
+      "kind": "link",
+      "label": "Cloud Build",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/run/",
+      "kind": "link",
+      "label": "Cloud Run",
+      "tag": "a"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910628/documents/620167",
+      "kind": "link",
+      "label": "Previous",
+      "tag": "ql-button"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910628/documents/620169",
+      "kind": "link",
+      "label": "Next",
+      "tag": "ql-button"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_templates/530",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910628/documents/620157",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910628/documents/620158",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910628/documents/620159",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910628/labs/620160",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910628/documents/620161",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910628/labs/620162",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910628/documents/620163",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910628/documents/620164",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910628/quizzes/620165",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910628/documents/620166",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910628/labs/620168",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910628/documents/620170",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910628/documents/620171",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910628/quizzes/620172",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910628/documents/620173",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910628/documents/620174",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api.js?render=6LeVI8IUAAAAAJNdox5eTkYrw9SbvhZ1TFyv3iHr",
+      "kind": "media",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api2/anchor?ar=1&k=6LeVI8IUAAAAAJNdox5eTkYrw9SbvhZ1TFyv3iHr&co=aHR0cHM6Ly9wYXJ0bmVyLnNraWxscy5nb29nbGU6NDQz&hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=normal&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=fvrtzrphdy8e",
+      "kind": "media",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/lab-activity-shape-chip_dark_4f4a42a84f5e81d1ee6e34e7c996cf3ffa0624532f40d32957cda37a3ccf0fe7.svg",
+      "kind": "image",
+      "label": "lab icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api.js",
+      "kind": "media",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/assets/labs/send_link_image-5f833bd146929134c423c83e4bb520429ce72180.png",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/3Yhx1ze5GHsjxLG4yYrzqY%2ByOAKlE%2F6yAZ7l4SZft7U%3D",
+      "kind": "image",
+      "label": "Build and Deploy process",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/WGBFVIap4CrFWut%2BGdNFzNxeelWYHF1IqYSMFH6Ouq4%3D",
+      "kind": "image",
+      "label": "Highlighted Cloud Shell icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hmMK0W41Txk%2B20bQyuDP9g60vCdBajIS%2B52iI2f4bYk%3D",
+      "kind": "image",
+      "label": "Project ID highlighted in the Cloud Shell Terminal",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/g%2BbPvg2BXBO%2FHnbNmoRl%2F9lBBatALVfKWwdnHo6J88A%3D",
+      "kind": "image",
+      "label": "Add",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/jpG0ScTGd2ayIUOycz%2BqT%2FiV5SEW5nOo3sD4TS7tDPw%3D",
+      "kind": "image",
+      "label": "Pin",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/UAxF0Fb1h7wI2YrXKdhH0PtWrnMia4tZTOwRGmvEwTs%3D",
+      "kind": "image",
+      "label": "navigation menu",
+      "tag": "shadow-dom"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/lab-activity-shape-chip_dark_4f4a42a84f5e81d1ee6e34e7c996cf3ffa0624532f40d32957cda37a3ccf0fe7.svg",
+      "kind": "image",
+      "label": "lab icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/assets/labs/send_link_image-5f833bd146929134c423c83e4bb520429ce72180.png",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/3Yhx1ze5GHsjxLG4yYrzqY%2ByOAKlE%2F6yAZ7l4SZft7U%3D",
+      "kind": "image",
+      "label": "Build and Deploy process",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/WGBFVIap4CrFWut%2BGdNFzNxeelWYHF1IqYSMFH6Ouq4%3D",
+      "kind": "image",
+      "label": "Highlighted Cloud Shell icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hmMK0W41Txk%2B20bQyuDP9g60vCdBajIS%2B52iI2f4bYk%3D",
+      "kind": "image",
+      "label": "Project ID highlighted in the Cloud Shell Terminal",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/g%2BbPvg2BXBO%2FHnbNmoRl%2F9lBBatALVfKWwdnHo6J88A%3D",
+      "kind": "image",
+      "label": "Add",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/jpG0ScTGd2ayIUOycz%2BqT%2FiV5SEW5nOo3sD4TS7tDPw%3D",
+      "kind": "image",
+      "label": "Pin",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/UAxF0Fb1h7wI2YrXKdhH0PtWrnMia4tZTOwRGmvEwTs%3D",
+      "kind": "image",
+      "label": "navigation menu",
+      "tag": "shadow-dom"
+    }
+  ],
+  "videos": [],
+  "text_length": 15013
+}

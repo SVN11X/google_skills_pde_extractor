@@ -1,0 +1,18 @@
+[0.1s] Apache Bean comes with a set of transforms that you can use as the building blocks of
+[5.0s] your pipeline. Let's learn about those transforms. By combining these blocks you can build complex
+[12.3s] processing logic that is applied at scale by Dataflow. ParDo lets you apply
+[19.0s] a function to each one of the elements of a P collection. GroupByKey and Combine are similar.
+[24.1s] With GroupByKey you put all the elements with the same key together in the same worker.
+[28.8s] If your group is very large, or your data is very skewed, you have a so-called hotkey,
+[33.7s] and you are going to apply a commutative and associative operation, you can use
+[38.0s] combine instead. Combine will make the transformation in a hierarchy of several
+[44.2s] steps. For large groups, this will have much better performance than group-by-key.
+[50.4s] Co-group-by-key lets you join two peak collections by a common key.
+[54.4s] You can create a left or right outer joint, inner joints and so on using Cogroup by key.
+[61.4s] Flatten also receives two or more input P-collections and fuses them together.
+[68.4s] But please do not confuse flatten with joints or with Cogroup by key.
+[73.4s] If two P-collections contain exactly the same type, they can be fused together in just one P-collection using the flatten transform.
+[82.4s] transform. However, with joins and with co-group by key, you have two p-collections but typically
+[89.9s] with different value types that share a common key. Partition is in a way the opposite of
+[96.6s] flatten. It divides your p-collection into several output p-collections by applying a
+[103.4s] and a function that assigns a group ID to each element in the input P collection.

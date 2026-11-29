@@ -1,0 +1,141 @@
+{
+  "video_id": "AnaCgNhvRo0",
+  "language": "en",
+  "segments": [
+    {
+      "text": "SPEAKER: The extract and\nload data pipeline pattern",
+      "start": 0.0,
+      "duration": 3.24
+    },
+    {
+      "text": "focuses on the tools and\noptions to bring data",
+      "start": 3.24,
+      "duration": 2.92
+    },
+    {
+      "text": "into BigQuery by eliminating the\nneed for upfront transformation.",
+      "start": 6.16,
+      "duration": 6.12
+    },
+    {
+      "text": "Extract and load greatly\nsimplifies data ingestion",
+      "start": 12.28,
+      "duration": 3.32
+    },
+    {
+      "text": "into BigQuery.",
+      "start": 15.6,
+      "duration": 1.36
+    },
+    {
+      "text": "Extract and load leverages tools\nlike bq load and Data Transfer",
+      "start": 16.96,
+      "duration": 4.08
+    },
+    {
+      "text": "Service to directly load\ndata from various sources,",
+      "start": 21.04,
+      "duration": 3.72
+    },
+    {
+      "text": "or uses external tables and\nLakehouse tables to make",
+      "start": 24.76,
+      "duration": 3.36
+    },
+    {
+      "text": "data accessible via BigQuery.",
+      "start": 28.12,
+      "duration": 2.6
+    },
+    {
+      "text": "This pattern also offers\nscheduling capabilities",
+      "start": 30.72,
+      "duration": 2.8
+    },
+    {
+      "text": "and eliminates the\nneed for data copying,",
+      "start": 33.52,
+      "duration": 2.5
+    },
+    {
+      "text": "promoting efficiency\nin data pipelines.",
+      "start": 36.02,
+      "duration": 4.1
+    },
+    {
+      "text": "BigQuery provides extensive\nflexibility in data handling.",
+      "start": 40.12,
+      "duration": 4.08
+    },
+    {
+      "text": "It supports loading data from\nvarious formats like Avro,",
+      "start": 44.2,
+      "duration": 3.66
+    },
+    {
+      "text": "Parquet, ORC, CSV, JSON, as\nwell as Firestore exports.",
+      "start": 47.86,
+      "duration": 6.18
+    },
+    {
+      "text": "Similarly, you can export\nBigQuery artifacts,",
+      "start": 54.04,
+      "duration": 2.9
+    },
+    {
+      "text": "including query\nresults and table data,",
+      "start": 56.94,
+      "duration": 2.38
+    },
+    {
+      "text": "into formats like CSV,\nJSON, Avro, and Parquet,",
+      "start": 59.32,
+      "duration": 4.32
+    },
+    {
+      "text": "facilitating easy integration\nwith other tools and systems.",
+      "start": 63.64,
+      "duration": 5.28
+    },
+    {
+      "text": "BigQuery offers two\nways to load data--",
+      "start": 68.92,
+      "duration": 3.08
+    },
+    {
+      "text": "through its friendly user\ninterface for file uploads,",
+      "start": 72.0,
+      "duration": 3.22
+    },
+    {
+      "text": "or via the LOAD\nDATA SQL statement.",
+      "start": 75.22,
+      "duration": 3.34
+    },
+    {
+      "text": "The UI simplifies\nthe process, allowing",
+      "start": 78.56,
+      "duration": 2.64
+    },
+    {
+      "text": "you to select files, specify\nformats, and even autodetect",
+      "start": 81.2,
+      "duration": 3.96
+    },
+    {
+      "text": "schema.",
+      "start": 85.16,
+      "duration": 1.32
+    },
+    {
+      "text": "LOAD DATA provides more\ncontrol, ideal for automation",
+      "start": 86.48,
+      "duration": 3.8
+    },
+    {
+      "text": "and appending or\noverwriting existing tables.",
+      "start": 90.28,
+      "duration": 3.83
+    }
+  ]
+}

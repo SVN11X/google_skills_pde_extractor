@@ -1,0 +1,303 @@
+{
+  "url": "https://cloud.google.com/dataflow/docs/quickstarts/create-pipeline-job-builder",
+  "title": "Run a pipeline by using the job builder Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Use the Dataflow job builder to load an example pipeline and run it.",
+  "extracted_at": "2026-11-04T13:25:41+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/job-builder",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/job-graph",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/model/programming-model-beam",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/use-beam",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "kind": "link",
+      "label": "Cloud Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/overview",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/job-builder",
+      "kind": "link",
+      "label": "Use the job builder to create a pipeline",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/freetrial",
+      "kind": "link",
+      "label": "create an account",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/granting-changing-revoking-access",
+      "kind": "link",
+      "label": "Manage access to projects, folders, and organizations",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/projectselector2/home/dashboard",
+      "kind": "link",
+      "label": "Go to project selector",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/billing/docs/how-to/verify-billing-enabled",
+      "kind": "link",
+      "label": "Verify that billing is enabled for your Google Cloud project",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/apis/enableflow?apiid=dataflow,compute_component,logging,storage_component,storage_api,cloudresourcemanager.googleapis.com",
+      "kind": "link",
+      "label": "Enable the APIs",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/storage/browser",
+      "kind": "link",
+      "label": "Go to Buckets",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/locations",
+      "kind": "link",
+      "label": "dual-region",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/availability-durability",
+      "kind": "link",
+      "label": "cross-bucket replication",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/hns-overview",
+      "kind": "link",
+      "label": "hierarchical namespace",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/public-access-prevention",
+      "kind": "link",
+      "label": "public access prevention",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/access-control",
+      "kind": "link",
+      "label": "access control method",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/org-policy-constraints",
+      "kind": "link",
+      "label": "organization policy",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/soft-delete",
+      "kind": "link",
+      "label": "soft delete",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/object-versioning",
+      "kind": "link",
+      "label": "Object Versioning",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/object-lock",
+      "kind": "link",
+      "label": "Object Retention Lock",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/bucket-lock",
+      "kind": "link",
+      "label": "Bucket Lock",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/encryption",
+      "kind": "link",
+      "label": "Data encryption method",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/dataflow",
+      "kind": "link",
+      "label": "Dataflow Worker",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/iam",
+      "kind": "link",
+      "label": "Service Account User",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/creating-custom-roles",
+      "kind": "link",
+      "label": "custom\n        roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-overview",
+      "kind": "link",
+      "label": "predefined\n        roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/storage",
+      "kind": "link",
+      "label": "Storage Object Admin",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vpc/docs/vpc",
+      "kind": "link",
+      "label": "disabled",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/compute/docs/access/iam",
+      "kind": "link",
+      "label": "Compute Network User role",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/dataflow",
+      "kind": "link",
+      "label": "Go to Jobs",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/job-builder-quickstart.png",
+      "kind": "image",
+      "label": "A screenshot of the job builder",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/job-graph",
+      "kind": "link",
+      "label": "job graph",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/projects",
+      "kind": "link",
+      "label": "Go to Manage resources",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/model/programming-model-beam",
+      "kind": "link",
+      "label": "Read about the Apache Beam programming model",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/use-beam",
+      "kind": "link",
+      "label": "Use Apache Beam to build pipelines",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/job-builder-quickstart.png",
+      "kind": "image",
+      "label": "A screenshot of the job builder",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 13156
+}

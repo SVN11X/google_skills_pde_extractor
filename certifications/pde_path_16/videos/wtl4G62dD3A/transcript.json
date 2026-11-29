@@ -1,0 +1,238 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "This is our last section on dataflow best practices.",
+      "start": 0.0,
+      "duration": 3.44
+    },
+    {
+      "text": "Here we'll explore a few things that we should keep in mind",
+      "start": 3.44,
+      "duration": 3.64
+    },
+    {
+      "text": "while designing our dataflow pipelines.",
+      "start": 7.08,
+      "duration": 2.84
+    },
+    {
+      "text": "Let's look into some general guidelines",
+      "start": 9.92,
+      "duration": 2.8000000000000007
+    },
+    {
+      "text": "we should consider while developing dataflow pipelines.",
+      "start": 12.72,
+      "duration": 5.279999999999999
+    },
+    {
+      "text": "Whenever possible, filter data early in the pipeline",
+      "start": 18.0,
+      "duration": 4.68
+    },
+    {
+      "text": "and move any steps that reduce data volume up in your pipeline.",
+      "start": 22.68,
+      "duration": 5.719999999999999
+    },
+    {
+      "text": "This will reduce the overall data volume flowing through the pipeline,",
+      "start": 28.44,
+      "duration": 4.16
+    },
+    {
+      "text": "enabling efficient use of the pipeline resources.",
+      "start": 32.6,
+      "duration": 4.559999999999995
+    },
+    {
+      "text": "This includes placing them above window operations as well,",
+      "start": 37.16,
+      "duration": 4.040000000000006
+    },
+    {
+      "text": "even though the window transform itself does nothing more than",
+      "start": 41.2,
+      "duration": 4.359999999999999
+    },
+    {
+      "text": "tag element in preparation for the next aggregation step in the DAG.",
+      "start": 45.56,
+      "duration": 4.799999999999997
+    },
+    {
+      "text": "Data collected from external systems often needs cleaning.",
+      "start": 50.36,
+      "duration": 4.160000000000004
+    },
+    {
+      "text": "Since a single message can suffer from multiple issues,",
+      "start": 54.52,
+      "duration": 3.759999999999998
+    },
+    {
+      "text": "that needs correction, think carefully about the direct acyclic graph",
+      "start": 58.28,
+      "duration": 5.199999999999996
+    },
+    {
+      "text": "or DAG you will need.",
+      "start": 63.48,
+      "duration": 2.1600000000000037
+    },
+    {
+      "text": "If an element contains data with multiple defects,",
+      "start": 65.64,
+      "duration": 3.0799999999999983
+    },
+    {
+      "text": "you must ensure that the elements flows through all of the appropriate transforms.",
+      "start": 68.72,
+      "duration": 5.719999999999999
+    },
+    {
+      "text": "Whenever possible, apply data transformation serially",
+      "start": 74.44,
+      "duration": 4.280000000000001
+    },
+    {
+      "text": "to let the dataflow service optimize DAG for you.",
+      "start": 78.72,
+      "duration": 3.8799999999999955
+    },
+    {
+      "text": "Whenever transformations are applied serially,",
+      "start": 82.6,
+      "duration": 2.680000000000007
+    },
+    {
+      "text": "they can be merged together in single stage,",
+      "start": 85.28,
+      "duration": 3.0
+    },
+    {
+      "text": "enabling them to be processed in the same worker nodes",
+      "start": 88.28,
+      "duration": 3.8799999999999955
+    },
+    {
+      "text": "and reducing costly ION network operations.",
+      "start": 92.16,
+      "duration": 3.5200000000000102
+    },
+    {
+      "text": "If your pipeline interacts with external systems,",
+      "start": 95.68,
+      "duration": 2.799999999999997
+    },
+    {
+      "text": "look out for back pressure and external systems",
+      "start": 98.48,
+      "duration": 3.3599999999999994
+    },
+    {
+      "text": "may be a key value store like Bigtable or HBase",
+      "start": 101.84,
+      "duration": 4.039999999999992
+    },
+    {
+      "text": "used for lookups in your pipeline",
+      "start": 105.88,
+      "duration": 2.480000000000004
+    },
+    {
+      "text": "or an EDW sync your pipeline writes to.",
+      "start": 108.36,
+      "duration": 4.159999999999997
+    },
+    {
+      "text": "It is recommended that you ensure the appropriate capacity",
+      "start": 112.52,
+      "duration": 3.9200000000000017
+    },
+    {
+      "text": "of external systems to avoid back pressure issues.",
+      "start": 116.44,
+      "duration": 4.680000000000007
+    },
+    {
+      "text": "Enabling autoscaling for your dataflow pipelines",
+      "start": 121.12,
+      "duration": 3.3599999999999994
+    },
+    {
+      "text": "is also a good idea.",
+      "start": 124.48,
+      "duration": 2.239999999999995
+    },
+    {
+      "text": "If for some reason your external system is backlogged,",
+      "start": 126.72,
+      "duration": 3.4799999999999898
+    },
+    {
+      "text": "your dataflow pipeline can scale down",
+      "start": 130.2,
+      "duration": 2.280000000000001
+    },
+    {
+      "text": "instead of under utilizing pipeline resources.",
+      "start": 132.48,
+      "duration": 4.1200000000000045
+    },
+    {
+      "text": "In this module, we started with intro to beam schemas.",
+      "start": 136.6,
+      "duration": 3.5999999999999943
+    },
+    {
+      "text": "We discussed its usefulness while dealing with structured data.",
+      "start": 140.24,
+      "duration": 3.799999999999983
+    },
+    {
+      "text": "Then we looked into best practices",
+      "start": 144.04,
+      "duration": 2.4399999999999977
+    },
+    {
+      "text": "for handling unprocessable or error-neous records.",
+      "start": 146.48,
+      "duration": 3.3600000000000136
+    },
+    {
+      "text": "Next, we covered best practices around error handling",
+      "start": 149.84,
+      "duration": 3.9199999999999875
+    },
+    {
+      "text": "and generation of pojos.",
+      "start": 153.76,
+      "duration": 2.3200000000000216
+    },
+    {
+      "text": "We wrapped up the session with overview of DAG optimizations",
+      "start": 156.08,
+      "duration": 3.6399999999999864
+    },
+    {
+      "text": "and ways to exploit lifecycle of Doofen",
+      "start": 159.72,
+      "duration": 3.9199999999999875
+    },
+    {
+      "text": "to do batch processing.",
+      "start": 163.64,
+      "duration": 1.3200000000000216
+    },
+    {
+      "text": "Thanks for joining.",
+      "start": 165.88,
+      "duration": 1.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

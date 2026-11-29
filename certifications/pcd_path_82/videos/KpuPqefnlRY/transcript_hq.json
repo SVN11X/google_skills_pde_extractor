@@ -1,0 +1,105 @@
+{
+  "language": "en",
+  "language_probability": 0.9998518228530884,
+  "segments": [
+    {
+      "text": "Welcome to Developing Applications with Google Cloud, Foundations, Module 3,",
+      "start": 0.0,
+      "duration": 4.96,
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "Overview of Data Storage Options. Applications can have various types of data.",
+      "start": 5.58,
+      "duration": 4.36,
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "For example, if your application is a social image sharing site, you have to store image files,",
+      "start": 10.76,
+      "duration": 4.8,
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "high volumes of user messages, and transactional data. You generally need to cache frequently",
+      "start": 16.08,
+      "duration": 5.4,
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "accessed data, and you want to collect, query, and analyze all the data to gather business",
+      "start": 21.48,
+      "duration": 6.02,
+      "avg_logprob": -0.089,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "intelligence about your users and product usage patterns.",
+      "start": 27.5,
+      "duration": 4.62,
+      "avg_logprob": -0.1294,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "Google Cloud offers managed services that you can use for each type of data.",
+      "start": 32.12,
+      "duration": 5.04,
+      "avg_logprob": -0.1294,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "In this module, you learn about services such as Cloud Storage, Firestore, Bigtable, Cloud",
+      "start": 37.16,
+      "duration": 6.38,
+      "avg_logprob": -0.1294,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "SQL, Spanner, and BigQuery.",
+      "start": 43.54,
+      "duration": 2.96,
+      "avg_logprob": -0.1294,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "You learn the ideal use cases for each data storage option, as well as use cases for which",
+      "start": 46.5,
+      "duration": 4.94,
+      "avg_logprob": -0.1294,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "the option might not be suitable.",
+      "start": 51.44,
+      "duration": 2.34,
+      "avg_logprob": -0.1294,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "This knowledge helps you choose the data storage option that meets specific use cases in your",
+      "start": 53.78,
+      "duration": 4.64,
+      "avg_logprob": -0.2293,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "applications.",
+      "start": 58.42,
+      "duration": 0.92,
+      "avg_logprob": -0.2293,
+      "no_speech_prob": 0.0036
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

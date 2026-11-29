@@ -1,0 +1,591 @@
+{
+  "video_id": "MjEam95VLiI",
+  "language": "en",
+  "segments": [
+    {
+      "text": "SPEAKER: Are you ingesting large\namount of data for analysis",
+      "start": 0.5,
+      "duration": 2.5
+    },
+    {
+      "text": "or looking to simplify\nthe development",
+      "start": 3.0,
+      "duration": 1.8
+    },
+    {
+      "text": "of event-driven applications?",
+      "start": 4.8,
+      "duration": 2.01
+    },
+    {
+      "text": "Then stay tuned to learn\nmore about Cloud Pub/Sub.",
+      "start": 6.81,
+      "duration": 2.67
+    },
+    {
+      "text": "In the last episode, we looked\nat Cat-Out's asynchronous order",
+      "start": 16.45,
+      "duration": 3.21
+    },
+    {
+      "text": "processing service with\nand without Cloud pub/sub.",
+      "start": 19.66,
+      "duration": 3.42
+    },
+    {
+      "text": "We also learned\nhow Cloud Pub/Sub",
+      "start": 23.08,
+      "duration": 1.83
+    },
+    {
+      "text": "is perfect for such use\ncases to scale seamlessly",
+      "start": 24.91,
+      "duration": 3.06
+    },
+    {
+      "text": "for millions of messages.",
+      "start": 27.97,
+      "duration": 1.89
+    },
+    {
+      "text": "Today, we will consider\nour Cat-Out example again,",
+      "start": 29.86,
+      "duration": 2.95
+    },
+    {
+      "text": "which is a simple\ncase of a workflow",
+      "start": 32.81,
+      "duration": 1.7
+    },
+    {
+      "text": "application implemented as\na set of services connected",
+      "start": 34.51,
+      "duration": 3.48
+    },
+    {
+      "text": "asynchronously by messages.",
+      "start": 37.99,
+      "duration": 2.25
+    },
+    {
+      "text": "We will also see how Cloud\nPub/Sub helps Cat-Out expand",
+      "start": 40.24,
+      "duration": 3.24
+    },
+    {
+      "text": "their application globally.",
+      "start": 43.48,
+      "duration": 2.02
+    },
+    {
+      "text": "As the name Pub/Sub\nindicates, Cloud Pub/Sub",
+      "start": 45.5,
+      "duration": 2.9
+    },
+    {
+      "text": "supports a publisher\nsubscriber model.",
+      "start": 48.4,
+      "duration": 2.79
+    },
+    {
+      "text": "A publisher application\ncreates and sends messages",
+      "start": 51.19,
+      "duration": 3.09
+    },
+    {
+      "text": "to a topic which is\na named resource.",
+      "start": 54.28,
+      "duration": 2.76
+    },
+    {
+      "text": "And the messages are\nstored until acknowledged",
+      "start": 57.04,
+      "duration": 2.55
+    },
+    {
+      "text": "by all subscribers.",
+      "start": 59.59,
+      "duration": 1.95
+    },
+    {
+      "text": "To receive these messages,\na subscriber application",
+      "start": 61.54,
+      "duration": 3.059
+    },
+    {
+      "text": "creates a subscription\nto a topic.",
+      "start": 64.599,
+      "duration": 2.711
+    },
+    {
+      "text": "The subscriber\nreceives a message",
+      "start": 67.31,
+      "duration": 1.73
+    },
+    {
+      "text": "by either Cloud\nPub/Sub pushing them",
+      "start": 69.04,
+      "duration": 2.28
+    },
+    {
+      "text": "to the subscribers\nchosen endpoint",
+      "start": 71.32,
+      "duration": 2.37
+    },
+    {
+      "text": "or by subscriber pulling\nthem from the service.",
+      "start": 73.69,
+      "duration": 3.2
+    },
+    {
+      "text": "When the message is\nacknowledged by the subscriber,",
+      "start": 76.89,
+      "duration": 2.8
+    },
+    {
+      "text": "it is removed from the\nsubscription backlog",
+      "start": 79.69,
+      "duration": 2.55
+    },
+    {
+      "text": "and not delivered again.",
+      "start": 82.24,
+      "duration": 2.07
+    },
+    {
+      "text": "The message itself can contain\nthe payload and optional",
+      "start": 84.31,
+      "duration": 3.15
+    },
+    {
+      "text": "attributes that describe\nthe payload content.",
+      "start": 87.46,
+      "duration": 3.69
+    },
+    {
+      "text": "Communication can be\none too many also called",
+      "start": 91.15,
+      "duration": 2.91
+    },
+    {
+      "text": "fan out, many to one or\nfan in, and many to many,",
+      "start": 94.06,
+      "duration": 6.3
+    },
+    {
+      "text": "which means if subscriber\nx wants to receive messages",
+      "start": 100.36,
+      "duration": 3.78
+    },
+    {
+      "text": "from two different\npublishers, a and b,",
+      "start": 104.14,
+      "duration": 2.73
+    },
+    {
+      "text": "it can be achieved by creating\ntwo subscriptions corresponding",
+      "start": 106.87,
+      "duration": 3.6
+    },
+    {
+      "text": "to the topics for\neach publisher, which",
+      "start": 110.47,
+      "duration": 3.03
+    },
+    {
+      "text": "is a many-to-one model.",
+      "start": 113.5,
+      "duration": 2.29
+    },
+    {
+      "text": "Similarly, if two\ndifferent applications",
+      "start": 115.79,
+      "duration": 2.24
+    },
+    {
+      "text": "want to subscribe to the same\nmessage from a publisher,",
+      "start": 118.03,
+      "duration": 3.4
+    },
+    {
+      "text": "then it can be\nachieved by creating",
+      "start": 121.43,
+      "duration": 1.73
+    },
+    {
+      "text": "two different subscriptions\nfrom the same topic, which",
+      "start": 123.16,
+      "duration": 3.3
+    },
+    {
+      "text": "is a one-to-many model.",
+      "start": 126.46,
+      "duration": 2.019
+    },
+    {
+      "text": "Now, remember Cat-Out, the order\nprocessing and delivery service",
+      "start": 128.479,
+      "duration": 3.561
+    },
+    {
+      "text": "from the last episode?",
+      "start": 132.04,
+      "duration": 1.78
+    },
+    {
+      "text": "Let's see how Pub/Sub\ntopic and subscriptions",
+      "start": 133.82,
+      "duration": 2.39
+    },
+    {
+      "text": "would be set up for this\nasynchronous functionality.",
+      "start": 136.21,
+      "duration": 3.54
+    },
+    {
+      "text": "The order service sends the\nmessages to Pub/Sub topic",
+      "start": 139.75,
+      "duration": 3.12
+    },
+    {
+      "text": "where they get stored.",
+      "start": 142.87,
+      "duration": 1.17
+    },
+    {
+      "text": "The packaging and\nnotification service",
+      "start": 144.04,
+      "duration": 1.83
+    },
+    {
+      "text": "subscribe to these messages\nthrough the respective Pub/Sub",
+      "start": 145.87,
+      "duration": 3.39
+    },
+    {
+      "text": "subscription in\na fanout fashion,",
+      "start": 149.26,
+      "duration": 2.88
+    },
+    {
+      "text": "Packaging service will send\nmessages to Pub/Sub topic.",
+      "start": 152.14,
+      "duration": 3.24
+    },
+    {
+      "text": "And the shipping and\nnotification service",
+      "start": 155.38,
+      "duration": 1.74
+    },
+    {
+      "text": "will subscribe to the\nrespective Pub/Sub subscription.",
+      "start": 157.12,
+      "duration": 3.48
+    },
+    {
+      "text": "Similarly, the shipping\nservice will send the messages",
+      "start": 160.6,
+      "duration": 3.12
+    },
+    {
+      "text": "to Pub/Sub topic.",
+      "start": 163.72,
+      "duration": 1.11
+    },
+    {
+      "text": "And the order and\nnotification service",
+      "start": 164.83,
+      "duration": 1.68
+    },
+    {
+      "text": "will subscribe to their\nrespective Pub/Sub",
+      "start": 166.51,
+      "duration": 1.77
+    },
+    {
+      "text": "subscriptions.",
+      "start": 168.28,
+      "duration": 1.29
+    },
+    {
+      "text": "Now, Cat-Out is going\nto a global expansion",
+      "start": 169.57,
+      "duration": 3.03
+    },
+    {
+      "text": "with packaging service in\nEurope and order processing",
+      "start": 172.6,
+      "duration": 2.79
+    },
+    {
+      "text": "service in US.",
+      "start": 175.39,
+      "duration": 1.41
+    },
+    {
+      "text": "Because Cloud Pub/Sub\nis a global service,",
+      "start": 176.8,
+      "duration": 2.7
+    },
+    {
+      "text": "it ensures that messages\nget from one location",
+      "start": 179.5,
+      "duration": 2.7
+    },
+    {
+      "text": "to another no matter\nwhere these services are",
+      "start": 182.2,
+      "duration": 2.91
+    },
+    {
+      "text": "with consistent latency and\nno replication necessary.",
+      "start": 185.11,
+      "duration": 3.91
+    },
+    {
+      "text": "This is huge for\nthe Cat-Out team,",
+      "start": 189.02,
+      "duration": 2.12
+    },
+    {
+      "text": "because they can focus\non developing the service",
+      "start": 191.14,
+      "duration": 2.46
+    },
+    {
+      "text": "and leave the global\nscaling to Cloud Pub/Sub.",
+      "start": 193.6,
+      "duration": 3.3
+    },
+    {
+      "text": "What do we need to know about\npublisher and subscriber",
+      "start": 196.9,
+      "duration": 2.64
+    },
+    {
+      "text": "endpoints?",
+      "start": 199.54,
+      "duration": 1.06
+    },
+    {
+      "text": "Well, let's see.",
+      "start": 200.6,
+      "duration": 1.16
+    },
+    {
+      "text": "Publishers can be\nany application",
+      "start": 201.76,
+      "duration": 2.22
+    },
+    {
+      "text": "that can make https\nrequest to Google APIs.com.",
+      "start": 203.98,
+      "duration": 4.31
+    },
+    {
+      "text": "An App Engine app, a web service\nhosted on Google Compute Engine",
+      "start": 208.29,
+      "duration": 3.94
+    },
+    {
+      "text": "or any other third-party\nnetwork and install an app",
+      "start": 212.23,
+      "duration": 3.39
+    },
+    {
+      "text": "for desktop or mobile\ndevices or even a browser.",
+      "start": 215.62,
+      "duration": 3.73
+    },
+    {
+      "text": "Pull subscribers can\nalso be any application",
+      "start": 219.35,
+      "duration": 3.38
+    },
+    {
+      "text": "that can make https\nrequests to Google APIs.com,",
+      "start": 222.73,
+      "duration": 4.17
+    },
+    {
+      "text": "although Push subscribers must\nbe web hook end points that",
+      "start": 226.9,
+      "duration": 3.39
+    },
+    {
+      "text": "can accept Post\nrequests over https.",
+      "start": 230.29,
+      "duration": 3.3
+    },
+    {
+      "text": "Cloud Pub/Sub is all\nabout service integration.",
+      "start": 233.59,
+      "duration": 3.48
+    },
+    {
+      "text": "Data is ingested\ninto Cloud Pub/Sub",
+      "start": 237.07,
+      "duration": 2.49
+    },
+    {
+      "text": "from the front-end services\ndatabases and other event",
+      "start": 239.56,
+      "duration": 2.94
+    },
+    {
+      "text": "producers, then received\nby Cloud Dataflow",
+      "start": 242.5,
+      "duration": 2.91
+    },
+    {
+      "text": "or our other event\nprocessing service",
+      "start": 245.41,
+      "duration": 2.25
+    },
+    {
+      "text": "for de-duplication,\nordering, and enrichment.",
+      "start": 247.66,
+      "duration": 3.09
+    },
+    {
+      "text": "From Cloud Dataflow,\nthe event can",
+      "start": 250.75,
+      "duration": 1.8
+    },
+    {
+      "text": "be sent to multiple targets.",
+      "start": 252.55,
+      "duration": 1.95
+    },
+    {
+      "text": "It can be used to facilitate\nend user experiences,",
+      "start": 254.5,
+      "duration": 3.18
+    },
+    {
+      "text": "like managing notification\nvia Firebase notifications",
+      "start": 257.68,
+      "duration": 3.18
+    },
+    {
+      "text": "and messaging, or storing\nend user state in Firestore",
+      "start": 260.86,
+      "duration": 4.56
+    },
+    {
+      "text": "or managing an IT device.",
+      "start": 265.42,
+      "duration": 2.64
+    },
+    {
+      "text": "Other targets could be data\nwarehouse or data lakes,",
+      "start": 268.06,
+      "duration": 2.79
+    },
+    {
+      "text": "like BigQuery and GCS or\nevent-driven and [? sololess ?]",
+      "start": 270.85,
+      "duration": 4.02
+    },
+    {
+      "text": "apps, like Cloud Functions,\nApp Engine, and Cloud Run.",
+      "start": 274.87,
+      "duration": 3.9
+    },
+    {
+      "text": "Bigtable could\nalso be your target",
+      "start": 278.77,
+      "duration": 1.59
+    },
+    {
+      "text": "for operational\ndatabases or just caches.",
+      "start": 280.36,
+      "duration": 3.3
+    },
+    {
+      "text": "Cloud Pub/Sub has\nlots of different use",
+      "start": 283.66,
+      "duration": 2.28
+    },
+    {
+      "text": "cases, which can be categorized\ninto two broad buckets.",
+      "start": 285.94,
+      "duration": 3.66
+    },
+    {
+      "text": "It's great for streaming\nanalytics or ingestion of data",
+      "start": 289.6,
+      "duration": 3.15
+    },
+    {
+      "text": "into analytical systems.",
+      "start": 292.75,
+      "duration": 1.89
+    },
+    {
+      "text": "It's also great for implementing\nasynchronous workflows,",
+      "start": 294.64,
+      "duration": 3.42
+    },
+    {
+      "text": "like the order\nprocessing application",
+      "start": 298.06,
+      "duration": 1.89
+    },
+    {
+      "text": "we saw earlier in\nthe Cat-Out example.",
+      "start": 299.95,
+      "duration": 3.13
+    },
+    {
+      "text": "Let us know how you're use Cloud\nPub/Sub in your environments",
+      "start": 303.08,
+      "duration": 3.05
+    },
+    {
+      "text": "in the comments below.",
+      "start": 306.13,
+      "duration": 1.49
+    },
+    {
+      "text": "All right.",
+      "start": 307.62,
+      "duration": 0.5
+    },
+    {
+      "text": "So today, we learned what is\nCloud Pub/Sub, how it works,",
+      "start": 308.12,
+      "duration": 3.55
+    },
+    {
+      "text": "and some of the most\ncommon use cases.",
+      "start": 311.67,
+      "duration": 2.17
+    },
+    {
+      "text": "Join us next to dive deeper and\nactually build a Cloud Pub/Sub",
+      "start": 313.84,
+      "duration": 3.8
+    },
+    {
+      "text": "system from scratch.",
+      "start": 317.64,
+      "duration": 2.07
+    },
+    {
+      "text": "If you liked this\nvideo and would",
+      "start": 319.71,
+      "duration": 1.56
+    },
+    {
+      "text": "like to see more\nsuch content, don't",
+      "start": 321.27,
+      "duration": 1.74
+    },
+    {
+      "text": "forget to like and\nsubscribe to our channel.",
+      "start": 323.01,
+      "duration": 3.02
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "language": "en",
+  "language_probability": 0.9992688298225403,
+  "segments": [
+    {
+      "text": "Welcome to the Extract and Load Data Pipeline Pattern module.",
+      "start": 0.38,
+      "duration": 5.4,
+      "avg_logprob": -0.1842,
+      "no_speech_prob": 0.0053
+    },
+    {
+      "text": "In this module, first, you review the baseline extract and load architecture diagram.",
+      "start": 5.78,
+      "duration": 5.84,
+      "avg_logprob": -0.1842,
+      "no_speech_prob": 0.0053
+    },
+    {
+      "text": "Second, you explore the options of the BQ command line tool.",
+      "start": 11.62,
+      "duration": 4.56,
+      "avg_logprob": -0.1842,
+      "no_speech_prob": 0.0053
+    },
+    {
+      "text": "Then, you review the functionality and use cases for the BigQuery Data Transfer Service.",
+      "start": 16.18,
+      "duration": 5.84,
+      "avg_logprob": -0.1842,
+      "no_speech_prob": 0.0053
+    },
+    {
+      "text": "Finally, you look at the functionality and use cases for Lakehouse for Apache Iceberg",
+      "start": 22.02,
+      "duration": 5.4,
+      "avg_logprob": -0.1842,
+      "no_speech_prob": 0.0053
+    },
+    {
+      "text": "as a non-extract load pattern.",
+      "start": 27.42,
+      "duration": 3.02,
+      "avg_logprob": -0.2257,
+      "no_speech_prob": 0.0276
+    },
+    {
+      "text": "Lakehouse for Apache Iceberg is commonly referred to as Lakehouse.",
+      "start": 30.44,
+      "duration": 3.3,
+      "avg_logprob": -0.2257,
+      "no_speech_prob": 0.0276
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

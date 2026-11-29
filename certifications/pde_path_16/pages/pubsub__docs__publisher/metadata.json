@@ -1,0 +1,599 @@
+{
+  "url": "https://cloud.google.com/pubsub/docs/publisher",
+  "title": "Publish messages to topics Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "",
+  "extracted_at": "2026-11-04T13:29:11+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/publish-message-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/create-topic",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/subscription-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/access-control",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/create-topic-client-libraries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/samples?language=golang&text=deprecated",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/samples?language=ruby&text=deprecated",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/PubsubMessage",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rpc/google.pubsub.v1",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/ordering",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/service_apis_overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/retry-requests",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/monitoring",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/resource-location-restriction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/schemas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/compress-messages",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/flow-control-messages",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/concurrency-control-messages",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/batch-messaging",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs",
+      "kind": "link",
+      "label": "Pub/Sub",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/overview",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/publish-message-overview",
+      "kind": "link",
+      "label": "Message format",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/create-topic",
+      "kind": "link",
+      "label": "Create a topic",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/subscription-overview",
+      "kind": "link",
+      "label": "Choose and create a subscription",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/pubsub",
+      "kind": "link",
+      "label": "Pub/Sub Publisher",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/granting-changing-revoking-access",
+      "kind": "link",
+      "label": "Manage access to projects, folders, and organizations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/creating-custom-roles",
+      "kind": "link",
+      "label": "custom\n        roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-overview",
+      "kind": "link",
+      "label": "predefined\n        roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/access-control",
+      "kind": "link",
+      "label": "additional permissions",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/cloudpubsub/topic/list",
+      "kind": "link",
+      "label": "Go to the Pub/Sub topics page",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/pubsub/topics/publish",
+      "kind": "link",
+      "label": "gcloud pubsub topics publish",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/create-topic-client-libraries",
+      "kind": "link",
+      "label": "Quickstart: Using Client Libraries",
+      "tag": "a"
+    },
+    {
+      "url": "https://googleapis.dev/cpp/google-cloud-pubsub/latest/",
+      "kind": "link",
+      "label": "Pub/Sub C++ API reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dotnet/docs/reference/Google.Cloud.PubSub.V1/latest",
+      "kind": "link",
+      "label": "Pub/Sub C# API reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.PubSub.V1/latest/Google.Cloud.PubSub.V1.html",
+      "kind": "link",
+      "label": "Google.Cloud.PubSub.V1",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.PubSub.V1/latest/Google.Cloud.PubSub.V1.TopicName.html",
+      "kind": "link",
+      "label": "FromProjectTopic",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.PubSub.V1/latest/Google.Cloud.PubSub.V1.PublisherClient.html",
+      "kind": "link",
+      "label": "ShutdownAsync",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/googleapis/google-cloud-go/blob/main/pubsub/MIGRATING.md",
+      "kind": "link",
+      "label": "the migration guide to v2",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/samples?language=golang&text=deprecated",
+      "kind": "link",
+      "label": "the deprecated code samples",
+      "tag": "a"
+    },
+    {
+      "url": "https://pkg.go.dev/cloud.google.com/go/pubsub/v2",
+      "kind": "link",
+      "label": "Pub/Sub Go API reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/java/docs/reference/google-cloud-pubsub/latest/overview",
+      "kind": "link",
+      "label": "Pub/Sub   Java API reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/api-common/latest/com.google.api.core.ApiFuture.html",
+      "kind": "link",
+      "label": "ApiFuture",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/api-common/latest/com.google.api.core.ApiFutureCallback.html",
+      "kind": "link",
+      "label": "ApiFutureCallback",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/api-common/latest/com.google.api.core.ApiFutures.html",
+      "kind": "link",
+      "label": "ApiFutures",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/gax/latest/com.google.api.gax.rpc.ApiException.html",
+      "kind": "link",
+      "label": "ApiException",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-pubsub/latest/com.google.cloud.pubsub.v1.Publisher.html",
+      "kind": "link",
+      "label": "Publisher",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/protobuf/latest/com.google.protobuf.ByteString.html",
+      "kind": "link",
+      "label": "ByteString",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-pubsub/latest/com.google.pubsub.v1.PubsubMessage.html",
+      "kind": "link",
+      "label": "PubsubMessage",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-pubsub/latest/com.google.pubsub.v1.TopicName.html",
+      "kind": "link",
+      "label": "TopicName",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-pubsub/latest/com.google.pubsub.v1.PubsubMessage.Builder.html",
+      "kind": "link",
+      "label": "setData",
+      "tag": "a"
+    },
+    {
+      "url": "https://googleapis.dev/nodejs/pubsub/latest",
+      "kind": "link",
+      "label": "Pub/Sub Node.js API reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/nodejs/docs/reference/pubsub/latest/overview.html",
+      "kind": "link",
+      "label": "@google-cloud/pubsub",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/nodejs/docs/reference/pubsub/latest/pubsub/pubsub.html",
+      "kind": "link",
+      "label": "PubSub",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/nodejs/docs/reference/pubsub/latest/pubsub/duration.html",
+      "kind": "link",
+      "label": "from",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/nodejs/docs/reference/pubsub/latest/pubsub/topic.html",
+      "kind": "link",
+      "label": "publishMessage",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/php/docs/reference/cloud-pubsub/latest",
+      "kind": "link",
+      "label": "Pub/Sub PHP API reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/python/docs/reference/pubsub/latest",
+      "kind": "link",
+      "label": "Pub/Sub Python API reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/pubsublite/latest/google.cloud.pubsublite.cloudpubsub.publisher_client.PublisherClient.html",
+      "kind": "link",
+      "label": "publish",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/pubsub/latest/google.cloud.pubsub_v1.publisher.futures.Future.html",
+      "kind": "link",
+      "label": "add_done_callback",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/pubsub/latest/google.cloud.pubsub_v1.subscriber.message.Message.html",
+      "kind": "link",
+      "label": "data",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/googleapis/google-cloud-ruby/blob/main/google-cloud-pubsub/MIGRATION_GUIDE.md",
+      "kind": "link",
+      "label": "the migration guide to v3",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/samples?language=ruby&text=deprecated",
+      "kind": "link",
+      "label": "the deprecated code samples",
+      "tag": "a"
+    },
+    {
+      "url": "https://googleapis.dev/ruby/google-cloud-pubsub/latest/Google/Cloud/PubSub.html",
+      "kind": "link",
+      "label": "Pub/Sub Ruby API reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/ruby/docs/reference/google-cloud-pubsub-v1/latest/Google-Cloud-PubSub.html",
+      "kind": "link",
+      "label": "PubSub",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/ruby/docs/reference/google-cloud-pubsub/latest/Google-Cloud-PubSub.html",
+      "kind": "link",
+      "label": "new",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/ruby/docs/reference/google-cloud-pubsub/latest/Google-Cloud-PubSub-Project.html",
+      "kind": "link",
+      "label": "publisher",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/ruby/docs/reference/google-cloud-pubsub/latest/Google-Cloud-PubSub-Publisher.html",
+      "kind": "link",
+      "label": "async_publisher",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.rs/google-cloud-pubsub",
+      "kind": "link",
+      "label": "Pub/Sub Rust API reference documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/PubsubMessage",
+      "kind": "link",
+      "label": "REST",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rpc/google.pubsub.v1",
+      "kind": "link",
+      "label": "RPC",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Protobuf/latest/Google.Protobuf.html",
+      "kind": "link",
+      "label": "Google.Protobuf",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.PubSub.V1/latest/Google.Cloud.PubSub.V1.PubsubMessage.html",
+      "kind": "link",
+      "label": "PubsubMessage",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Protobuf/latest/Google.Protobuf.ByteString.html",
+      "kind": "link",
+      "label": "CopyFromUtf8",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/ordering",
+      "kind": "link",
+      "label": "Order messages",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/service_apis_overview",
+      "kind": "link",
+      "label": "List of locational endpoints",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/retry-requests",
+      "kind": "link",
+      "label": "Retry requests",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.PubSub.V1/latest/Google.Cloud.PubSub.V1.PublisherClientBuilder.html",
+      "kind": "link",
+      "label": "PublisherClientBuilder",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/pubsub/latest/google.cloud.pubsub_v1.types.PublisherOptions.html",
+      "kind": "link",
+      "label": "PublisherOptions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/monitoring",
+      "kind": "link",
+      "label": "Maintain a healthy publisher",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/resource-location-restriction",
+      "kind": "link",
+      "label": "Restricting Pub/Sub resource locations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/schemas",
+      "kind": "link",
+      "label": "Schema overview",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/compress-messages",
+      "kind": "link",
+      "label": "Compress messages",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/flow-control-messages",
+      "kind": "link",
+      "label": "Flow control",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/concurrency-control-messages",
+      "kind": "link",
+      "label": "Concurrency control",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/batch-messaging",
+      "kind": "link",
+      "label": "Batch messaging",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "text_length": 48208
+}

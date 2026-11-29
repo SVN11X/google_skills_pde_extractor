@@ -1,0 +1,308 @@
+{
+  "language": "en",
+  "language_probability": 0.9992225170135498,
+  "segments": [
+    {
+      "text": "Hi, I'm Ajay. I'm a strategic cloud engineer at Google. In this module, we'll discuss",
+      "start": 0.82,
+      "duration": 8.3,
+      "avg_logprob": -0.1175,
+      "no_speech_prob": 0.0118
+    },
+    {
+      "text": "performance considerations we should be aware of while developing batch and streaming pipelines",
+      "start": 9.12,
+      "duration": 6.64,
+      "avg_logprob": -0.1175,
+      "no_speech_prob": 0.0118
+    },
+    {
+      "text": "in Dataflow. We will begin with some general pipeline design considerations.",
+      "start": 15.76,
+      "duration": 6.43,
+      "avg_logprob": -0.1175,
+      "no_speech_prob": 0.0118
+    },
+    {
+      "text": "Then we will discuss effects of data shape on performance of a pipeline.",
+      "start": 22.91,
+      "duration": 4.64,
+      "avg_logprob": -0.1175,
+      "no_speech_prob": 0.0118
+    },
+    {
+      "text": "Next, we'll see impact of external systems on a Dataflow pipeline.",
+      "start": 27.55,
+      "duration": 3.76,
+      "avg_logprob": -0.1175,
+      "no_speech_prob": 0.0118
+    },
+    {
+      "text": "In the end, we'll wrap up this section with insights of dataflow-specific performance optimization options.",
+      "start": 31.31,
+      "duration": 7.5,
+      "avg_logprob": -0.1773,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "Let's begin with Overview of Pipeline Design Decisions Which Impacts Performance of a Pipeline.",
+      "start": 41.98,
+      "duration": 5.16,
+      "avg_logprob": -0.1773,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "We might sometimes underestimate simple considerations that are critical to a pipeline's performance.",
+      "start": 48.02,
+      "duration": 5.78,
+      "avg_logprob": -0.1773,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "Filtering data early might be considered one such option.",
+      "start": 54.5,
+      "duration": 2.9,
+      "avg_logprob": -0.1773,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "it is recommended to place transformations that reduce the volume of data as high up on the graph",
+      "start": 58.28,
+      "duration": 5.84,
+      "avg_logprob": -0.0706,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "as possible this includes placing them above window operations even though the window",
+      "start": 64.12,
+      "duration": 6.88,
+      "avg_logprob": -0.0706,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "transformation itself does nothing more than tag element in preparation for the next aggregation",
+      "start": 71.0,
+      "duration": 6.24,
+      "avg_logprob": -0.0706,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "step in the dag choose coders that provide good performance for example in the java sdk do not use",
+      "start": 77.24,
+      "duration": 9.56,
+      "avg_logprob": -0.0706,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "serializable coder choose a more efficient coder for example protocoder or schemas",
+      "start": 86.8,
+      "duration": 6.08,
+      "avg_logprob": -0.0969,
+      "no_speech_prob": 0.0078
+    },
+    {
+      "text": "protip encoding and decoding are a large source of overhead in a pipeline thus if you have large",
+      "start": 94.4,
+      "duration": 7.92,
+      "avg_logprob": -0.0969,
+      "no_speech_prob": 0.0078
+    },
+    {
+      "text": "block but only need to read part of it you could selectively decode just that part for example",
+      "start": 102.32,
+      "duration": 6.16,
+      "avg_logprob": -0.0969,
+      "no_speech_prob": 0.0078
+    },
+    {
+      "text": "using protobufs field mask type may be an option to just do that",
+      "start": 109.2,
+      "duration": 4.4,
+      "avg_logprob": -0.0969,
+      "no_speech_prob": 0.0078
+    },
+    {
+      "text": "So instead of parsing full blob to proto and then extracting a key to groupby, you could just read the key.",
+      "start": 113.6,
+      "duration": 9.0,
+      "avg_logprob": -0.1342,
+      "no_speech_prob": 0.0092
+    },
+    {
+      "text": "If your pipeline has large window aggregating large volume of data,",
+      "start": 122.6,
+      "duration": 6.7,
+      "avg_logprob": -0.1342,
+      "no_speech_prob": 0.0092
+    },
+    {
+      "text": "you can create window plus combine before the main sliding window to reduce the volume of elements to be processed by the main window.",
+      "start": 129.3,
+      "duration": 9.0,
+      "avg_logprob": -0.1342,
+      "no_speech_prob": 0.0092
+    },
+    {
+      "text": "Runners may support fusion as part of graph optimization.",
+      "start": 138.3,
+      "duration": 6.34,
+      "avg_logprob": -0.1342,
+      "no_speech_prob": 0.0092
+    },
+    {
+      "text": "Such optimizations can include fusing multiple steps or",
+      "start": 144.64,
+      "duration": 5.02,
+      "avg_logprob": -0.1471,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "transforms in your pipeline's execution graph into a single phase.",
+      "start": 149.66,
+      "duration": 4.66,
+      "avg_logprob": -0.1471,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "There are few cases in your pipeline where you may want to",
+      "start": 154.32,
+      "duration": 3.84,
+      "avg_logprob": -0.1471,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "prevent the Dataflow service for performing fusion optimizations.",
+      "start": 158.16,
+      "duration": 4.98,
+      "avg_logprob": -0.1471,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "Before we discuss graph optimizations further,",
+      "start": 163.14,
+      "duration": 3.96,
+      "avg_logprob": -0.1471,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "let's first understand what a fan-out transformation is.",
+      "start": 167.1,
+      "duration": 3.7,
+      "avg_logprob": -0.1471,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "In a fan-out transformation,",
+      "start": 170.8,
+      "duration": 1.96,
+      "avg_logprob": -0.1471,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "a single element can output hundreds or thousands of times as many elements for example",
+      "start": 172.76,
+      "duration": 7.12,
+      "avg_logprob": -0.0863,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "in this diagram a single input element given and value 1 outputs multiple output elements",
+      "start": 179.88,
+      "duration": 5.92,
+      "avg_logprob": -0.0863,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "the primary example where fusion is not desirable is in large fan-out transforms where",
+      "start": 187.08,
+      "duration": 6.72,
+      "avg_logprob": -0.0863,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "a single element can output hundreds or thousands of times as many elements you can insert",
+      "start": 193.8,
+      "duration": 6.96,
+      "avg_logprob": -0.0863,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "a reshuffle after your first power do the data for service never fuses power to operation across",
+      "start": 200.76,
+      "duration": 6.96,
+      "avg_logprob": -0.1475,
+      "no_speech_prob": 0.0174
+    },
+    {
+      "text": "an aggregation alternatively you can pass your intermediate p collection as a side input to",
+      "start": 207.72,
+      "duration": 7.36,
+      "avg_logprob": -0.1475,
+      "no_speech_prob": 0.0174
+    },
+    {
+      "text": "another power do the data for service always materializes side inputs this will also prevent",
+      "start": 215.08,
+      "duration": 6.0,
+      "avg_logprob": -0.1475,
+      "no_speech_prob": 0.0174
+    },
+    {
+      "text": "fusion one of the common service ticket resolutions for performance comes from that old favorite too",
+      "start": 221.08,
+      "duration": 8.72,
+      "avg_logprob": -0.1475,
+      "no_speech_prob": 0.0174
+    },
+    {
+      "text": "much logging in the data flow runner logs are sent from all workers to a central location in stack",
+      "start": 229.8,
+      "duration": 7.6,
+      "avg_logprob": -0.0907,
+      "no_speech_prob": 0.0219
+    },
+    {
+      "text": "driver thousands of machines all pushing hundreds of logs per second can cause massive back pressure",
+      "start": 237.4,
+      "duration": 6.96,
+      "avg_logprob": -0.0907,
+      "no_speech_prob": 0.0219
+    },
+    {
+      "text": "log dot info should be almost always be avoided against pre-collection element granularity",
+      "start": 245.32,
+      "duration": 6.32,
+      "avg_logprob": -0.0907,
+      "no_speech_prob": 0.0219
+    },
+    {
+      "text": "this will rarely be useful in logs log dot error should also be carefully",
+      "start": 251.64,
+      "duration": 7.02,
+      "avg_logprob": -0.1944,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "considered using a dead letter pattern followed by a count per window of five",
+      "start": 258.66,
+      "duration": 5.34,
+      "avg_logprob": -0.1944,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "minutes may be better suited for reporting data errors",
+      "start": 264.0,
+      "duration": 5.48,
+      "avg_logprob": -0.1944,
+      "no_speech_prob": 0.0028
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

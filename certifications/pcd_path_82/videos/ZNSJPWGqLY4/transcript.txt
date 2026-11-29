@@ -1,0 +1,30 @@
+[0.4s] Developing your applications as microservices has many benefits.
+[4.4s] One obvious benefit of microservices is that each microservice is simpler than the large, monolithic application.
+[12.4s] Each microservice has a smaller and simpler codebase, which generally allows for a single, small team to focus on the internal details of that microservice.
+[23.4s] It's easier for the members of that team to understand the microservice and update
+[28.1s] it without causing issues in other parts of the application.
+[33.2s] Microservices are typically easier to unit test because there are clear boundaries between
+[37.3s] different services.
+[39.8s] Microservices are also separately deployable, which allows teams to update their microservices
+[44.8s] on their own schedules.
+[47.2s] Other microservices are only affected when a breaking change is made to the interface
+[51.9s] of a microservice.
+[54.7s] These traits of microservices lead to more agile development, because microservices can
+[59.7s] be separately updated and deployed without affecting other services.
+[64.7s] Another benefit is that microservices can use different programming languages and technologies.
+[71.3s] Microservices connect using an API interface.
+[74.6s] The programming languages, frameworks, and technologies used by the microservice code
+[80.0s] do not affect calling services.
+[82.7s] A team can choose the languages and technologies
+[85.5s] that best suit their service.
+[88.0s] Microservices running on one platform
+[90.3s] can also connect to microservices
+[92.0s] running on a different platform.
+[94.8s] Microservices, which typically connect using HTTP APIs,
+[99.3s] can call each other without worrying
+[101.0s] about where the service is located.
+[104.0s] A third benefit of microservices
+[106.0s] is the ability to separately scale microservices.
+[108.8s] Each microservice can be scaled separately, dedicating more resources only to those services that require more capacity.
+[117.8s] Microservices are typically easy to scale up and down based on fluctuations in traffic.
+[123.8s] Instead of building the infrastructure required when the load is highest, the infrastructure, and therefore cost, can be optimized based on the current traffic requirements.

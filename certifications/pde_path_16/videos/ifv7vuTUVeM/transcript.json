@@ -1,0 +1,448 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Hi, it's Moran again.",
+      "start": 0.11,
+      "duration": 2.6
+    },
+    {
+      "text": "Congratulations.",
+      "start": 2.71,
+      "duration": 1.4400000000000004
+    },
+    {
+      "text": "You've made it to the end of the Foundations course",
+      "start": 4.15,
+      "duration": 2.5599999999999996
+    },
+    {
+      "text": "of serverless data processing with Dataflow.",
+      "start": 6.71,
+      "duration": 3.000000000000001
+    },
+    {
+      "text": "Let's recap what you've learned.",
+      "start": 9.71,
+      "duration": 2.639999999999999
+    },
+    {
+      "text": "In this course, we started with the refresher",
+      "start": 12.35,
+      "duration": 2.24
+    },
+    {
+      "text": "of what Apache Beam is and its relationship with Dataflow.",
+      "start": 14.59,
+      "duration": 4.359999999999999
+    },
+    {
+      "text": "Apache Beam is an open source programming model",
+      "start": 18.95,
+      "duration": 2.280000000000001
+    },
+    {
+      "text": "with a unified approach for batch and streaming pipelines",
+      "start": 21.23,
+      "duration": 3.120000000000001
+    },
+    {
+      "text": "so that you don't have to manage multiple data",
+      "start": 24.35,
+      "duration": 2.3999999999999986
+    },
+    {
+      "text": "processing architectures.",
+      "start": 26.75,
+      "duration": 1.8399999999999999
+    },
+    {
+      "text": "No more land by architectures.",
+      "start": 28.59,
+      "duration": 2.280000000000001
+    },
+    {
+      "text": "Dataflow is a fully managed distributed data processing",
+      "start": 30.87,
+      "duration": 3.359999999999996
+    },
+    {
+      "text": "engine for Apache Beam pipelines integrated",
+      "start": 34.23,
+      "duration": 2.8800000000000026
+    },
+    {
+      "text": "within the Google Cloud ecosystem.",
+      "start": 37.11,
+      "duration": 2.719999999999999
+    },
+    {
+      "text": "Dataflow automates the provisioning and orchestration",
+      "start": 39.83,
+      "duration": 3.0
+    },
+    {
+      "text": "of worker machines and uses techniques",
+      "start": 42.83,
+      "duration": 2.1600000000000037
+    },
+    {
+      "text": "like horizontal auto scaling and dynamic work",
+      "start": 44.99,
+      "duration": 2.6799999999999997
+    },
+    {
+      "text": "rebalancing to achieve the lowest total cost of ownership.",
+      "start": 47.67,
+      "duration": 4.8799999999999955
+    },
+    {
+      "text": "Next, we talked about the Apache Beam vision",
+      "start": 52.55,
+      "duration": 2.6400000000000006
+    },
+    {
+      "text": "and the benefits of the Beam portability framework.",
+      "start": 55.19,
+      "duration": 3.200000000000003
+    },
+    {
+      "text": "Thanks to the interoperability layer introduced",
+      "start": 58.39,
+      "duration": 2.1599999999999966
+    },
+    {
+      "text": "by the portability API, Dataflow pipelines",
+      "start": 60.55,
+      "duration": 2.8000000000000043
+    },
+    {
+      "text": "can leverage new features such as custom containers",
+      "start": 63.35,
+      "duration": 2.6000000000000014
+    },
+    {
+      "text": "and multi-language pipelines.",
+      "start": 65.95,
+      "duration": 2.6400000000000006
+    },
+    {
+      "text": "The Beam portability framework achieves the vision",
+      "start": 68.59,
+      "duration": 2.8400000000000034
+    },
+    {
+      "text": "that a developer can use their favorite programming language",
+      "start": 71.43,
+      "duration": 2.5999999999999943
+    },
+    {
+      "text": "with their preferred execution back end.",
+      "start": 74.03,
+      "duration": 2.9599999999999937
+    },
+    {
+      "text": "Dataflow's Runner V2 implementation",
+      "start": 76.99,
+      "duration": 2.480000000000004
+    },
+    {
+      "text": "offers this portable architecture on Dataflow",
+      "start": 79.47,
+      "duration": 2.8799999999999955
+    },
+    {
+      "text": "and can be enabled via a pipeline option",
+      "start": 82.35,
+      "duration": 2.3599999999999994
+    },
+    {
+      "text": "without rewriting a single line of code.",
+      "start": 84.71,
+      "duration": 2.160000000000011
+    },
+    {
+      "text": "Another aspect that we looked at",
+      "start": 88.63,
+      "duration": 2.160000000000011
+    },
+    {
+      "text": "is how Dataflow allows you to separate compute and storage",
+      "start": 90.79,
+      "duration": 3.1999999999999886
+    },
+    {
+      "text": "while saving money.",
+      "start": 93.99,
+      "duration": 1.6800000000000068
+    },
+    {
+      "text": "The shuffle service helps batch pipelines scale seamlessly",
+      "start": 95.67,
+      "duration": 4.679999999999993
+    },
+    {
+      "text": "to hundreds of terabytes without any tuning required",
+      "start": 100.35,
+      "duration": 3.6400000000000006
+    },
+    {
+      "text": "by offloading the shuffle operation from worker VMs",
+      "start": 103.99,
+      "duration": 3.0799999999999983
+    },
+    {
+      "text": "onto the Dataflow service back end.",
+      "start": 107.07,
+      "duration": 2.6000000000000085
+    },
+    {
+      "text": "Because operations are carried out on a service back end,",
+      "start": 109.67,
+      "duration": 3.760000000000005
+    },
+    {
+      "text": "pipelines consume less CPU, memory, and persistent storage.",
+      "start": 113.43,
+      "duration": 3.9599999999999937
+    },
+    {
+      "text": "The same principle applies for streaming pipelines",
+      "start": 118.83,
+      "duration": 2.200000000000003
+    },
+    {
+      "text": "with streaming engine,",
+      "start": 121.03,
+      "duration": 1.3199999999999932
+    },
+    {
+      "text": "which offloads window state storage",
+      "start": 122.35,
+      "duration": 1.7600000000000051
+    },
+    {
+      "text": "from their persistent disks attached to workers",
+      "start": 124.11,
+      "duration": 2.5600000000000023
+    },
+    {
+      "text": "onto a back end service.",
+      "start": 126.67,
+      "duration": 2.279999999999987
+    },
+    {
+      "text": "This significantly improves autoscaling and data latency",
+      "start": 128.95,
+      "duration": 3.480000000000018
+    },
+    {
+      "text": "and also reduces the resource footprint",
+      "start": 132.43,
+      "duration": 2.280000000000001
+    },
+    {
+      "text": "for your streaming pipeline.",
+      "start": 134.71,
+      "duration": 1.4000000000000057
+    },
+    {
+      "text": "We've finished this module",
+      "start": 137.19,
+      "duration": 1.1200000000000045
+    },
+    {
+      "text": "with flexible resource scheduling or FlexRS",
+      "start": 138.31,
+      "duration": 2.960000000000008
+    },
+    {
+      "text": "that can help you save and cost for your batch pipelines",
+      "start": 141.27,
+      "duration": 2.4799999999999898
+    },
+    {
+      "text": "by using a combination of preemptible VMs",
+      "start": 143.75,
+      "duration": 2.8400000000000034
+    },
+    {
+      "text": "and our shuffle back end.",
+      "start": 146.59,
+      "duration": 1.4399999999999977
+    },
+    {
+      "text": "And the best thing about all of these features",
+      "start": 149.23,
+      "duration": 2.0
+    },
+    {
+      "text": "is that you can enable them for your pipelines",
+      "start": 151.23,
+      "duration": 1.7199999999999989
+    },
+    {
+      "text": "without rewriting a line of code.",
+      "start": 152.95,
+      "duration": 2.240000000000009
+    },
+    {
+      "text": "All you need to do is pass it in parameter",
+      "start": 155.19,
+      "duration": 1.759999999999991
+    },
+    {
+      "text": "when you deploy the pipeline.",
+      "start": 156.95,
+      "duration": 1.7199999999999989
+    },
+    {
+      "text": "We reviewed how identity access and management tools",
+      "start": 158.67,
+      "duration": 3.0400000000000205
+    },
+    {
+      "text": "interact with your Dataflow pipelines.",
+      "start": 161.71,
+      "duration": 2.5600000000000023
+    },
+    {
+      "text": "We learned about different predefined roles",
+      "start": 164.27,
+      "duration": 1.9199999999999875
+    },
+    {
+      "text": "for Dataflow users and the different service accounts",
+      "start": 166.19,
+      "duration": 2.8400000000000034
+    },
+    {
+      "text": "used to run Dataflow pipelines.",
+      "start": 169.03,
+      "duration": 2.4399999999999977
+    },
+    {
+      "text": "Then we looked at which code",
+      "start": 171.47,
+      "duration": 1.1999999999999886
+    },
+    {
+      "text": "has applied to Dataflow jobs,",
+      "start": 172.67,
+      "duration": 1.240000000000009
+    },
+    {
+      "text": "specifically VCPUs, IPs and persistent disks.",
+      "start": 173.91,
+      "duration": 4.840000000000003
+    },
+    {
+      "text": "Every capacity planning exercise",
+      "start": 178.75,
+      "duration": 1.5600000000000023
+    },
+    {
+      "text": "that involves Dataflow workloads",
+      "start": 180.31,
+      "duration": 1.759999999999991
+    },
+    {
+      "text": "should involve estimating consumption needs",
+      "start": 182.07,
+      "duration": 2.4399999999999977
+    },
+    {
+      "text": "for these resources.",
+      "start": 184.51,
+      "duration": 1.4800000000000182
+    },
+    {
+      "text": "Lastly, we looked at how to implement",
+      "start": 187.23,
+      "duration": 2.0800000000000125
+    },
+    {
+      "text": "the right security model for your use case on Dataflow.",
+      "start": 189.31,
+      "duration": 3.680000000000007
+    },
+    {
+      "text": "We learned how to comply with data locality requirements",
+      "start": 192.99,
+      "duration": 2.6799999999999784
+    },
+    {
+      "text": "by specifying the region in zone parameters in your job.",
+      "start": 195.67,
+      "duration": 3.6000000000000227
+    },
+    {
+      "text": "And we learned about how to run Dataflow jobs",
+      "start": 199.27,
+      "duration": 1.9599999999999795
+    },
+    {
+      "text": "with various VPC configurations.",
+      "start": 201.23,
+      "duration": 3.1200000000000045
+    },
+    {
+      "text": "We learned how to prevent data expulsion",
+      "start": 204.35,
+      "duration": 2.1200000000000045
+    },
+    {
+      "text": "by disabling public IPs on your Dataflow workers.",
+      "start": 206.47,
+      "duration": 3.5999999999999943
+    },
+    {
+      "text": "We ended our discussion on security",
+      "start": 210.07,
+      "duration": 1.7600000000000193
+    },
+    {
+      "text": "by covering data encryption on Dataflow.",
+      "start": 211.83,
+      "duration": 3.119999999999976
+    },
+    {
+      "text": "By default, all data at rest is encrypted",
+      "start": 214.95,
+      "duration": 2.5200000000000102
+    },
+    {
+      "text": "with Google managed keys,",
+      "start": 217.47,
+      "duration": 1.759999999999991
+    },
+    {
+      "text": "but Dataflow's integration with cloud key management service",
+      "start": 219.23,
+      "duration": 3.1599999999999966
+    },
+    {
+      "text": "allows you to bring your own encryption keys",
+      "start": 222.39,
+      "duration": 2.7600000000000193
+    },
+    {
+      "text": "to ensure the maximum level of security.",
+      "start": 225.15,
+      "duration": 3.280000000000001
+    },
+    {
+      "text": "I hope you enjoyed this course",
+      "start": 228.43,
+      "duration": 1.8400000000000034
+    },
+    {
+      "text": "and you'll be able to put into practice what you've learned.",
+      "start": 230.27,
+      "duration": 2.9599999999999795
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

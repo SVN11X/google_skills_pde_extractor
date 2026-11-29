@@ -1,0 +1,398 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "In the second section of this module, we look at the quotas to consider when running Dataflow.",
+      "start": 0.0,
+      "duration": 5.36
+    },
+    {
+      "text": "Let's get started.",
+      "start": 5.36,
+      "duration": 1.5199999999999996
+    },
+    {
+      "text": "One of the quotas that Dataflow consumes is CPU.",
+      "start": 6.88,
+      "duration": 3.8400000000000007
+    },
+    {
+      "text": "CPU Quota is the total number of virtual CPUs across all of your VM instances in a region or zone.",
+      "start": 10.72,
+      "duration": 7.720000000000001
+    },
+    {
+      "text": "Any Google Cloud product that creates a compute engine VM, such as Dataproc, GKE, or AI notebooks,",
+      "start": 18.44,
+      "duration": 8.119999999999997
+    },
+    {
+      "text": "consumes this quota.",
+      "start": 26.56,
+      "duration": 1.7200000000000024
+    },
+    {
+      "text": "CPU Quota can be viewed in the UI on the IAM Quota page.",
+      "start": 28.48,
+      "duration": 5.080000000000002
+    },
+    {
+      "text": "For example, right now, I am consuming 219 CPUs in the North America, Northeast One region.",
+      "start": 33.56,
+      "duration": 8.04
+    },
+    {
+      "text": "Say you want to start a Dataflow job with 100 workers.",
+      "start": 41.6,
+      "duration": 3.6799999999999997
+    },
+    {
+      "text": "If the VM size selected is N1 Standard 1, meaning 1 CPU core per VM, the CPU usage will be 100.",
+      "start": 45.28,
+      "duration": 9.199999999999996
+    },
+    {
+      "text": "If the VM size selected is N1 Standard 8, that would mean 800 CPUs are needed.",
+      "start": 54.48,
+      "duration": 6.840000000000003
+    },
+    {
+      "text": "If the limit is 600, the job will display an error because the CPU limit has been exceeded.",
+      "start": 61.32,
+      "duration": 6.999999999999993
+    },
+    {
+      "text": "Another quota to consider is the number of in-use IP addresses in each region.",
+      "start": 68.32,
+      "duration": 5.720000000000013
+    },
+    {
+      "text": "The in-use IP address quota limits the number of VMs that can be launched with an external",
+      "start": 74.04,
+      "duration": 5.239999999999995
+    },
+    {
+      "text": "IP address for each region in your project.",
+      "start": 79.28,
+      "duration": 3.799999999999997
+    },
+    {
+      "text": "Like the CPU quota, this quota is shared across all Google Cloud products that create VMs with",
+      "start": 83.08,
+      "duration": 5.920000000000002
+    },
+    {
+      "text": "an external IP address.",
+      "start": 89.0,
+      "duration": 2.480000000000004
+    },
+    {
+      "text": "When you launch a Dataflow job, the default setting is for the VM to launch with an external",
+      "start": 91.48,
+      "duration": 4.8799999999999955
+    },
+    {
+      "text": "IP address.",
+      "start": 96.36,
+      "duration": 2.4000000000000057
+    },
+    {
+      "text": "Jobs that access APIs and services outside Google Cloud require internet access.",
+      "start": 98.76,
+      "duration": 5.719999999999999
+    },
+    {
+      "text": "However, if your job does not need to access any external APIs or services, you can launch",
+      "start": 104.48,
+      "duration": 6.239999999999995
+    },
+    {
+      "text": "the Dataflow job using internal IPs only, which saves money and conserves the in-use IP address",
+      "start": 110.84,
+      "duration": 6.599999999999994
+    },
+    {
+      "text": "quota.",
+      "start": 117.44,
+      "duration": 1.3200000000000074
+    },
+    {
+      "text": "In our next module, we will show you how to launch VMs with internal IPs only.",
+      "start": 118.76,
+      "duration": 5.719999999999999
+    },
+    {
+      "text": "Unlike the CPU quota, the in-use IP address quota is independent of the machine type.",
+      "start": 124.48,
+      "duration": 6.279999999999987
+    },
+    {
+      "text": "There is no difference between launching 150 N1 Standard 1s versus 150 N1 Standard 8s.",
+      "start": 130.76,
+      "duration": 8.560000000000002
+    },
+    {
+      "text": "In the slide image here, the in-use IP address limit for a few regions is 575.",
+      "start": 139.32,
+      "duration": 6.599999999999994
+    },
+    {
+      "text": "In the previous slide for CPU quota, the maximum number of CPUs per region was 600.",
+      "start": 145.92,
+      "duration": 6.680000000000007
+    },
+    {
+      "text": "When you launch a Dataflow job, the more restrictive quota takes precedence.",
+      "start": 152.6,
+      "duration": 5.560000000000002
+    },
+    {
+      "text": "Let us look at quotas for persistent disks.",
+      "start": 158.16,
+      "duration": 3.1599999999999966
+    },
+    {
+      "text": "You can choose between two different types of persistent disks when running Dataflow",
+      "start": 161.32,
+      "duration": 4.480000000000018
+    },
+    {
+      "text": "jobs.",
+      "start": 165.8,
+      "duration": 1.1599999999999966
+    },
+    {
+      "text": "You can launch jobs with either legacy hard disk drives or modern solid state drives.",
+      "start": 166.96,
+      "duration": 7.0
+    },
+    {
+      "text": "Each disk type has a limit per region that can be used.",
+      "start": 173.96,
+      "duration": 3.5999999999999943
+    },
+    {
+      "text": "For example, in the image shown here, Google Cloud products in my project that use HDDs",
+      "start": 177.56,
+      "duration": 6.359999999999985
+    },
+    {
+      "text": "in North America Northeast One are consuming 23.5 terabytes of disk space out of the",
+      "start": 183.92,
+      "duration": 6.320000000000022
+    },
+    {
+      "text": "available 102.4 terabytes.",
+      "start": 190.24,
+      "duration": 4.9199999999999875
+    },
+    {
+      "text": "To specify the disk type, set the worker disk type flag to the prefix shown in the image",
+      "start": 195.16,
+      "duration": 6.240000000000009
+    },
+    {
+      "text": "and end it with either PD-SSD or PD-STANDARD.",
+      "start": 201.4,
+      "duration": 6.799999999999983
+    },
+    {
+      "text": "Use PD-STANDARD for hard disk drives and PD-SSD for solid state drives.",
+      "start": 208.2,
+      "duration": 6.439999999999998
+    },
+    {
+      "text": "In the slide example, we set the disk type to SSD using both Python and Java.",
+      "start": 214.64,
+      "duration": 8.080000000000013
+    },
+    {
+      "text": "When you launch a batch pipeline, the ratio of VMs to PDs is one to one.",
+      "start": 222.72,
+      "duration": 5.319999999999993
+    },
+    {
+      "text": "For each VM, only one persistent disk is attached.",
+      "start": 228.04,
+      "duration": 4.680000000000007
+    },
+    {
+      "text": "For jobs running shuffle on worker VMs, the default size of each persistent disk is 250",
+      "start": 232.72,
+      "duration": 6.800000000000011
+    },
+    {
+      "text": "gigabytes.",
+      "start": 239.52,
+      "duration": 1.6799999999999784
+    },
+    {
+      "text": "If the batch job is running using shuffle service, the default persistent disk size",
+      "start": 241.2,
+      "duration": 5.1200000000000045
+    },
+    {
+      "text": "is 25 gigabytes.",
+      "start": 246.32,
+      "duration": 2.5600000000000023
+    },
+    {
+      "text": "Recall that Dataflow Shuffle moves the shuffle operation out of the worker VMs and into the",
+      "start": 248.88,
+      "duration": 5.560000000000002
+    },
+    {
+      "text": "Dataflow service back end, which is why the default persistent disk size attached to the",
+      "start": 254.44,
+      "duration": 5.600000000000023
+    },
+    {
+      "text": "VM is smaller.",
+      "start": 260.04,
+      "duration": 2.319999999999993
+    },
+    {
+      "text": "Note that you can use the disk size GB flag to override the default persistent",
+      "start": 262.36,
+      "duration": 5.399999999999977
+    },
+    {
+      "text": "disk size for batch pipelines using either shuffle on VM or Dataflow shuffle.",
+      "start": 267.76,
+      "duration": 6.720000000000027
+    },
+    {
+      "text": "Streaming pipelines, however, are deployed with a fixed pool of persistent disks.",
+      "start": 274.6,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "Each worker must have at least one persistent disk attached to it, while the maximum is 15",
+      "start": 279.64,
+      "duration": 6.160000000000025
+    },
+    {
+      "text": "persistent disks per worker instance.",
+      "start": 285.8,
+      "duration": 2.7199999999999704
+    },
+    {
+      "text": "As with batch jobs, streaming jobs can be run either on the worker VMs or on the Dataflow",
+      "start": 288.52,
+      "duration": 6.8799999999999955
+    },
+    {
+      "text": "back end.",
+      "start": 295.4,
+      "duration": 1.5600000000000023
+    },
+    {
+      "text": "When you run a job using the Dataflow back end, the feature that is used is Dataflow's",
+      "start": 296.96,
+      "duration": 4.640000000000043
+    },
+    {
+      "text": "streaming engine.",
+      "start": 301.6,
+      "duration": 1.8799999999999955
+    },
+    {
+      "text": "Streaming engine moves pipeline execution out of the worker VMs and into the Dataflow service",
+      "start": 303.48,
+      "duration": 5.839999999999975
+    },
+    {
+      "text": "back end.",
+      "start": 309.32,
+      "duration": 1.5600000000000023
+    },
+    {
+      "text": "For jobs launched to execute in the worker VMs, the default persistent disk size is 400",
+      "start": 310.88,
+      "duration": 5.840000000000032
+    },
+    {
+      "text": "gigabytes.",
+      "start": 316.72,
+      "duration": 1.5599999999999454
+    },
+    {
+      "text": "Jobs launched using streaming engine have a persistent disk size of 30 gigabytes.",
+      "start": 318.28,
+      "duration": 5.920000000000016
+    },
+    {
+      "text": "Just like with batch pipelines, these default persistent disk limits can be overridden",
+      "start": 324.2,
+      "duration": 5.0400000000000205
+    },
+    {
+      "text": "using the disk size GB flag.",
+      "start": 329.24,
+      "duration": 3.839999999999975
+    },
+    {
+      "text": "It is important to note that the amount of disk allocated in a streaming pipeline is",
+      "start": 333.08,
+      "duration": 5.199999999999989
+    },
+    {
+      "text": "equal to the max num workers flag.",
+      "start": 338.28,
+      "duration": 3.0400000000000205
+    },
+    {
+      "text": "For example, if you launch a job with three workers initially and set the maximum",
+      "start": 341.32,
+      "duration": 4.8799999999999955
+    },
+    {
+      "text": "number of workers to 25, 25 disks will count against your quota and not three.",
+      "start": 346.2,
+      "duration": 7.079999999999984
+    },
+    {
+      "text": "To set the maximum number of workers that a pipeline can use, use the max num",
+      "start": 353.28,
+      "duration": 4.840000000000032
+    },
+    {
+      "text": "workers flag.",
+      "start": 358.12,
+      "duration": 1.839999999999975
+    },
+    {
+      "text": "This cannot be above 1000.",
+      "start": 359.96,
+      "duration": 2.8799999999999955
+    },
+    {
+      "text": "When you launch a streaming job that does not use streaming engine, the flag max",
+      "start": 362.84,
+      "duration": 4.800000000000011
+    },
+    {
+      "text": "num workers is required.",
+      "start": 367.64,
+      "duration": 2.7200000000000273
+    },
+    {
+      "text": "For streaming jobs that do not use streaming engine, the max num workers",
+      "start": 370.36,
+      "duration": 4.039999999999964
+    },
+    {
+      "text": "flag is optional.",
+      "start": 374.4,
+      "duration": 1.6400000000000432
+    },
+    {
+      "text": "The default is 100.",
+      "start": 376.04,
+      "duration": 1.599999999999966
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

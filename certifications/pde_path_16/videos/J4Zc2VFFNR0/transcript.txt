@@ -1,0 +1,56 @@
+[0.0s] Hi, and welcome to the third installment of the Dataflow
+[3.5s] series, Dataflow Operations.
+[6.0s] My name is Moran Nazir, and I'm a product manager
+[8.7s] with Google Cloud Dataflow.
+[11.3s] You have arrived at the final course of the Dataflow course
+[14.0s] series, which seeks to provide you
+[16.1s] all of the skills needed to build your modern data
+[18.4s] platform on Dataflow.
+[21.0s] In the foundations course, we learned
+[22.6s] about the building blocks of Dataflow,
+[24.5s] including shuffle, streaming engine, flexible resource
+[27.7s] scheduling, and beam portability.
+[30.6s] We also covered horizontal integrations with Dataflow,
+[33.6s] including IAM, quotas, and security features.
+[37.8s] We then moved to developing pipelines,
+[39.6s] which explored how you can turn your business logic
+[42.3s] into a Dataflow pipeline.
+[44.4s] We reexamined the building blocks of the BMS-DK,
+[47.8s] introduced advanced features like state and timers,
+[50.6s] reviewed best practices, and concluded
+[53.2s] with the deep dive on SQL, data frames, and notebooks.
+[58.0s] In the last installment of the Dataflow course series,
+[61.0s] we will introduce the components of the Dataflow operational
+[64.2s] model.
+[65.6s] These lessons will help ensure that your data platform is
+[67.9s] stable and resilient to unanticipated circumstances.
+[73.3s] Let's review the outline for the Dataflow Operations
+[75.5s] course.
+[77.0s] First, we'll explore Dataflow monitoring,
+[79.6s] which includes a walkthrough of the various screens
+[81.8s] of the Dataflow console experience.
+[84.9s] Next, we'll discuss the logging and error reporting
+[87.6s] integrations, a critical piece of the Dataflow Operations
+[90.4s] stack.
+[92.3s] We will review our recommended approach
+[94.1s] for troubleshooting and debugging Dataflow pipelines,
+[97.0s] then explore common causes for pipeline errors.
+[100.7s] From there, we will do a thorough examination
+[103.3s] of performance optimization techniques
+[105.4s] for Dataflow pipelines.
+[107.4s] This module will help you get the most out
+[109.2s] of your Dataflow jobs.
+[112.0s] We will discuss testing and continuous integration,
+[114.6s] continuous deployment, otherwise known as CICD,
+[117.9s] with Dataflow, which will help you safely test and roll out
+[120.8s] changes to your pipelines.
+[124.0s] We will move on to reliability with Dataflow pipelines
+[126.7s] and discuss methods for building systems that
+[129.0s] are resilient to corrupted data and data center outages.
+[133.5s] The final module of this course will cover flex templates,
+[137.2s] a feature that helps data engineering teams
+[139.4s] standardize and reuse Dataflow pipeline code.
+[143.3s] Many operational challenges can be solved with flex templates.
+[148.0s] We will conclude the course with the recap of all the key
+[150.4s] lessons from the modules.
+[154.2s] Let's get started.

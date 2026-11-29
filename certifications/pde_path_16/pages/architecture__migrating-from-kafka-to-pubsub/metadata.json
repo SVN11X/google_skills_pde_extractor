@@ -1,0 +1,485 @@
+{
+  "url": "https://cloud.google.com/architecture/migrating-from-kafka-to-pubsub",
+  "title": "Migrate from Kafka to Pub/ Sub Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "",
+  "extracted_at": "2026-11-04T12:25:01+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/resource-location-restriction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/ordering",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/concepts/streaming-with-cloud-pubsub",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/push",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/dead-letter-topics",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/quotas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rpc/google.pubsub.v1",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/replay-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions/create",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/service_apis_overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/pricing",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/docs/geography-and-regions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/authentication",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/access-control",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/monitoring",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/apis",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs",
+      "kind": "link",
+      "label": "Pub/Sub",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/overview",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://kafka.apache.org/",
+      "kind": "link",
+      "label": "Apache Kafka",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs",
+      "kind": "link",
+      "label": "Pub/Sub",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/overview",
+      "kind": "link",
+      "label": "Pub/Sub can integrate with many Google Cloud services",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/about/locations",
+      "kind": "link",
+      "label": "a given region",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/resource-location-restriction",
+      "kind": "link",
+      "label": "configurable\nmessage storage locations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow",
+      "kind": "link",
+      "label": "Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage",
+      "kind": "link",
+      "label": "Cloud Storage",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/run/docs/triggering/pubsub-push",
+      "kind": "link",
+      "label": "Cloud Run",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/pubsub/images/migrating-from-kafka-to-pubsub-1-scaling.svg",
+      "kind": "image",
+      "label": "Scaling strategy with partitions for Kafka and no partitions for Pub/Sub.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/ordering",
+      "kind": "link",
+      "label": "ordering keys",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/concepts/streaming-with-cloud-pubsub",
+      "kind": "link",
+      "label": "Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/push",
+      "kind": "link",
+      "label": "Yes",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/dead-letter-topics",
+      "kind": "link",
+      "label": "configure the number of attempts that Pub/Sub makes to deliver the messages",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/quotas",
+      "kind": "link",
+      "label": "rate limited",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rpc/google.pubsub.v1",
+      "kind": "link",
+      "label": "`message_retention_duration`",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/replay-overview",
+      "kind": "link",
+      "label": "create snapshots",
+      "tag": "a"
+    },
+    {
+      "url": "https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=27846330",
+      "kind": "link",
+      "label": "MirrorMaker",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/logging",
+      "kind": "link",
+      "label": "Cloud Logging",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/monitoring",
+      "kind": "link",
+      "label": "Cloud Monitoring",
+      "tag": "a"
+    },
+    {
+      "url": "https://ksqldb.io/",
+      "kind": "link",
+      "label": "KSQL",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions/create",
+      "kind": "link",
+      "label": "to retain acknowledged messages",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.confluent.io/blog/kafka-connect-deep-dive-error-handling-dead-letter-queues/",
+      "kind": "link",
+      "label": "Kafka 2.0 error handling",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.confluent.io/platform/current/connect/index.html",
+      "kind": "link",
+      "label": "Kafka Connect",
+      "tag": "a"
+    },
+    {
+      "url": "http://wikipedia.org/wiki/Idempotence",
+      "kind": "link",
+      "label": "idempotent",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/dataflow-pubsub-dedup",
+      "kind": "link",
+      "label": "incorporate Dataflow to deduplicate messages",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/service_apis_overview",
+      "kind": "link",
+      "label": "locational service endpoints",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/pubsub/images/migrating-from-kafka-to-pubsub-2-large-volumes.svg",
+      "kind": "image",
+      "label": "Publisher stores object in Cloud Storage.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/pricing",
+      "kind": "link",
+      "label": "Pub/Sub pricing",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/docs/geography-and-regions",
+      "kind": "link",
+      "label": "Google Cloud regions",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.confluent.io/blog/apache-kafka-security-authorization-authentication-encryption/",
+      "kind": "link",
+      "label": "Apache Kafka supports multiple authentication mechanisms",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/authentication",
+      "kind": "link",
+      "label": "authentication",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/access-control",
+      "kind": "link",
+      "label": "Identity and Access Management (IAM)",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/migration-to-gcp-assessing-and-discovering-your-workloads",
+      "kind": "link",
+      "label": "assessing your workloads",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/migration-to-google-cloud-building-your-foundation",
+      "kind": "link",
+      "label": "building your foundation",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/googleapis/java-pubsub-group-kafka-connector",
+      "kind": "link",
+      "label": "Pub/Sub Kafka connector",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/pubsub/images/migrating-from-kafka-to-pubsub-3-connector-phase-1.svg",
+      "kind": "image",
+      "label": "Stage one of migration.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/pubsub/images/migrating-from-kafka-to-pubsub-4-connector-phase-2.svg",
+      "kind": "image",
+      "label": "Stage two of migration.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/monitoring",
+      "kind": "link",
+      "label": "Pub/Sub Monitoring documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/stream-analytics",
+      "kind": "link",
+      "label": "Stream analytics with Pub/Sub",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/apis",
+      "kind": "link",
+      "label": "Pub/Sub API reference",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/disaster-recovery/architecture",
+      "kind": "link",
+      "label": "Architecting disaster recovery for cloud infrastructure outages",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/architecture",
+      "kind": "link",
+      "label": "Cloud Architecture Center",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cloud.google.com/static/pubsub/images/migrating-from-kafka-to-pubsub-1-scaling.svg",
+      "kind": "image",
+      "label": "Scaling strategy with partitions for Kafka and no partitions for Pub/Sub.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/pubsub/images/migrating-from-kafka-to-pubsub-2-large-volumes.svg",
+      "kind": "image",
+      "label": "Publisher stores object in Cloud Storage.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/pubsub/images/migrating-from-kafka-to-pubsub-3-connector-phase-1.svg",
+      "kind": "image",
+      "label": "Stage one of migration.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/pubsub/images/migrating-from-kafka-to-pubsub-4-connector-phase-2.svg",
+      "kind": "image",
+      "label": "Stage two of migration.",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 14475
+}

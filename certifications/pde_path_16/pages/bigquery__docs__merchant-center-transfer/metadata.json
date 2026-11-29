@@ -1,0 +1,247 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/merchant-center-transfer",
+  "title": "Load Google Merchant Center data into BigQuery Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Learn how the BigQuery Data Transfer Service loads reporting data from Google Merchant Center into BigQuery.",
+  "extracted_at": "2026-11-04T13:54:06+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/quotas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/dts-introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/merchant-center-products-schema",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/merchant-center-regional-inventories-schema",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/merchant-center-local-inventories-schema",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/merchant-center-performance-schema",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/merchant-center-best-sellers-schema",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/merchant-center-price-competitiveness-schema",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/merchant-center-price-insights-schema",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/merchant-center-product-targeting-schema",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/quotas",
+      "kind": "link",
+      "label": "Reference",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/terms/service-terms",
+      "kind": "link",
+      "label": "Service Specific\n        Terms",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/products/",
+      "kind": "link",
+      "label": "launch stage descriptions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/dts-introduction",
+      "kind": "link",
+      "label": "BigQuery Data Transfer Service",
+      "tag": "a"
+    },
+    {
+      "url": "https://merchants.google.com/",
+      "kind": "link",
+      "label": "Google Merchant Center",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/shopping-content/v2/reference/v2.1/",
+      "kind": "link",
+      "label": "Content API for Shopping",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/merchant-center-products-schema",
+      "kind": "link",
+      "label": "product table schema",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/merchant-center-regional-inventories-schema",
+      "kind": "link",
+      "label": "regional inventories table\nschema",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/merchant-center-local-inventories-schema",
+      "kind": "link",
+      "label": "local inventories table\nschema",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/merchant-center-performance-schema",
+      "kind": "link",
+      "label": "performance table\nschema",
+      "tag": "a"
+    },
+    {
+      "url": "https://support.google.com/merchants/answer/9488679",
+      "kind": "link",
+      "label": "best sellers\nreport",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/merchant-center-best-sellers-schema",
+      "kind": "link",
+      "label": "best\nsellers tables schemas",
+      "tag": "a"
+    },
+    {
+      "url": "https://support.google.com/merchants/answer/9626903",
+      "kind": "link",
+      "label": "price competitiveness\nreport",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/merchant-center-price-competitiveness-schema",
+      "kind": "link",
+      "label": "price competitiveness table schema",
+      "tag": "a"
+    },
+    {
+      "url": "https://support.google.com/merchants/answer/11916926",
+      "kind": "link",
+      "label": "Improve product pricing with the price insights\nreport",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/merchant-center-price-insights-schema",
+      "kind": "link",
+      "label": "Price Insights table\nschema",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/merchant-center-product-targeting-schema",
+      "kind": "link",
+      "label": "Product Targeting table schema",
+      "tag": "a"
+    },
+    {
+      "url": "https://support.google.com/merchants/answer/188487",
+      "kind": "link",
+      "label": "Multi-Client Account (MCA)",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "text_length": 7159
+}

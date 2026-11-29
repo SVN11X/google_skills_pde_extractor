@@ -1,0 +1,171 @@
+{
+  "video_id": "7rN7tRJTSZQ",
+  "language": "en",
+  "segments": [
+    {
+      "text": "Next, we look at BigQuery and Memorystore,\nand then compare the storage services.",
+      "start": 0.179,
+      "duration": 5.461
+    },
+    {
+      "text": "BigQuery is a fully managed, serverless enterprise\ndata warehouse for analytics.",
+      "start": 5.64,
+      "duration": 5.129
+    },
+    {
+      "text": "BigQuery has built-in features like machine\nlearning, geospatial analysis, and business",
+      "start": 10.769,
+      "duration": 4.641
+    },
+    {
+      "text": "intelligence.",
+      "start": 15.41,
+      "duration": 1.56
+    },
+    {
+      "text": "BigQuery can scan terabytes in seconds, and\npetabytes in minutes.",
+      "start": 16.97,
+      "duration": 3.93
+    },
+    {
+      "text": "It's a great solution for Online Analytical\nProcessing, or OLAP, workloads, for big data",
+      "start": 20.9,
+      "duration": 5.41
+    },
+    {
+      "text": "exploration and processing, and for reporting\nwith Business Intelligence tools.",
+      "start": 26.31,
+      "duration": 5.37
+    },
+    {
+      "text": "Applications that you run on Google Cloud\ncan achieve high levels of performance by",
+      "start": 31.68,
+      "duration": 4.03
+    },
+    {
+      "text": "using either Redis or Memcached without the\nburden of managing complex deployments.",
+      "start": 35.71,
+      "duration": 6.22
+    },
+    {
+      "text": "Memorystore supports both of these highly\nscalable, available, and secure open source",
+      "start": 41.93,
+      "duration": 4.68
+    },
+    {
+      "text": "caching engines, and is fully protocol compatible\nwith each engine.",
+      "start": 46.61,
+      "duration": 4.46
+    },
+    {
+      "text": "Memorystore is ideal for scalable web applications,\ngaming, and stream processing, where a distributed",
+      "start": 51.07,
+      "duration": 5.62
+    },
+    {
+      "text": "in-memory data store allows for fast, real-time\naccess or processing of data.",
+      "start": 56.69,
+      "duration": 5.53
+    },
+    {
+      "text": "As a fully managed service, provisioning,\nreplication, failover, and patching are all",
+      "start": 62.22,
+      "duration": 5.58
+    },
+    {
+      "text": "automated.",
+      "start": 67.8,
+      "duration": 1.109
+    },
+    {
+      "text": "You can also monitor instances and set up\nalerts with Cloud Monitoring.",
+      "start": 68.909,
+      "duration": 4.041
+    },
+    {
+      "text": "Memorystore can be protected from the internet\nby using VPC networks and internal IP addresses.",
+      "start": 72.95,
+      "duration": 5.959
+    },
+    {
+      "text": "Memorystore also integrates with Identity\nand Access Management (IAM).",
+      "start": 78.909,
+      "duration": 3.801
+    },
+    {
+      "text": "Here are the Google Cloud storage options\nat a glance.",
+      "start": 82.71,
+      "duration": 4.82
+    },
+    {
+      "text": "To choose the right storage option for your\napplication, it’s important to understand",
+      "start": 87.53,
+      "duration": 3.57
+    },
+    {
+      "text": "what a product is and isn’t ideal for by\ndesign.",
+      "start": 91.1,
+      "duration": 3.7
+    },
+    {
+      "text": "This slide includes a simple description of\nthe products and use cases that are ideal",
+      "start": 94.8,
+      "duration": 3.98
+    },
+    {
+      "text": "for each product.",
+      "start": 98.78,
+      "duration": 1.4
+    },
+    {
+      "text": "Use cases that are not ideal for each product\nare also listed.",
+      "start": 100.18,
+      "duration": 4.979
+    },
+    {
+      "text": "Other considerations for choosing a storage\noption for your application include read/write",
+      "start": 105.159,
+      "duration": 4.221
+    },
+    {
+      "text": "latency, typical size of your data, and storage\ntype.",
+      "start": 109.38,
+      "duration": 3.39
+    },
+    {
+      "text": "When you're designing the database needs of\nyour applications, remember that you are not",
+      "start": 112.77,
+      "duration": 3.41
+    },
+    {
+      "text": "limited to a single database.",
+      "start": 116.18,
+      "duration": 2.43
+    },
+    {
+      "text": "Choose the database that is most suitable\nfor each use case.",
+      "start": 118.61,
+      "duration": 3.13
+    },
+    {
+      "text": "Size limits are per database, so you can exceed\nthe size limits shown here by splitting your",
+      "start": 121.74,
+      "duration": 4.71
+    },
+    {
+      "text": "data into multiple databases.",
+      "start": 126.45,
+      "duration": 2.5
+    },
+    {
+      "text": "Refer to the table or Google Cloud documentation\nto identify the best storage option for your",
+      "start": 128.95,
+      "duration": 4.84
+    },
+    {
+      "text": "application.",
+      "start": 133.79,
+      "duration": 0.69
+    }
+  ]
+}

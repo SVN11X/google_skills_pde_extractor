@@ -1,0 +1,49 @@
+{
+  "language": "en",
+  "language_probability": 0.9995777010917664,
+  "segments": [
+    {
+      "text": "In this lab, you use Dataform to create and execute a SQL workflow.",
+      "start": 0.0,
+      "duration": 4.0,
+      "avg_logprob": -0.0902,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "First, you create a Dataform repository.",
+      "start": 4.0,
+      "duration": 3.0,
+      "avg_logprob": -0.0902,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "Second, you create and initialize a Dataform development workspace.",
+      "start": 7.0,
+      "duration": 4.0,
+      "avg_logprob": -0.0902,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "Then, you create and execute a SQL workflow.",
+      "start": 11.0,
+      "duration": 3.0,
+      "avg_logprob": -0.0902,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "Finally, you view execution logs in Dataform to confirm completion.",
+      "start": 14.0,
+      "duration": 4.0,
+      "avg_logprob": -0.0902,
+      "no_speech_prob": 0.0015
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

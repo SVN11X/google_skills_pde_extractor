@@ -1,0 +1,602 @@
+{
+  "language": "en",
+  "language_probability": 0.9993826150894165,
+  "segments": [
+    {
+      "text": "Hi, it's Mehran again.",
+      "start": 0.51,
+      "duration": 2.24,
+      "avg_logprob": -0.1271,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "Congratulations.",
+      "start": 2.75,
+      "duration": 1.44,
+      "avg_logprob": -0.1271,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "You've made it to the end of the Foundations course",
+      "start": 4.19,
+      "duration": 2.58,
+      "avg_logprob": -0.1271,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "of Serverless Data Processing with Dataflow.",
+      "start": 6.77,
+      "duration": 3.0,
+      "avg_logprob": -0.1271,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "Let's recap what you've learned.",
+      "start": 9.77,
+      "duration": 2.62,
+      "avg_logprob": -0.1271,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "In this course, we started with the refresher",
+      "start": 12.39,
+      "duration": 2.2,
+      "avg_logprob": -0.1271,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "of what Apache Beam is and its relationship with Dataflow.",
+      "start": 14.59,
+      "duration": 4.4,
+      "avg_logprob": -0.1271,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "Apache Beam is an open source programming model",
+      "start": 18.99,
+      "duration": 2.3,
+      "avg_logprob": -0.1271,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "with a unified approach for batch and streaming pipelines",
+      "start": 21.29,
+      "duration": 3.1,
+      "avg_logprob": -0.1271,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "so that you don't have to manage multiple data processing",
+      "start": 24.39,
+      "duration": 2.92,
+      "avg_logprob": -0.1271,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "architectures.",
+      "start": 27.31,
+      "duration": 1.32,
+      "avg_logprob": -0.1271,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "No more Lambda architectures.",
+      "start": 28.63,
+      "duration": 2.28,
+      "avg_logprob": -0.0993,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "Dataflow is a fully managed distributed data processing",
+      "start": 30.91,
+      "duration": 3.36,
+      "avg_logprob": -0.0993,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "engine for Apache Beam pipelines integrated within the Google",
+      "start": 34.27,
+      "duration": 3.54,
+      "avg_logprob": -0.0993,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "Cloud ecosystem.",
+      "start": 37.81,
+      "duration": 2.04,
+      "avg_logprob": -0.0993,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "Dataflow automates the provisioning and orchestration",
+      "start": 39.85,
+      "duration": 3.0,
+      "avg_logprob": -0.0993,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "of worker machines and uses techniques",
+      "start": 42.85,
+      "duration": 2.16,
+      "avg_logprob": -0.0993,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "like horizontal autoscaling and dynamic work rebalancing",
+      "start": 45.01,
+      "duration": 3.44,
+      "avg_logprob": -0.0993,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "to achieve the lowest total cost of ownership.",
+      "start": 48.45,
+      "duration": 4.14,
+      "avg_logprob": -0.0993,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "Next, we talked about the Apache Beam vision",
+      "start": 52.59,
+      "duration": 2.62,
+      "avg_logprob": -0.0993,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "and the benefits of the Beam portability framework.",
+      "start": 55.21,
+      "duration": 3.2,
+      "avg_logprob": -0.0993,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "Thanks to the interoperability layer introduced",
+      "start": 58.41,
+      "duration": 2.16,
+      "avg_logprob": -0.1376,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "by the Portability API, Dataflow pipelines",
+      "start": 60.57,
+      "duration": 2.82,
+      "avg_logprob": -0.1376,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "can leverage new features such as custom containers",
+      "start": 63.39,
+      "duration": 2.62,
+      "avg_logprob": -0.1376,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "and multi-language pipelines.",
+      "start": 66.01,
+      "duration": 2.64,
+      "avg_logprob": -0.1376,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "The Beam Portability Framework achieves the vision",
+      "start": 68.65,
+      "duration": 2.82,
+      "avg_logprob": -0.1376,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "that a developer can use their favorite programming language",
+      "start": 71.47,
+      "duration": 2.6,
+      "avg_logprob": -0.1376,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "with their preferred execution backend.",
+      "start": 74.07,
+      "duration": 2.96,
+      "avg_logprob": -0.1376,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "Dataflow's Runner v2 implementation",
+      "start": 77.03,
+      "duration": 2.5,
+      "avg_logprob": -0.1376,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "offers this portable architecture on Dataflow",
+      "start": 79.53,
+      "duration": 2.84,
+      "avg_logprob": -0.1376,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "and can be enabled via a pipeline option",
+      "start": 82.37,
+      "duration": 2.38,
+      "avg_logprob": -0.1376,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "without rewriting a single line of code.",
+      "start": 84.75,
+      "duration": 2.14,
+      "avg_logprob": -0.1376,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "Another aspect that we looked at is how Dataflow allows you",
+      "start": 88.41,
+      "duration": 3.78,
+      "avg_logprob": -0.1516,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "to separate compute and storage while saving money.",
+      "start": 92.19,
+      "duration": 3.48,
+      "avg_logprob": -0.1516,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "The Shuffle service helps batch pipelines scale seamlessly",
+      "start": 95.67,
+      "duration": 4.68,
+      "avg_logprob": -0.1516,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "to hundreds of terabytes without any tuning required",
+      "start": 100.35,
+      "duration": 3.68,
+      "avg_logprob": -0.1516,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "by offloading the Shuffle operation from worker VMs",
+      "start": 104.03,
+      "duration": 3.08,
+      "avg_logprob": -0.1516,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "onto the Dataflow service back end.",
+      "start": 107.11,
+      "duration": 2.56,
+      "avg_logprob": -0.1516,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "Because operations are carried out on a service back end,",
+      "start": 109.67,
+      "duration": 3.76,
+      "avg_logprob": -0.1516,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "Pipelines consume less CPU, memory,",
+      "start": 113.43,
+      "duration": 2.52,
+      "avg_logprob": -0.1366,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "and persistent storage.",
+      "start": 115.95,
+      "duration": 2.98,
+      "avg_logprob": -0.1366,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "The same principle applies for streaming pipelines",
+      "start": 118.93,
+      "duration": 2.2,
+      "avg_logprob": -0.1366,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "with Streaming Engine, which offloads",
+      "start": 121.13,
+      "duration": 1.94,
+      "avg_logprob": -0.1366,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "Windows state storage from the persistent disk attached",
+      "start": 123.07,
+      "duration": 2.66,
+      "avg_logprob": -0.1366,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "to workers onto a backend service.",
+      "start": 125.73,
+      "duration": 3.32,
+      "avg_logprob": -0.1366,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "This significantly improves autoscaling and data latency",
+      "start": 129.05,
+      "duration": 3.46,
+      "avg_logprob": -0.1366,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "and also reduces the resource footprint",
+      "start": 132.51,
+      "duration": 2.28,
+      "avg_logprob": -0.1366,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "for your streaming pipeline.",
+      "start": 134.79,
+      "duration": 2.52,
+      "avg_logprob": -0.1366,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "We finished this module with Flexible Resource Scheduling,",
+      "start": 137.31,
+      "duration": 2.62,
+      "avg_logprob": -0.1366,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "or FlexRS, that can help you save in costs",
+      "start": 139.93,
+      "duration": 2.78,
+      "avg_logprob": -0.1366,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "for your batch pipelines by using",
+      "start": 142.71,
+      "duration": 1.62,
+      "avg_logprob": -0.1202,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "a combination of preemptible VMs and our Shuffle backend.",
+      "start": 144.33,
+      "duration": 4.98,
+      "avg_logprob": -0.1202,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "And the best thing about all of these features",
+      "start": 149.31,
+      "duration": 2.02,
+      "avg_logprob": -0.1202,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "is that you can enable them for your pipelines",
+      "start": 151.33,
+      "duration": 2.0,
+      "avg_logprob": -0.1202,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "without rewriting a line of code.",
+      "start": 153.33,
+      "duration": 1.96,
+      "avg_logprob": -0.1202,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "All you need to do is pass in a parameter",
+      "start": 155.29,
+      "duration": 1.72,
+      "avg_logprob": -0.1202,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "when you deploy the pipeline.",
+      "start": 157.01,
+      "duration": 1.74,
+      "avg_logprob": -0.1202,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "We reviewed how identity, access, and management tools",
+      "start": 158.75,
+      "duration": 3.08,
+      "avg_logprob": -0.1202,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "interact with your Dataflow pipelines.",
+      "start": 161.83,
+      "duration": 2.54,
+      "avg_logprob": -0.1202,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "We learned about different predefined roles",
+      "start": 164.37,
+      "duration": 1.88,
+      "avg_logprob": -0.1202,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "for Dataflow users and the different service accounts",
+      "start": 166.25,
+      "duration": 2.84,
+      "avg_logprob": -0.1202,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "used to run Dataflow pipelines.",
+      "start": 169.09,
+      "duration": 2.46,
+      "avg_logprob": -0.1202,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "Then we looked at which quotas apply to Dataflow jobs,",
+      "start": 171.55,
+      "duration": 2.4,
+      "avg_logprob": -0.0713,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "specifically vCPUs, IPs, and persistent disks.",
+      "start": 173.95,
+      "duration": 4.84,
+      "avg_logprob": -0.0713,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "Every capacity planning exercise that involves Dataflow",
+      "start": 178.79,
+      "duration": 2.48,
+      "avg_logprob": -0.0713,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "workloads should involve estimating consumption",
+      "start": 181.27,
+      "duration": 2.7,
+      "avg_logprob": -0.0713,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "needs for these resources.",
+      "start": 183.97,
+      "duration": 3.42,
+      "avg_logprob": -0.0713,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "Lastly, we looked at how to implement the right security",
+      "start": 187.39,
+      "duration": 2.76,
+      "avg_logprob": -0.0713,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "model for your use case on Dataflow.",
+      "start": 190.15,
+      "duration": 2.88,
+      "avg_logprob": -0.0713,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "We learned how to comply with data locality requirements",
+      "start": 193.03,
+      "duration": 2.64,
+      "avg_logprob": -0.0713,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "by specifying the region and zone parameters in your job.",
+      "start": 195.67,
+      "duration": 3.66,
+      "avg_logprob": -0.0713,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "And we learned about how to run Dataflow jobs",
+      "start": 199.33,
+      "duration": 1.9,
+      "avg_logprob": -0.0713,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "with various VPC configurations.",
+      "start": 201.23,
+      "duration": 3.16,
+      "avg_logprob": -0.0798,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "We learned how to prevent data exfiltration",
+      "start": 204.39,
+      "duration": 2.06,
+      "avg_logprob": -0.0798,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "by disabling public IPs on your Dataflow workers.",
+      "start": 206.45,
+      "duration": 3.6,
+      "avg_logprob": -0.0798,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "We ended our discussion on security",
+      "start": 210.05,
+      "duration": 1.74,
+      "avg_logprob": -0.0798,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "by covering data encryption on Dataflow.",
+      "start": 211.79,
+      "duration": 3.16,
+      "avg_logprob": -0.0798,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "By default, all data at rest is encrypted",
+      "start": 214.95,
+      "duration": 2.48,
+      "avg_logprob": -0.0798,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "with Google-managed keys, but Dataflow's integration",
+      "start": 217.43,
+      "duration": 2.88,
+      "avg_logprob": -0.0798,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "with Cloud Key Management Service",
+      "start": 220.31,
+      "duration": 2.1,
+      "avg_logprob": -0.0798,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "allows you to bring your own encryption keys",
+      "start": 222.41,
+      "duration": 2.74,
+      "avg_logprob": -0.0798,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "to ensure the maximum level of security.",
+      "start": 225.15,
+      "duration": 3.26,
+      "avg_logprob": -0.0798,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "I hope you enjoyed this course, and you'll",
+      "start": 228.41,
+      "duration": 2.16,
+      "avg_logprob": -0.0798,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "be able to put into practice what you've learned.",
+      "start": 230.57,
+      "duration": 3.48,
+      "avg_logprob": -0.2265,
+      "no_speech_prob": 0.0201
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

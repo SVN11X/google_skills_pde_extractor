@@ -1,0 +1,23 @@
+[0.0s] Hey there! My name is Omar Ismail, a solutions developer at Google Cloud. In this module,
+[6.5s] we learn how to troubleshoot and debug Dataflow pipelines.
+[12.8s] We will begin by looking at the general troubleshooting workflow for Dataflow.
+[18.1s] The general troubleshooting workflow involves two steps. First, checking for errors in the job,
+[24.7s] and second, looking for anomalies in the Job Metrics tab.
+[28.0s] Let us begin by looking at how to check for errors in a job.
+[33.2s] The most common first step is to look in the Dataflow jobs page and notice the status of the job
+[38.7s] in question. If the job is in the failed state, we can then click into the job and dive deeper into
+[45.0s] the root cause. It is also important to note that not all problematic jobs will be in a failed state.
+[51.4s] It is possible that certain problematic jobs are still in the running state.
+[56.2s] In the Job Graph View page, the most common place to look for errors is the error notification above
+[61.9s] the Job Graph. If the job failed then, you will also see the individual step in the Job Graph that
+[68.5s] failed. More detailed error messages can be found by expanding the Log section as shown below.
+[75.7s] Click the open icon to view the full logs in Cloud Logging. Cloud Logging provides a simple UI
+[83.0s] to filter and search for logs within the job. The next part of this section involves looking for
+[88.8s] anomalies in the job using the Job Metrics tab. Data freshness and system latency are good indicators
+[95.2s] of the performance of a streaming Dataflow job. Increasing data freshness indicates that the
+[100.2s] pipeline workers are unable to keep up with the data being ingested into the pipeline.
+[105.7s] Increasing system latency indicates that a certain work item within the pipeline is taking a
+[111.2s] long time to get processed. For all Dataflow jobs, the CPU utilization graph is a good indicator of the
+[117.7s] parallelism in a job and can also indicate if a job is CPU bound. The latter half of the CPU
+[124.0s] graph shown here is a good example of limited parallelism in a pipeline where only one or
+[129.7s] few workers have a high CPU utilization with others close to zero.

@@ -1,0 +1,5 @@
+[0.2s] Avro is a file format that is self-describing. It's a very popular format for big data.
+[6.8s] Avro.io allows you to read and write to that file type.
+[11.6s] Avro files provide the schema and the data so the files can be self-describing. You can use
+[17.4s] the built-in functions from Avro.io to retrieve the schema into your Beam pipeline. You can also
+[23.4s] use wildcards to read multiple files as seen in this Python example.

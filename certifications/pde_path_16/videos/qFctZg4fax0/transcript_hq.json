@@ -1,0 +1,84 @@
+{
+  "language": "en",
+  "language_probability": 0.9993076324462891,
+  "segments": [
+    {
+      "text": "The next section covers error handling. In this section, we will explore best practices to handle",
+      "start": 0.0,
+      "duration": 6.16,
+      "avg_logprob": -0.0921,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "errors and exceptions in a data flow pipeline. How should I handle errors and exceptions in my",
+      "start": 6.16,
+      "duration": 6.24,
+      "avg_logprob": -0.0921,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "data flow pipeline? As you might already know, errors and exceptions are part of any data",
+      "start": 12.4,
+      "duration": 5.68,
+      "avg_logprob": -0.0921,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "processing pipeline. To write a performant fault-tolerant pipeline, it is important to",
+      "start": 18.08,
+      "duration": 6.24,
+      "avg_logprob": -0.0921,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "handle them appropriately always wrap the user code in do fun functions with a try catch block",
+      "start": 24.32,
+      "duration": 6.64,
+      "avg_logprob": -0.0787,
+      "no_speech_prob": 0.02
+    },
+    {
+      "text": "handle the different exceptions according to their severity in the exception block rather",
+      "start": 31.68,
+      "duration": 5.92,
+      "avg_logprob": -0.0787,
+      "no_speech_prob": 0.02
+    },
+    {
+      "text": "than just log the issue send the raw data out as side output into a storage medium such as big",
+      "start": 37.6,
+      "duration": 7.92,
+      "avg_logprob": -0.0787,
+      "no_speech_prob": 0.02
+    },
+    {
+      "text": "query or quick table using a string column to store the raw unprocessed data you can use tuple",
+      "start": 45.52,
+      "duration": 7.6,
+      "avg_logprob": -0.0787,
+      "no_speech_prob": 0.02
+    },
+    {
+      "text": "tags to write output to multiple sinks. In case of erroneous records, you can use",
+      "start": 53.12,
+      "duration": 6.34,
+      "avg_logprob": -0.227,
+      "no_speech_prob": 0.0159
+    },
+    {
+      "text": "tuple tags to send data to a dead letter queue.",
+      "start": 59.46,
+      "duration": 5.62,
+      "avg_logprob": -0.227,
+      "no_speech_prob": 0.0159
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

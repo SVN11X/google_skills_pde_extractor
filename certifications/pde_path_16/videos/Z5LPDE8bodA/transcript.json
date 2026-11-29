@@ -1,0 +1,576 @@
+{
+  "video_id": "Z5LPDE8bodA",
+  "language": "en",
+  "segments": [
+    {
+      "text": "To get ready for creating an AI project, let's join Diane",
+      "start": 0.533,
+      "duration": 4.238
+    },
+    {
+      "text": "and Tate for an enlightening conceptual exploration.",
+      "start": 4.771,
+      "duration": 3.203
+    },
+    {
+      "text": "They first wonder what specific AI",
+      "start": 8.641,
+      "duration": 2.503
+    },
+    {
+      "text": "tasks can be solved with BigQuery.",
+      "start": 11.144,
+      "duration": 3.003
+    },
+    {
+      "text": "As mentioned in the previous lesson, BigQuery enables",
+      "start": 14.28,
+      "duration": 3.237
+    },
+    {
+      "text": "AI capabilities through a built-in feature called BigQuery ML.",
+      "start": 17.55,
+      "duration": 4.071
+    },
+    {
+      "text": "It allows you to create and run AI models by using either",
+      "start": 21.821,
+      "duration": 3.771
+    },
+    {
+      "text": "Structured Query Language (SQL) queries or Python code.",
+      "start": 25.592,
+      "duration": 4.471
+    },
+    {
+      "text": "It supports predictive AI tasks like sales forecasting and product",
+      "start": 30.43,
+      "duration": 4.805
+    },
+    {
+      "text": "classification, Gen AI tasks like feedback generation and marketing",
+      "start": 35.235,
+      "duration": 4.304
+    },
+    {
+      "text": "campaign automation, and a hybrid approach that combines both.",
+      "start": 39.539,
+      "duration": 4.204
+    },
+    {
+      "text": "Depending on the tasks, you can choose from various models.",
+      "start": 44.544,
+      "duration": 3.57
+    },
+    {
+      "text": "For prediction AI tasks: Regression model for housing price prediction",
+      "start": 48.114,
+      "duration": 5.205
+    },
+    {
+      "text": "Classification model for spam or non-spam\nemail Clustering models for customer",
+      "start": 53.653,
+      "duration": 5.806
+    },
+    {
+      "text": "segmentation Time series model like ARIMA_PLUS for sales",
+      "start": 59.459,
+      "duration": 4.671
+    },
+    {
+      "text": "or stock market forecasting For generative",
+      "start": 64.13,
+      "duration": 3.103
+    },
+    {
+      "text": "AI tasks: Gemini for various content generation tasks,",
+      "start": 67.233,
+      "duration": 4.405
+    },
+    {
+      "text": "article summarization, text and image analysis, and translation.",
+      "start": 71.704,
+      "duration": 4.805
+    },
+    {
+      "text": "Note that Gemini is Google’s\nmost advanced Gen AI model.",
+      "start": 76.709,
+      "duration": 3.938
+    },
+    {
+      "text": "It’s a family of models that can handle multimodal data",
+      "start": 80.68,
+      "duration": 3.103
+    },
+    {
+      "text": "including text, image, audio, video, and code.",
+      "start": 83.783,
+      "duration": 4.638
+    },
+    {
+      "text": "Cloud AI services like Natural Language\nAPI for specific language",
+      "start": 89.055,
+      "duration": 4.505
+    },
+    {
+      "text": "understanding and Translation API for machine translation.",
+      "start": 93.56,
+      "duration": 4.504
+    },
+    {
+      "text": "That sounds exciting!",
+      "start": 98.832,
+      "duration": 1.434
+    },
+    {
+      "text": "It appears the major issues encountered\nby Diane and Tate could be solved",
+      "start": 100.266,
+      "duration": 3.771
+    },
+    {
+      "text": "by combining forces with BigQuery ML and Gemini.",
+      "start": 104.037,
+      "duration": 3.703
+    },
+    {
+      "text": "The next significant question is how.",
+      "start": 108.241,
+      "duration": 2.97
+    },
+    {
+      "text": "The workflow to build an AI/ML model in BigQuery can be split",
+      "start": 111.311,
+      "duration": 4.838
+    },
+    {
+      "text": "into two primary stages: create and use.",
+      "start": 116.149,
+      "duration": 3.704
+    },
+    {
+      "text": "Model creation Construct an AI/ML model according to specific tasks.",
+      "start": 119.919,
+      "duration": 5.673
+    },
+    {
+      "text": "Model use Serve the model to solve tasks.",
+      "start": 125.792,
+      "duration": 3.804
+    },
+    {
+      "text": "To create amodel, you use the SQL statement CREATE MODEL.",
+      "start": 131.097,
+      "duration": 4.438
+    },
+    {
+      "text": "This stage comprises three iterative steps: Data preparation:",
+      "start": 135.535,
+      "duration": 5.339
+    },
+    {
+      "text": "perform feature preprocessing,\nincluding both structured data",
+      "start": 140.874,
+      "duration": 3.837
+    },
+    {
+      "text": "like those in tables and unstructured data like texts and images.",
+      "start": 144.744,
+      "duration": 4.571
+    },
+    {
+      "text": "Model creation: either train a BigQuery built-in",
+      "start": 150.383,
+      "duration": 3.47
+    },
+    {
+      "text": "ML model or refer to remote Gen AI models.",
+      "start": 153.853,
+      "duration": 3.837
+    },
+    {
+      "text": "Model evaluation: assess how\nthe model performs by using the function",
+      "start": 158.558,
+      "duration": 4.871
+    },
+    {
+      "text": "ML.EVALUATE.",
+      "start": 163.463,
+      "duration": 1.134
+    },
+    {
+      "text": "When the evaluation falls below expectation, you can retrain",
+      "start": 164.597,
+      "duration": 4.605
+    },
+    {
+      "text": "or tune the model with new training data,\nthus restarting the iterative process.",
+      "start": 169.202,
+      "duration": 4.972
+    },
+    {
+      "text": "In terms of deployment, BigQuery ML supports three",
+      "start": 174.874,
+      "duration": 3.437
+    },
+    {
+      "text": "main types of models based on their hosting location:",
+      "start": 178.311,
+      "duration": 3.17
+    },
+    {
+      "text": "Local models: reside within BigQuery and can be trained either",
+      "start": 181.681,
+      "duration": 3.904
+    },
+    {
+      "text": "internally in BigQuery or externally in Agent Platform.",
+      "start": 185.585,
+      "duration": 4.404
+    },
+    {
+      "text": "These built-in models mainly focus on predictive AI tasks.",
+      "start": 190.823,
+      "duration": 4.271
+    },
+    {
+      "text": "These include classification, like a logistic regression model,",
+      "start": 195.228,
+      "duration": 3.971
+    },
+    {
+      "text": "regression like a linear regression model, and time",
+      "start": 199.265,
+      "duration": 3.203
+    },
+    {
+      "text": "series forecasting, like an ARIMA_PLUS model.",
+      "start": 202.468,
+      "duration": 3.104
+    },
+    {
+      "text": "You are recommended to start\nwith simple options such as logistic",
+      "start": 205.872,
+      "duration": 3.637
+    },
+    {
+      "text": "regression and linear regression,\nand use the results as a benchmark",
+      "start": 209.509,
+      "duration": 4.237
+    },
+    {
+      "text": "to compare against more complex models\nsuch as deep neural networks (DNN), which",
+      "start": 213.746,
+      "duration": 5.306
+    },
+    {
+      "text": "take more time and computing resources to train and deploy.",
+      "start": 219.052,
+      "duration": 3.603
+    },
+    {
+      "text": "Remote models: hosted in Agent Platform\nand referenced by BigQuery.",
+      "start": 223.389,
+      "duration": 4.772
+    },
+    {
+      "text": "These include pre-trained Gen\nAI models like Gemini and Cloud",
+      "start": 228.294,
+      "duration": 3.971
+    },
+    {
+      "text": "AI services like Natural Language APIs.",
+      "start": 232.298,
+      "duration": 3.003
+    },
+    {
+      "text": "Imported models: trained anywhere and\nimported into BigQuery from Cloud Storage.",
+      "start": 235.602,
+      "duration": 5.639
+    },
+    {
+      "text": "For example, Open Neural Network Exchange",
+      "start": 241.374,
+      "duration": 3.003
+    },
+    {
+      "text": "(ONNX), Tensorflow, and XGBoost.",
+      "start": 244.41,
+      "duration": 3.671
+    },
+    {
+      "text": "Depending on the model type, the CREATE\nMODEL statement differs slightly.",
+      "start": 248.681,
+      "duration": 4.171
+    },
+    {
+      "text": "Local models: specify the model type such",
+      "start": 252.986,
+      "duration": 3.069
+    },
+    {
+      "text": "as “LINEAR_REG” in the Options section.",
+      "start": 256.055,
+      "duration": 3.537
+    },
+    {
+      "text": "Remote models (pre-trained Gen AI foundation\nmodels): Set up the connection.",
+      "start": 259.993,
+      "duration": 6.239
+    },
+    {
+      "text": "Refer to the endpoint.",
+      "start": 266.232,
+      "duration": 1.668
+    },
+    {
+      "text": "An endpoint is a way to interact\nwith a deployed ML model.",
+      "start": 267.9,
+      "duration": 4.171
+    },
+    {
+      "text": "It's essentially a URL or API\nthat allows you to send input data (e.g.,",
+      "start": 272.071,
+      "duration": 6.106
+    },
+    {
+      "text": "text, images, numerical features)",
+      "start": 278.211,
+      "duration": 3.103
+    },
+    {
+      "text": "to the model and receive predictions or results in return.",
+      "start": 281.314,
+      "duration": 3.937
+    },
+    {
+      "text": "Remote models (Cloud AI APIs): similarly,",
+      "start": 285.518,
+      "duration": 4.004
+    },
+    {
+      "text": "you need to Establish a connection to Agent Platform.",
+      "start": 289.522,
+      "duration": 3.57
+    },
+    {
+      "text": "Specify the service type, such as Cloud AI Vision.",
+      "start": 293.226,
+      "duration": 3.67
+    },
+    {
+      "text": "Imported models: in addition to describing\nthe model type like TensorFlow,",
+      "start": 296.896,
+      "duration": 4.605
+    },
+    {
+      "text": "you must provide the path where the model\nis stored on Cloud Storage.",
+      "start": 301.534,
+      "duration": 4.004
+    },
+    {
+      "text": "You’ll explore the coding examples to create a remote",
+      "start": 305.772,
+      "duration": 2.802
+    },
+    {
+      "text": "model using both SQL and Python in the following labs.",
+      "start": 308.574,
+      "duration": 3.738
+    },
+    {
+      "text": "Once the model is created,\nit's time to unleash its potential.",
+      "start": 312.512,
+      "duration": 3.67
+    },
+    {
+      "text": "The use stage unfolds in three iterative steps: Model serving",
+      "start": 316.482,
+      "duration": 3.003
+    },
+    {
+      "text": "Model explanation (optional) And model monitoring",
+      "start": 319.485,
+      "duration": 6.907
+    },
+    {
+      "text": "Get ready for the thrilling climax—model serving!",
+      "start": 327.46,
+      "duration": 3.67
+    },
+    {
+      "text": "Simply run a BigQuery ML function against\ndifferent models, and you're all set.",
+      "start": 331.13,
+      "duration": 5.005
+    },
+    {
+      "text": "For predictive AI tasks like prediction, classification,",
+      "start": 336.202,
+      "duration": 3.904
+    },
+    {
+      "text": "and clustering, use the ML.PREDICT function.",
+      "start": 340.106,
+      "duration": 3.403
+    },
+    {
+      "text": "For time series forecasting, use ML.FORECAST().",
+      "start": 343.509,
+      "duration": 4.138
+    },
+    {
+      "text": "For generative AI tasks  like content generation,",
+      "start": 347.647,
+      "duration": 4.104
+    },
+    {
+      "text": "summarization, and rephrasing, use ML.GENERATE_TEXT().",
+      "start": 351.751,
+      "duration": 6.34
+    },
+    {
+      "text": "ML.underatand_text() is available for language analysis,",
+      "start": 358.091,
+      "duration": 4.07
+    },
+    {
+      "text": "and ML.translate() handles machine translation.",
+      "start": 362.161,
+      "duration": 4.305
+    },
+    {
+      "text": "Next is model explanation, which aims to understand",
+      "start": 367.2,
+      "duration": 3.57
+    },
+    {
+      "text": "how each feature contributes to the predicted result.",
+      "start": 370.77,
+      "duration": 3.103
+    },
+    {
+      "text": "It’s optional and only applicable to predictive AI models.",
+      "start": 374.14,
+      "duration": 4.137
+    },
+    {
+      "text": "You can use: ML.explanation_predict for non-time-series",
+      "start": 378.478,
+      "duration": 5.205
+    },
+    {
+      "text": "models, particularly supervised models\nsuch as regression models and DNN.",
+      "start": 383.683,
+      "duration": 5.238
+    },
+    {
+      "text": "While ML.explanation_forecast is for time-series models.",
+      "start": 389.956,
+      "duration": 4.871
+    },
+    {
+      "text": "Finally is model monitoring.",
+      "start": 395.561,
+      "duration": 2.336
+    },
+    {
+      "text": "Model monitoring in BigQuery ML focuses\non data to monitor model performance.",
+      "start": 397.897,
+      "duration": 5.372
+    },
+    {
+      "text": "This involves: comparing a model’s\nserving data with its training data",
+      "start": 403.636,
+      "duration": 4.238
+    },
+    {
+      "text": "to prevent data skew, and comparing new serving",
+      "start": 407.874,
+      "duration": 3.904
+    },
+    {
+      "text": "data with previously used serving data to prevent data drift.",
+      "start": 411.778,
+      "duration": 3.903
+    },
+    {
+      "text": "Commonly used functions for data\nmonitoring include ML.DESCRIBE_DATA,",
+      "start": 416.015,
+      "duration": 4.271
+    },
+    {
+      "text": "ML.VALIDATE_DATA_SKEW, and ML.VALIDATE_DATA_DRIFT.",
+      "start": 420.286,
+      "duration": 8.075
+    },
+    {
+      "text": "Link the dots. Now, you have a full workflow\nto create and use an AI model",
+      "start": 430.496,
+      "duration": 4.972
+    },
+    {
+      "text": "with BigQuery ML.",
+      "start": 435.468,
+      "duration": 1.301
+    },
+    {
+      "text": "Quiz time!",
+      "start": 438.838,
+      "duration": 0.934
+    },
+    {
+      "text": "Let's put your knowledge to the test\nbefore diving into the code.",
+      "start": 439.772,
+      "duration": 3.604
+    },
+    {
+      "text": "In terms of deployment, what are the major AI/ML",
+      "start": 444.21,
+      "duration": 3.77
+    },
+    {
+      "text": "model types in BigQuery (you can choose more than one)?",
+      "start": 447.98,
+      "duration": 3.604
+    },
+    {
+      "text": "Local models Remote models Imported models Exported models",
+      "start": 451.717,
+      "duration": 7.308
+    },
+    {
+      "text": "A, B and C are correct.",
+      "start": 460.86,
+      "duration": 2.836
+    },
+    {
+      "text": "Did you get it?",
+      "start": 463.696,
+      "duration": 1.602
+    },
+    {
+      "text": "Take a moment to consider the difference between the models,",
+      "start": 465.298,
+      "duration": 3.103
+    },
+    {
+      "text": "and how the SQL statement CREATE MODEL\ncan be used to create them differently.",
+      "start": 468.401,
+      "duration": 5.238
+    },
+    {
+      "text": "All right, buckle up and get ready!",
+      "start": 474.44,
+      "duration": 2.436
+    },
+    {
+      "text": "Next, Diana and Tate will showcase their skills to build a customer",
+      "start": 476.876,
+      "duration": 4.137
+    },
+    {
+      "text": "relationship management application using BigQuery and Gemini.",
+      "start": 481.013,
+      "duration": 4.238
+    }
+  ]
+}

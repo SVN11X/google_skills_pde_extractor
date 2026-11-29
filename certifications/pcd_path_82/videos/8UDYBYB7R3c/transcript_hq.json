@@ -1,0 +1,77 @@
+{
+  "language": "en",
+  "language_probability": 0.9995245933532715,
+  "segments": [
+    {
+      "text": "Let's review the topics that were discussed in this module.",
+      "start": 0.37,
+      "duration": 4.0,
+      "avg_logprob": -0.0981,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "In this module, you learned how to connect Cloud Run functions to cloud databases.",
+      "start": 4.37,
+      "duration": 5.0,
+      "avg_logprob": -0.0981,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "We discussed how Cloud Run functions can use environment variables and access secrets stored in Secret Manager.",
+      "start": 9.37,
+      "duration": 7.0,
+      "avg_logprob": -0.0981,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "You also completed a lab on integrating Cloud Run functions with Firestore.",
+      "start": 16.37,
+      "duration": 5.0,
+      "avg_logprob": -0.0981,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "In this module, you learned how to connect Cloud Run functions to memory store Google Cloud's in-memory cache service.",
+      "start": 21.37,
+      "duration": 7.0,
+      "avg_logprob": -0.0981,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "We discussed the ways in which you can provide environment-variable key-value pairs to Cloud Run functions during deployment.",
+      "start": 28.37,
+      "duration": 6.76,
+      "avg_logprob": -0.1779,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "We also discussed how you can use event-driven functions to integrate Firestore database events with Cloud Run functions,",
+      "start": 36.01,
+      "duration": 7.22,
+      "avg_logprob": -0.1779,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "and how Cloud Run functions can access sensitive values stored as secrets in Google Cloud.",
+      "start": 43.71,
+      "duration": 5.7,
+      "avg_logprob": -0.1779,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "You also completed a lab to integrate Cloud Run functions with Firestore.",
+      "start": 50.29,
+      "duration": 3.8,
+      "avg_logprob": -0.1779,
+      "no_speech_prob": 0.0069
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

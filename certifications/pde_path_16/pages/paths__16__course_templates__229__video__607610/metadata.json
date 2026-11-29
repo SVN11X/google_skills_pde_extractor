@@ -1,0 +1,804 @@
+{
+  "url": "https://www.skills.google/paths/16/course_templates/229/video/607610",
+  "title": "Beam Concepts Review - Beam Basics | Google Skills",
+  "description": "Learn and earn with Google Skills, a platform that provides  free training and certifications for Google Cloud partners and beginners. Explore now.",
+  "extracted_at": "2026-11-04T01:30:24+00:00",
+  "activities": [
+    {
+      "title": "Course Introduction",
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607609",
+      "description": "",
+      "is_locked": false,
+      "id": "607609"
+    },
+    {
+      "title": "Beam Basics",
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607610",
+      "description": "",
+      "is_locked": false,
+      "id": "607610"
+    },
+    {
+      "title": "Utility Transforms",
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607611",
+      "description": "",
+      "is_locked": false,
+      "id": "607611"
+    },
+    {
+      "title": "DoFn Lifecycle",
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607612",
+      "description": "",
+      "is_locked": false,
+      "id": "607612"
+    },
+    {
+      "title": "Serverless Data Processing with Dataflow - Writing an ETL pipeline using Apache Beam and Dataflow (Java)",
+      "url": "https://www.skills.google/paths/16/course_templates/229/labs/607613",
+      "description": "In this lab, you a) build a batch ETL pipeline in Apache Beam, which takes raw data from Google Cloud Storage and writes it to BigQuery b) run the Apache Beam pipeline on Dataflow and c) parameterize the execution of the pipeline.",
+      "is_locked": false,
+      "id": "607613"
+    },
+    {
+      "title": "Serverless Data Processing with Dataflow - Writing an ETL Pipeline using Apache Beam and Dataflow (Python)",
+      "url": "https://www.skills.google/paths/16/course_templates/229/labs/607614",
+      "description": "In this lab, you a) build a batch ETL pipeline in Apache Beam, which takes raw data from Google Cloud Storage and writes it to BigQuery b) run the Apache Beam pipeline on Dataflow and c) parameterize the execution of the pipeline.",
+      "is_locked": false,
+      "id": "607614"
+    },
+    {
+      "title": "Quiz 1 - Beam Concepts Review",
+      "url": "https://www.skills.google/paths/16/course_templates/229/quizzes/607615",
+      "description": "",
+      "is_locked": false,
+      "id": "607615"
+    },
+    {
+      "title": "Module Resources",
+      "url": "https://www.skills.google/paths/16/course_templates/229/documents/607616",
+      "description": "",
+      "is_locked": false,
+      "id": "607616"
+    },
+    {
+      "title": "Windows",
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607617",
+      "description": "",
+      "is_locked": false,
+      "id": "607617"
+    },
+    {
+      "title": "Watermarks",
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607618",
+      "description": "",
+      "is_locked": false,
+      "id": "607618"
+    },
+    {
+      "title": "Triggers",
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607619",
+      "description": "",
+      "is_locked": false,
+      "id": "607619"
+    },
+    {
+      "title": "Serverless Data Processing with Dataflow - Batch Analytics Pipelines with Dataflow (Java)",
+      "url": "https://www.skills.google/paths/16/course_templates/229/labs/607620",
+      "description": "In this lab you write a pipeline that aggregates site traffic by user and write a pipeline that aggregates site traffic by minute.",
+      "is_locked": false,
+      "id": "607620"
+    },
+    {
+      "title": "Serverless Data Processing with Dataflow - Batch Analytics Pipelines with Dataflow (Python)",
+      "url": "https://www.skills.google/paths/16/course_templates/229/labs/607621",
+      "description": "In this lab you write a pipeline that aggregates site traffic by user and write a pipeline that aggregates site traffic by minute.",
+      "is_locked": false,
+      "id": "607621"
+    },
+    {
+      "title": "Serverless Data Processing with Dataflow - Using Dataflow for Streaming Analytics (Java)",
+      "url": "https://www.skills.google/paths/16/course_templates/229/labs/607622",
+      "description": "In this lab you read data from a streaming source, perform the same aggregations you performed before, and write out results in a streaming fashion to BigQuery. You will also experiment with the difference in processing time and event time with lagging (late) data.",
+      "is_locked": false,
+      "id": "607622"
+    },
+    {
+      "title": "Serverless Data Processing with Dataflow - Using Dataflow for Streaming Analytics (Python)",
+      "url": "https://www.skills.google/paths/16/course_templates/229/labs/607623",
+      "description": "In this lab you read data from a streaming source, perform the same aggregations you performed before, and write out results in a streaming fashion to BigQuery. You will also experiment with the difference in processing time and event time with lagging (late) data.",
+      "is_locked": false,
+      "id": "607623"
+    },
+    {
+      "title": "Quiz 2 - Windows, Watermarks Triggers",
+      "url": "https://www.skills.google/paths/16/course_templates/229/quizzes/607624",
+      "description": "",
+      "is_locked": false,
+      "id": "607624"
+    },
+    {
+      "title": "Module Resources",
+      "url": "https://www.skills.google/paths/16/course_templates/229/documents/607625",
+      "description": "",
+      "is_locked": false,
+      "id": "607625"
+    },
+    {
+      "title": "Sources & Sinks",
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607626",
+      "description": "",
+      "is_locked": false,
+      "id": "607626"
+    },
+    {
+      "title": "TextIO & FileIO",
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607627",
+      "description": "",
+      "is_locked": false,
+      "id": "607627"
+    },
+    {
+      "title": "BigQueryIO",
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607628",
+      "description": "",
+      "is_locked": false,
+      "id": "607628"
+    },
+    {
+      "title": "PubsubIO",
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607629",
+      "description": "",
+      "is_locked": false,
+      "id": "607629"
+    },
+    {
+      "title": "KafkaIO",
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607630",
+      "description": "",
+      "is_locked": false,
+      "id": "607630"
+    },
+    {
+      "title": "BigtableIO",
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607631",
+      "description": "",
+      "is_locked": false,
+      "id": "607631"
+    },
+    {
+      "title": "AvroIO",
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607632",
+      "description": "",
+      "is_locked": false,
+      "id": "607632"
+    },
+    {
+      "title": "Splittable DoFn",
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607633",
+      "description": "",
+      "is_locked": false,
+      "id": "607633"
+    },
+    {
+      "title": "Quiz 3 - Sources & Sinks",
+      "url": "https://www.skills.google/paths/16/course_templates/229/quizzes/607634",
+      "description": "",
+      "is_locked": false,
+      "id": "607634"
+    },
+    {
+      "title": "Module Resources",
+      "url": "https://www.skills.google/paths/16/course_templates/229/documents/607635",
+      "description": "",
+      "is_locked": false,
+      "id": "607635"
+    },
+    {
+      "title": "Beam schemas",
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607636",
+      "description": "",
+      "is_locked": false,
+      "id": "607636"
+    },
+    {
+      "title": "Code examples",
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607637",
+      "description": "",
+      "is_locked": false,
+      "id": "607637"
+    },
+    {
+      "title": "Serverless Data Processing with Dataflow - Branching Pipelines (Java)",
+      "url": "https://www.skills.google/paths/16/course_templates/229/labs/607638",
+      "description": "In this lab you a) implement a pipeline that has branches b) filter data before write c) add custom command line parameters to a pipeline",
+      "is_locked": false,
+      "id": "607638"
+    },
+    {
+      "title": "Serverless Data Processing with Dataflow - Branching Pipelines (Python)",
+      "url": "https://www.skills.google/paths/16/course_templates/229/labs/607639",
+      "description": "In this lab you a) implement a pipeline that has branches b) filter data before write c) add custom command line parameters to a pipeline d) Convert a custom pipeline into a Dataflow Flex Template and e) run a Dataflow Flex Template.",
+      "is_locked": false,
+      "id": "607639"
+    },
+    {
+      "title": "Quiz 4 - Schemas",
+      "url": "https://www.skills.google/paths/16/course_templates/229/quizzes/607640",
+      "description": "",
+      "is_locked": false,
+      "id": "607640"
+    },
+    {
+      "title": "Module Resources",
+      "url": "https://www.skills.google/paths/16/course_templates/229/documents/607641",
+      "description": "",
+      "is_locked": false,
+      "id": "607641"
+    },
+    {
+      "title": "State API",
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607642",
+      "description": "",
+      "is_locked": false,
+      "id": "607642"
+    },
+    {
+      "title": "Timer API",
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607643",
+      "description": "",
+      "is_locked": false,
+      "id": "607643"
+    },
+    {
+      "title": "Summary",
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607644",
+      "description": "",
+      "is_locked": false,
+      "id": "607644"
+    },
+    {
+      "title": "Quiz 5 - State and Timers",
+      "url": "https://www.skills.google/paths/16/course_templates/229/quizzes/607645",
+      "description": "",
+      "is_locked": false,
+      "id": "607645"
+    },
+    {
+      "title": "Module Resources",
+      "url": "https://www.skills.google/paths/16/course_templates/229/documents/607646",
+      "description": "",
+      "is_locked": false,
+      "id": "607646"
+    },
+    {
+      "title": "Schemas",
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607647",
+      "description": "",
+      "is_locked": false,
+      "id": "607647"
+    },
+    {
+      "title": "Handling un-processable data",
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607648",
+      "description": "",
+      "is_locked": false,
+      "id": "607648"
+    },
+    {
+      "title": "Error handling",
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607649",
+      "description": "",
+      "is_locked": false,
+      "id": "607649"
+    },
+    {
+      "title": "AutoValue code generator",
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607650",
+      "description": "",
+      "is_locked": false,
+      "id": "607650"
+    },
+    {
+      "title": "JSON data handling",
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607651",
+      "description": "",
+      "is_locked": false,
+      "id": "607651"
+    },
+    {
+      "title": "Utilize DoFn lifecycle",
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607652",
+      "description": "",
+      "is_locked": false,
+      "id": "607652"
+    },
+    {
+      "title": "Pipeline Optimizations",
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607653",
+      "description": "",
+      "is_locked": false,
+      "id": "607653"
+    },
+    {
+      "title": "Serverless Data Processing with Dataflow - Advanced Streaming Analytics Pipeline with Dataflow (Java)",
+      "url": "https://www.skills.google/paths/16/course_templates/229/labs/607654",
+      "description": "In this lab you read deal with late and malformed streaming data using advanced Apache Beam concepts.",
+      "is_locked": false,
+      "id": "607654"
+    },
+    {
+      "title": "Serverless Data Processing with Dataflow - Advanced Streaming Analytics Pipeline with Dataflow (Python)",
+      "url": "https://www.skills.google/paths/16/course_templates/229/labs/607655",
+      "description": "In this lab you read deal with late and malformed streaming data using advanced Apache Beam concepts.",
+      "is_locked": false,
+      "id": "607655"
+    },
+    {
+      "title": "Quiz 6 - Best Practices",
+      "url": "https://www.skills.google/paths/16/course_templates/229/quizzes/607656",
+      "description": "",
+      "is_locked": false,
+      "id": "607656"
+    },
+    {
+      "title": "Module Resources",
+      "url": "https://www.skills.google/paths/16/course_templates/229/documents/607657",
+      "description": "",
+      "is_locked": false,
+      "id": "607657"
+    },
+    {
+      "title": "Dataflow and Beam SQL",
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607658",
+      "description": "",
+      "is_locked": false,
+      "id": "607658"
+    },
+    {
+      "title": "Windowing in SQL",
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607659",
+      "description": "",
+      "is_locked": false,
+      "id": "607659"
+    },
+    {
+      "title": "Beam DataFrames",
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607660",
+      "description": "",
+      "is_locked": false,
+      "id": "607660"
+    },
+    {
+      "title": "Quiz 7 - Dataflow SQL & DataFrames",
+      "url": "https://www.skills.google/paths/16/course_templates/229/quizzes/607661",
+      "description": "",
+      "is_locked": false,
+      "id": "607661"
+    },
+    {
+      "title": "Module Resources",
+      "url": "https://www.skills.google/paths/16/course_templates/229/documents/607662",
+      "description": "",
+      "is_locked": false,
+      "id": "607662"
+    },
+    {
+      "title": "Beam Notebooks",
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607663",
+      "description": "",
+      "is_locked": false,
+      "id": "607663"
+    },
+    {
+      "title": "Quiz 8 - Beam Notebooks",
+      "url": "https://www.skills.google/paths/16/course_templates/229/quizzes/607664",
+      "description": "",
+      "is_locked": false,
+      "id": "607664"
+    },
+    {
+      "title": "Module Resources",
+      "url": "https://www.skills.google/paths/16/course_templates/229/documents/607665",
+      "description": "",
+      "is_locked": false,
+      "id": "607665"
+    },
+    {
+      "title": "Course Summary",
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607666",
+      "description": "",
+      "is_locked": false,
+      "id": "607666"
+    },
+    {
+      "title": "",
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607610/complete_button",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://www.skills.google/paths/16/course_templates/229",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607609",
+      "kind": "link",
+      "label": "Previous",
+      "tag": "ql-button"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607610/complete_button",
+      "kind": "link",
+      "label": "Mark as completed",
+      "tag": "ql-button"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607611",
+      "kind": "link",
+      "label": "Next",
+      "tag": "ql-button"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607610",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607612",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/labs/607613",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/labs/607614",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/quizzes/607615",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/documents/607616",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607617",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607618",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607619",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/labs/607620",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/labs/607621",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/labs/607622",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/labs/607623",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/quizzes/607624",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/documents/607625",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607626",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607627",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607628",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607629",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607630",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607631",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607632",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607633",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/quizzes/607634",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/documents/607635",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607636",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607637",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/labs/607638",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/labs/607639",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/quizzes/607640",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/documents/607641",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607642",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607643",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607644",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/quizzes/607645",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/documents/607646",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607647",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607648",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607649",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607650",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607651",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607652",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607653",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/labs/607654",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/labs/607655",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/quizzes/607656",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/documents/607657",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607658",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607659",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607660",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/quizzes/607661",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/documents/607662",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607663",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/quizzes/607664",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/documents/607665",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/229/video/607666",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.youtube.com/embed/YVxAIeQwVgY?playsinline=1&controls=2&modestbranding=1&iv_load_policy=3&rel=0&enablejsapi=1&autoplay=0&origin=https%3A%2F%2Fwww.skills.google&widgetid=1&forigin=https%3A%2F%2Fwww.skills.google%2Fpaths%2F16%2Fcourse_templates%2F229%2Fvideo%2F607610&aoriginsup=1&vf=6",
+      "kind": "media",
+      "label": "",
+      "tag": "shadow-dom"
+    }
+  ],
+  "images": [],
+  "videos": [
+    {
+      "id": "YVxAIeQwVgY",
+      "url": "https://www.youtube.com/watch?v=YVxAIeQwVgY"
+    }
+  ],
+  "text_length": 31
+}

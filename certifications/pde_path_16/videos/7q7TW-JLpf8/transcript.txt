@@ -1,0 +1,61 @@
+[0.2s] Hello, my name is Israel Reiz and I work as a static cloud engineer at Google.
+[6.2s] In this video you will learn about the state and timers,
+[9.7s] two powerful features that you can use in your do function to implement stateful transformations.
+[17.2s] Let's start learning about the state API.
+[21.2s] Apache Beam Pipelines can aggregate data with two main types of transforms using group by key or combine.
+[27.7s] Pardos cannot do aggregations. This is because normally Pardos is a stateless transform.
+[33.7s] You can map from 1 to 0, 1 to 1 or 1 to many elements, but you cannot aggregate them together.
+[39.7s] Or can you?
+[41.7s] For instance, if you want to count the number of messages you have seen per key, is it possible to do that with a Pardoo?
+[49.2s] Apache Beam comes with additional possibilities for Pardos, stateful transformations.
+[54.7s] You can have state variables that can be reused across elements to do any kind of calculation that requires accumulating state from several different messages.
+[64.7s] With stateful Pardos, there are many aggregations that can be implemented without having to use a combiner or a group by key.
+[72.7s] State is maintained per key, so the input should be pairs of key values.
+[77.7s] For streaming pipelines, the state is also maintained per window.
+[81.7s] The state can be read and mutated during the processing of each one of the elements.
+[86.7s] The state is local to each one of the transforms.
+[89.7s] For instance, two different keys processed in two different workers are not able to share a common state.
+[97.7s] But all elements in the same key can share a common state.
+[101.7s] In this Pardoo, we are receiving squares and we are doing element by element transform to circles.
+[109.7s] We are also calculating the total area of the squares seen so far.
+[114.7s] To do this calculation, we are accumulating the partial results in a state variable.
+[119.7s] The state variables are passed to the process element as any other variable and can be safely mutated from within the process element method.
+[127.7s] You might be wondering that if you create your own do-function class, why not using class members as state variables?
+[134.7s] In case of reprocessing, for instance, because of errors,
+[139.7s] data flow takes care of making sure that the mutation of the state is consistent and safe.
+[146.7s] It will discount any mutation that has not been fully processed.
+[151.7s] If you use normal class members for keeping that state, you would have to implement that logic to discount that
+[158.7s] and ensure that your state mutation is safe and consistent.
+[161.7s] And that's actually very complex.
+[164.7s] Finally, in step 3, after reaching the limit, the state value is read and we produce an output, circles,
+[171.7s] using the accumulated state value, triangles.
+[174.7s] We could have just produced the state value as output, but in general we can produce any output that requires that value.
+[181.7s] In this example, the pipeline is calling an external service to enrich the data that is being processed.
+[190.3s] If you are running a large pipeline in data flow, accessing an external service for every element
+[196.3s] that you are processing in a part 2 can be problematic.
+[199.3s] You would be making millions of calls per second from hundreds of different workers.
+[205.3s] It is very easy to overwarn an external service in that situation.
+[210.3s] How can you overcome this problem?
+[213.3s] The state variables allow you to batch the request by accumulating elements in a buffer
+[219.3s] and making batch calls to the external services.
+[223.3s] Thus, for example, you can make a call every 10 messages.
+[227.3s] Let's see the code for this example.
+[230.3s] This example is in Python.
+[233.3s] There are two state variables, buffer state and count state.
+[238.3s] These are passed to the process method of your do function as additional input arguments.
+[245.3s] In the buffer state, the do function is adding new elements.
+[249.3s] Right after the do function increases the count.
+[253.3s] When the count is passed the max buffer size, the call to the external service is made.
+[259.3s] In this example, we have omitted this call for simplicity.
+[263.3s] It is important to remember to clear the state once it has been used.
+[267.3s] The do function will not finish entirely unless the whole state has been cleared.
+[274.7s] This is the same example, but in Java.
+[277.7s] In Java, you need to annotate the state variables using state ID.
+[282.7s] And they are also passed as additional input arguments to the process method of the do function.
+[288.7s] Again, we have omitted the actual call to the external service for the purpose of simplicity.
+[294.7s] Now, both this code and the Python version shown in the previous slide have a problem.
+[301.7s] For the last message that we received or for the last messages that we received,
+[305.7s] worry if the buffer does not reach this max buffer size.
+[309.7s] The do function would keep that state indefinitely and the do function would never finish.
+[315.7s] How can you solve that problem?
+[317.7s] Let's introduce the concept of timers.

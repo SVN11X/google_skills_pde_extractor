@@ -1,0 +1,88 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Let's now show some code examples.",
+      "start": 0.02,
+      "duration": 3.0
+    },
+    {
+      "text": "Let's show with an example how to use these more concise APIs for typical data processing examples.",
+      "start": 3.02,
+      "duration": 7.0
+    },
+    {
+      "text": "We'll start by filtering purchases based on geolocation using longitude and latitude coordinates.",
+      "start": 10.02,
+      "duration": 7.0
+    },
+    {
+      "text": "Please note that these examples only cover the Java SDK.",
+      "start": 17.02,
+      "duration": 4.0
+    },
+    {
+      "text": "For Python, SQL and DataFrames APIs are used instead and will be introduced later in the course.",
+      "start": 21.02,
+      "duration": 6.0
+    },
+    {
+      "text": "Feel free to check out the public documentation on the Apache Beam website for guidance on using schemas in Python as well.",
+      "start": 27.02,
+      "duration": 7.0000000000000036
+    },
+    {
+      "text": "We can see how concise the code for filtering is in both cases.",
+      "start": 34.02,
+      "duration": 4.0
+    },
+    {
+      "text": "This is possible thanks to features introduced in Java SDK 8 to filter streams with lambdas.",
+      "start": 38.02,
+      "duration": 8.0
+    },
+    {
+      "text": "It's easy to understand the logic we're trying to implement with and without using schemas.",
+      "start": 46.02,
+      "duration": 5.0
+    },
+    {
+      "text": "Now, let's see a more verbose example to implement joins in the Java SDK.",
+      "start": 51.02,
+      "duration": 5.0
+    },
+    {
+      "text": "Let's talk about joining datasets using this example.",
+      "start": 56.02,
+      "duration": 4.0
+    },
+    {
+      "text": "We're going to join transactions with purchases from an online system.",
+      "start": 60.02,
+      "duration": 4.999999999999993
+    },
+    {
+      "text": "It's important to point out that one transaction always has one or more purchases, so we can use an inner join.",
+      "start": 65.02,
+      "duration": 8.0
+    },
+    {
+      "text": "We want to calculate the total purchases per transaction group by user ID.",
+      "start": 73.02,
+      "duration": 5.0
+    },
+    {
+      "text": "We can see how expressive the solution is when using schemas compared with actual Java without the schemas.",
+      "start": 78.02,
+      "duration": 8.0
+    },
+    {
+      "text": "Focusing on the business logic instead of having to embed steps to cast types, schemas made your code more readable and easy to manage.",
+      "start": 86.02,
+      "duration": 10.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

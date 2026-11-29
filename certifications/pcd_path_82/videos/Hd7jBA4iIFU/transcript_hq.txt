@@ -1,0 +1,58 @@
+[0.0s] First, we review IAM authorization.
+[3.0s] IAM lets you manage access control by defining who, the principal,
+[8.0s] has what access for which resource.
+[11.0s] You can grant more granular access to Google Cloud resources
+[15.0s] by using the security principle of least privilege,
+[18.0s] which means that you should only grant access to resources that are necessary.
+[22.0s] You can specify who has access to your resources with IAM principles.
+[27.0s] A Google account represents a developer, an administrator, or any other person who interacts
+[32.5s] with Google Cloud.
+[33.7s] A service account is an account for an application or compute workload, instead of an individual
+[39.0s] end user.
+[40.3s] When you run code that's hosted on Google Cloud, the code runs as the account you specify.
+[45.4s] You can create as many service accounts as needed to represent the different logical
+[49.5s] components of your application.
+[51.4s] A Google Group is a named collection of Google accounts and service accounts.
+[56.1s] Every Google Group has a unique email address that's associated with the group.
+[60.5s] Google Groups are a convenient way to apply access controls to a collection of users.
+[65.4s] You can grant and change access controls for a whole group at once instead of one at a
+[70.0s] time for individual users or service accounts.
+[73.0s] Google Groups don't have login credentials, and you cannot use Google Groups to establish
+[77.4s] identity to make a request to access a resource.
+[80.6s] A Google Workspace account represents a virtual group of all Google accounts that it contains.
+[86.2s] Google Workspace accounts are associated with your organization's Internet domain name,
+[90.6s] such as example.com.
+[92.5s] Like Google Groups, Google Workspace accounts cannot be used to establish identity, but
+[97.0s] they enable convenient permission management.
+[99.5s] A Cloud Identity domain is like a Google Workspace account because it represents a virtual group
+[104.6s] of all Google accounts in an organization.
+[107.4s] however cloud identity domain users don't have access to google workspace applications and
+[112.2s] features like google workspace accounts a cloud identity domain cannot be used to establish
+[117.6s] identity google groups google workspace accounts and cloud identity domains are convenient ways
+[123.5s] to apply access policies to a collection of users you can grant access to principles for a google
+[129.5s] cloud resource some examples of resources are projects compute engine instances cloud storage
+[135.7s] buckets, or artifact registry repositories.
+[140.3s] Permissions determine what operations are allowed on a resource.
+[143.8s] In the IAM world, permissions are represented in the form of service.resource.verb.
+[150.6s] For example, pubsub.subscriptions.consume.
+[157.1s] You cannot assign a permission to a user directly.
+[159.8s] Instead, you grant the user a role.
+[162.7s] A role is a collection of permissions.
+[165.1s] When you grant a role to a user, you grant them all the permissions that the role contains.
+[170.1s] In this example, all users in the Google group named Staff are granted the Instanced Admin
+[175.3s] role on Project A. Each user would have all permissions contained in the role.
+[181.0s] IAM supports three different types of roles.
+[183.8s] Basic roles are highly permissive roles with broad access.
+[187.6s] For example, the Viewer role gets read-only access to all resources in a project.
+[193.5s] Because basic roles are so broad, they are usually not recommended for production environments.
+[199.4s] Predefined roles provide granular access to specific Google Cloud resources.
+[205.1s] Predefined roles are created and maintained by Google.
+[208.4s] An example role is run.invoker, which lets the user invoke Cloud Run services.
+[214.8s] Custom roles are user-defined and typically maintained for specific needs.
+[219.1s] You should create and use custom roles when existing predefined roles are too permissive
+[223.7s] for your use case.
+[225.4s] Because you have full control over the permissions given, custom roles can help enforce the principle
+[230.3s] of least privilege.
+[231.9s] The principle of least privilege says that you should provide each principle exactly
+[235.8s] the permissions necessary for it to do its job.
+[239.2s] You can grant multiple roles to the same user.

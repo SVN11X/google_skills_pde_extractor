@@ -1,0 +1,398 @@
+{
+  "url": "https://www.skills.google/paths/16/course_templates/218",
+  "title": "Serverless Data Processing with Dataflow: Foundations",
+  "description": "&lt;p&gt;This course is part 1 of a 3-course series on Serverless Data Processing with Dataflow. In this first course, we start with a refresher of what Apache Beam is and its relationship with Dataflow. Next, we talk about the Apache Beam vision and the benefits of the Beam Portability framework. The Beam Portability framework achieves the vision that a developer can use their favorite programming language with their preferred execution backend. We then show you how Dataflow allows you to separate compute and storage while saving money, and how identity, access, and management tools interact with your Dataflow pipelines. Lastly, we look at how to implement the right security model for your use case on Dataflow.&lt;/p&gt;",
+  "extracted_at": "2026-11-04T01:07:53+00:00",
+  "activities": [
+    {
+      "title": "Course Introduction",
+      "url": "https://www.skills.google/paths/16/course_templates/218/video/520329",
+      "description": "",
+      "is_locked": false,
+      "id": "520329"
+    },
+    {
+      "title": "Beam and Dataflow Refresher",
+      "url": "https://www.skills.google/paths/16/course_templates/218/video/520330",
+      "description": "",
+      "is_locked": false,
+      "id": "520330"
+    },
+    {
+      "title": "Beam Portability",
+      "url": "https://www.skills.google/paths/16/course_templates/218/video/520331",
+      "description": "",
+      "is_locked": false,
+      "id": "520331"
+    },
+    {
+      "title": "Runner v2",
+      "url": "https://www.skills.google/paths/16/course_templates/218/video/520332",
+      "description": "",
+      "is_locked": false,
+      "id": "520332"
+    },
+    {
+      "title": "Container Environments",
+      "url": "https://www.skills.google/paths/16/course_templates/218/video/520333",
+      "description": "",
+      "is_locked": false,
+      "id": "520333"
+    },
+    {
+      "title": "Cross-Language Transforms",
+      "url": "https://www.skills.google/paths/16/course_templates/218/video/520334",
+      "description": "",
+      "is_locked": false,
+      "id": "520334"
+    },
+    {
+      "title": "Quiz",
+      "url": "https://www.skills.google/paths/16/course_templates/218/quizzes/520335",
+      "description": "",
+      "is_locked": false,
+      "id": "520335"
+    },
+    {
+      "title": "Dataflow",
+      "url": "https://www.skills.google/paths/16/course_templates/218/video/520336",
+      "description": "",
+      "is_locked": false,
+      "id": "520336"
+    },
+    {
+      "title": "Dataflow Shuffle Service",
+      "url": "https://www.skills.google/paths/16/course_templates/218/video/520337",
+      "description": "",
+      "is_locked": false,
+      "id": "520337"
+    },
+    {
+      "title": "Dataflow Streaming Engine",
+      "url": "https://www.skills.google/paths/16/course_templates/218/video/520338",
+      "description": "",
+      "is_locked": false,
+      "id": "520338"
+    },
+    {
+      "title": "Flexible Resource Scheduling",
+      "url": "https://www.skills.google/paths/16/course_templates/218/video/520339",
+      "description": "",
+      "is_locked": false,
+      "id": "520339"
+    },
+    {
+      "title": "Quiz",
+      "url": "https://www.skills.google/paths/16/course_templates/218/quizzes/520340",
+      "description": "",
+      "is_locked": false,
+      "id": "520340"
+    },
+    {
+      "title": "IAM",
+      "url": "https://www.skills.google/paths/16/course_templates/218/video/520341",
+      "description": "",
+      "is_locked": false,
+      "id": "520341"
+    },
+    {
+      "title": "Quotas",
+      "url": "https://www.skills.google/paths/16/course_templates/218/video/520342",
+      "description": "",
+      "is_locked": false,
+      "id": "520342"
+    },
+    {
+      "title": "Quiz",
+      "url": "https://www.skills.google/paths/16/course_templates/218/quizzes/520343",
+      "description": "",
+      "is_locked": false,
+      "id": "520343"
+    },
+    {
+      "title": "Data Locality",
+      "url": "https://www.skills.google/paths/16/course_templates/218/video/520344",
+      "description": "",
+      "is_locked": false,
+      "id": "520344"
+    },
+    {
+      "title": "Shared VPC",
+      "url": "https://www.skills.google/paths/16/course_templates/218/video/520345",
+      "description": "",
+      "is_locked": false,
+      "id": "520345"
+    },
+    {
+      "title": "Private IPs",
+      "url": "https://www.skills.google/paths/16/course_templates/218/video/520346",
+      "description": "",
+      "is_locked": false,
+      "id": "520346"
+    },
+    {
+      "title": "CMEK",
+      "url": "https://www.skills.google/paths/16/course_templates/218/video/520347",
+      "description": "",
+      "is_locked": false,
+      "id": "520347"
+    },
+    {
+      "title": "Setup IAM and Networking for your Dataflow Jobs",
+      "url": "https://www.skills.google/paths/16/course_templates/218/labs/520348",
+      "description": "In this lab, you will learn to setup IAM permissions and use private IPs for your Datafow jobs.",
+      "is_locked": false,
+      "id": "520348"
+    },
+    {
+      "title": "Quiz",
+      "url": "https://www.skills.google/paths/16/course_templates/218/quizzes/520349",
+      "description": "",
+      "is_locked": false,
+      "id": "520349"
+    },
+    {
+      "title": "Course Summary",
+      "url": "https://www.skills.google/paths/16/course_templates/218/video/520350",
+      "description": "",
+      "is_locked": false,
+      "id": "520350"
+    },
+    {
+      "title": "Additional Resources",
+      "url": "https://www.skills.google/paths/16/course_templates/218/documents/520351",
+      "description": "",
+      "is_locked": false,
+      "id": "520351"
+    },
+    {
+      "title": "",
+      "url": "https://www.skills.google/paths/16/course_templates/218/enroll",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://cdn.qwiklabs.com/assets/courses/shapes-activities-chip-7672170a090f2a4d334f3d0d47468e520e8534c7.svg",
+      "kind": "image",
+      "label": "Course Path Icon",
+      "tag": "img"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/assets/courses/shapes-activities-5b6ad5d706a5803056d637d8cbe25cdd6f33fa88.svg",
+      "kind": "image",
+      "label": "Course Path Shape",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/218/enroll",
+      "kind": "link",
+      "label": "Start",
+      "tag": "ql-button"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/218/video/520329",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/218/video/520330",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/218/video/520331",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/218/video/520332",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/218/video/520333",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/218/video/520334",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/218/quizzes/520335",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/218/video/520336",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/218/video/520337",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/218/video/520338",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/218/video/520339",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/218/quizzes/520340",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/218/video/520341",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/218/video/520342",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/218/quizzes/520343",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/218/video/520344",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/218/video/520345",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/218/video/520346",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/218/video/520347",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/218/labs/520348",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/218/quizzes/520349",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/218/video/520350",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/218/documents/520351",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/lesson-activity-shape-chip_050825e3771494686db1e8326ac8b9ca94edabc89f440f2805e9b6ad52436924.svg",
+      "kind": "image",
+      "label": "video icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/check-activity-shape-chip_eae0844309819f43f41843b9b1de510916323b96d254a03b7b11e2d52e9f5116.svg",
+      "kind": "image",
+      "label": "quiz icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/lab-activity-shape-chip_6497bf2298bff35931b545cbd8eb1c38f584c64ca69c06f8a94b4fa1ad0b7ffe.svg",
+      "kind": "image",
+      "label": "lab icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/learn",
+      "kind": "structured-link",
+      "label": "",
+      "tag": "json"
+    },
+    {
+      "url": "https://www.skills.google/",
+      "kind": "structured-link",
+      "label": "",
+      "tag": "json"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cdn.qwiklabs.com/assets/courses/shapes-activities-chip-7672170a090f2a4d334f3d0d47468e520e8534c7.svg",
+      "kind": "image",
+      "label": "Course Path Icon",
+      "tag": "img"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/assets/courses/shapes-activities-5b6ad5d706a5803056d637d8cbe25cdd6f33fa88.svg",
+      "kind": "image",
+      "label": "Course Path Shape",
+      "tag": "img"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/lesson-activity-shape-chip_050825e3771494686db1e8326ac8b9ca94edabc89f440f2805e9b6ad52436924.svg",
+      "kind": "image",
+      "label": "video icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/check-activity-shape-chip_eae0844309819f43f41843b9b1de510916323b96d254a03b7b11e2d52e9f5116.svg",
+      "kind": "image",
+      "label": "quiz icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/lab-activity-shape-chip_6497bf2298bff35931b545cbd8eb1c38f584c64ca69c06f8a94b4fa1ad0b7ffe.svg",
+      "kind": "image",
+      "label": "lab icon",
+      "tag": "shadow-dom"
+    }
+  ],
+  "videos": [],
+  "text_length": 845
+}

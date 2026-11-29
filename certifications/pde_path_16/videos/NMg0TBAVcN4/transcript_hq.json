@@ -1,0 +1,77 @@
+{
+  "language": "en",
+  "language_probability": 0.9987726807594299,
+  "segments": [
+    {
+      "text": "The extract, transform, and load data pipeline pattern focuses on data being adjusted or",
+      "start": 0.45,
+      "duration": 6.14,
+      "avg_logprob": -0.1299,
+      "no_speech_prob": 0.0163
+    },
+    {
+      "text": "transformed prior to being loaded into BigQuery.",
+      "start": 6.59,
+      "duration": 3.66,
+      "avg_logprob": -0.1299,
+      "no_speech_prob": 0.0163
+    },
+    {
+      "text": "Google Cloud offers a variety of services to handle distributed data processing.",
+      "start": 10.25,
+      "duration": 6.99,
+      "avg_logprob": -0.1299,
+      "no_speech_prob": 0.0163
+    },
+    {
+      "text": "For developers who prefer visual interfaces, there are user-friendly tools like Dataprep",
+      "start": 17.24,
+      "duration": 5.24,
+      "avg_logprob": -0.1299,
+      "no_speech_prob": 0.0163
+    },
+    {
+      "text": "and Cloud Data Fusion.",
+      "start": 22.48,
+      "duration": 2.16,
+      "avg_logprob": -0.1299,
+      "no_speech_prob": 0.0163
+    },
+    {
+      "text": "If you favor open-source frameworks, Managed Service for Apache Spark and Dataflow are",
+      "start": 24.64,
+      "duration": 5.06,
+      "avg_logprob": -0.1299,
+      "no_speech_prob": 0.0163
+    },
+    {
+      "text": "an option.",
+      "start": 29.7,
+      "duration": 1.0,
+      "avg_logprob": -0.1299,
+      "no_speech_prob": 0.0163
+    },
+    {
+      "text": "And to streamline your workflows, template support is provided across various stages",
+      "start": 30.7,
+      "duration": 5.04,
+      "avg_logprob": -0.1789,
+      "no_speech_prob": 0.0091
+    },
+    {
+      "text": "of data processing, from extraction and loading to full-fledged transformation.",
+      "start": 35.74,
+      "duration": 4.68,
+      "avg_logprob": -0.1789,
+      "no_speech_prob": 0.0091
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

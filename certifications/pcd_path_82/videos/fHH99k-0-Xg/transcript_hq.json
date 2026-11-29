@@ -1,0 +1,1176 @@
+{
+  "language": "en",
+  "language_probability": 0.9998492002487183,
+  "segments": [
+    {
+      "text": "Next is Cloud Run.",
+      "start": 0.05,
+      "duration": 1.36,
+      "avg_logprob": -0.1797,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "Cloud Run is a fully managed compute platform",
+      "start": 2.29,
+      "duration": 2.5,
+      "avg_logprob": -0.1797,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "that allows you to run request or event-driven stateless workloads",
+      "start": 4.79,
+      "duration": 4.3,
+      "avg_logprob": -0.1797,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "without having to worry about servers.",
+      "start": 9.09,
+      "duration": 1.82,
+      "avg_logprob": -0.1797,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "It abstracts away all infrastructure management,",
+      "start": 12.17,
+      "duration": 2.84,
+      "avg_logprob": -0.1797,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "such as provisioning, configuring, and managing servers,",
+      "start": 15.15,
+      "duration": 2.82,
+      "avg_logprob": -0.1797,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "so you can focus on writing code.",
+      "start": 18.15,
+      "duration": 1.5,
+      "avg_logprob": -0.1797,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "It automatically scales up and down from zero,",
+      "start": 20.57,
+      "duration": 2.54,
+      "avg_logprob": -0.1797,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "almost instantaneously, depending on traffic,",
+      "start": 23.63,
+      "duration": 2.34,
+      "avg_logprob": -0.1797,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "so you never have to worry about scale configuration.",
+      "start": 26.37,
+      "duration": 2.56,
+      "avg_logprob": -0.1797,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "Cloud Run also charges you only for the resources you use rounded up to the",
+      "start": 30.05,
+      "duration": 4.62,
+      "avg_logprob": -0.1246,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "nearest hundred milliseconds so you never pay for over provision resources.",
+      "start": 34.67,
+      "duration": 5.06,
+      "avg_logprob": -0.1246,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "Cloud Run services and functions can also use GPUs. GPU on Cloud Run is fully",
+      "start": 39.73,
+      "duration": 6.74,
+      "avg_logprob": -0.1246,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "managed with no extra drivers or libraries needed. The GPU feature offers",
+      "start": 46.47,
+      "duration": 6.18,
+      "avg_logprob": -0.1246,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "on-demand availability without requiring reservations. Instances of a Cloud Run",
+      "start": 52.65,
+      "duration": 5.56,
+      "avg_logprob": -0.1246,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "service that has been configured to use GPU can scale down to zero for cost",
+      "start": 58.21,
+      "duration": 4.92,
+      "avg_logprob": -0.1317,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "savings when not in use. You can configure one GPU per Cloud Run instance.",
+      "start": 63.13,
+      "duration": 6.28,
+      "avg_logprob": -0.1317,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "Cloud Run services and functions with configured GPUs are well suited for",
+      "start": 69.41,
+      "duration": 5.06,
+      "avg_logprob": -0.1317,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "running AI inference workloads with large language models. They are also",
+      "start": 74.47,
+      "duration": 4.56,
+      "avg_logprob": -0.1317,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "appropriate for compute intensive non-AI use cases like video transcoding and 3D",
+      "start": 79.03,
+      "duration": 5.42,
+      "avg_logprob": -0.1317,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "rendering. Many serverless platforms add constraints around support for languages",
+      "start": 84.45,
+      "duration": 7.12,
+      "avg_logprob": -0.1169,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "and libraries or even restrict the way you code. Cloud Run enables you to write",
+      "start": 91.57,
+      "duration": 5.16,
+      "avg_logprob": -0.1169,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "code your way by letting you easily deploy any stateless containers that",
+      "start": 96.73,
+      "duration": 4.74,
+      "avg_logprob": -0.1169,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "listen for requests or events delivered over HTTP or gRPC. Containers offer",
+      "start": 101.47,
+      "duration": 6.48,
+      "avg_logprob": -0.1169,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "flexibility and portability workloads. With Cloud Run you can build your",
+      "start": 107.95,
+      "duration": 4.92,
+      "avg_logprob": -0.1169,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "applications in any language using whatever frameworks and tools you want",
+      "start": 112.87,
+      "duration": 3.72,
+      "avg_logprob": -0.1044,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "and deploy them in seconds. You can use a single command to deploy containerized",
+      "start": 116.59,
+      "duration": 6.24,
+      "avg_logprob": -0.1044,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "applications. After that, Cloud Run horizontally scales your container image",
+      "start": 122.83,
+      "duration": 5.4,
+      "avg_logprob": -0.1044,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "automatically in order to handle receive requests, then scales it down when demand",
+      "start": 128.23,
+      "duration": 4.2,
+      "avg_logprob": -0.1044,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "decreases. You only pay for the CPU, memory, and networking that are consumed",
+      "start": 132.43,
+      "duration": 5.34,
+      "avg_logprob": -0.1044,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "during request handling.",
+      "start": 137.77,
+      "duration": 2.64,
+      "avg_logprob": -0.1228,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "Cloud Run offers several deployment options.",
+      "start": 140.41,
+      "duration": 2.82,
+      "avg_logprob": -0.1228,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "All deployment options result in a container image",
+      "start": 143.23,
+      "duration": 2.7,
+      "avg_logprob": -0.1228,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "that runs on Google Cloud's fully managed and highly",
+      "start": 145.93,
+      "duration": 2.58,
+      "avg_logprob": -0.1228,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "scalable infrastructure.",
+      "start": 148.51,
+      "duration": 2.62,
+      "avg_logprob": -0.1228,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "The first deployment type is a container.",
+      "start": 151.13,
+      "duration": 2.54,
+      "avg_logprob": -0.1228,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "You can supply any container that uses any base image",
+      "start": 153.67,
+      "duration": 3.66,
+      "avg_logprob": -0.1228,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "and runs code written in the programming",
+      "start": 157.33,
+      "duration": 2.22,
+      "avg_logprob": -0.1228,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "language of your choice, provided",
+      "start": 159.55,
+      "duration": 2.22,
+      "avg_logprob": -0.1228,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "that the container and app it runs follow specific rules.",
+      "start": 161.77,
+      "duration": 4.0,
+      "avg_logprob": -0.1228,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "For example, the container and app",
+      "start": 165.77,
+      "duration": 1.86,
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "should listen for requests on a port at 0.0.0.0,",
+      "start": 167.63,
+      "duration": 5.34,
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "and the container should use HTTP without Transport Layer",
+      "start": 172.97,
+      "duration": 2.8,
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "Security, or TLS.",
+      "start": 175.77,
+      "duration": 3.06,
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "TLS is terminated by Cloud Run, and requests",
+      "start": 178.83,
+      "duration": 2.72,
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "are proxied to the container without TLS.",
+      "start": 181.55,
+      "duration": 3.36,
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "You can directly deploy container images stored",
+      "start": 184.91,
+      "duration": 2.28,
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "in Artifact Registry or Docker Hub.",
+      "start": 187.19,
+      "duration": 3.94,
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "The second deployment type is source code.",
+      "start": 191.13,
+      "duration": 3.26,
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "Cloud Run lets you build and deploy source code",
+      "start": 194.39,
+      "duration": 2.68,
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "from a single gcloud run deploy command.",
+      "start": 197.07,
+      "duration": 3.66,
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "When deploying source code, Cloud Build",
+      "start": 200.73,
+      "duration": 2.38,
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "transforms the code into a container image",
+      "start": 203.11,
+      "duration": 2.54,
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "stored in Artifact Registry.",
+      "start": 205.65,
+      "duration": 2.6,
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "You can deploy sources that include a Docker file.",
+      "start": 208.25,
+      "duration": 3.16,
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "If no Docker file is present in the source code directory,",
+      "start": 211.41,
+      "duration": 3.28,
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "source code must be written in one of the languages supported",
+      "start": 214.69,
+      "duration": 2.94,
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "by Google Cloud Buildpacks.",
+      "start": 217.63,
+      "duration": 2.08,
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "The support languages are Python, Node.js, Go, Java,",
+      "start": 219.71,
+      "duration": 4.98,
+      "avg_logprob": -0.1185,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "Ruby, PHP, or .NET.",
+      "start": 224.69,
+      "duration": 3.66,
+      "avg_logprob": -0.1185,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "The deploy command uses Google Cloud Build Packs and Cloud",
+      "start": 228.35,
+      "duration": 3.18,
+      "avg_logprob": -0.1185,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "Build to automatically build container images",
+      "start": 231.53,
+      "duration": 2.94,
+      "avg_logprob": -0.1185,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "from your source code.",
+      "start": 234.47,
+      "duration": 1.76,
+      "avg_logprob": -0.1185,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "If a Docker file is present in the source code directory,",
+      "start": 236.23,
+      "duration": 3.28,
+      "avg_logprob": -0.1185,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "the uploaded source code is built using that Docker file.",
+      "start": 239.51,
+      "duration": 3.4,
+      "avg_logprob": -0.1185,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "If no Docker file is present, the language you're using",
+      "start": 242.91,
+      "duration": 2.8,
+      "avg_logprob": -0.1185,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "is automatically detected, dependencies of the code",
+      "start": 245.71,
+      "duration": 3.04,
+      "avg_logprob": -0.1185,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "fetched, and a production-ready container image using a secure base image is built.",
+      "start": 248.75,
+      "duration": 5.2,
+      "avg_logprob": -0.1205,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "The built container images are stored in Artifact Registry.",
+      "start": 254.91,
+      "duration": 3.28,
+      "avg_logprob": -0.1205,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "Third, you can deploy single-purpose functions that trigger when events are emitted",
+      "start": 259.95,
+      "duration": 4.16,
+      "avg_logprob": -0.1205,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "from your cloud infrastructure and services, or from supported third-party providers.",
+      "start": 264.11,
+      "duration": 4.8,
+      "avg_logprob": -0.1205,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "For functions, you provide only the function code in one of the supported languages,",
+      "start": 270.19,
+      "duration": 4.88,
+      "avg_logprob": -0.1205,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "and a build pack creates the container.",
+      "start": 275.07,
+      "duration": 2.84,
+      "avg_logprob": -0.1229,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "Functions are deployed as Cloud Run services.",
+      "start": 277.91,
+      "duration": 2.46,
+      "avg_logprob": -0.1229,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "Finally, you can use continuous source deployment",
+      "start": 281.85,
+      "duration": 2.44,
+      "avg_logprob": -0.1229,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "from a GitHub repository",
+      "start": 284.29,
+      "duration": 1.74,
+      "avg_logprob": -0.1229,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "to deploy a Cloud Run service or function.",
+      "start": 286.03,
+      "duration": 2.16,
+      "avg_logprob": -0.1229,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "Cloud Build can automate builds and deployments to Cloud Run",
+      "start": 289.69,
+      "duration": 3.28,
+      "avg_logprob": -0.1229,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "when new commits are pushed to a specific branch",
+      "start": 292.97,
+      "duration": 2.32,
+      "avg_logprob": -0.1229,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "of a Git repository.",
+      "start": 295.29,
+      "duration": 1.26,
+      "avg_logprob": -0.1229,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "You can deploy source code stored in the repository",
+      "start": 297.49,
+      "duration": 2.72,
+      "avg_logprob": -0.1229,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "that includes a Dockerfile",
+      "start": 300.21,
+      "duration": 1.6,
+      "avg_logprob": -0.1229,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "or is written in one of the programming languages",
+      "start": 301.81,
+      "duration": 2.66,
+      "avg_logprob": -0.1229,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "supported by Google Cloud Build Packs.",
+      "start": 304.47,
+      "duration": 2.76,
+      "avg_logprob": -0.0976,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "For other repository providers,",
+      "start": 307.23,
+      "duration": 2.04,
+      "avg_logprob": -0.0976,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "you can use Cloud Build and Cloud Deploy",
+      "start": 309.27,
+      "duration": 2.3,
+      "avg_logprob": -0.0976,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "to set up your own CI-CD continuous deployment",
+      "start": 311.57,
+      "duration": 2.9,
+      "avg_logprob": -0.0976,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "to Cloud Run.",
+      "start": 314.47,
+      "duration": 2.84,
+      "avg_logprob": -0.0976,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "The Cloud Run developer workflow",
+      "start": 317.31,
+      "duration": 1.58,
+      "avg_logprob": -0.0976,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "is a straightforward three-step process.",
+      "start": 318.89,
+      "duration": 2.66,
+      "avg_logprob": -0.0976,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "First, use your favorite programming language",
+      "start": 321.55,
+      "duration": 2.58,
+      "avg_logprob": -0.0976,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "to write your application.",
+      "start": 324.13,
+      "duration": 1.76,
+      "avg_logprob": -0.0976,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "This application should listen for web requests.",
+      "start": 325.89,
+      "duration": 2.76,
+      "avg_logprob": -0.0976,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "Second, build and package your application",
+      "start": 328.65,
+      "duration": 2.54,
+      "avg_logprob": -0.0976,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "into a container image.",
+      "start": 331.19,
+      "duration": 2.04,
+      "avg_logprob": -0.0976,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "Finally, deploy the container image to Cloud Run.",
+      "start": 333.23,
+      "duration": 3.02,
+      "avg_logprob": -0.1012,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "When you deploy your container image,",
+      "start": 337.15,
+      "duration": 1.8,
+      "avg_logprob": -0.1012,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "you get a unique HTTPS URL.",
+      "start": 338.95,
+      "duration": 3.1,
+      "avg_logprob": -0.1012,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "Cloud Run starts your container on demand",
+      "start": 342.05,
+      "duration": 1.8,
+      "avg_logprob": -0.1012,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "to handle requests and dynamically adds",
+      "start": 343.85,
+      "duration": 2.3,
+      "avg_logprob": -0.1012,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "and removes containers to ensure capacity",
+      "start": 346.15,
+      "duration": 2.16,
+      "avg_logprob": -0.1012,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "to handle all incoming requests.",
+      "start": 348.31,
+      "duration": 1.98,
+      "avg_logprob": -0.1012,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "When you build a container image,",
+      "start": 351.67,
+      "duration": 1.72,
+      "avg_logprob": -0.1012,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "you have full control over how the software is built",
+      "start": 353.39,
+      "duration": 2.9,
+      "avg_logprob": -0.1012,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "and how every file is added.",
+      "start": 356.29,
+      "duration": 2.22,
+      "avg_logprob": -0.1012,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "Sometimes you need this control.",
+      "start": 358.51,
+      "duration": 1.66,
+      "avg_logprob": -0.1012,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "However, building an application is difficult enough already, and sometimes you just want",
+      "start": 360.17,
+      "duration": 6.46,
+      "avg_logprob": -0.0964,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "to turn source code into an HTTPS endpoint.",
+      "start": 366.63,
+      "duration": 3.92,
+      "avg_logprob": -0.0964,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "You want to ensure that your container image is secure, well-configured, and built in a",
+      "start": 370.55,
+      "duration": 4.24,
+      "avg_logprob": -0.0964,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "consistent way.",
+      "start": 374.79,
+      "duration": 2.36,
+      "avg_logprob": -0.0964,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "With Cloud Run, you can choose either approach.",
+      "start": 377.15,
+      "duration": 2.9,
+      "avg_logprob": -0.0964,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "You can use a container-based workflow or a source-based workflow.",
+      "start": 380.05,
+      "duration": 4.92,
+      "avg_logprob": -0.0964,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "When you use the source-based approach, you deploy your source code instead of a container",
+      "start": 384.97,
+      "duration": 4.26,
+      "avg_logprob": -0.0964,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "image. Cloud Run then builds your source and packages the application into a secure container",
+      "start": 389.23,
+      "duration": 6.0,
+      "avg_logprob": -0.0711,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "image for you automatically. Cloud Run uses build packs to automatically build container images.",
+      "start": 395.23,
+      "duration": 6.16,
+      "avg_logprob": -0.0711,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "Build packs transform your application source code into container images that can run on any cloud.",
+      "start": 402.19,
+      "duration": 5.44,
+      "avg_logprob": -0.0711,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "Cloud Run can be used for many use cases. Cloud Run is an excellent choice for data processing",
+      "start": 409.55,
+      "duration": 5.28,
+      "avg_logprob": -0.0711,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "applications. Because you pay for usage, not provisioned resources, you only pay",
+      "start": 414.83,
+      "duration": 6.0,
+      "avg_logprob": -0.0932,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "when data is being processed. Cloud Run can also host small or large web",
+      "start": 420.83,
+      "duration": 4.36,
+      "avg_logprob": -0.0932,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "applications and web APIs. Cloud Run scales up when necessary and scales down",
+      "start": 425.19,
+      "duration": 5.0,
+      "avg_logprob": -0.0932,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "to zero when it's not in use. Jobs that must be run in response to PubSub or",
+      "start": 430.19,
+      "duration": 4.62,
+      "avg_logprob": -0.0932,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "EventArc events are good candidates for Cloud Run. Functions deployed to Cloud",
+      "start": 434.81,
+      "duration": 5.87,
+      "avg_logprob": -0.0932,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "Run are single-purpose and are appropriate for many use cases. You can",
+      "start": 440.68,
+      "duration": 4.92,
+      "avg_logprob": -0.0932,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "use functions for lightweight extract transform load or ETL operations, or for processing",
+      "start": 445.6,
+      "duration": 6.26,
+      "avg_logprob": -0.1076,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "messages that are published to a PubSub topic.",
+      "start": 451.86,
+      "duration": 4.26,
+      "avg_logprob": -0.1076,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "Functions can also serve as a target for webhooks, which allow applications or services to make",
+      "start": 456.12,
+      "duration": 4.6,
+      "avg_logprob": -0.1076,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "direct HTTP calls to invoke microservices.",
+      "start": 460.72,
+      "duration": 4.68,
+      "avg_logprob": -0.1076,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "Functions are ideal for microservices that require a small piece of code to quickly process",
+      "start": 465.4,
+      "duration": 4.66,
+      "avg_logprob": -0.1076,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "data in response to an event.",
+      "start": 470.06,
+      "duration": 4.66,
+      "avg_logprob": -0.1076,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "Functions let you focus on code.",
+      "start": 474.72,
+      "duration": 2.36,
+      "avg_logprob": -0.1076,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "Let's look at Node.js as an example.",
+      "start": 477.08,
+      "duration": 3.08,
+      "avg_logprob": -0.1103,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "When you use the Node.js runtime,",
+      "start": 480.16,
+      "duration": 2.4,
+      "avg_logprob": -0.1103,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "your function source code must be",
+      "start": 482.56,
+      "duration": 2.0,
+      "avg_logprob": -0.1103,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "exported in a Node.js module.",
+      "start": 484.56,
+      "duration": 3.76,
+      "avg_logprob": -0.1103,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "You do not need to upload zip files with package dependencies.",
+      "start": 488.32,
+      "duration": 3.44,
+      "avg_logprob": -0.1103,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "You can specify any dependencies for your Node.js function",
+      "start": 491.76,
+      "duration": 3.52,
+      "avg_logprob": -0.1103,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "in a package.json file.",
+      "start": 495.28,
+      "duration": 2.52,
+      "avg_logprob": -0.1103,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "Cloud Run automatically installs all dependencies",
+      "start": 497.8,
+      "duration": 3.04,
+      "avg_logprob": -0.1103,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "before running your code.",
+      "start": 500.84,
+      "duration": 2.86,
+      "avg_logprob": -0.1103,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "You can use Cloud Client Libraries",
+      "start": 503.7,
+      "duration": 2.02,
+      "avg_logprob": -0.1103,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "to programmatically interact with other Google Cloud",
+      "start": 505.72,
+      "duration": 2.4,
+      "avg_logprob": -0.0895,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "services.",
+      "start": 508.12,
+      "duration": 3.21,
+      "avg_logprob": -0.0895,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "Cloud Run jobs work differently from HTTP Cloud Run services.",
+      "start": 511.33,
+      "duration": 4.44,
+      "avg_logprob": -0.0895,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "A Cloud Run job doesn't listen for and serve HTTP requests.",
+      "start": 515.77,
+      "duration": 3.96,
+      "avg_logprob": -0.0895,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "There is no need to listen on a port or start a web server.",
+      "start": 519.73,
+      "duration": 3.68,
+      "avg_logprob": -0.0895,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "Instead, the job is executed as a one-off task",
+      "start": 523.41,
+      "duration": 3.28,
+      "avg_logprob": -0.0895,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "or as part of a workflow.",
+      "start": 526.69,
+      "duration": 2.2,
+      "avg_logprob": -0.0895,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "You can also use Cloud Scheduler to run",
+      "start": 528.89,
+      "duration": 1.76,
+      "avg_logprob": -0.0895,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "a job on a regular schedule.",
+      "start": 530.65,
+      "duration": 2.1,
+      "avg_logprob": -0.0895,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "When a Cloud Run job finishes, the job exits.",
+      "start": 532.75,
+      "duration": 3.86,
+      "avg_logprob": -0.0895,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "Each job can be composed of a single task",
+      "start": 536.61,
+      "duration": 3.04,
+      "avg_logprob": -0.0874,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "or multiple independent tasks.",
+      "start": 539.65,
+      "duration": 2.34,
+      "avg_logprob": -0.0874,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "Because multiple tasks within a job are independent,",
+      "start": 541.99,
+      "duration": 2.86,
+      "avg_logprob": -0.0874,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "the task can be run in parallel.",
+      "start": 544.85,
+      "duration": 2.32,
+      "avg_logprob": -0.0874,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "Each task execution is aware of its task index,",
+      "start": 547.17,
+      "duration": 3.16,
+      "avg_logprob": -0.0874,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "which is provided to the task in an environment variable.",
+      "start": 550.33,
+      "duration": 3.48,
+      "avg_logprob": -0.0874,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "In addition, tasks that fail can be automatically retried.",
+      "start": 553.81,
+      "duration": 3.86,
+      "avg_logprob": -0.0874,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "The maximum number of parallel tasks can be specified",
+      "start": 557.67,
+      "duration": 2.88,
+      "avg_logprob": -0.0874,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "so that you don't overwhelm backend services",
+      "start": 560.55,
+      "duration": 2.02,
+      "avg_logprob": -0.0874,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "with too many concurrent tasks.",
+      "start": 562.57,
+      "duration": 2.66,
+      "avg_logprob": -0.0874,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "Each task within a job runs a single container image.",
+      "start": 565.23,
+      "duration": 3.92,
+      "avg_logprob": -0.1192,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "This container runs to completion.",
+      "start": 569.15,
+      "duration": 2.2,
+      "avg_logprob": -0.1192,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "Like Cloud Run services, Cloud Run jobs",
+      "start": 571.35,
+      "duration": 2.38,
+      "avg_logprob": -0.1192,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "run on a fully serverless platform.",
+      "start": 573.73,
+      "duration": 2.72,
+      "avg_logprob": -0.1192,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "You don't need to manage any infrastructure",
+      "start": 576.45,
+      "duration": 2.02,
+      "avg_logprob": -0.1192,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "to run your jobs.",
+      "start": 578.47,
+      "duration": 1.92,
+      "avg_logprob": -0.1192,
+      "no_speech_prob": 0.0024
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

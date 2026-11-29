@@ -1,0 +1,151 @@
+{
+  "video_id": "-dW72nXOXMs",
+  "language": "en",
+  "segments": [
+    {
+      "text": "SPEAKER: Managed Airflow acts\nas a central orchestrator,",
+      "start": 0.72,
+      "duration": 3.64
+    },
+    {
+      "text": "seamlessly integrating\nyour pipelines",
+      "start": 4.36,
+      "duration": 2.04
+    },
+    {
+      "text": "across diverse systems, whether\non Google Cloud, on-premises,",
+      "start": 6.4,
+      "duration": 4.08
+    },
+    {
+      "text": "or even multicloud environments.",
+      "start": 10.48,
+      "duration": 4.04
+    },
+    {
+      "text": "Managed Airflow\nleverages Apache Airflow,",
+      "start": 14.52,
+      "duration": 3.14
+    },
+    {
+      "text": "incorporating essential\nelements like operators, tasks,",
+      "start": 17.66,
+      "duration": 3.26
+    },
+    {
+      "text": "and dependencies to define\nand manage your workflows.",
+      "start": 20.92,
+      "duration": 3.76
+    },
+    {
+      "text": "Additionally, Managed Airflow\noffers robust features",
+      "start": 24.68,
+      "duration": 3.2
+    },
+    {
+      "text": "for triggering,\nmonitoring, and logging,",
+      "start": 27.88,
+      "duration": 2.62
+    },
+    {
+      "text": "ensuring comprehensive control\nover your pipeline executions.",
+      "start": 30.5,
+      "duration": 5.5
+    },
+    {
+      "text": "Developing and executing\nworkflows using Apache Airflow",
+      "start": 36.0,
+      "duration": 3.72
+    },
+    {
+      "text": "and Managed Airflow is\neasily done using Python.",
+      "start": 39.72,
+      "duration": 3.92
+    },
+    {
+      "text": "First, you leverage\nApache Airflow operators",
+      "start": 43.64,
+      "duration": 2.88
+    },
+    {
+      "text": "to craft your directed\nacyclic graph, or DAG,",
+      "start": 46.52,
+      "duration": 3.44
+    },
+    {
+      "text": "defining the tasks and\ntheir dependencies.",
+      "start": 49.96,
+      "duration": 2.96
+    },
+    {
+      "text": "Next, the DAG is deployed\nto Managed Airflow,",
+      "start": 52.92,
+      "duration": 3.02
+    },
+    {
+      "text": "which handles the parsing and\nscheduling of your workflow.",
+      "start": 55.94,
+      "duration": 3.3
+    },
+    {
+      "text": "Managed Airflow further manages\nthe execution of your tasks,",
+      "start": 59.24,
+      "duration": 3.62
+    },
+    {
+      "text": "incorporating features like\nerror handling, retries,",
+      "start": 62.86,
+      "duration": 3.12
+    },
+    {
+      "text": "and monitoring, to\nensure smooth operation.",
+      "start": 65.98,
+      "duration": 4.3
+    },
+    {
+      "text": "With minimal effort,\nManaged Airflow",
+      "start": 70.28,
+      "duration": 2.36
+    },
+    {
+      "text": "can be used to run a\ndata analytics DAG.",
+      "start": 72.64,
+      "duration": 3.0
+    },
+    {
+      "text": "In the example\ncode, the workflow",
+      "start": 75.64,
+      "duration": 1.76
+    },
+    {
+      "text": "retrieves a file from Cloud\nStorage, loads it into BigQuery,",
+      "start": 77.4,
+      "duration": 3.5
+    },
+    {
+      "text": "and then performs JOIN operation\nwith an existing BigQuery table.",
+      "start": 80.9,
+      "duration": 4.1
+    },
+    {
+      "text": "The JOIN results are then\ninserted into a new BigQuery",
+      "start": 85.0,
+      "duration": 3.08
+    },
+    {
+      "text": "table.",
+      "start": 88.08,
+      "duration": 0.84
+    },
+    {
+      "text": "Finally, Managed\nService for Apache Spark",
+      "start": 88.92,
+      "duration": 2.52
+    },
+    {
+      "text": "is used for further\ndata transformation.",
+      "start": 91.44,
+      "duration": 3.39
+    }
+  ]
+}

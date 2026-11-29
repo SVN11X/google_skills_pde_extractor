@@ -1,0 +1,91 @@
+{
+  "language": "en",
+  "language_probability": 0.9997138381004333,
+  "segments": [
+    {
+      "text": "This is an optional lab that teaches you how to connect Cloud Run functions to resources in a VPC network.",
+      "start": 0.4,
+      "duration": 6.28,
+      "avg_logprob": -0.1383,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "In this lab, you create a serverless VPC access connector to connect Cloud Run functions to a memory store for Redis instance and to a VM instance in your VPC network.",
+      "start": 7.36,
+      "duration": 10.98,
+      "avg_logprob": -0.1383,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "Memory store is a fully managed in-memory data store service for Redis and Memcached on Google Cloud.",
+      "start": 19.42,
+      "duration": 6.52,
+      "avg_logprob": -0.1383,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "You first create a memory store instance for Redis.",
+      "start": 26.32,
+      "duration": 3.1,
+      "avg_logprob": -0.1383,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "next you create a serverless vpc access connector a connector enables your cloud",
+      "start": 30.4,
+      "duration": 5.2,
+      "avg_logprob": -0.0839,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "run functions to connect to resources in a vpc network then you write and deploy an event driven",
+      "start": 35.6,
+      "duration": 6.16,
+      "avg_logprob": -0.0839,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "function that receives a message from a pub sub topic and using the connector stores the message",
+      "start": 41.76,
+      "duration": 6.32,
+      "avg_logprob": -0.0839,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "data in the memory store for redis datastore you also write an http function to fetch the message",
+      "start": 48.08,
+      "duration": 6.64,
+      "avg_logprob": -0.0839,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "data from the Redis data store using the connector and return the data in an HTTP response.",
+      "start": 54.72,
+      "duration": 7.1,
+      "avg_logprob": -0.1435,
+      "no_speech_prob": 0.0091
+    },
+    {
+      "text": "You then create a VM with a simple web server in your network and write an HTTP function",
+      "start": 61.82,
+      "duration": 4.8,
+      "avg_logprob": -0.1435,
+      "no_speech_prob": 0.0091
+    },
+    {
+      "text": "to access the web server using the serverless VPC access connector.",
+      "start": 66.62,
+      "duration": 4.0,
+      "avg_logprob": -0.1435,
+      "no_speech_prob": 0.0091
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

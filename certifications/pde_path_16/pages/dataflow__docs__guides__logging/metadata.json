@@ -1,0 +1,473 @@
+{
+  "url": "https://cloud.google.com/dataflow/docs/guides/logging",
+  "title": "Work with pipeline logs Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "",
+  "extracted_at": "2026-11-04T13:02:25+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/installing-beam-sdk",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/logging",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/filter-logs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/service/dataflow-service-desc",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/pipelines/dataflow-monitoring-intf",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/portable-runner",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/gpu/use-nvidia-mps",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/resources/locations",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/managing-jobs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/locations",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/Job",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "kind": "link",
+      "label": "Cloud Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/overview",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/",
+      "kind": "link",
+      "label": "Google Cloud console",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/security/compliance/hipaa",
+      "kind": "link",
+      "label": "HIPAA\n    compliance",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.slf4j.org/",
+      "kind": "link",
+      "label": "SLF4J",
+      "tag": "a"
+    },
+    {
+      "url": "https://commons.apache.org/logging/",
+      "kind": "link",
+      "label": "Apache/Jakarta Commons Logging",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.oracle.com/javase/7/docs/technotes/guides/logging/",
+      "kind": "link",
+      "label": "Java Logging API",
+      "tag": "a"
+    },
+    {
+      "url": "https://logging.apache.org/log4j/1.2/",
+      "kind": "link",
+      "label": "Log4j",
+      "tag": "a"
+    },
+    {
+      "url": "https://logging.apache.org/log4j/2.x/",
+      "kind": "link",
+      "label": "Log4j2",
+      "tag": "a"
+    },
+    {
+      "url": "https://cwiki.apache.org/confluence/display/BEAM/Java+Tips",
+      "kind": "link",
+      "label": "Java Tips",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/apache/beam/blob/master/examples/java/src/main/java/org/apache/beam/examples/WordCount.java",
+      "kind": "link",
+      "label": "WordCount",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/apache/beam/blob/master/sdks/python/apache_beam/examples/wordcount.py",
+      "kind": "link",
+      "label": "wordcount.py",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/apache/beam/blob/master/sdks/go/examples/wordcount/wordcount.go",
+      "kind": "link",
+      "label": "wordcount.go",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/installing-beam-sdk",
+      "kind": "link",
+      "label": "Apache Beam SDK for Java",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/logging",
+      "kind": "link",
+      "label": "log\nlevels",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/logging/docs/exclusions",
+      "kind": "link",
+      "label": "exclude Dataflow\nlogs",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/filter-logs",
+      "kind": "link",
+      "label": "Control Dataflow log\ningestion",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/logging/docs/routing/overview",
+      "kind": "link",
+      "label": "_Default",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/logging/docs/api/v2/resource-list",
+      "kind": "link",
+      "label": "Monitored resources and\nservices",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/logging/quotas",
+      "kind": "link",
+      "label": "Quotas and limits: Logs retention\nperiods",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/service/dataflow-service-desc",
+      "kind": "link",
+      "label": "Dataflow\nservice",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/pipelines/dataflow-monitoring-intf",
+      "kind": "link",
+      "label": "monitoring interface",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/logs-view.png",
+      "kind": "image",
+      "label": "The Dataflow monitoring interface showing the expanded logs panel.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/logs-panel.png",
+      "kind": "image",
+      "label": "The Dataflow monitoring interface showing the expanded logs panel with options to filter logs.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/logging-step-logs.png",
+      "kind": "image",
+      "label": "The Dataflow monitoring interface showing step-specific logs.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/portable-runner",
+      "kind": "link",
+      "label": "Portable Runner",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.docker.com/",
+      "kind": "link",
+      "label": "docker",
+      "tag": "a"
+    },
+    {
+      "url": "https://kubernetes.io/docs/reference/command-line-tools-reference/kubelet/",
+      "kind": "link",
+      "label": "kubelet",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/gpu/use-nvidia-mps",
+      "kind": "link",
+      "label": "NVIDIA Multi-Process Service (MPS) operations",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/releases/pydoc/current/apache_beam.options.pipeline_options.html",
+      "kind": "link",
+      "label": "WorkerOptions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/resources/locations",
+      "kind": "link",
+      "label": "region",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/managing-jobs",
+      "kind": "link",
+      "label": "BigQuery jobs",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/releases/javadoc/current/org/apache/beam/sdk/io/gcp/bigquery/BigQueryIO.Read.html",
+      "kind": "link",
+      "label": "BigQueryIO.Read",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/releases/javadoc/current/org/apache/beam/sdk/io/gcp/bigquery/BigQueryIO.Write.Method.html",
+      "kind": "link",
+      "label": "FILE_LOADS",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "kind": "link",
+      "label": "billing\ncost",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/locations",
+      "kind": "link",
+      "label": "same\nlocation",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/bq-job-table-load-bq-jobs.png",
+      "kind": "image",
+      "label": "The Load BigQuery Jobs button in the BigQuery jobs information\ntable",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/bq-job-table.png",
+      "kind": "image",
+      "label": "A table showing the BigQuery jobs that were run during the current pipeline\njob execution.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/alpha/bq/jobs/describe",
+      "kind": "link",
+      "label": "bq jobs\ndescribe",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/rest/v2/Job",
+      "kind": "link",
+      "label": "JobStatistics",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/documentation/io/built-in/google-bigquery/",
+      "kind": "link",
+      "label": "BigQueryIO",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/diagnostics-tab.png",
+      "kind": "image",
+      "label": "The Diagnostics tab for a Dataflow job with a Service Error error group.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/diagnostics-error-group-detail.png",
+      "kind": "image",
+      "label": "The error group detail page for a Dataflow Service Error.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/error-reporting/docs/viewing-errors",
+      "kind": "link",
+      "label": "View and filter errors",
+      "tag": "a"
+    },
+    {
+      "url": "https://reload4j.qos.ch/",
+      "kind": "link",
+      "label": "Reload4J",
+      "tag": "a"
+    },
+    {
+      "url": "https://logback.qos.ch/",
+      "kind": "link",
+      "label": "Logback",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/logs-view.png",
+      "kind": "image",
+      "label": "The Dataflow monitoring interface showing the expanded logs panel.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/logs-panel.png",
+      "kind": "image",
+      "label": "The Dataflow monitoring interface showing the expanded logs panel with options to filter logs.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/logging-step-logs.png",
+      "kind": "image",
+      "label": "The Dataflow monitoring interface showing step-specific logs.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/bq-job-table-load-bq-jobs.png",
+      "kind": "image",
+      "label": "The Load BigQuery Jobs button in the BigQuery jobs information\ntable",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/bq-job-table.png",
+      "kind": "image",
+      "label": "A table showing the BigQuery jobs that were run during the current pipeline\njob execution.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/diagnostics-tab.png",
+      "kind": "image",
+      "label": "The Diagnostics tab for a Dataflow job with a Service Error error group.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/diagnostics-error-group-detail.png",
+      "kind": "image",
+      "label": "The error group detail page for a Dataflow Service Error.",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 26598
+}

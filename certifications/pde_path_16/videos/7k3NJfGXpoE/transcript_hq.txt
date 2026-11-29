@@ -1,0 +1,21 @@
+[0.2s] Hi, I'm Federico Patota, a cloud consultant here at Google.
+[3.9s] In this section, we will revisit some concepts on the relationship between Apache Beam
+[8.6s] and Dataflow, and we will see why customers value Dataflow so much.
+[13.0s] Apache Beam is an open-source unified programming model to define both batch
+[17.1s] and streaming processing pipelines. To create a pipeline, you can use the Beam
+[21.3s] SDK of the language of your choice to build a program that defines your data processing pipeline.
+[26.8s] BIM SDKs use the same classes to represent both batch and streaming data sources,
+[32.1s] and the same transforms to operate on that data.
+[35.3s] We will talk more about this in the next course on developing pipelines.
+[39.8s] A pipeline can be run locally on your computer, remotely on a virtual machine in a data center,
+[44.9s] or by using the services of a cloud provider.
+[47.8s] To decide which will be the engine powering your pipeline, you need to specify a runner.
+[52.7s] Each runner has its own configuration and it is associated with a backend service.
+[57.7s] As you might know already, Dataflow is one of the runners available in Apache Beam.
+[62.2s] It is a fully managed data processing service
+[65.0s] with automated provisioning and management of processing resources.
+[69.4s] Dataflow includes resource autoscaling and dynamic work rebalancing
+[73.1s] to maximize resource usage and automatically optimize your pipeline execution.
+[78.2s] It is part of the Google Cloud ecosystem and uses horizontal services like logging and monitoring.
+[84.2s] Dataflow allows you to separate compute and storage resources.
+[87.4s] We will cover this more in detail in another module of this course.

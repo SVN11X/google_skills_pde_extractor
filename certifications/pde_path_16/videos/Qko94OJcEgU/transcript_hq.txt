@@ -1,0 +1,31 @@
+[0.5s] Now, let us check out how to create a FlexTemplate and run the Dataflow job from a FlexTemplate.
+[6.7s] Turning a Dataflow pipeline into a FlexTemplate is easy and straightforward.
+[12.0s] First, create a metadata file indicating the pipeline parameters.
+[16.4s] Next, run the FlexTemplate build gcloud command.
+[20.1s] Let us cover these steps in detail.
+[22.3s] Create a metadata.json file with details like the pipeline name, description, and parameter details.
+[29.5s] You can also specify regexes for any parameters that need to be validated against user-supplied values before the template is launched.
+[39.5s] This fail-fast approach avoids the overhead of launching a job that may potentially fail due to incorrect parameter values.
+[47.6s] The gcloud-dataflow-flex-template-build command can be used to build a flex template.
+[53.0s] In this command, you will provide the paths to store the Docker image and template specification file.
+[58.5s] Refer to the metadata file created in previous step, specify the artifact details such as
+[65.2s] .jar file in this example and entry point for execution.
+[70.0s] Executing this command will package the pipeline artifacts into a Docker image, pushes the
+[75.2s] image into Google container registry, create a template spec file on cloud storage containing
+[81.0s] the image URL and parameter details.
+[84.6s] For detailed instructions, check out our public documentation.
+[88.9s] Flex templates can be launched through several channels like Google Cloud Console, G Cloud,
+[94.1s] Rust API, or Cloud Scheduler.
+[97.4s] To launch a flex template from the Google Cloud Console, select the custom template
+[102.0s] from dataflow template dropdown, enter the cloud storage path referring to a template
+[106.8s] specification file, provide the pipeline options, and run the job.
+[112.1s] To launch a Flex Template from gcloud, use the flex-template run command by referring
+[116.9s] to the template specification file and passing the template parameters as required by the
+[121.8s] pipeline.
+[123.3s] Alternatively, you can also run the template with a REST API request.
+[127.8s] Remember that classic templates and flex templates use different endpoints.
+[133.6s] Flex templates can also be scheduled using the native cloud scheduler.
+[138.2s] In this example, the template has been scheduled to run every 30 minutes.
+[143.9s] This table provides the detailed comparison of classic and flex templates.
+[148.7s] Google recommends using flex templates for any data flow pipeline that you would like
+[153.6s] years

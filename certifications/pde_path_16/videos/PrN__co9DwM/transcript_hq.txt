@@ -1,0 +1,64 @@
+[0.2s] Now that we've gotten the overview of the lifecycle, let's take a look at unit testing in some detail.
+[6.2s] Unit tests are fundamental to all software development, and Beam is no exception.
+[10.8s] We use unit tests in Beam to assert behavior of one small, testable piece of your production pipeline.
+[17.4s] These small portions are usually either individual do-funds or p-transforms.
+[23.4s] These tests should complete quickly, and they should run locally with no dependencies on external systems.
+[30.2s] To get started with unit testing in Beam Java pipelines, we need a few dependencies.
+[35.5s] Beam uses JUnit4 for unit testing, and here you can see an example of the dependency section of a Maven POM for a Beam pipeline.
+[43.9s] In a regular Beam pipeline, the Pipeline object represents your pipeline.
+[49.1s] TestPipeline is a class included in the Beam SDK specifically for testing transforms.
+[53.6s] So when writing tests, use TestPipeline in place of Pipeline, where you would create a pipeline object.
+[60.6s] Unlike Pipeline.create, TestPipeline.create handles setting pipeline options internally.
+[67.6s] PAssert is another class provided as part of Beam that lets you check the output of your transforms.
+[75.1s] Assertions on the contents of a P collection are incorporated into the pipeline.
+[80.1s] These assertions can be checked no matter what kind of pipeline runner is used.
+[84.1s] used. P-Assert becomes part of your pipeline alongside the transforms. P-Assert works on
+[90.4s] both local and production runners. Putting this all together, unit tests help you ensure the
+[97.1s] correct functioning of your pipeline. Your pipeline is made up of due fund subclasses
+[101.8s] and composite transforms, which might combine multiple due funds. Unit tests let you provide
+[107.8s] known input to your due funds and composite transforms, then compare the output of those
+[112.4s] transforms with a verified set of expected outputs. The Apache Beam SDK provides a JUnit
+[118.6s] rule called TestPipeline for unit testing individual transforms like your DoFund subclasses,
+[124.3s] composite transforms like your PTransform subclasses, and entire pipelines. You can use
+[130.6s] TestPipeline on a Beam pipeline runner such as the direct runner or the dataflow runner
+[135.2s] to apply assertions on the contents of PCollection objects using PAssert as shown in the code
+[140.4s] snippet here in this minimal example we instantiate a test pipeline then create a test p collection
+[147.2s] containing some data then we assert that the p collection contains the data we expect in any
+[152.6s] order one thing to keep in mind when you're developing your pipeline is that it's an
+[157.9s] anti-pattern to design your pipeline too much around anonymous subclasses of do fun anonymous
+[164.1s] subclasses make it impossible to test the correctness of the transform without duplicating
+[168.4s] the code in the test which will quickly become a challenge to maintain anonymous classes are
+[173.8s] also not as reusable as named subclasses would be so prefer named subclasses to anonymous ones
+[182.1s] when we compare the right hand code block to the anti-pattern in the left block
+[185.8s] we see that the do funds are now named subclasses in other words rather than putting the do fund
+[191.3s] code in line in our pardue we create an instance of the transform named subclasses are easily
+[198.7s] testable, so we can validate their behavior independently without having to execute the
+[203.5s] entire pipeline. In addition to the functionality of our transforms, we can and should test our
+[209.5s] assumptions about how windowed transforms will behave. Beam provides a create.timestamped method
+[215.0s] which can be used to create timestamped elements in a testing P collection. You can manipulate the
+[221.0s] timestamp directly as we do in this example by adding the window duration to the timestamp of
+[226.0s] the last element. Then, in the right-hand code block, you can see that we apply fixed windows
+[232.0s] of window duration and perform a count on the windowed elements. We can then assert that the
+[237.7s] resulting p-collection contains the windowed calculations we expect. Note that windowing
+[242.8s] takes place in both batch and streaming pipelines. Testing how your windowed transforms behave is
+[248.6s] useful in both types of pipelines. Speaking of streaming pipelines, let's talk about how to test
+[255.1s] TestStream is a testing input that generates an unbounded P collection of elements, advancing the watermark and processing time as elements are emitted.
+[264.1s] After all of the specified elements are emitted, TestStream stops producing output.
+[269.1s] Each call to a TestStream.Builder method will only be reflected in the state of the pipeline after each method before it has completed and no more progress can be made by the pipeline.
+[280.1s] A pipeline runner must ensure that no more progress can be made in the pipeline before
+[284.6s] advancing the state of the test stream.
+[288.2s] For streaming pipeline tests, we'll use TestStream to create a pipeline object that
+[292.5s] enables you to model the effect development timings.
+[295.8s] Let's take a look at what this looks like in code.
+[298.5s] To use TestStream, you first create a TestStream instance.
+[302.8s] Then you add timestamped elements to it.
+[306.2s] You can manipulate the timestamps in the test stream by adjusting the timestamp object
+[311.6s] and manipulate the position of the watermark using an instant object.
+[316.7s] Advancing the watermark to infinity closes all windows so that you can perform your windowed
+[321.6s] calculation and assert on the result.
+[325.8s] Test stream is supported by the direct runner and the data flow runner.
+[329.3s] Use both to carry out your streaming pipeline tests.
+[333.4s] can also test more complex streaming interactions. In this example we're
+[338.1s] asserting on the presence of certain elements in particular panes of a window.
+[342.0s] We also ensure that for all the panes none have less than three elements or
+[346.9s] more than five.

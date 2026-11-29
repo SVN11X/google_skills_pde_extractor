@@ -1,0 +1,203 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Hi, and welcome to the first installment of the serverless",
+      "start": 0.0,
+      "duration": 3.92
+    },
+    {
+      "text": "data processing with Dataflow Series, Dataflow Foundations.",
+      "start": 3.92,
+      "duration": 4.76
+    },
+    {
+      "text": "My name is Moran Nazir, and I'm a product manager with Dataflow.",
+      "start": 8.68,
+      "duration": 4.359999999999999
+    },
+    {
+      "text": "The serverless data processing with Dataflow Core Series",
+      "start": 13.04,
+      "duration": 3.4400000000000013
+    },
+    {
+      "text": "builds on the concepts covered in the data engineering",
+      "start": 16.48,
+      "duration": 2.6799999999999997
+    },
+    {
+      "text": "specialization.",
+      "start": 19.16,
+      "duration": 1.7600000000000016
+    },
+    {
+      "text": "We introduced core Dataflow principles",
+      "start": 20.92,
+      "duration": 2.1999999999999993
+    },
+    {
+      "text": "when exploring how to build batch data pipelines on Google",
+      "start": 23.12,
+      "duration": 2.8000000000000007
+    },
+    {
+      "text": "Cloud.",
+      "start": 25.92,
+      "duration": 1.2799999999999976
+    },
+    {
+      "text": "We also covered streaming basics, concepts",
+      "start": 27.2,
+      "duration": 2.16
+    },
+    {
+      "text": "like windowing, triggers, and watermarks",
+      "start": 29.36,
+      "duration": 2.5600000000000023
+    },
+    {
+      "text": "while learning how to build resilient streaming systems",
+      "start": 31.92,
+      "duration": 2.6000000000000014
+    },
+    {
+      "text": "using Dataflow.",
+      "start": 34.52,
+      "duration": 1.519999999999996
+    },
+    {
+      "text": "This core series expands on those concepts",
+      "start": 36.04,
+      "duration": 1.9600000000000009
+    },
+    {
+      "text": "with three additional courses, Foundations,",
+      "start": 38.0,
+      "duration": 3.280000000000001
+    },
+    {
+      "text": "which will cover the fundamentals of the Apache Beam",
+      "start": 41.28,
+      "duration": 2.4399999999999977
+    },
+    {
+      "text": "and Dataflow model, Developing Pipelines,",
+      "start": 43.72,
+      "duration": 3.0799999999999983
+    },
+    {
+      "text": "which will provide a comprehensive review of the Apache Beam",
+      "start": 46.8,
+      "duration": 2.760000000000005
+    },
+    {
+      "text": "SDK, and Operations, which will equip learners",
+      "start": 49.56,
+      "duration": 3.8399999999999963
+    },
+    {
+      "text": "with the tools to run your Dataflow pipelines",
+      "start": 53.4,
+      "duration": 2.8400000000000034
+    },
+    {
+      "text": "at scale.",
+      "start": 56.24,
+      "duration": 1.3999999999999986
+    },
+    {
+      "text": "In this course, we will do a deep dive on Foundations.",
+      "start": 57.64,
+      "duration": 4.280000000000001
+    },
+    {
+      "text": "Let's review the outline for the Dataflow Foundations course.",
+      "start": 61.92,
+      "duration": 3.5999999999999943
+    },
+    {
+      "text": "First, we will do a quick refresh",
+      "start": 65.52,
+      "duration": 2.1200000000000045
+    },
+    {
+      "text": "on the Apache Beam programming model and Google's Dataflow",
+      "start": 67.64,
+      "duration": 3.5600000000000023
+    },
+    {
+      "text": "managed service.",
+      "start": 71.2,
+      "duration": 1.7999999999999972
+    },
+    {
+      "text": "Next, we will learn about the Beam Portability Framework,",
+      "start": 73.0,
+      "duration": 3.480000000000004
+    },
+    {
+      "text": "which allows users to write pipelines",
+      "start": 76.48,
+      "duration": 2.280000000000001
+    },
+    {
+      "text": "in their preferred programming language",
+      "start": 78.76,
+      "duration": 2.039999999999992
+    },
+    {
+      "text": "and run on their desired execution engine.",
+      "start": 80.8,
+      "duration": 2.960000000000008
+    },
+    {
+      "text": "In the next module, we will learn about Dataflow's premium",
+      "start": 83.76,
+      "duration": 3.0
+    },
+    {
+      "text": "back ends that separate compute and storage",
+      "start": 86.76,
+      "duration": 2.559999999999988
+    },
+    {
+      "text": "for maximum performance.",
+      "start": 89.32,
+      "duration": 2.0800000000000125
+    },
+    {
+      "text": "We will then explore how IAM, quotas, and permissions",
+      "start": 91.4,
+      "duration": 3.839999999999989
+    },
+    {
+      "text": "work together to enable Dataflow pipelines.",
+      "start": 95.24,
+      "duration": 3.240000000000009
+    },
+    {
+      "text": "Finally, we will review the main security features that",
+      "start": 98.48,
+      "duration": 2.9200000000000017
+    },
+    {
+      "text": "are available with Dataflow and how to implement them.",
+      "start": 101.4,
+      "duration": 3.3999999999999915
+    },
+    {
+      "text": "To conclude, we will summarize the main concepts covered",
+      "start": 104.8,
+      "duration": 3.4000000000000057
+    },
+    {
+      "text": "in the Foundations course.",
+      "start": 108.2,
+      "duration": 1.1599999999999966
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

@@ -1,0 +1,119 @@
+{
+  "language": "en",
+  "language_probability": 0.9999421834945679,
+  "segments": [
+    {
+      "text": "Now let's talk about the error reporting page.",
+      "start": 0.21,
+      "duration": 2.56,
+      "avg_logprob": -0.1262,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "In the last module, we showed the different types of tabs available in the Logs pane.",
+      "start": 3.45,
+      "duration": 3.82,
+      "avg_logprob": -0.1262,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "One of them was the Diagnostic tab, which shows you a list of frequently occurring errors for your job.",
+      "start": 7.81,
+      "duration": 5.3,
+      "avg_logprob": -0.1262,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "Pressing on the error takes you to the error reporting page.",
+      "start": 13.91,
+      "duration": 2.5,
+      "avg_logprob": -0.1262,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "Error reporting aggregates and displays errors produced in your running cloud services.",
+      "start": 17.17,
+      "duration": 4.08,
+      "avg_logprob": -0.1262,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "For Dataflow, error reporting shows you your most frequent or new errors that occur across all the Dataflow pipelines in your project.",
+      "start": 21.91,
+      "duration": 7.26,
+      "avg_logprob": -0.1262,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "you can see how many times the error occurred across a specific time frame by",
+      "start": 29.17,
+      "duration": 4.62,
+      "avg_logprob": -0.0845,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "pressing on the different time ranges on the top right. You can view the jobs",
+      "start": 33.79,
+      "duration": 4.0,
+      "avg_logprob": -0.0845,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "where the error occurred. We can see the error occurred in a couple of Dataflow",
+      "start": 37.79,
+      "duration": 4.22,
+      "avg_logprob": -0.0845,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "jobs that I ran. If we scroll down, we can see the full stack trace for the error.",
+      "start": 42.01,
+      "duration": 5.46,
+      "avg_logprob": -0.0845,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "If your company has an issue tracker, you can link this error reporting page to it",
+      "start": 47.47,
+      "duration": 5.34,
+      "avg_logprob": -0.0845,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "by pasting your issue tracker link here. Once you've seen an error and have it",
+      "start": 52.81,
+      "duration": 5.1,
+      "avg_logprob": -0.0845,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "handled. You can change its status from open to either acknowledged, resolved, or muted.",
+      "start": 57.91,
+      "duration": 5.04,
+      "avg_logprob": -0.1573,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "This is the end of this module. You should now be able to use",
+      "start": 64.79,
+      "duration": 3.6,
+      "avg_logprob": -0.1573,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "the data flow logs and diagnostic widgets to troubleshoot pipeline issues.",
+      "start": 68.39,
+      "duration": 5.12,
+      "avg_logprob": -0.1573,
+      "no_speech_prob": 0.0014
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

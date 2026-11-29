@@ -1,0 +1,476 @@
+{
+  "url": "https://www.skills.google/paths/16/course_templates/53",
+  "title": "Build Batch Data Pipelines on Google Cloud",
+  "description": "&lt;p&gt;In this intermediate course, you will learn to design, build, and optimize robust batch data pipelines on Google Cloud. Moving beyond fundamental data handling, you will explore large-scale data transformations and efficient workflow orchestration, essential for timely business intelligence and critical reporting.&lt;/p&gt;\n&lt;p&gt;&lt;/p&gt;\n&lt;p&gt;Get hands-on practice using Dataflow for Apache Beam and Serverless for Apache Spark (Dataproc Serverless) for implementation, and tackle crucial considerations for data quality, monitoring, and alerting to ensure pipeline reliability and operational excellence. A basic knowledge of data warehousing, ETL/ELT, SQL, Python, and Google Cloud concepts is recommended.&lt;/p&gt;",
+  "extracted_at": "2026-11-04T01:07:36+00:00",
+  "activities": [
+    {
+      "title": "Batch data pipelines and their use cases",
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592791",
+      "description": "",
+      "is_locked": false,
+      "id": "592791"
+    },
+    {
+      "title": "Processing and common challenges",
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592792",
+      "description": "",
+      "is_locked": false,
+      "id": "592792"
+    },
+    {
+      "title": "Module 1 Quiz: When to choose batch data pipelines",
+      "url": "https://www.skills.google/paths/16/course_templates/53/quizzes/592793",
+      "description": "",
+      "is_locked": false,
+      "id": "592793"
+    },
+    {
+      "title": "Design batch pipelines",
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592794",
+      "description": "",
+      "is_locked": false,
+      "id": "592794"
+    },
+    {
+      "title": "Large scale data transformations",
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592795",
+      "description": "",
+      "is_locked": false,
+      "id": "592795"
+    },
+    {
+      "title": "Dataflow and Serverless for Apache Spark",
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592796",
+      "description": "",
+      "is_locked": false,
+      "id": "592796"
+    },
+    {
+      "title": "Module 2 Quiz: Design and transformations",
+      "url": "https://www.skills.google/paths/16/course_templates/53/quizzes/592797",
+      "description": "",
+      "is_locked": false,
+      "id": "592797"
+    },
+    {
+      "title": "Data connections and orchestration",
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592798",
+      "description": "",
+      "is_locked": false,
+      "id": "592798"
+    },
+    {
+      "title": "Execute an Apache Spark pipeline",
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592799",
+      "description": "",
+      "is_locked": false,
+      "id": "592799"
+    },
+    {
+      "title": "Optimize batch pipeline performance",
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592800",
+      "description": "",
+      "is_locked": false,
+      "id": "592800"
+    },
+    {
+      "title": "Use Serverless for Apache Spark to Load BigQuery",
+      "url": "https://www.skills.google/paths/16/course_templates/53/labs/592801",
+      "description": "This hands-on lab shows you how to use Serverless for Apache Spark templates to load BigQuery.",
+      "is_locked": false,
+      "id": "592801"
+    },
+    {
+      "title": "Build a Simple Batch Pipeline with Dataflow Job Builder UI",
+      "url": "https://www.skills.google/paths/16/course_templates/53/labs/592802",
+      "description": "Build a batch data pipeline using Dataflow job builder UI.",
+      "is_locked": false,
+      "id": "592802"
+    },
+    {
+      "title": "Batch data validation and cleansing",
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592803",
+      "description": "",
+      "is_locked": false,
+      "id": "592803"
+    },
+    {
+      "title": "Log and analyze errors",
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592804",
+      "description": "",
+      "is_locked": false,
+      "id": "592804"
+    },
+    {
+      "title": "Schema evolution for batch pipelines",
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592805",
+      "description": "",
+      "is_locked": false,
+      "id": "592805"
+    },
+    {
+      "title": "Module 3 Quiz: Data validation and schema evolution",
+      "url": "https://www.skills.google/paths/16/course_templates/53/quizzes/592806",
+      "description": "",
+      "is_locked": false,
+      "id": "592806"
+    },
+    {
+      "title": "Data integrity and duplication",
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592807",
+      "description": "",
+      "is_locked": false,
+      "id": "592807"
+    },
+    {
+      "title": "Deduplication with Serverless for Apache Spark",
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592808",
+      "description": "",
+      "is_locked": false,
+      "id": "592808"
+    },
+    {
+      "title": "Deduplication with Dataflow",
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592809",
+      "description": "",
+      "is_locked": false,
+      "id": "592809"
+    },
+    {
+      "title": "Validate Data Quality for a Batch Data Pipeline using Serverless for Apache Spark",
+      "url": "https://www.skills.google/paths/16/course_templates/53/labs/592810",
+      "description": "In this hands-on lab, you will use assess and validate data quality in a batch data pipeline, using Serverless for Apache Spark.",
+      "is_locked": false,
+      "id": "592810"
+    },
+    {
+      "title": "Orchestration for batch processing",
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592811",
+      "description": "",
+      "is_locked": false,
+      "id": "592811"
+    },
+    {
+      "title": "Cloud Composer",
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592812",
+      "description": "",
+      "is_locked": false,
+      "id": "592812"
+    },
+    {
+      "title": "Module 4 Quiz: Orchestrations and DAGs",
+      "url": "https://www.skills.google/paths/16/course_templates/53/quizzes/592813",
+      "description": "",
+      "is_locked": false,
+      "id": "592813"
+    },
+    {
+      "title": "Unified observability",
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592814",
+      "description": "",
+      "is_locked": false,
+      "id": "592814"
+    },
+    {
+      "title": "Alerts and troubleshooting",
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592815",
+      "description": "",
+      "is_locked": false,
+      "id": "592815"
+    },
+    {
+      "title": "Module 4 Quiz: Observability",
+      "url": "https://www.skills.google/paths/16/course_templates/53/quizzes/592816",
+      "description": "",
+      "is_locked": false,
+      "id": "592816"
+    },
+    {
+      "title": "Visual pipeline management",
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592817",
+      "description": "",
+      "is_locked": false,
+      "id": "592817"
+    },
+    {
+      "title": "Building Batch Pipelines in Cloud Data Fusion",
+      "url": "https://www.skills.google/paths/16/course_templates/53/labs/592818",
+      "description": "This lab will teach you how to use the Pipeline Studio in Cloud Data Fusion to build an ETL pipeline. Pipeline Studio exposes the building blocks and built-in plugins for you to build your batch pipeline, one node at a time. You will also use the Wrangler plugin to build and apply transformations to your data that goes through the pipeline.",
+      "is_locked": false,
+      "id": "592818"
+    },
+    {
+      "title": "Congratulations: Course summary",
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592819",
+      "description": "",
+      "is_locked": false,
+      "id": "592819"
+    },
+    {
+      "title": "",
+      "url": "https://www.skills.google/paths/16/course_templates/53/enroll",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://cdn.qwiklabs.com/assets/courses/shapes-activities-chip-7672170a090f2a4d334f3d0d47468e520e8534c7.svg",
+      "kind": "image",
+      "label": "Course Path Icon",
+      "tag": "img"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/assets/courses/shapes-activities-5b6ad5d706a5803056d637d8cbe25cdd6f33fa88.svg",
+      "kind": "image",
+      "label": "Course Path Shape",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/53/enroll",
+      "kind": "link",
+      "label": "Start",
+      "tag": "ql-button"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592791",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592792",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/53/quizzes/592793",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592794",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592795",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592796",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/53/quizzes/592797",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592798",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592799",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592800",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/53/labs/592801",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/53/labs/592802",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592803",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592804",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592805",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/53/quizzes/592806",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592807",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592808",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592809",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/53/labs/592810",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592811",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592812",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/53/quizzes/592813",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592814",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592815",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/53/quizzes/592816",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592817",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/53/labs/592818",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592819",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/lesson-activity-shape-chip_050825e3771494686db1e8326ac8b9ca94edabc89f440f2805e9b6ad52436924.svg",
+      "kind": "image",
+      "label": "html_bundle icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/check-activity-shape-chip_eae0844309819f43f41843b9b1de510916323b96d254a03b7b11e2d52e9f5116.svg",
+      "kind": "image",
+      "label": "quiz icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/lab-activity-shape-chip_6497bf2298bff35931b545cbd8eb1c38f584c64ca69c06f8a94b4fa1ad0b7ffe.svg",
+      "kind": "image",
+      "label": "lab icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cloud.google.com/learn",
+      "kind": "structured-link",
+      "label": "",
+      "tag": "json"
+    },
+    {
+      "url": "https://www.skills.google/",
+      "kind": "structured-link",
+      "label": "",
+      "tag": "json"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cdn.qwiklabs.com/assets/courses/shapes-activities-chip-7672170a090f2a4d334f3d0d47468e520e8534c7.svg",
+      "kind": "image",
+      "label": "Course Path Icon",
+      "tag": "img"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/assets/courses/shapes-activities-5b6ad5d706a5803056d637d8cbe25cdd6f33fa88.svg",
+      "kind": "image",
+      "label": "Course Path Shape",
+      "tag": "img"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/lesson-activity-shape-chip_050825e3771494686db1e8326ac8b9ca94edabc89f440f2805e9b6ad52436924.svg",
+      "kind": "image",
+      "label": "html_bundle icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/check-activity-shape-chip_eae0844309819f43f41843b9b1de510916323b96d254a03b7b11e2d52e9f5116.svg",
+      "kind": "image",
+      "label": "quiz icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/lab-activity-shape-chip_6497bf2298bff35931b545cbd8eb1c38f584c64ca69c06f8a94b4fa1ad0b7ffe.svg",
+      "kind": "image",
+      "label": "lab icon",
+      "tag": "shadow-dom"
+    }
+  ],
+  "videos": [],
+  "text_length": 815
+}

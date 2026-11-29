@@ -1,0 +1,49 @@
+[0.0s] One of the main features of Apache Bean is the richness of possibilities that you can implement
+[5.4s] in a Pardue and a Do function. Pardue seems like a simple map or filter, but it is actually a very
+[13.4s] powerful and versatile transform. We will not always need all this power and versatility.
+[19.8s] Bean offers some convenient versions of Pardue transforms for these situations. If you need to
+[26.4s] To filter or just map or flat map the elements of a pCollection or add keys or extract keys
+[32.2s] or values, you can use this higher level, more convenient transforms.
+[37.7s] Just don't forget that do functions offer you very powerful possibilities.
+[43.9s] Let's see those more in detail.
+[47.0s] Elements in a pCollection are processing bundles.
+[50.3s] The division of the collection into bundles is arbitrary and selected by the runner.
+[55.7s] This allows the runner to choose an appropriate middle ground between persisting results after
+[61.7s] every element and having to retry everything if there is a failure.
+[67.3s] For example, a streaming runner may prefer to process and commit small bundles, and a
+[73.2s] batch runner may prefer to process larger bundles.
+[77.2s] When processing key and values, a single bundle may contain several different keys.
+[83.1s] A do function has several methods that can be overridden to control how your code interacts
+[89.9s] with each data bundle. The main method is process, where each one of the elements is transformed.
+[97.7s] But there are other methods that are called at different moments during the life cycle
+[101.8s] of your do function. These methods enable you to control how the data bundles are processed
+[109.3s] in your do function. In combination with side inputs and side outputs,
+[114.2s] this opens a myriad of possibilities for writing your do functions.
+[118.8s] Let's see how these methods work.
+[121.9s] When a worker starts, it creates an instance of your do function.
+[126.0s] Right after creating that instance, it calls the setup method.
+[132.2s] This method is only called once per worker.
+[135.2s] This is a good place to start objects such as database connections, network connections,
+[140.7s] or any other kind of helper process that will be used with all the data bundles.
+[146.4s] Every time your do function receives a new data bundle, the runner
+[150.0s] calls the startBundle method of your do function.
+[153.9s] This is a good place to start tracking your data bundle if you need to,
+[158.0s] for instance for instance variables or metrics purposes.
+[162.5s] After startBundle, for every element, the runner will call the process method of your do function.
+[168.4s] This is where the transform takes place. For that transform, your process method may read
+[173.5s] state objects or receive side inputs. From the process method, you can also update the state,
+[179.8s] and this will be shown in the state and timer sections later in this course.
+[184.2s] If you define timers, these may be called more than once per bundle,
+[189.4s] depending on the value of the timer. The state and timer sections cover this in more detail too.
+[195.7s] Once the do function transforms the last element of the bundle, the runner calls the method
+[202.0s] finishBundle. This method is a good place to do batch calls, for instance if you are updating
+[208.9s] an external system if your do function is async. Finally, when all the data bundles are processed
+[215.8s] and the worker is not needed anymore, the runner calls the teardown method.
+[221.2s] If you started any connection in your setup method,
+[224.3s] this is the method where you should close those connections.
+[228.3s] Beware when mutating state in your do function. As a generic rule,
+[233.0s] always mutate state using state variables rather than class members.
+[238.0s] The runner may recycle your do function or process the same bundle in different workers for
+[242.8s] redundancy. Do not mutate external states from your process method and ensure that any state
+[249.0s] variable is clear in the stored bundle method, otherwise they could contain states from a previous
+[254.8s] bundle. And remember, a bundle may contain several keys, so store state in maps based on that key.

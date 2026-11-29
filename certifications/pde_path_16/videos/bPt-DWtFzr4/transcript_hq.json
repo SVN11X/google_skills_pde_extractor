@@ -1,0 +1,399 @@
+{
+  "language": "en",
+  "language_probability": 0.9990178346633911,
+  "segments": [
+    {
+      "text": "In this final section, we will look at different high availability configurations for your data flow pipelines.",
+      "start": 0.21,
+      "duration": 6.0,
+      "avg_logprob": -0.0942,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "This section only applies to streaming pipelines.",
+      "start": 6.21,
+      "duration": 3.0,
+      "avg_logprob": -0.0942,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "High availability is a hard requirement for some use cases.",
+      "start": 9.21,
+      "duration": 4.0,
+      "avg_logprob": -0.0942,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "If you are processing financial transactions or identifying cybersecurity threats in an event stream,",
+      "start": 13.21,
+      "duration": 6.0,
+      "avg_logprob": -0.0942,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "there are very real external risks if your pipeline goes down.",
+      "start": 19.21,
+      "duration": 4.0,
+      "avg_logprob": -0.0942,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "Your specific needs should be assessed when considering how to implement a highly available architecture of your own.",
+      "start": 23.21,
+      "duration": 6.0,
+      "avg_logprob": -0.0942,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "when considering high availability you need to take three factors into considerations first",
+      "start": 29.21,
+      "duration": 6.16,
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "downtime how much downtime can your application tolerate without breaking business continuity",
+      "start": 35.37,
+      "duration": 6.08,
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "many organizations define recovery time objectives or rtos to articulate these upper levels",
+      "start": 41.45,
+      "duration": 5.28,
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "second data loss how much of your data can your application afford to lose in the event of an",
+      "start": 47.37,
+      "duration": 5.68,
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "outage et managers will often use the term recovery point objectives or rpos to describe",
+      "start": 53.05,
+      "duration": 5.68,
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "this requirement third cost running in a highly available configuration doesn't come for free",
+      "start": 58.73,
+      "duration": 6.88,
+      "avg_logprob": -0.0474,
+      "no_speech_prob": 0.0072
+    },
+    {
+      "text": "and it is important to consider how much your business is willing to pay to ensure that their",
+      "start": 65.61,
+      "duration": 4.96,
+      "avg_logprob": -0.0474,
+      "no_speech_prob": 0.0072
+    },
+    {
+      "text": "data pipelines reach sufficient reliability standards now that we've discussed the",
+      "start": 70.57,
+      "duration": 4.56,
+      "avg_logprob": -0.0474,
+      "no_speech_prob": 0.0072
+    },
+    {
+      "text": "consideration let's look at a couple of possible configurations on dataflow you can choose to make",
+      "start": 75.13,
+      "duration": 6.56,
+      "avg_logprob": -0.0474,
+      "no_speech_prob": 0.0072
+    },
+    {
+      "text": "redundant sources that are available in multiple regions in this example architecture you can",
+      "start": 81.69,
+      "duration": 5.52,
+      "avg_logprob": -0.0474,
+      "no_speech_prob": 0.0072
+    },
+    {
+      "text": "maintain two independent subscriptions in two different regions that are reading from the same",
+      "start": 87.21,
+      "duration": 4.64,
+      "avg_logprob": -0.0577,
+      "no_speech_prob": 0.0091
+    },
+    {
+      "text": "topic. If a regional outage occurs, you can start a replacement pipeline in the second region and",
+      "start": 91.85,
+      "duration": 6.08,
+      "avg_logprob": -0.0577,
+      "no_speech_prob": 0.0091
+    },
+    {
+      "text": "have the pipeline consume data from the backup subscription. If a region goes offline, you can",
+      "start": 97.93,
+      "duration": 5.84,
+      "avg_logprob": -0.0577,
+      "no_speech_prob": 0.0091
+    },
+    {
+      "text": "start a new pipeline in a different region immediately to continue processing. Your",
+      "start": 103.77,
+      "duration": 5.12,
+      "avg_logprob": -0.0577,
+      "no_speech_prob": 0.0091
+    },
+    {
+      "text": "application might drop data in the process as the intermediate data in the original pipeline will be",
+      "start": 108.89,
+      "duration": 4.8,
+      "avg_logprob": -0.0577,
+      "no_speech_prob": 0.0091
+    },
+    {
+      "text": "dropped. However, you can replay the backup subscription to an appropriate time to keep",
+      "start": 113.69,
+      "duration": 5.04,
+      "avg_logprob": -0.0986,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "data loss at a minimum if you are coordinating PubSub snapshots between the two subscriptions.",
+      "start": 118.73,
+      "duration": 4.72,
+      "avg_logprob": -0.0986,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "Using a multi-regional sync can also ensure that your new pipeline will be able to write",
+      "start": 124.65,
+      "duration": 4.32,
+      "avg_logprob": -0.0986,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "to the sync without degraded latency. Downframe applications must know how to switch to the",
+      "start": 128.97,
+      "duration": 5.52,
+      "avg_logprob": -0.0986,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "running pipeline's output. Since only the source data is duplicated, it is more cost-efficient",
+      "start": 134.49,
+      "duration": 5.6,
+      "avg_logprob": -0.0986,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "than other alternative high-availability configurations.",
+      "start": 140.09,
+      "duration": 2.8,
+      "avg_logprob": -0.1247,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "If your application cannot tolerate data loss,",
+      "start": 144.01,
+      "duration": 3.12,
+      "avg_logprob": -0.1247,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "run duplicate pipelines in parallel in two different regions.",
+      "start": 147.13,
+      "duration": 3.12,
+      "avg_logprob": -0.1247,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "Your pipelines will consume the same data from two different subscriptions,",
+      "start": 150.89,
+      "duration": 3.84,
+      "avg_logprob": -0.1247,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "process data using workers in different regions,",
+      "start": 154.73,
+      "duration": 2.8,
+      "avg_logprob": -0.1247,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "and write to multi-regional sinks in each location.",
+      "start": 157.53,
+      "duration": 2.72,
+      "avg_logprob": -0.1247,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "This architecture provides geographical redundancy and fault tolerance.",
+      "start": 161.05,
+      "duration": 4.0,
+      "avg_logprob": -0.1247,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "We have already discussed how PubSub's global architecture",
+      "start": 165.69,
+      "duration": 3.2,
+      "avg_logprob": -0.1247,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "makes setting up redundant subscriptions in different regions really easy.",
+      "start": 168.89,
+      "duration": 3.84,
+      "avg_logprob": -0.1179,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "Dataflow workers can only work in one zone per job.",
+      "start": 173.85,
+      "duration": 3.44,
+      "avg_logprob": -0.1179,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "By running parallel pipelines in separate Google Cloud regions,",
+      "start": 177.29,
+      "duration": 2.96,
+      "avg_logprob": -0.1179,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "you can isolate your jobs from failures that affect a single region.",
+      "start": 180.25,
+      "duration": 3.44,
+      "avg_logprob": -0.1179,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "Using multi-regional storage locations for your data sinks is not a requirement,",
+      "start": 184.57,
+      "duration": 4.32,
+      "avg_logprob": -0.1179,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "but provides you one extra degree of fault tolerance.",
+      "start": 188.89,
+      "duration": 2.88,
+      "avg_logprob": -0.1179,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "Applications that read from the processed datasets",
+      "start": 192.73,
+      "duration": 2.48,
+      "avg_logprob": -0.1179,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "must have a way to switch to the running pipeline's output.",
+      "start": 195.21,
+      "duration": 2.72,
+      "avg_logprob": -0.1179,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "In the example above, we are running pipelines in two different continents, America and Europe.",
+      "start": 198.89,
+      "duration": 6.0,
+      "avg_logprob": -0.1667,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "However, this would be the approach if you were running on the same continent but in different regions.",
+      "start": 204.89,
+      "duration": 5.52,
+      "avg_logprob": -0.1667,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "For example, running redundant pipelines in US Central 1 and US East 1.",
+      "start": 210.41,
+      "duration": 5.04,
+      "avg_logprob": -0.1667,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "This architecture basically offers you zero downtime, given you will have multiple instances of your pipeline running.",
+      "start": 215.45,
+      "duration": 7.2,
+      "avg_logprob": -0.1667,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "Similarly, as your data is being processed in multiple regions, data loss is extremely unlikely.",
+      "start": 222.65,
+      "duration": 6.16,
+      "avg_logprob": -0.1667,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "However, since you are duplicating resources",
+      "start": 228.89,
+      "duration": 2.56,
+      "avg_logprob": -0.1959,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "across the entire stack,",
+      "start": 231.45,
+      "duration": 1.52,
+      "avg_logprob": -0.1959,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "this approach is the most expensive",
+      "start": 232.97,
+      "duration": 1.8,
+      "avg_logprob": -0.1959,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "high availability configuration.",
+      "start": 234.77,
+      "duration": 1.84,
+      "avg_logprob": -0.1959,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "This is the end of this module.",
+      "start": 237.99,
+      "duration": 2.3,
+      "avg_logprob": -0.1959,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "You should now be able to take snapshots",
+      "start": 240.29,
+      "duration": 1.76,
+      "avg_logprob": -0.1959,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "of your data flow pipeline",
+      "start": 242.05,
+      "duration": 1.1,
+      "avg_logprob": -0.1959,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "for disaster recovery requirements.",
+      "start": 243.15,
+      "duration": 2.34,
+      "avg_logprob": -0.1959,
+      "no_speech_prob": 0.0002
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

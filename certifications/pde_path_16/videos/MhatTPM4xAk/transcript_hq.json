@@ -1,0 +1,126 @@
+{
+  "language": "en",
+  "language_probability": 0.9997591376304626,
+  "segments": [
+    {
+      "text": "Event Arc enables the creation of a unified, event-driven architecture for loosely coupled services.",
+      "start": 0.56,
+      "duration": 6.76,
+      "avg_logprob": -0.1574,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "Event Arc connects various event sources, including Google Cloud Services, third-party systems, and custom events via PubSub,",
+      "start": 9.49,
+      "duration": 7.68,
+      "avg_logprob": -0.1574,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "to a range of event targets like Cloud Run functions and more.",
+      "start": 17.49,
+      "duration": 3.62,
+      "avg_logprob": -0.1574,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "By using a standardized cloud event message format, Event Arc simplifies the integration of diverse systems",
+      "start": 21.79,
+      "duration": 6.34,
+      "avg_logprob": -0.1574,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "and facilitates the development of responsive, scalable applications.",
+      "start": 28.13,
+      "duration": 3.92,
+      "avg_logprob": -0.1376,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "EventArc enables deep monitoring of logging and other events which occur less frequently on Google Cloud.",
+      "start": 34.5,
+      "duration": 6.28,
+      "avg_logprob": -0.1376,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "In the example code, EventArc is used to trigger actions in response to data insertion events in BigQuery.",
+      "start": 41.24,
+      "duration": 6.18,
+      "avg_logprob": -0.1376,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "When an insert operation occurs in a BigQuery table, it generates a Cloud Audit Log event.",
+      "start": 48.06,
+      "duration": 5.52,
+      "avg_logprob": -0.1376,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "EventArc can capture this event and initiate various actions,",
+      "start": 54.3,
+      "duration": 3.58,
+      "avg_logprob": -0.1376,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "such as rebuilding a dashboard, retraining an ML model, or executing any other custom action",
+      "start": 57.88,
+      "duration": 5.98,
+      "avg_logprob": -0.0595,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "based on the specific requirements. In summary, there are various Google Cloud data-related",
+      "start": 63.86,
+      "duration": 7.07,
+      "avg_logprob": -0.0595,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "automation options. Cloud Scheduler and Managed Airflow are suitable for scheduled or manual",
+      "start": 70.93,
+      "duration": 5.46,
+      "avg_logprob": -0.0595,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "triggers, while Cloud Run Functions and EventArc are event-driven. Cloud Scheduler offers low",
+      "start": 76.39,
+      "duration": 6.1,
+      "avg_logprob": -0.0595,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "coding effort with YAML, and Managed Airflow requires medium effort with Python. Cloud Run",
+      "start": 82.49,
+      "duration": 5.66,
+      "avg_logprob": -0.0595,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "functions support multiple languages, while Event Arc is language agnostic.",
+      "start": 88.15,
+      "duration": 3.92,
+      "avg_logprob": -0.2894,
+      "no_speech_prob": 0.0076
+    },
+    {
+      "text": "As a final note, all options except Managed Airflow are serverless.",
+      "start": 92.71,
+      "duration": 4.4,
+      "avg_logprob": -0.2894,
+      "no_speech_prob": 0.0076
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

@@ -1,0 +1,20 @@
+[1.9s] DataPrep by Trifacta simplifies data transformation by offering a serverless, no-code solution.
+[9.0s] It connects to various data sources, provides pre-built transformation functions, and allows users to chain these functions together into recipes.
+[19.1s] The resulting transformation flows can be executed seamlessly with Dataflow, while also providing capabilities for scheduling and monitoring.
+[27.3s] Data Prep provides a visual interface where you can see the impact of your data transformations
+[34.0s] before applying them.
+[35.7s] It also offers intelligent suggestions to help you refine your data cleaning and preparation
+[40.6s] process, like extracting specific values or replacing patterns within your data.
+[47.4s] Cloud Data Fusion is a user-friendly, GUI-based tool designed for enterprise data integration.
+[54.3s] Cloud Data Fusion seamlessly connects to various data sources, both on-premises and in the
+[59.8s] cloud.
+[61.1s] You can build data pipelines without coding using its drag-and-drop interface and pre-built
+[66.3s] transformations.
+[68.1s] The platform is extensible, allowing for custom plugins, and it executes on powerful Hadoop
+[73.9s] Spark clusters for efficient processing.
+[78.0s] Cloud Data Fusion Studio easily allows the creation of data pipelines with visual tools.
+[84.0s] The example pipeline shows two SAP tables being used as data sources.
+[89.1s] The two tables are joined together and then one outbound leg is written to a cloud storage
+[94.2s] bucket.
+[95.2s] The other leg undergoes an addDatetime transformation and is outputted to BigQuery.
+[100.1s] The pipeline also highlights the ability to preview data at different stages.

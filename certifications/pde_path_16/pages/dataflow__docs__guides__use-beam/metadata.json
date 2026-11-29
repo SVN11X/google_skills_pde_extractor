@@ -1,0 +1,234 @@
+{
+  "url": "https://cloud.google.com/dataflow/docs/guides/use-beam",
+  "title": "Use Apache Beam to build pipelines Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "",
+  "extracted_at": "2026-11-04T13:25:50+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/installing-beam-sdk",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/create-pipeline-java",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/create-pipeline-python",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/create-pipeline-go",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/plan-pipelines",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/concepts/streaming-pipelines",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/deploying-a-pipeline",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/monitoring-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "kind": "link",
+      "label": "Cloud Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/overview",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/",
+      "kind": "link",
+      "label": "Apache Beam",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/installing-beam-sdk",
+      "kind": "link",
+      "label": "Install or update the Apache Beam SDK",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/create-pipeline-java",
+      "kind": "link",
+      "label": "Create a Java pipeline",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/create-pipeline-python",
+      "kind": "link",
+      "label": "Create a Python pipeline",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/create-pipeline-go",
+      "kind": "link",
+      "label": "Create a Go pipeline",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/documentation/programming-guide/",
+      "kind": "link",
+      "label": "Apache Beam programming guide",
+      "tag": "a"
+    },
+    {
+      "url": "https://tour.beam.apache.org/",
+      "kind": "link",
+      "label": "Tour of Apache Beam",
+      "tag": "a"
+    },
+    {
+      "url": "https://play.beam.apache.org/",
+      "kind": "link",
+      "label": "Apache Beam playground",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/documentation/pipelines/create-your-pipeline/",
+      "kind": "link",
+      "label": "Create your pipeline",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/plan-pipelines",
+      "kind": "link",
+      "label": "Develop and test pipelines",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/concepts/streaming-pipelines",
+      "kind": "link",
+      "label": "Streaming pipelines",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/apache/beam/blob/master/examples/java/src/main/java/org/apache/beam/examples/complete/StreamingWordExtract.java",
+      "kind": "link",
+      "label": "Streaming word extraction",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/apache/beam/blob/master/sdks/python/apache_beam/examples/streaming_wordcount.py",
+      "kind": "link",
+      "label": "Streaming word count",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/apache/beam/blob/master/sdks/go/examples/streaming_wordcap/wordcap.go",
+      "kind": "link",
+      "label": "streaming_wordcap",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/deploying-a-pipeline",
+      "kind": "link",
+      "label": "Deploy Dataflow pipelines",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/monitoring-overview",
+      "kind": "link",
+      "label": "Use the Dataflow job monitoring interface",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "text_length": 2741
+}

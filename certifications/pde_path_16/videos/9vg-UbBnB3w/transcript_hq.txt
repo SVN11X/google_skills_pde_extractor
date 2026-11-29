@@ -1,0 +1,83 @@
+[0.6s] In this video we will look at disaster recovery methods with Dataflow.
+[4.8s] These methods only apply to streaming pipelines.
+[8.0s] Data is your most prized asset, which is why it is essential to have a disaster recovery
+[13.1s] strategy in place for your production systems. One way is to take snapshots of your data source.
+[19.1s] This capability is supported in many popular relational databases and data warehouses,
+[23.8s] but what if you are using a messaging application? PubSub offers this capability.
+[29.4s] You can implement a disaster recovery strategies with two features,
+[33.4s] PubSub Snapshots, which allows you to capture the message acknowledgement state of a subscription,
+[38.8s] and PubSub SIG, which allows you to alter the acknowledgement state of messages in bulk.
+[44.6s] If you are using this strategy, you will have to reprocess messages in the event of a pipeline
+[49.7s] failure. This means you will have to consider how to reconcile this in your data sync and
+[55.1s] duplicate some records that have been written twice. Let's go over what we need to do to use
+[60.7s] PubSub Snapshot to support our disaster recovery requirements. First, you should take snapshots of
+[67.0s] the PubSub subscription. To do this, you can use the command line interface, CLI in short,
+[72.6s] or the cloud console. After your PubSub snapshot has been created, you can stop and drain your
+[78.9s] dataflow pipeline. You can do this using the command line interface or in the job details
+[84.1s] page of the Dataflow UI. Once your pipeline has stopped processing messages, you can use
+[89.7s] PubSub's SIG functionality to revert the acknowledgement of messages in your subscription.
+[95.2s] Again, you can achieve this using the command line tool. Finally, you are ready to resubmit
+[100.6s] your pipeline. You can launch your pipeline using any of the ways that you use to deploy
+[105.3s] your Dataflow job, either directly from the development environment or by using the command
+[110.6s] line tool to launch a template. The example on this slide shows a sample command for a templated
+[116.2s] job that has been launched with the command line interface. An important caveat to consider is that
+[121.8s] PubSub messages have a maximum data retention of seven days. This means that after seven days,
+[127.9s] a PubSub snapshot no longer has any use for your stream processing. If you choose to use PubSub
+[133.5s] snapshots for your disaster recovery, we recommend that you take snapshots weekly, at a minimum,
+[139.0s] to ensure that you do not lose any data in the event of a pipeline failure.
+[144.2s] Using PubSub Snapshots in conjunction with SIG is a good starting point.
+[148.7s] But when you are using PubSub and Dataflow for your streaming analytics,
+[152.3s] there are important things to consider.
+[155.5s] When you use PubSub SIG to restart your data pipeline from a PubSub Snapshot,
+[160.5s] messages will be reprocessed.
+[163.0s] This creates a few challenges.
+[165.1s] First, you might observe duplicate records in your sync.
+[168.4s] The amount of duplication depends on how many messages were processed between the time of when
+[173.1s] the snapshot was taken and the time the project line was terminated. In addition to that, data
+[179.6s] that has been read by your pipeline but yet to be processed and written to sync will need to be
+[184.1s] processed over again. Remember that Dataflow acknowledges a message from PubSub when it has
+[190.0s] read the message, not when the record has been written to the sync. This presents a challenge
+[195.7s] for pipelines with complex transformation logic. For example, if your pipeline is processing
+[201.8s] millions of messages per second and goes through multiple processing steps,
+[206.2s] having to reprocess the data represents a significant amount of lost compute.
+[212.1s] Lastly, if your pipeline has implemented exactly once processing,
+[216.2s] windowing logic will be interrupted when you drain and restart your pipeline.
+[220.8s] Since you have to lose the buffered state when you drain your pipeline,
+[224.1s] you must conduct a tedious reconciliation exercise if exactly once processing is a
+[229.0s] requirement for your use case. Luckily, Dataflow also has snapshot capabilities.
+[235.5s] If you recall, we introduced Dataflow Snapshots as a useful tool for testing and rolling back
+[240.5s] updates to streaming pipelines in our Testing and CI-CD module.
+[244.2s] Dataflow Snapshots can also be used over disaster recovery scenarios.
+[248.5s] Since Dataflow Snapshots save streaming pipeline state, we can restart a pipeline without
+[252.7s] with processing and flight data. This saves you money whenever you have to restart your pipeline.
+[258.6s] Moreover, you can restore your pipeline much faster than using the PubSub snapshots in
+[263.4s] SIG Strategy. This ensures that you have minimal downtime. Datablo snapshots can be created with
+[270.5s] a corresponding PubSub source snapshot. This helps you coordinate the snapshot of your pipeline with
+[276.2s] your source. In other words, you can pick up your processing where you left off when you restarted
+[281.6s] the pipeline. This saves you the hassle of having to manage PubSub snapshots.
+[287.1s] Let's take a look at how we can use Dataflow snapshots for disaster recovery scenarios.
+[291.9s] Our first step involves creating the snapshot of the Dataflow pipeline.
+[295.8s] We can do this directly in the UI with the create snapshot button in the menu bar.
+[300.5s] You will be prompted to create a snapshot with or without sources.
+[304.6s] If your pipeline is using PubSub, we recommend that you select the with sources option.
+[309.2s] you can also create a snapshot using the command line interface
+[313.8s] next we need to stop and drain your dataflow pipeline
+[317.0s] this is also possible in both the ui and using the command line interface
+[322.1s] lastly we create a new job from the snapshot
+[325.4s] this is accomplished by passing in the snapshot id
+[328.4s] into a parameter when you deploy your job from your deployment environment
+[333.5s] since dataflow snapshots like its pub sub counterpart has a maximum retention
+[337.8s] of seven days, we recommend scheduling a coordinated Dataflow and PubSub snapshot at least once
+[343.8s] a week.
+[345.3s] This means that if your pipeline goes down, you have a point in time in the past seven
+[349.8s] days from which you can restart processing, ensuring you can almost always avoid any data
+[354.8s] loss scenario.
+[356.9s] You can use Cloud Composer or Cloud Scheduler to schedule this weekly snapshot.
+[362.3s] Snapshots are located in the region of their origin job.
+[365.5s] create a job from a snapshot you must launch the job in the same region. This is useful for zonal
+[371.1s] outages. If a zone goes down you can relaunch the job from a snapshot in a different zone in the
+[376.0s] same region. This protects your workloads against zonal outages. However, dataflow snapshots cannot
+[383.7s] help you migrate in a different region in the event of a regional outage. The best action to
+[389.2s] take in that event is to wait for the region to come back online or to relaunch the job in a new
+[394.3s] region without a snapshot if you've taken a snapshot though you
+[397.8s] can ensure that your data is not lost

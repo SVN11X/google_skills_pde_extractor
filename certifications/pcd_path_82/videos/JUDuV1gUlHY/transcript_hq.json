@@ -1,0 +1,98 @@
+{
+  "language": "en",
+  "language_probability": 0.9992688298225403,
+  "segments": [
+    {
+      "text": "Cloud APIs and the Google Cloud SDK are used to interact with Google services.",
+      "start": 0.34,
+      "duration": 6.0,
+      "avg_logprob": -0.1035,
+      "no_speech_prob": 0.0074
+    },
+    {
+      "text": "Cloud APIs provide programmatic interfaces to Google Cloud services.",
+      "start": 6.34,
+      "duration": 5.0,
+      "avg_logprob": -0.1035,
+      "no_speech_prob": 0.0074
+    },
+    {
+      "text": "You can use a Google Cloud resource or service in your application by calling a corresponding Cloud API.",
+      "start": 11.34,
+      "duration": 6.0,
+      "avg_logprob": -0.1035,
+      "no_speech_prob": 0.0074
+    },
+    {
+      "text": "Cloud APIs let you use powerful features like compute, networking, storage, and machine learning in your applications.",
+      "start": 17.34,
+      "duration": 8.0,
+      "avg_logprob": -0.1035,
+      "no_speech_prob": 0.0074
+    },
+    {
+      "text": "Cloud APIs can be called by using HTTP requests with JavaScript object notation, or JSON, payloads.",
+      "start": 25.34,
+      "duration": 8.0,
+      "avg_logprob": -0.1247,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "They can also be called by using Google Remote Procedure Call, or gRPC, requests.",
+      "start": 33.34,
+      "duration": 6.0,
+      "avg_logprob": -0.1247,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "gRPC is an open-source, remote procedure call framework that can be run anywhere and uses an efficient binary request structure.",
+      "start": 39.34,
+      "duration": 10.0,
+      "avg_logprob": -0.1247,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "To call Cloud APIs, the caller must supply application credentials.",
+      "start": 49.34,
+      "duration": 5.0,
+      "avg_logprob": -0.1247,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "These credentials are validated to ensure that an application is allowed to access your Google Cloud project and resources.",
+      "start": 54.34,
+      "duration": 7.0,
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "The Google Cloud SDK is used to interact with Google Cloud products and services.",
+      "start": 61.34,
+      "duration": 6.0,
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "The SDK features are in two categories, command-line tools and language-specific cloud client libraries.",
+      "start": 67.34,
+      "duration": 7.0,
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "These tools and libraries use cloud APIs to communicate with Google Cloud.",
+      "start": 74.34,
+      "duration": 6.0,
+      "avg_logprob": -0.127,
+      "no_speech_prob": 0.0044
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

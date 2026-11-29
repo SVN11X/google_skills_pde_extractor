@@ -1,0 +1,353 @@
+{
+  "url": "https://cloud.google.com/dataflow/docs/guides/templates/using-flex-templates",
+  "title": "Build and run an example Flex Template Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "This tutorial shows how to build and run a Flex Template in Dataflow.",
+  "extracted_at": "2026-11-04T12:19:40+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/concepts/dataflow-templates",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/pricing",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/installing-beam-sdk",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/support/beam-runtime-support",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/configuring-flex-templates",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/troubleshoot-templates",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/provided-templates",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "kind": "link",
+      "label": "Cloud Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/overview",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/concepts/dataflow-templates",
+      "kind": "link",
+      "label": "Flex\nTemplates",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/pricing",
+      "kind": "link",
+      "label": "Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/pricing",
+      "kind": "link",
+      "label": "Cloud Storage",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/artifact-registry/pricing",
+      "kind": "link",
+      "label": "Artifact Registry",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/products/calculator",
+      "kind": "link",
+      "label": "pricing calculator",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/free",
+      "kind": "link",
+      "label": "free trial",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/freetrial",
+      "kind": "link",
+      "label": "create an account",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/docs/install",
+      "kind": "link",
+      "label": "Install",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/workforce-log-in-gcloud",
+      "kind": "link",
+      "label": "signed in to the gcloud CLI with your federated identity",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/docs/initializing",
+      "kind": "link",
+      "label": "initialize",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/resource-manager/docs/creating-managing-projects",
+      "kind": "link",
+      "label": "project number",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/granting-changing-revoking-access",
+      "kind": "link",
+      "label": "Learn how to grant roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/billing/docs/how-to/verify-billing-enabled",
+      "kind": "link",
+      "label": "Verify that billing is enabled for your Google Cloud project",
+      "tag": "a"
+    },
+    {
+      "url": "http://www.oracle.com/technetwork/java/javase/downloads/index.html",
+      "kind": "link",
+      "label": "Java Development Kit (JDK)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.oracle.com/javase/8/docs/technotes/guides/troubleshoot/envvars001.html",
+      "kind": "link",
+      "label": "JAVA_HOME",
+      "tag": "a"
+    },
+    {
+      "url": "http://maven.apache.org/download.cgi",
+      "kind": "link",
+      "label": "Apache Maven",
+      "tag": "a"
+    },
+    {
+      "url": "http://maven.apache.org/install.html",
+      "kind": "link",
+      "label": "installation guide",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/installing-beam-sdk",
+      "kind": "link",
+      "label": "Apache Beam SDK for Python",
+      "tag": "a"
+    },
+    {
+      "url": "https://go.dev/doc/install",
+      "kind": "link",
+      "label": "Download and install guide",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/support/beam-runtime-support",
+      "kind": "link",
+      "label": "Apache Beam runtime support",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/java-docs-samples",
+      "kind": "link",
+      "label": "java-docs-samples repository",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/python-docs-samples",
+      "kind": "link",
+      "label": "python-docs-samples repository",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/golang-samples",
+      "kind": "link",
+      "label": "golang-samples repository",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/storage/buckets/create",
+      "kind": "link",
+      "label": "gcloud storage buckets create command",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/buckets",
+      "kind": "link",
+      "label": "bucket naming requirements",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/artifacts/repositories/create",
+      "kind": "link",
+      "label": "gcloud artifacts repositories create",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/artifact-registry/docs/repositories/repo-locations",
+      "kind": "link",
+      "label": "location",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/auth/configure-docker",
+      "kind": "link",
+      "label": "gcloud auth configure-docker",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/configuring-flex-templates",
+      "kind": "link",
+      "label": "Use Flex Templates to package a Dataflow\npipeline",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/dataflow/flex-template/build",
+      "kind": "link",
+      "label": "gcloud dataflow flex-template build",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/java-docs-samples/tree/main/dataflow/flex-templates/getting_started",
+      "kind": "link",
+      "label": "java-docs-samples repository",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/python-docs-samples/tree/main/dataflow/flex-templates/getting_started",
+      "kind": "link",
+      "label": "python-docs-samples repository",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/golang-samples/tree/main/dataflow/flex-templates/wordcount",
+      "kind": "link",
+      "label": "golang-samples repository",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/dataflow/flex-template/run",
+      "kind": "link",
+      "label": "gcloud dataflow flex-template run command",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/dataflow/jobs",
+      "kind": "link",
+      "label": "Go to Jobs",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/troubleshoot-templates",
+      "kind": "link",
+      "label": "Troubleshoot Flex Template timeouts",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/provided-templates",
+      "kind": "link",
+      "label": "Google-provided\ntemplates",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "text_length": 18619
+}

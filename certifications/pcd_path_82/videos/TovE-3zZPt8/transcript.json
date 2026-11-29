@@ -1,0 +1,49 @@
+{
+  "language": "en",
+  "language_probability": 0.9980645775794983,
+  "segments": [
+    {
+      "text": "In this lab, deploying and maintaining your application,",
+      "start": 0.18,
+      "duration": 4.0,
+      "avg_logprob": -0.1897,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "you containerize your Bookshelf application",
+      "start": 4.18,
+      "duration": 2.44,
+      "avg_logprob": -0.1897,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "and deploy it to Cloud Run.",
+      "start": 6.62,
+      "duration": 2.32,
+      "avg_logprob": -0.1897,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "You also explore tools in Google Cloud Observability",
+      "start": 8.94,
+      "duration": 2.9,
+      "avg_logprob": -0.1897,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "that can help you maintain the health of your application.",
+      "start": 11.84,
+      "duration": 3.72,
+      "avg_logprob": -0.1897,
+      "no_speech_prob": 0.004
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": false,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

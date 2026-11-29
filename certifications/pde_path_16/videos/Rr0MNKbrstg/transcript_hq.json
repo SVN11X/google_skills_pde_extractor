@@ -1,0 +1,322 @@
+{
+  "language": "en",
+  "language_probability": 0.999573290348053,
+  "segments": [
+    {
+      "text": "In this section, we will discuss the effects of data shape on a pipeline's performance.",
+      "start": 0.69,
+      "duration": 5.58,
+      "avg_logprob": -0.206,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "Unique characteristics of data you are processing also affect the performance of data flow pipelines.",
+      "start": 7.77,
+      "duration": 6.26,
+      "avg_logprob": -0.206,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "For example, data skew often results in unbalanced data processing.",
+      "start": 14.73,
+      "duration": 4.46,
+      "avg_logprob": -0.206,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "As discussed in the Serverless Data Processing with Data Flow course, operations like group by key merge multiple P collections into one.",
+      "start": 20.11,
+      "duration": 8.26,
+      "avg_logprob": -0.206,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "during a group by key or combine operation keys will be shuffled to",
+      "start": 28.37,
+      "duration": 5.28,
+      "avg_logprob": -0.1329,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "workers all values related to one key will be sent to the same machine",
+      "start": 33.65,
+      "duration": 4.62,
+      "avg_logprob": -0.1329,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "throughout the process this can be a problem when the data you are processing",
+      "start": 38.27,
+      "duration": 4.8,
+      "avg_logprob": -0.1329,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "is skewed for example columns used as keys that are nullable often end up",
+      "start": 43.07,
+      "duration": 6.9,
+      "avg_logprob": -0.1329,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "being hotkeys to mitigate the hotkey issue we can use one of the following",
+      "start": 49.97,
+      "duration": 7.08,
+      "avg_logprob": -0.1329,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "three techniques. The first one is to use the helper API with fanout. This allows for",
+      "start": 57.05,
+      "duration": 7.2,
+      "avg_logprob": -0.1523,
+      "no_speech_prob": 0.0071
+    },
+    {
+      "text": "the definition of intermediate workers before the final combine step. Another similar API",
+      "start": 64.25,
+      "duration": 7.7,
+      "avg_logprob": -0.1523,
+      "no_speech_prob": 0.0071
+    },
+    {
+      "text": "is with hotkey fanout. It is available for combine per key and allows for a function",
+      "start": 71.95,
+      "duration": 6.6,
+      "avg_logprob": -0.1523,
+      "no_speech_prob": 0.0071
+    },
+    {
+      "text": "to determine intermediate steps. Using data flow shuffle for batch or streaming services",
+      "start": 78.55,
+      "duration": 7.66,
+      "avg_logprob": -0.1523,
+      "no_speech_prob": 0.0071
+    },
+    {
+      "text": "also alleviates this issue.",
+      "start": 86.21,
+      "duration": 2.6,
+      "avg_logprob": -0.1315,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "The Dataflow shuffle or streaming service",
+      "start": 88.81,
+      "duration": 2.72,
+      "avg_logprob": -0.1315,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "offloads the shuffle operation to a backend service.",
+      "start": 91.53,
+      "duration": 3.14,
+      "avg_logprob": -0.1315,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "This means that shuffle operation is not constrained",
+      "start": 94.67,
+      "duration": 3.32,
+      "avg_logprob": -0.1315,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "by resources available on a single worker machine.",
+      "start": 97.99,
+      "duration": 3.74,
+      "avg_logprob": -0.1315,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "The Dataflow service makes it",
+      "start": 101.73,
+      "duration": 2.52,
+      "avg_logprob": -0.1315,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "easier to detect and surface hotkeys.",
+      "start": 104.25,
+      "duration": 3.12,
+      "avg_logprob": -0.1315,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "To do so, set hotkey logging enabled flag to true.",
+      "start": 107.37,
+      "duration": 4.66,
+      "avg_logprob": -0.1315,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "Enabling this flag will print",
+      "start": 112.03,
+      "duration": 2.06,
+      "avg_logprob": -0.1315,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "specific keys that are bottleneck which can help Dataflow developers to implement custom logic for",
+      "start": 114.09,
+      "duration": 6.88,
+      "avg_logprob": -0.0903,
+      "no_speech_prob": 0.0104
+    },
+    {
+      "text": "those specific keys. Without the flag, Dataflow service will print if they think they detected",
+      "start": 120.97,
+      "duration": 6.88,
+      "avg_logprob": -0.0903,
+      "no_speech_prob": 0.0104
+    },
+    {
+      "text": "a hotkey but cannot reveal what the key is. Keyspace used in your pipeline also has an",
+      "start": 127.85,
+      "duration": 8.4,
+      "avg_logprob": -0.0903,
+      "no_speech_prob": 0.0104
+    },
+    {
+      "text": "impact on its performance. For example, the maximum amount of parallelism is determined",
+      "start": 136.25,
+      "duration": 6.0,
+      "avg_logprob": -0.0903,
+      "no_speech_prob": 0.0104
+    },
+    {
+      "text": "by the number of keys. More machines will not be able to do any more work if your key space",
+      "start": 142.25,
+      "duration": 6.24,
+      "avg_logprob": -0.0495,
+      "no_speech_prob": 0.0201
+    },
+    {
+      "text": "is limited. Below are some general guidelines regarding key space. Too few keys is bad. It's",
+      "start": 148.49,
+      "duration": 8.08,
+      "avg_logprob": -0.0495,
+      "no_speech_prob": 0.0201
+    },
+    {
+      "text": "hard to share workload and per key ordering will keep performance if your pipeline key space is",
+      "start": 156.57,
+      "duration": 5.68,
+      "avg_logprob": -0.0495,
+      "no_speech_prob": 0.0201
+    },
+    {
+      "text": "limited. Too many keys can also lead to issues. It can be bad too. Overhead starts to creep in",
+      "start": 162.25,
+      "duration": 7.2,
+      "avg_logprob": -0.0495,
+      "no_speech_prob": 0.0201
+    },
+    {
+      "text": "if your key space is very large.",
+      "start": 169.45,
+      "duration": 2.0,
+      "avg_logprob": -0.1621,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "If the key space is very large,",
+      "start": 171.45,
+      "duration": 2.1,
+      "avg_logprob": -0.1621,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "consider using hashes separating keys out internally.",
+      "start": 173.55,
+      "duration": 4.56,
+      "avg_logprob": -0.1621,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "This is especially useful",
+      "start": 178.11,
+      "duration": 1.6,
+      "avg_logprob": -0.1621,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "if keys carry date-time information.",
+      "start": 179.71,
+      "duration": 2.84,
+      "avg_logprob": -0.1621,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "In this case, you can reuse processing keys",
+      "start": 182.55,
+      "duration": 2.94,
+      "avg_logprob": -0.1621,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "from the past that are no longer active,",
+      "start": 185.49,
+      "duration": 2.5,
+      "avg_logprob": -0.1621,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "essentially for free.",
+      "start": 187.99,
+      "duration": 1.66,
+      "avg_logprob": -0.1621,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "Pro tip, if windows are distinct,",
+      "start": 190.69,
+      "duration": 2.52,
+      "avg_logprob": -0.1621,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "the window can be added as part of the key",
+      "start": 193.21,
+      "duration": 2.54,
+      "avg_logprob": -0.1621,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "to shard work across more workers.",
+      "start": 195.75,
+      "duration": 2.86,
+      "avg_logprob": -0.1621,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "adding the window to the key improves the ability of the system to parallelize processing since",
+      "start": 198.61,
+      "duration": 6.16,
+      "avg_logprob": -0.158,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "those keys can now be processed in parallel on different machines since they are now",
+      "start": 204.77,
+      "duration": 5.2,
+      "avg_logprob": -0.158,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "recognized as unrelated.",
+      "start": 209.97,
+      "duration": 2.0,
+      "avg_logprob": -0.5998,
+      "no_speech_prob": 0.0353
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

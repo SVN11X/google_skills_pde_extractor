@@ -1,0 +1,56 @@
+{
+  "language": "en",
+  "language_probability": 0.9991787075996399,
+  "segments": [
+    {
+      "text": "Welcome to the Extract, Transform, and Load data pipeline pattern module.",
+      "start": 0.4,
+      "duration": 5.2,
+      "avg_logprob": -0.1277,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "In this module, first, you review the baseline extract, transform, and load architecture diagram.",
+      "start": 7.74,
+      "duration": 5.6,
+      "avg_logprob": -0.1277,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "Second, you look at the GUI tools on Google Cloud used for ETL data pipelines.",
+      "start": 14.06,
+      "duration": 4.48,
+      "avg_logprob": -0.1277,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "Third, you review batch data processing using Managed Service for Apache Spark.",
+      "start": 19.34,
+      "duration": 4.24,
+      "avg_logprob": -0.1277,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "Next, you review streaming data processing options on Google Cloud.",
+      "start": 24.46,
+      "duration": 3.28,
+      "avg_logprob": -0.1277,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "Finally, you examine the role Bigtable plays in data pipelines.",
+      "start": 27.74,
+      "duration": 4.0,
+      "avg_logprob": -0.3258,
+      "no_speech_prob": 0.0262
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

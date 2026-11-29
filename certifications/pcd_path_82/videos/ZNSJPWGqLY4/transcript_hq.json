@@ -1,0 +1,224 @@
+{
+  "language": "en",
+  "language_probability": 0.9998452663421631,
+  "segments": [
+    {
+      "text": "Developing your applications as microservices has many benefits.",
+      "start": 0.43,
+      "duration": 4.0,
+      "avg_logprob": -0.1198,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "One obvious benefit of microservices is that each microservice is simpler than the large, monolithic application.",
+      "start": 4.43,
+      "duration": 8.0,
+      "avg_logprob": -0.1198,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "Each microservice has a smaller and simpler codebase, which generally allows for a single, small team to focus on the internal details of that microservice.",
+      "start": 12.43,
+      "duration": 11.0,
+      "avg_logprob": -0.1198,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "It's easier for the members of that team to understand the microservice and update",
+      "start": 23.43,
+      "duration": 4.62,
+      "avg_logprob": -0.0738,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "it without causing issues in other parts of the application.",
+      "start": 28.05,
+      "duration": 5.14,
+      "avg_logprob": -0.0738,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "Microservices are typically easier to unit test because there are clear boundaries between",
+      "start": 33.19,
+      "duration": 4.1,
+      "avg_logprob": -0.0738,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "different services.",
+      "start": 37.29,
+      "duration": 2.48,
+      "avg_logprob": -0.0738,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "Microservices are also separately deployable, which allows teams to update their microservices",
+      "start": 39.77,
+      "duration": 5.04,
+      "avg_logprob": -0.0738,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "on their own schedules.",
+      "start": 44.81,
+      "duration": 2.42,
+      "avg_logprob": -0.0738,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "Other microservices are only affected when a breaking change is made to the interface",
+      "start": 47.23,
+      "duration": 4.64,
+      "avg_logprob": -0.0738,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "of a microservice.",
+      "start": 51.87,
+      "duration": 2.82,
+      "avg_logprob": -0.1096,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "These traits of microservices lead to more agile development, because microservices can",
+      "start": 54.69,
+      "duration": 5.0,
+      "avg_logprob": -0.1096,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "be separately updated and deployed without affecting other services.",
+      "start": 59.69,
+      "duration": 4.96,
+      "avg_logprob": -0.1096,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "Another benefit is that microservices can use different programming languages and technologies.",
+      "start": 64.65,
+      "duration": 6.66,
+      "avg_logprob": -0.1096,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "Microservices connect using an API interface.",
+      "start": 71.31,
+      "duration": 3.32,
+      "avg_logprob": -0.1096,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "The programming languages, frameworks, and technologies used by the microservice code",
+      "start": 74.63,
+      "duration": 5.38,
+      "avg_logprob": -0.1096,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "do not affect calling services.",
+      "start": 80.01,
+      "duration": 2.7,
+      "avg_logprob": -0.1037,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "A team can choose the languages and technologies",
+      "start": 82.71,
+      "duration": 2.84,
+      "avg_logprob": -0.1037,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "that best suit their service.",
+      "start": 85.55,
+      "duration": 2.4,
+      "avg_logprob": -0.1037,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "Microservices running on one platform",
+      "start": 87.95,
+      "duration": 2.4,
+      "avg_logprob": -0.1037,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "can also connect to microservices",
+      "start": 90.35,
+      "duration": 1.62,
+      "avg_logprob": -0.1037,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "running on a different platform.",
+      "start": 91.97,
+      "duration": 1.6,
+      "avg_logprob": -0.1037,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "Microservices, which typically connect using HTTP APIs,",
+      "start": 94.75,
+      "duration": 4.56,
+      "avg_logprob": -0.1037,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "can call each other without worrying",
+      "start": 99.31,
+      "duration": 1.7,
+      "avg_logprob": -0.1037,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "about where the service is located.",
+      "start": 101.01,
+      "duration": 1.84,
+      "avg_logprob": -0.1037,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "A third benefit of microservices",
+      "start": 104.05,
+      "duration": 1.96,
+      "avg_logprob": -0.1037,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "is the ability to separately scale microservices.",
+      "start": 106.01,
+      "duration": 2.76,
+      "avg_logprob": -0.1037,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "Each microservice can be scaled separately, dedicating more resources only to those services that require more capacity.",
+      "start": 108.77,
+      "duration": 9.0,
+      "avg_logprob": -0.0921,
+      "no_speech_prob": 0.0053
+    },
+    {
+      "text": "Microservices are typically easy to scale up and down based on fluctuations in traffic.",
+      "start": 117.77,
+      "duration": 6.0,
+      "avg_logprob": -0.0921,
+      "no_speech_prob": 0.0053
+    },
+    {
+      "text": "Instead of building the infrastructure required when the load is highest, the infrastructure, and therefore cost, can be optimized based on the current traffic requirements.",
+      "start": 123.77,
+      "duration": 11.0,
+      "avg_logprob": -0.0921,
+      "no_speech_prob": 0.0053
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

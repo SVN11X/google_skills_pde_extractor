@@ -1,0 +1,272 @@
+{
+  "url": "https://cloud.google.com/dataflow/docs/guides/templates/provided/dlp-text-to-bigquery",
+  "title": "Data Masking/ Tokenization from Cloud Storage to BigQuery (using Cloud DLP) template Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "",
+  "extracted_at": "2026-11-04T13:40:38+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/apis",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/resources/locations",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/reference/rest/v1b3/projects.templates/launch",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/concepts/dataflow-templates",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/provided-templates",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "kind": "link",
+      "label": "Cloud Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/apis",
+      "kind": "link",
+      "label": "Reference",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/terms/service-terms",
+      "kind": "link",
+      "label": "Service Specific\n        Terms",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/products/",
+      "kind": "link",
+      "label": "launch stage descriptions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sensitive-data-protection/docs",
+      "kind": "link",
+      "label": "Sensitive Data Protection",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sensitive-data-protection/docs/creating-templates",
+      "kind": "link",
+      "label": "inspection template",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sensitive-data-protection/docs/creating-templates-deid",
+      "kind": "link",
+      "label": "de-identification template",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sensitive-data-protection/docs/concepts-templates",
+      "kind": "link",
+      "label": "Sensitive Data Protection templates",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/dataflow/createjob",
+      "kind": "link",
+      "label": "Go to Create job from template",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/resources/locations",
+      "kind": "link",
+      "label": "region",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/docs/install",
+      "kind": "link",
+      "label": "Google Cloud CLI",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/storage/browser/dataflow-templates/latest",
+      "kind": "link",
+      "label": "gs://dataflow-templates/latest/",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/storage/browser/dataflow-templates",
+      "kind": "link",
+      "label": "gs://dataflow-templates/",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/reference/rest/v1b3/projects.templates/launch",
+      "kind": "link",
+      "label": "projects.templates.launch",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-dlp/latest/com.google.cloud.dlp.v2.DlpServiceClient.html",
+      "kind": "link",
+      "label": "deidentifyContent",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-dlp/latest/com.google.privacy.dlp.v2.ContentItem.html",
+      "kind": "link",
+      "label": "ContentItem",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-dlp/latest/com.google.privacy.dlp.v2.DeidentifyContentRequest.html",
+      "kind": "link",
+      "label": "DeidentifyContentRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-dlp/latest/com.google.privacy.dlp.v2.DeidentifyContentResponse.html",
+      "kind": "link",
+      "label": "getItem",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-dlp/latest/com.google.privacy.dlp.v2.FieldId.html",
+      "kind": "link",
+      "label": "FieldId",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-dlp/latest/com.google.privacy.dlp.v2.ProjectName.html",
+      "kind": "link",
+      "label": "ProjectName",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-dlp/latest/com.google.privacy.dlp.v2.Table.html",
+      "kind": "link",
+      "label": "Table",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-dlp/latest/com.google.privacy.dlp.v2.Value.html",
+      "kind": "link",
+      "label": "Value",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-dlp/latest/com.google.privacy.dlp.v2.Table.Row.html",
+      "kind": "link",
+      "label": "Row",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-dlp/latest/com.google.privacy.dlp.v2.Table.Builder.html",
+      "kind": "link",
+      "label": "addAllRows",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-dlp/latest/com.google.privacy.dlp.v2.Value.Builder.html",
+      "kind": "link",
+      "label": "setStringValue",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-dlp/latest/com.google.privacy.dlp.v2.DeidentifyContentRequest.Builder.html",
+      "kind": "link",
+      "label": "setDeidentifyTemplateName",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-dlp/latest/com.google.privacy.dlp.v2.FieldTransformation.Builder.html",
+      "kind": "link",
+      "label": "setFields",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/concepts/dataflow-templates",
+      "kind": "link",
+      "label": "Dataflow templates",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/provided-templates",
+      "kind": "link",
+      "label": "Google-provided templates",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "text_length": 37420
+}

@@ -1,0 +1,182 @@
+{
+  "language": "en",
+  "language_probability": 0.9997101426124573,
+  "segments": [
+    {
+      "text": "The ingest stage of a data pipeline is the point where data becomes a data source and",
+      "start": 2.93,
+      "duration": 5.12,
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "is available for usage downstream.",
+      "start": 8.05,
+      "duration": 3.2,
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "Think of a data source as the starting point of your data journey.",
+      "start": 11.25,
+      "duration": 3.58,
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "It is raw, unprocessed data waiting to be transformed into valuable insights.",
+      "start": 14.83,
+      "duration": 5.44,
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "Any system, application, or platform that creates, stores, or shares data can be considered",
+      "start": 20.27,
+      "duration": 6.44,
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "a data source.",
+      "start": 26.71,
+      "duration": 1.74,
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "Two examples of Google Cloud products used in the InGIS phase are Cloud Storage, a data",
+      "start": 28.45,
+      "duration": 5.28,
+      "avg_logprob": -0.1424,
+      "no_speech_prob": 0.0052
+    },
+    {
+      "text": "lake holding various types of data sources and PubSub, an asynchronous messaging system",
+      "start": 33.73,
+      "duration": 5.74,
+      "avg_logprob": -0.1424,
+      "no_speech_prob": 0.0052
+    },
+    {
+      "text": "delivering data from external systems.",
+      "start": 39.47,
+      "duration": 3.02,
+      "avg_logprob": -0.1424,
+      "no_speech_prob": 0.0052
+    },
+    {
+      "text": "The transform stage of a data pipeline represents action taken on a data source to adjust, modify,",
+      "start": 42.49,
+      "duration": 6.56,
+      "avg_logprob": -0.1424,
+      "no_speech_prob": 0.0052
+    },
+    {
+      "text": "join, or customize a data source so that it matches a specific downstream data or reporting",
+      "start": 49.05,
+      "duration": 6.26,
+      "avg_logprob": -0.1424,
+      "no_speech_prob": 0.0052
+    },
+    {
+      "text": "requirement.",
+      "start": 55.31,
+      "duration": 1.48,
+      "avg_logprob": -0.1424,
+      "no_speech_prob": 0.0052
+    },
+    {
+      "text": "There are three main transformation patterns, extract and load, extract, load, and transform,",
+      "start": 56.79,
+      "duration": 7.64,
+      "avg_logprob": -0.1178,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "and extract, transform, and load.",
+      "start": 64.43,
+      "duration": 3.14,
+      "avg_logprob": -0.1178,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "You explore each of these patterns in their own modules later in the course.",
+      "start": 67.57,
+      "duration": 5.2,
+      "avg_logprob": -0.1178,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "The store stage of a data pipeline represents the last step, when we deposit data in its",
+      "start": 72.77,
+      "duration": 5.2,
+      "avg_logprob": -0.1178,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "final form.",
+      "start": 77.97,
+      "duration": 1.42,
+      "avg_logprob": -0.1178,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "A data sink is the final stop in the data journey.",
+      "start": 79.39,
+      "duration": 3.54,
+      "avg_logprob": -0.1178,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "That's where processed and transformed data is stored for future use, analysis, and decision",
+      "start": 82.93,
+      "duration": 5.28,
+      "avg_logprob": -0.1339,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "making.",
+      "start": 88.21,
+      "duration": 1.0,
+      "avg_logprob": -0.1339,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "Think of it as the reservoir at the end of the river where valuable information is collected",
+      "start": 89.21,
+      "duration": 5.02,
+      "avg_logprob": -0.1339,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "and readily available.",
+      "start": 94.23,
+      "duration": 2.1,
+      "avg_logprob": -0.1339,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "Two examples of Google Cloud products used in the store phase are BigQuery, a serverless",
+      "start": 96.33,
+      "duration": 5.16,
+      "avg_logprob": -0.1339,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "Data Warehouse, and Bigtable, a highly scalable NoSQL database.",
+      "start": 101.49,
+      "duration": 5.24,
+      "avg_logprob": -0.3155,
+      "no_speech_prob": 0.0248
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

@@ -1,0 +1,972 @@
+{
+  "url": "https://cloud.google.com/docs/terraform",
+  "title": "Terraform on Google Cloud documentation",
+  "description": "Use Terraform to reliably provision infrastructure on {{gcp_name}}.",
+  "extracted_at": "2026-11-04T12:23:46+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/costs-usage",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/terraform",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/terraform/terraform-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/docs/terraform/terraform-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/docs/terraform/create-vm-instance",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/docs/terraform/basic-commands",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/docs/terraform/resource-management/store-state",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/docs/terraform/best-practices-for-terraform",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/docs/terraform/understanding-apis-and-terraform",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/architecture/managing-infrastructure-as-code",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/docs/terraform/deploy-flask-web-server",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/docs/terraform/getting-support",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/docs/terraform/resource-management/export",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/docs/terraform/resource-management/import",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/docs/terraform/policy-validation",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/costs-usage",
+      "kind": "link",
+      "label": "Developer tools",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/terraform",
+      "kind": "link",
+      "label": "Terraform on Google Cloud",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/terraform/terraform-overview",
+      "kind": "link",
+      "label": "Read product documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/docs/terraform/terraform-overview",
+      "kind": "link",
+      "label": "Learn more",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/freetrial",
+      "kind": "link",
+      "label": "Get started for free",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/free/docs/free-cloud-features",
+      "kind": "link",
+      "label": "View free product offers",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/docs/terraform/create-vm-instance",
+      "kind": "link",
+      "label": "Create a VM instance using Terraform",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/docs/terraform/basic-commands",
+      "kind": "link",
+      "label": "Basic Terraform commands",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/docs/terraform/resource-management/store-state",
+      "kind": "link",
+      "label": "Store Terraform state",
+      "tag": "a"
+    },
+    {
+      "url": "https://learn.hashicorp.com/collections/terraform/gcp-get-started",
+      "kind": "link",
+      "label": "HashiCorp tutorials",
+      "tag": "a"
+    },
+    {
+      "url": "https://registry.terraform.io/providers/hashicorp/google/latest/docs",
+      "kind": "link",
+      "label": "Google Cloud provider",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/docs/terraform/best-practices-for-terraform",
+      "kind": "link",
+      "label": "Terraform best practices",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/docs/terraform/understanding-apis-and-terraform",
+      "kind": "link",
+      "label": "Understanding APIs and Terraform",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/architecture/managing-infrastructure-as-code",
+      "kind": "link",
+      "label": "Manage infrastructure as code",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/docs/terraform/deploy-flask-web-server",
+      "kind": "link",
+      "label": "Deploy a basic Flask web server by using Terraform",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/docs/terraform/getting-support",
+      "kind": "link",
+      "label": "Get support for Terraform issues",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/docs/terraform/resource-management/export",
+      "kind": "link",
+      "label": "Export resources into Terraform",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/docs/terraform/resource-management/import",
+      "kind": "link",
+      "label": "Import resources into Terraform state",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/service-catalog/docs/terraform-configuration",
+      "kind": "link",
+      "label": "Create a configuration with Service Catalog",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/docs/terraform/policy-validation",
+      "kind": "link",
+      "label": "Use policy validation",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/infrastructure-manager/docs/overview",
+      "kind": "link",
+      "label": "Deploy infrastructure using Infrastructure Manager",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.cloudskillsboost.google/focuses/1208?parent=catalog",
+      "kind": "link",
+      "label": "Learn Terraform fundamentals",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.cloudskillsboost.google/focuses/15841?parent=catalog",
+      "kind": "link",
+      "label": "Learn how to automate Infrastructure on Google Cloud with Terraform",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.cloudskillsboost.google/focuses/17763?parent=catalog",
+      "kind": "link",
+      "label": "Learn how to build Cloud Infrastructure with Terraform",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.cloudskillsboost.google/focuses/15845?parent=catalog",
+      "kind": "link",
+      "label": "Learn about managing state",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.cloudskillsboost.google/focuses/15836?parent=catalog",
+      "kind": "link",
+      "label": "Learn to use Terraform modules",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.cloudskillsboost.google/focuses/33968?parent=catalog",
+      "kind": "link",
+      "label": "Learn to use policy validation",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=FFyPJX4917s",
+      "kind": "link",
+      "label": "YouTube - New Way Now: Captur delivers last-mile AI visual verification at the edge with Google Cloud",
+      "tag": "a"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/FFyPJX4917s/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=yPlhUlnf4dc",
+      "kind": "link",
+      "label": "YouTube - New Way Now: Imgix processes 8 billion daily media requests 50% faster with Google Cloud’s G4 VMs",
+      "tag": "a"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/yPlhUlnf4dc/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=P6cyzDDAhMA",
+      "kind": "link",
+      "label": "YouTube - Secure distributed multi-agent systems with Model Armor",
+      "tag": "a"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/P6cyzDDAhMA/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=4D6_2G6QmpM",
+      "kind": "link",
+      "label": "YouTube - Agile developers: shifting down with agentic skills",
+      "tag": "a"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/4D6_2G6QmpM/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=SKT9wiBh29A",
+      "kind": "link",
+      "label": "YouTube - How BBVA manages 1,000+ GCP projects",
+      "tag": "a"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/SKT9wiBh29A/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=lRcMin582KI",
+      "kind": "link",
+      "label": "YouTube - Accelerate CI/CD with coding agents",
+      "tag": "a"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/lRcMin582KI/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=JNBbuUBkd8w",
+      "kind": "link",
+      "label": "YouTube - Kubernetes security: how to secure GKE clusters with CIS GKE Benchmark",
+      "tag": "a"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/JNBbuUBkd8w/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=7TV4NodFNSw",
+      "kind": "link",
+      "label": "YouTube - Platform engineering: building a developer platform",
+      "tag": "a"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/7TV4NodFNSw/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Q8fYOqMzcPg",
+      "kind": "link",
+      "label": "YouTube - How to automate resource encryption with Cloud KMS Autokey and Terraform",
+      "tag": "a"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/Q8fYOqMzcPg/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=eNu2hScUuuo",
+      "kind": "link",
+      "label": "YouTube - Get to know Terraform",
+      "tag": "a"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/eNu2hScUuuo/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=84Ql00Bjh1Y",
+      "kind": "link",
+      "label": "YouTube - Infrastructure as code",
+      "tag": "a"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/84Ql00Bjh1Y/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Seb5qF3IR9M",
+      "kind": "link",
+      "label": "YouTube - VPC Firewall rules migration tool demo",
+      "tag": "a"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/Seb5qF3IR9M/hqdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=nG_hoq4tf18",
+      "kind": "link",
+      "label": "YouTube - Cloud Cybersecurity - Interview Role Play: Brenda",
+      "tag": "a"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/nG_hoq4tf18/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=YkNZ56eiXhw",
+      "kind": "link",
+      "label": "YouTube - Scale infrastructure as code: Proven strategies and productive workflows",
+      "tag": "a"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/YkNZ56eiXhw/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=bIL8Gb3D8Yg",
+      "kind": "link",
+      "label": "YouTube - Cloud Run Principle of Least Privilege",
+      "tag": "a"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/bIL8Gb3D8Yg/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=-A_0IimU1sQ",
+      "kind": "link",
+      "label": "YouTube - How Cloud Run powers web apps",
+      "tag": "a"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/-A_0IimU1sQ/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=kfH5CxRar8w",
+      "kind": "link",
+      "label": "YouTube - Cloud Security Risks: Identify and Protect Against Threats",
+      "tag": "a"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/kfH5CxRar8w/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=k0QBgQJ-78A",
+      "kind": "link",
+      "label": "YouTube - From transformer to Terraform: Cohere’s large language model (LLM) takes flight",
+      "tag": "a"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/k0QBgQJ-78A/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=JW94vV0ZbVs",
+      "kind": "link",
+      "label": "YouTube - Step by Step: Setup Colab Enterprise using Private IP addresses",
+      "tag": "a"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/JW94vV0ZbVs/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=2Qu29_hR2Z0",
+      "kind": "link",
+      "label": "YouTube - Data Analytics Deep Dives - Customizing the demo with Terraform",
+      "tag": "a"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/2Qu29_hR2Z0/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=l_UKjNIR_eg",
+      "kind": "link",
+      "label": "YouTube - Data Analytics Deep Dives - Dataplex Explore",
+      "tag": "a"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/l_UKjNIR_eg/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=5_BxtZTQvMM",
+      "kind": "link",
+      "label": "YouTube - Getting Started with Terraform for Google Cloud course preview",
+      "tag": "a"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/5_BxtZTQvMM/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=pSdD28cY6r8",
+      "kind": "link",
+      "label": "YouTube - How to build an event-driven serverless app",
+      "tag": "a"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/pSdD28cY6r8/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=H9QGSFboy9g",
+      "kind": "link",
+      "label": "YouTube - Cloud Monitoring: Create custom notification channels",
+      "tag": "a"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/H9QGSFboy9g/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=3Ipr-bgBTPM",
+      "kind": "link",
+      "label": "YouTube - Automation and SecOps integration in Google Cloud Armor",
+      "tag": "a"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/3Ipr-bgBTPM/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=VQniOmey1tE",
+      "kind": "link",
+      "label": "YouTube - How to manage Certificate Authority Service with Terraform",
+      "tag": "a"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/VQniOmey1tE/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Khys92DzGfM",
+      "kind": "link",
+      "label": "YouTube - Terraform",
+      "tag": "a"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/Khys92DzGfM/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=COzgq0pQJGg",
+      "kind": "link",
+      "label": "YouTube - Creating consistent GKE clusters",
+      "tag": "a"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/COzgq0pQJGg/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=BUPenAjobjw",
+      "kind": "link",
+      "label": "YouTube - Getting Started with Terraform for Google Cloud",
+      "tag": "a"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/BUPenAjobjw/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=FqqhaOlefwY",
+      "kind": "link",
+      "label": "YouTube - How to deploy Google External HTTP(S) Load Balancer with Terraform",
+      "tag": "a"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/FqqhaOlefwY/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://i.ytimg.com/vi/FFyPJX4917s/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/yPlhUlnf4dc/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/P6cyzDDAhMA/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/4D6_2G6QmpM/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/SKT9wiBh29A/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/lRcMin582KI/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/JNBbuUBkd8w/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/7TV4NodFNSw/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/Q8fYOqMzcPg/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/eNu2hScUuuo/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/84Ql00Bjh1Y/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/Seb5qF3IR9M/hqdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/nG_hoq4tf18/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/YkNZ56eiXhw/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/bIL8Gb3D8Yg/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/-A_0IimU1sQ/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/kfH5CxRar8w/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/k0QBgQJ-78A/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/JW94vV0ZbVs/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/2Qu29_hR2Z0/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/l_UKjNIR_eg/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/5_BxtZTQvMM/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/pSdD28cY6r8/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/H9QGSFboy9g/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/3Ipr-bgBTPM/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/VQniOmey1tE/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/Khys92DzGfM/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/COzgq0pQJGg/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/BUPenAjobjw/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/FqqhaOlefwY/maxresdefault.jpg",
+      "kind": "image",
+      "label": "",
+      "tag": "img"
+    }
+  ],
+  "videos": [
+    {
+      "id": "-A_0IimU1sQ",
+      "url": "https://www.youtube.com/watch?v=-A_0IimU1sQ"
+    },
+    {
+      "id": "2Qu29_hR2Z0",
+      "url": "https://www.youtube.com/watch?v=2Qu29_hR2Z0"
+    },
+    {
+      "id": "3Ipr-bgBTPM",
+      "url": "https://www.youtube.com/watch?v=3Ipr-bgBTPM"
+    },
+    {
+      "id": "4D6_2G6QmpM",
+      "url": "https://www.youtube.com/watch?v=4D6_2G6QmpM"
+    },
+    {
+      "id": "5_BxtZTQvMM",
+      "url": "https://www.youtube.com/watch?v=5_BxtZTQvMM"
+    },
+    {
+      "id": "7TV4NodFNSw",
+      "url": "https://www.youtube.com/watch?v=7TV4NodFNSw"
+    },
+    {
+      "id": "84Ql00Bjh1Y",
+      "url": "https://www.youtube.com/watch?v=84Ql00Bjh1Y"
+    },
+    {
+      "id": "BUPenAjobjw",
+      "url": "https://www.youtube.com/watch?v=BUPenAjobjw"
+    },
+    {
+      "id": "COzgq0pQJGg",
+      "url": "https://www.youtube.com/watch?v=COzgq0pQJGg"
+    },
+    {
+      "id": "FFyPJX4917s",
+      "url": "https://www.youtube.com/watch?v=FFyPJX4917s"
+    },
+    {
+      "id": "FqqhaOlefwY",
+      "url": "https://www.youtube.com/watch?v=FqqhaOlefwY"
+    },
+    {
+      "id": "H9QGSFboy9g",
+      "url": "https://www.youtube.com/watch?v=H9QGSFboy9g"
+    },
+    {
+      "id": "JNBbuUBkd8w",
+      "url": "https://www.youtube.com/watch?v=JNBbuUBkd8w"
+    },
+    {
+      "id": "JW94vV0ZbVs",
+      "url": "https://www.youtube.com/watch?v=JW94vV0ZbVs"
+    },
+    {
+      "id": "Khys92DzGfM",
+      "url": "https://www.youtube.com/watch?v=Khys92DzGfM"
+    },
+    {
+      "id": "P6cyzDDAhMA",
+      "url": "https://www.youtube.com/watch?v=P6cyzDDAhMA"
+    },
+    {
+      "id": "Q8fYOqMzcPg",
+      "url": "https://www.youtube.com/watch?v=Q8fYOqMzcPg"
+    },
+    {
+      "id": "SKT9wiBh29A",
+      "url": "https://www.youtube.com/watch?v=SKT9wiBh29A"
+    },
+    {
+      "id": "Seb5qF3IR9M",
+      "url": "https://www.youtube.com/watch?v=Seb5qF3IR9M"
+    },
+    {
+      "id": "VQniOmey1tE",
+      "url": "https://www.youtube.com/watch?v=VQniOmey1tE"
+    },
+    {
+      "id": "YkNZ56eiXhw",
+      "url": "https://www.youtube.com/watch?v=YkNZ56eiXhw"
+    },
+    {
+      "id": "bIL8Gb3D8Yg",
+      "url": "https://www.youtube.com/watch?v=bIL8Gb3D8Yg"
+    },
+    {
+      "id": "eNu2hScUuuo",
+      "url": "https://www.youtube.com/watch?v=eNu2hScUuuo"
+    },
+    {
+      "id": "k0QBgQJ-78A",
+      "url": "https://www.youtube.com/watch?v=k0QBgQJ-78A"
+    },
+    {
+      "id": "kfH5CxRar8w",
+      "url": "https://www.youtube.com/watch?v=kfH5CxRar8w"
+    },
+    {
+      "id": "lRcMin582KI",
+      "url": "https://www.youtube.com/watch?v=lRcMin582KI"
+    },
+    {
+      "id": "l_UKjNIR_eg",
+      "url": "https://www.youtube.com/watch?v=l_UKjNIR_eg"
+    },
+    {
+      "id": "nG_hoq4tf18",
+      "url": "https://www.youtube.com/watch?v=nG_hoq4tf18"
+    },
+    {
+      "id": "pSdD28cY6r8",
+      "url": "https://www.youtube.com/watch?v=pSdD28cY6r8"
+    },
+    {
+      "id": "yPlhUlnf4dc",
+      "url": "https://www.youtube.com/watch?v=yPlhUlnf4dc"
+    }
+  ],
+  "text_length": 11941
+}

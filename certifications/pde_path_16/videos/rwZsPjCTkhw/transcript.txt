@@ -1,0 +1,102 @@
+[8.6s] Hi there, Heather again.
+[10.5s] Hi, I'm Priyanka.
+[11.9s] You've probably seen me on GCP Live YouTube series.
+[15.0s] I'm also a customer engineer here at Google.
+[17.3s] As a CE, I help companies understand their big data.
+[20.7s] Having access to big data adds no value
+[23.4s] unless there's a way to use it.
+[25.1s] That's right.
+[26.0s] Big data requires a way to perform big queries,
+[29.0s] which brings us to the topic of today's episode,
+[31.1s] Google BigQuery.
+[37.6s] Today's data is complex.
+[39.5s] And handling it requires a massive investment
+[41.9s] in system architecture and hardware.
+[44.4s] It doesn't end there, though.
+[46.0s] You need strategies for scalability.
+[48.7s] Then it needs to be managed and maintained.
+[51.8s] The result?
+[52.7s] A system where queries can still take minutes to hours
+[56.3s] to run.
+[57.1s] But what's more important, developing the infrastructure
+[59.5s] or finding insights from your data?
+[61.9s] Well, this is where Google BigQuery comes in.
+[64.4s] It's a fully managed, massive-scale, low-cost,
+[67.9s] enterprise data warehouse running on top of Google's
+[71.1s] proven compute, storage, and networking infrastructure.
+[74.9s] So by replacing the typical hardware setup
+[77.2s] for a traditional data warehouse with a BigQuery service,
+[80.5s] there's no infrastructure to manage,
+[82.2s] no database and administrator.
+[84.3s] And you can focus on analyzing data
+[86.1s] to find meaningful insights using familiar SQL.
+[89.9s] BigQuery can serve as a collective home
+[96.5s] for all analytical data in your organization.
+[99.9s] BigQuery is fantastic for running ad hoc queries
+[103.1s] and aggregating queries across extremely large data sets.
+[106.9s] And it's really fast.
+[108.1s] It can scan terabytes in seconds and petabytes in minutes.
+[111.9s] This makes interactive self-service exploration
+[114.5s] of massive data sets viable, which
+[116.9s] means better analysis, more creativity,
+[119.5s] and you can drive more interesting insights from your data.
+[122.6s] BigQuery does not replace every enterprise data store,
+[125.9s] though.
+[126.5s] For instance, it's not an online transaction processing
+[129.6s] system.
+[130.4s] And it's not geared towards applying changes as they happen.
+[134.5s] Since BigQuery is a self-contained cloud-based solution,
+[137.9s] it's also not an on-premise solution.
+[145.2s] Query and storage resources are allocated dynamically
+[148.2s] based on your usage patterns.
+[150.0s] Got a really big query?
+[151.3s] BigQuery scales for you using the processing power
+[154.1s] of Google's infrastructure.
+[156.2s] Sharing and collaboration are easy.
+[158.7s] You can control access to both the project and your data
+[162.3s] based on your business needs, such
+[164.2s] as giving others the ability to view or query your data.
+[168.4s] And because you can use standard SQL queries,
+[171.2s] anyone can get involved.
+[173.2s] Replicating data across multiple geographies
+[175.7s] ensures a 99.9% SLA.
+[178.8s] You're always going to be able to access your data,
+[180.8s] and you won't lose your data.
+[182.7s] BigQuery also encrypts all data at rest
+[185.4s] and in transit by default.
+[187.6s] In terms of pricing, BigQuery separates
+[190.0s] the concepts of storage and compute.
+[192.6s] This allows you to scale and pay for each independently.
+[196.5s] You can either choose a pay-as-you-go model
+[199.2s] or a flat rate monthly price.
+[206.8s] Now the fun part, Quiklabs.
+[208.8s] You can check out the links to start the Quiklabs
+[211.1s] yourself here.
+[212.4s] These laps provide an introductory vox
+[214.5s] through of how to load and query data
+[216.8s] using both BigQuery WebUI and the command line tool.
+[220.8s] Keep in mind that these labs will take about 30 minutes
+[224.1s] each to complete.
+[225.8s] At this point in the lab, we've loaded a custom data set
+[228.6s] into the new table.
+[229.9s] We're going to preview the table and query the custom data set.
+[233.7s] Locate the table in BigQuery.
+[236.2s] Open the table and click Preview to view the data.
+[239.8s] Click Compose Query.
+[241.8s] Query the baby names data set.
+[244.5s] In this demo, the query displays the top five boy
+[247.3s] names for 2014.
+[250.2s] Well, that's all the time we have for today.
+[252.3s] We hope you enjoyed this episode on BigQuery.
+[254.7s] That's right.
+[255.5s] Don't forget to keep visiting our on-air webinar series,
+[258.6s] Quiklabs, and our blogs.
+[260.6s] All the links are below.
+[262.3s] You can learn more about BigQuery through our Google Cloud
+[264.9s] on demand courses on Coursera.
+[266.9s] Thanks for watching, and we'll see you soon.
+[269.7s] In case you missed it, be sure to check out last week's
+[271.8s] episode where we discuss Google Cloud Storage.
+[273.9s] You get to walk through a Quiklab
+[275.3s] on creating and managing storage buckets.
+[277.5s] Give it a shot.

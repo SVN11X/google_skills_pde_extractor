@@ -1,0 +1,560 @@
+{
+  "language": "en",
+  "language_probability": 0.9999394416809082,
+  "segments": [
+    {
+      "text": "Finally, we discuss Secret Manager.",
+      "start": 0.0,
+      "duration": 3.92,
+      "avg_logprob": -0.1294,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "To authenticate with other services and applications, many applications require credentials such",
+      "start": 3.92,
+      "duration": 5.06,
+      "avg_logprob": -0.1294,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "as API keys, passwords, or certificates.",
+      "start": 8.98,
+      "duration": 4.14,
+      "avg_logprob": -0.1294,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "These credentials must be stored securely.",
+      "start": 13.12,
+      "duration": 2.84,
+      "avg_logprob": -0.1294,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "Developers often think about storing the credentials in flat files.",
+      "start": 15.96,
+      "duration": 3.58,
+      "avg_logprob": -0.1294,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "Access becomes incredibly easy, but security can be difficult.",
+      "start": 19.54,
+      "duration": 3.88,
+      "avg_logprob": -0.1294,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "Not everyone should be able to see this information, so you'd have to use the file operating",
+      "start": 23.42,
+      "duration": 3.94,
+      "avg_logprob": -0.1294,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "system to restrict access.",
+      "start": 27.36,
+      "duration": 2.08,
+      "avg_logprob": -0.1294,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "However, using flat files can lead to secrets being scattered across your organization's",
+      "start": 29.44,
+      "duration": 4.94,
+      "avg_logprob": -0.1007,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "cloud and on-premises infrastructure.",
+      "start": 34.38,
+      "duration": 3.02,
+      "avg_logprob": -0.1007,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "Secret Manager provides a secure and convenient way to store sensitive information.",
+      "start": 37.4,
+      "duration": 4.76,
+      "avg_logprob": -0.1007,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "You can store, manage, and access secrets as binary blobs or text strings.",
+      "start": 42.16,
+      "duration": 5.5,
+      "avg_logprob": -0.1007,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "Only users and applications with the appropriate permissions can access the secret.",
+      "start": 47.66,
+      "duration": 4.2,
+      "avg_logprob": -0.1007,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "Keeping all of your secrets in a single place and using IAM to determine who has access",
+      "start": 51.86,
+      "duration": 5.24,
+      "avg_logprob": -0.1007,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "Simplify secure management of your secrets.",
+      "start": 57.1,
+      "duration": 2.94,
+      "avg_logprob": -0.0726,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "Now we take a quick look",
+      "start": 60.04,
+      "duration": 1.58,
+      "avg_logprob": -0.0726,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "at some of the features of Secret Manager.",
+      "start": 61.62,
+      "duration": 2.52,
+      "avg_logprob": -0.0726,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "The name of a secret stored in Secret Manager is global,",
+      "start": 64.14,
+      "duration": 3.2,
+      "avg_logprob": -0.0726,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "but the secret data can optionally be stored",
+      "start": 67.34,
+      "duration": 2.18,
+      "avg_logprob": -0.0726,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "in a specified region.",
+      "start": 69.52,
+      "duration": 1.64,
+      "avg_logprob": -0.0726,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "Secrets can be versioned.",
+      "start": 71.16,
+      "duration": 1.82,
+      "avg_logprob": -0.0726,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "Each version can have different secret data.",
+      "start": 72.98,
+      "duration": 3.16,
+      "avg_logprob": -0.0726,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "There is no limit on the number of versions",
+      "start": 76.14,
+      "duration": 1.86,
+      "avg_logprob": -0.0726,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "that can be stored.",
+      "start": 78.0,
+      "duration": 1.34,
+      "avg_logprob": -0.0726,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "Versions cannot be modified, but they can be deleted.",
+      "start": 79.34,
+      "duration": 3.34,
+      "avg_logprob": -0.0726,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "Service Manager also follows",
+      "start": 82.68,
+      "duration": 1.8,
+      "avg_logprob": -0.0726,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "the principle of least privilege.",
+      "start": 84.48,
+      "duration": 2.16,
+      "avg_logprob": -0.0726,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "Secrets are created at the project level,",
+      "start": 86.64,
+      "duration": 2.2,
+      "avg_logprob": -0.0741,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "and only project owners start with permission",
+      "start": 88.84,
+      "duration": 2.22,
+      "avg_logprob": -0.0741,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "to create and access secrets within the project.",
+      "start": 91.06,
+      "duration": 3.64,
+      "avg_logprob": -0.0741,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "Other roles must be explicitly granted IAM permissions",
+      "start": 94.7,
+      "duration": 3.1,
+      "avg_logprob": -0.0741,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "to access secrets.",
+      "start": 97.8,
+      "duration": 1.52,
+      "avg_logprob": -0.0741,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "When cloud audit logs are enabled,",
+      "start": 99.32,
+      "duration": 2.24,
+      "avg_logprob": -0.0741,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "every interaction with Secret Manager,",
+      "start": 101.56,
+      "duration": 1.96,
+      "avg_logprob": -0.0741,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "including reads and updates, generates an audit entry.",
+      "start": 103.52,
+      "duration": 3.8,
+      "avg_logprob": -0.0741,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "This auditing lets you verify",
+      "start": 107.32,
+      "duration": 1.98,
+      "avg_logprob": -0.0741,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "that only the appropriate users and apps",
+      "start": 109.3,
+      "duration": 2.24,
+      "avg_logprob": -0.0741,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "are accessing your secrets.",
+      "start": 111.54,
+      "duration": 1.74,
+      "avg_logprob": -0.0741,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "Secret Manager manages server-side encryption keys",
+      "start": 113.28,
+      "duration": 2.76,
+      "avg_logprob": -0.0741,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "on your behalf by using the same hardened key management",
+      "start": 116.04,
+      "duration": 3.6,
+      "avg_logprob": -0.0916,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "systems used for Google's own encrypted data.",
+      "start": 119.64,
+      "duration": 3.24,
+      "avg_logprob": -0.0916,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "Secret Manager also integrates with Cloud Key Management",
+      "start": 122.88,
+      "duration": 2.76,
+      "avg_logprob": -0.0916,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "Service, or Cloud KMS.",
+      "start": 125.64,
+      "duration": 2.08,
+      "avg_logprob": -0.0916,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "You can have Cloud KMS encrypt the version for a secret",
+      "start": 127.72,
+      "duration": 3.0,
+      "avg_logprob": -0.0916,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "before storing it.",
+      "start": 130.72,
+      "duration": 1.16,
+      "avg_logprob": -0.0916,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "After retrieving the version, Cloud KMS",
+      "start": 131.88,
+      "duration": 2.32,
+      "avg_logprob": -0.0916,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "will also be needed to decrypt it.",
+      "start": 134.2,
+      "duration": 2.82,
+      "avg_logprob": -0.0916,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "Next, we look at how Secret Manager works.",
+      "start": 137.02,
+      "duration": 2.72,
+      "avg_logprob": -0.0916,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "First, we create a secret.",
+      "start": 139.74,
+      "duration": 2.52,
+      "avg_logprob": -0.0916,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "You can use the Google Cloud Console, the G Cloud CLI,",
+      "start": 142.26,
+      "duration": 3.18,
+      "avg_logprob": -0.0916,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "or code to create the secret.",
+      "start": 145.44,
+      "duration": 2.34,
+      "avg_logprob": -0.0849,
+      "no_speech_prob": 0.018
+    },
+    {
+      "text": "In this example, we create the secret",
+      "start": 147.78,
+      "duration": 1.62,
+      "avg_logprob": -0.0849,
+      "no_speech_prob": 0.018
+    },
+    {
+      "text": "by using a gcloud command.",
+      "start": 149.4,
+      "duration": 2.1,
+      "avg_logprob": -0.0849,
+      "no_speech_prob": 0.018
+    },
+    {
+      "text": "The command shown here creates a secret named my secret.",
+      "start": 151.5,
+      "duration": 3.72,
+      "avg_logprob": -0.0849,
+      "no_speech_prob": 0.018
+    },
+    {
+      "text": "The data file parameter takes the secret",
+      "start": 155.22,
+      "duration": 2.12,
+      "avg_logprob": -0.0849,
+      "no_speech_prob": 0.018
+    },
+    {
+      "text": "from standard input, passed in using the piped echo command.",
+      "start": 157.34,
+      "duration": 4.72,
+      "avg_logprob": -0.0849,
+      "no_speech_prob": 0.018
+    },
+    {
+      "text": "The replication policy is set to automatic,",
+      "start": 162.06,
+      "duration": 2.62,
+      "avg_logprob": -0.0849,
+      "no_speech_prob": 0.018
+    },
+    {
+      "text": "which lets the secret payload be stored in any region.",
+      "start": 164.68,
+      "duration": 4.06,
+      "avg_logprob": -0.0849,
+      "no_speech_prob": 0.018
+    },
+    {
+      "text": "A replication policy of user managed",
+      "start": 168.74,
+      "duration": 2.56,
+      "avg_logprob": -0.0849,
+      "no_speech_prob": 0.018
+    },
+    {
+      "text": "lets you specify the regions where",
+      "start": 171.3,
+      "duration": 1.5,
+      "avg_logprob": -0.0849,
+      "no_speech_prob": 0.018
+    },
+    {
+      "text": "the secret might be stored.",
+      "start": 172.8,
+      "duration": 1.8,
+      "avg_logprob": -0.0849,
+      "no_speech_prob": 0.018
+    },
+    {
+      "text": "You can also retrieve secrets using the Google Cloud",
+      "start": 174.6,
+      "duration": 2.24,
+      "avg_logprob": -0.1003,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "console, the G Cloud CLI, or code.",
+      "start": 176.84,
+      "duration": 3.8,
+      "avg_logprob": -0.1003,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "In this example, we use Python code to retrieve the secret.",
+      "start": 180.64,
+      "duration": 3.86,
+      "avg_logprob": -0.1003,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "The secret manager Python SDK can",
+      "start": 184.5,
+      "duration": 2.1,
+      "avg_logprob": -0.1003,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "be used to create, update, delete, or access secrets.",
+      "start": 186.6,
+      "duration": 5.14,
+      "avg_logprob": -0.1003,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "The first step is to import the secret manager library",
+      "start": 191.74,
+      "duration": 2.94,
+      "avg_logprob": -0.1003,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "and create a client.",
+      "start": 194.68,
+      "duration": 2.14,
+      "avg_logprob": -0.1003,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "Secrets are accessed by resource name,",
+      "start": 196.82,
+      "duration": 2.46,
+      "avg_logprob": -0.1003,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "which includes the project ID, the ID or name of the secret,",
+      "start": 199.28,
+      "duration": 3.9,
+      "avg_logprob": -0.1003,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "and the version you want to access.",
+      "start": 203.18,
+      "duration": 2.86,
+      "avg_logprob": -0.1184,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "Versions are ordinal numbers, one, two, three, and so on.",
+      "start": 206.04,
+      "duration": 4.62,
+      "avg_logprob": -0.1184,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "You can also use the keyword latest",
+      "start": 210.66,
+      "duration": 2.3,
+      "avg_logprob": -0.1184,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "to access the latest version for the secret.",
+      "start": 212.96,
+      "duration": 2.34,
+      "avg_logprob": -0.1184,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "Retrieving the secret is as easy as passing the name",
+      "start": 216.7,
+      "duration": 2.68,
+      "avg_logprob": -0.1184,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "to the library function and decoding the payload.",
+      "start": 219.38,
+      "duration": 3.04,
+      "avg_logprob": -0.1184,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "This process provides a secure method",
+      "start": 222.42,
+      "duration": 2.28,
+      "avg_logprob": -0.1184,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "for using sensitive data within your applications.",
+      "start": 224.7,
+      "duration": 2.82,
+      "avg_logprob": -0.1184,
+      "no_speech_prob": 0.0017
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": false,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

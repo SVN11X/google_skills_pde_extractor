@@ -1,0 +1,12 @@
+[0.3s] Let's now do a lab to develop and deploy Cloud Run functions.
+[5.7s] In this lab, you create and deploy simple Cloud Run functions with the Google Cloud
+[10.3s] Console and the Gcloud CLI.
+[13.1s] You'll first write an HTTP function to process and respond to HTTP requests, and deploy the
+[19.7s] function in Google Cloud Console to Cloud Run functions.
+[23.3s] Next, you'll write an event-driven function to respond to cloud storage events when a
+[28.4s] file is copied to a cloud storage bucket. You will deploy this function using the Gcloud CLI.
+[35.0s] When developing functions, it's a good practice to develop unit tests for your function before
+[39.5s] deploying them. In this task in the lab, you write unit tests for your function and test
+[45.0s] them locally before deploying the function. Cloud Run functions support multiple deployed
+[50.5s] revisions of a function. In this task in the lab, you deploy more than one revision of a function
+[56.3s] and split traffic between the two revisions.

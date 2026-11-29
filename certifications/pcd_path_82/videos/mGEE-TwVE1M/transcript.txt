@@ -1,0 +1,95 @@
+[0.2s] We start by looking at the components of Google Cloud Observability.
+[4.2s] The integrated managed services in Google Cloud Observability
+[8.2s] help you manage your running services and applications.
+[12.2s] Cloud monitoring provides visibility into the performance, availability,
+[16.2s] and overall health of cloud applications.
+[20.2s] You can collect metrics, events, and metadata from Google Cloud services
+[24.2s] and applications, and create alerting policies to provide timely
+[28.2s] the awareness of problems in your applications.
+[31.8s] Cloud Logging is a fully managed service
+[34.4s] that ingests application and platform log data,
+[37.3s] as well as custom log data from GKE environments, VMs,
+[41.2s] and other services inside and outside of Google Cloud.
+[45.0s] Cloud Logging lets you search and filter your logs
+[48.0s] and provides you the ability to troubleshoot and analyze
+[51.2s] log data for your applications.
+[54.0s] Error reporting counts, analyzes, and aggregates
+[57.6s] errors produced in your running cloud services.
+[60.7s] You add the error reporting library to your application
+[63.6s] and then report an error when it occurs.
+[66.6s] The error reporting dashboard displays
+[68.7s] a summary of each error found and the number
+[71.0s] of occurrences of each error, and notifications
+[73.8s] can be sent when a new or resolved error occurs.
+[77.7s] Cloud Trace is a distributed tracing system for Google Cloud
+[81.5s] that collects latency data from applications
+[84.0s] and displays it in near real time in the Google Cloud
+[86.6s] Console.
+[88.1s] Cloud Trace helps you understand how long it
+[89.9s] takes your application to handle incoming requests
+[93.2s] and analyze latency across services in the application.
+[97.7s] Cloud Profiler uses statistical techniques and low impact
+[101.5s] instrumentation that runs across all production application
+[104.8s] instances to provide a complete picture of an application's
+[108.1s] performance without slowing it down.
+[111.0s] Cloud Profiler helps you identify and eliminate
+[113.3s] potential performance issues.
+[116.2s] Cloud Monitoring helps increase reliability by giving users
+[119.4s] the ability to monitor Google Cloud and multi-cloud
+[121.9s] environments to identify trends and prevent issues.
+[125.9s] With Cloud Monitoring, you can reduce monitoring overhead
+[129.4s] and improve your signal-to-noise ratio,
+[131.9s] letting you detect and fix problems faster.
+[135.3s] Why should application developers care about monitoring
+[137.6s] their applications?
+[139.5s] Monitoring is the foundation of application reliability.
+[143.6s] With Cloud Monitoring, you can build custom dashboards
+[146.7s] and use out-of-the-box dashboards
+[148.5s] to answer basic questions about your application.
+[151.9s] You can monitor your apps and infrastructure,
+[154.5s] whether they are running in Google Cloud, on-premises,
+[157.3s] or in other clouds.
+[159.1s] These dashboards let you monitor the health
+[161.0s] of your infrastructure and applications
+[163.2s] and easily spot anomalies.
+[166.3s] Monitoring over time also lets you
+[168.0s] see trends in application usage patterns. How large is my database and how fast is
+[172.7s] it growing? How quickly is my daily active user count growing? Which features
+[177.7s] of my application are used the most? Monitoring also can tell you what needs
+[182.6s] urgent attention. Is the application broken or will it soon break? Alerting on
+[188.6s] metric trends or limits lets you be notified of issues and fix them before
+[193.0s] they cause catastrophic failures. Monitoring can also be useful for
+[197.0s] for conducting retrospective analysis.
+[200.1s] The latency of our application
+[201.6s] increased dramatically overnight.
+[203.8s] What else happened around the same time?
+[206.0s] Is there a condition that I can alert on
+[207.9s] to let me fix the issue before it affects users?
+[211.0s] At a minimum, there are some key metrics
+[213.3s] that you should capture for your applications.
+[215.7s] You should create application dashboards
+[217.6s] that include the four golden signals,
+[220.0s] latency, traffic, errors, and saturation.
+[224.6s] Latency is the amount of time
+[226.0s] it takes to serve a request. Make sure to distinguish between the latency of successful
+[231.7s] and unsuccessful requests. For example, an HTTP error that occurs due to a loss of connection
+[238.1s] to a database or other backend service might be solved really quickly. However, because an
+[244.0s] HTTP 500 error indicates a failed request, including 500 errors in your overall latency
+[250.5s] might result in misleading metrics.
+[254.0s] Traffic is a measure of how much demand is placed on your system.
+[257.9s] It's measured as a system-specific metric.
+[260.6s] For example, web server traffic is measured
+[263.3s] as the number of HTTP or HTTPS requests per second.
+[267.3s] Traffic to a NoSQL database is measured
+[269.7s] as the number of read or write operations per second.
+[273.2s] Errors indicate the number of failed requests.
+[276.6s] Criteria for failure might be anything,
+[279.0s] like an explicit error, such as an HTTP 500 error,
+[282.6s] or a successful HTTP 200 response, but with incorrect content.
+[287.8s] It might also be a policy error.
+[289.9s] For example, your application promises a response time of one second,
+[293.8s] but some requests take over a second.
+[296.5s] Saturation indicates how full your application is,
+[299.7s] or what resources are being stretched and reaching target capacity.
+[303.7s] Systems can degrade in performance before they achieve 100% utilization,
+[308.0s] so make sure to set utilization targets carefully.

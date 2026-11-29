@@ -1,0 +1,374 @@
+{
+  "url": "https://cloud.google.com/blog/products/data-analytics/using-bigquery-data-canvas-a-deep-dive",
+  "title": "Understanding BigQuery data canvas: how to easily transform data into insights with AI",
+  "description": "Learn about BigQuery data canvas in this technical walkthrough with a real-world example based on the public github_repos dataset.",
+  "extracted_at": "2026-11-04T12:21:22+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/data-canvas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/data-analytics/how-to-write-prompts-for-bigquery-data-canvas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/notebooks-introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/create-notebooks",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/data-analytics",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/data-analytics/expanded-semantic-model-support-in-knowledge-catalog",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/data-analytics/querying-databricks-iceberg-tables-with-google-clouds-lakehouse",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/data-analytics/bridge-gemini-enterprise-and-snowflake-with-google-adk",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/data-analytics/using-bigquery-data-canvas-a-deep-dive",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://x.com/intent/tweet?text=Understanding%20BigQuery%20data%20canvas:%20how%20to%20easily%20transform%20data%20into%20insights%20with%20AI%20@googlecloud&url=https://cloud.google.com/blog/products/data-analytics/using-bigquery-data-canvas-a-deep-dive",
+      "kind": "link",
+      "label": "",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.linkedin.com/shareArticle?mini=true&url=https://cloud.google.com/blog/products/data-analytics/using-bigquery-data-canvas-a-deep-dive&title=Understanding%20BigQuery%20data%20canvas:%20how%20to%20easily%20transform%20data%20into%20insights%20with%20AI",
+      "kind": "link",
+      "label": "",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.facebook.com/sharer/sharer.php?caption=Understanding%20BigQuery%20data%20canvas:%20how%20to%20easily%20transform%20data%20into%20insights%20with%20AI&u=https://cloud.google.com/blog/products/data-analytics/using-bigquery-data-canvas-a-deep-dive",
+      "kind": "link",
+      "label": "",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/data-canvas",
+      "kind": "link",
+      "label": "https://cloud.google.com/bigquery/docs/data-canvas",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/gemini/docs/bigquery/overview",
+      "kind": "link",
+      "label": "Gemini in BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/img01.max-1500x1500.png",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/img01.max-1500x1500.png",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/img02.max-1600x1600.png",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/img02.max-1600x1600.png",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/img03.gif",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/img03.gif",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/img04.gif",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/img04.gif",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/data-analytics/how-to-write-prompts-for-bigquery-data-canvas",
+      "kind": "link",
+      "label": "BigQuery Data Canvas: Prompting Best Practices",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/marketplace/browse?filter=solution-type:dataset&_ga=2.191024682.1047096515.1716225156-513294481.1715880539&_gac=1.195410398.1715958789.Cj0KCQjwgJyyBhCGARIsAK8LVLNr_zRy6mIzDwi6zgXk-qSljeYmx-Sr2mEOlkqo5BOWS2csGp60OEcaAjYJEALw_wcB",
+      "kind": "link",
+      "label": "Bigquery Public Datasets",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform",
+      "kind": "link",
+      "label": "Google Cloud Platform",
+      "tag": "a"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/img05.max-800x800.png",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/img05.max-800x800.png",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/img06.gif",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/img06.gif",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/img07.gif",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/img07.gif",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/img08.gif",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/img08.gif",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/img09.max-1600x1600.png",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/img09.max-1600x1600.png",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/img10.gif",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/img10.gif",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/img11.max-1300x1300.png",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/img11.max-1300x1300.png",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/notebooks-introduction",
+      "kind": "link",
+      "label": "BigQuery Colab Enterprise notebooks",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/create-notebooks",
+      "kind": "link",
+      "label": "https://cloud.google.com/bigquery/docs/create-notebooks",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/gemini/docs/bigquery/set-up-gemini",
+      "kind": "link",
+      "label": "https://cloud.google.com/gemini/docs/bigquery/set-up-gemini",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/data-analytics",
+      "kind": "link",
+      "label": "Data Analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning",
+      "kind": "link",
+      "label": "AI & Machine Learning",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners",
+      "kind": "link",
+      "label": "Developers & Practitioners",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud",
+      "kind": "link",
+      "label": "Data Analytics What’s new with Google Data Cloud By The Google Cloud Data Analytics, BI, and Database teams  • 19-minute read",
+      "tag": "a"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Whats_new_data_cloud.max-700x700.jpg",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Whats_new_data_cloud.max-700x700.jpg",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/data-analytics/expanded-semantic-model-support-in-knowledge-catalog",
+      "kind": "link",
+      "label": "Data Analytics Grounding agents in one context graph connecting semantic models you already trust By Maggy Hu • 5-minute read",
+      "tag": "a"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Data_Analytics_JooYPJr.max-700x700.jpg",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Data_Analytics_JooYPJr.max-700x700.jpg",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/data-analytics/querying-databricks-iceberg-tables-with-google-clouds-lakehouse",
+      "kind": "link",
+      "label": "Data Analytics Querying Databricks Apache Iceberg Tables with the borderless Lakehouse By Pramod Niralakeri • 5-minute read",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/data-analytics/bridge-gemini-enterprise-and-snowflake-with-google-adk",
+      "kind": "link",
+      "label": "Data Analytics Securely connecting Gemini Enterprise to Snowflake data By Pankaj Bajpai • 6-minute read",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/data-analytics/using-bigquery-data-canvas-a-deep-dive",
+      "kind": "structured-link",
+      "label": "",
+      "tag": "json"
+    },
+    {
+      "url": "https://www.gstatic.com/cgc/google-cloud-logo.svg",
+      "kind": "structured-link",
+      "label": "",
+      "tag": "json"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/img01.max-1500x1500.png",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/img01.max-1500x1500.png",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/img02.max-1600x1600.png",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/img02.max-1600x1600.png",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/img03.gif",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/img03.gif",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/img04.gif",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/img04.gif",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/img05.max-800x800.png",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/img05.max-800x800.png",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/img06.gif",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/img06.gif",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/img07.gif",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/img07.gif",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/img08.gif",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/img08.gif",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/img09.max-1600x1600.png",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/img09.max-1600x1600.png",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/img10.gif",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/img10.gif",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/img11.max-1300x1300.png",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/img11.max-1300x1300.png",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Whats_new_data_cloud.max-700x700.jpg",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Whats_new_data_cloud.max-700x700.jpg",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Data_Analytics_JooYPJr.max-700x700.jpg",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Data_Analytics_JooYPJr.max-700x700.jpg",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 17970
+}

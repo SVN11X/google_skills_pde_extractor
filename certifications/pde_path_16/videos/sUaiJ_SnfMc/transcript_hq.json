@@ -1,0 +1,245 @@
+{
+  "language": "en",
+  "language_probability": 0.9998990297317505,
+  "segments": [
+    {
+      "text": "We've explored the Dataflow UI and its monitoring capabilities, let's look at how Cloud Monitoring",
+      "start": 0.34,
+      "duration": 5.68,
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "Metrics Explorer can be used with Dataflow.",
+      "start": 6.02,
+      "duration": 3.16,
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "Cloud Monitoring Metrics Explorer is the sink into which all the Dataflow metrics we've",
+      "start": 9.18,
+      "duration": 4.96,
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "seen are exported.",
+      "start": 14.14,
+      "duration": 2.02,
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "You can explore Dataflow metrics using the Metrics Explorer and build custom dashboards",
+      "start": 16.16,
+      "duration": 4.3,
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "to view them.",
+      "start": 20.46,
+      "duration": 1.12,
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "The available metrics range from plotting the job status to custom metrics that you",
+      "start": 21.58,
+      "duration": 4.08,
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "create.",
+      "start": 25.66,
+      "duration": 1.4,
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "Here is an example of a custom dashboard using cloud monitoring.",
+      "start": 27.06,
+      "duration": 3.78,
+      "avg_logprob": -0.0695,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "This dashboard shows the data watermark lag across all pipelines that start with a specific",
+      "start": 30.84,
+      "duration": 5.14,
+      "avg_logprob": -0.0695,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "name.",
+      "start": 35.98,
+      "duration": 1.0,
+      "avg_logprob": -0.0695,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "What other metrics can be used?",
+      "start": 36.98,
+      "duration": 1.66,
+      "avg_logprob": -0.0695,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "It depends on what you want to measure.",
+      "start": 38.64,
+      "duration": 2.12,
+      "avg_logprob": -0.0695,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "Some metrics that can be used are shown on this page.",
+      "start": 40.76,
+      "duration": 2.92,
+      "avg_logprob": -0.0695,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "For example, if you want to see if your job failed, set isFailed to greater than zero",
+      "start": 43.68,
+      "duration": 4.62,
+      "avg_logprob": -0.0695,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "and filter by job name.",
+      "start": 48.3,
+      "duration": 1.84,
+      "avg_logprob": -0.0695,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "If you want to see if a dependency is failing, set up a counter to measure the number of",
+      "start": 50.14,
+      "duration": 4.04,
+      "avg_logprob": -0.0695,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "times the dependency is called and plot the results using the user counter metric.",
+      "start": 54.18,
+      "duration": 5.5,
+      "avg_logprob": -0.1188,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "You may have noticed that most of the graphs we looked at had a create alerting policy",
+      "start": 59.68,
+      "duration": 4.6,
+      "avg_logprob": -0.1188,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "button.",
+      "start": 64.28,
+      "duration": 1.26,
+      "avg_logprob": -0.1188,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "Cloud monitoring gives you the ability to create alerts and be notified when a certain",
+      "start": 65.54,
+      "duration": 4.04,
+      "avg_logprob": -0.1188,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "metric crosses a specific threshold.",
+      "start": 69.58,
+      "duration": 3.22,
+      "avg_logprob": -0.1188,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "Where can this be useful?",
+      "start": 72.8,
+      "duration": 1.0,
+      "avg_logprob": -0.1188,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "In streaming pipelines, if an element fails to get processed, it is retried indefinitely.",
+      "start": 73.8,
+      "duration": 5.72,
+      "avg_logprob": -0.1188,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "Streaming pipelines have no concept of failure unless you specifically cancel or drain the",
+      "start": 79.52,
+      "duration": 4.42,
+      "avg_logprob": -0.1188,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "job you can catch indefinite retries by setting an alert if system latency increases over a",
+      "start": 83.94,
+      "duration": 5.6,
+      "avg_logprob": -0.049,
+      "no_speech_prob": 0.0192
+    },
+    {
+      "text": "predefined value every time an alert is triggered an incident and a corresponding event are created",
+      "start": 89.54,
+      "duration": 6.24,
+      "avg_logprob": -0.049,
+      "no_speech_prob": 0.0192
+    },
+    {
+      "text": "if you specified a notification mechanism in the alert such as an email or sms you will also",
+      "start": 95.78,
+      "duration": 5.92,
+      "avg_logprob": -0.049,
+      "no_speech_prob": 0.0192
+    },
+    {
+      "text": "receive a notification the alerting policies provided are on a per pipeline basis but you can",
+      "start": 101.7,
+      "duration": 5.68,
+      "avg_logprob": -0.049,
+      "no_speech_prob": 0.0192
+    },
+    {
+      "text": "build your own custom alerting policy grouping more than one pipeline using cloud monitoring",
+      "start": 107.38,
+      "duration": 5.28,
+      "avg_logprob": -0.049,
+      "no_speech_prob": 0.0192
+    },
+    {
+      "text": "This is the end of this module. You should now be able to navigate the Dataflow job details UI,",
+      "start": 112.66,
+      "duration": 6.8,
+      "avg_logprob": -0.1288,
+      "no_speech_prob": 0.0258
+    },
+    {
+      "text": "interpret job metric graphs to diagnose pipeline regressions,",
+      "start": 119.46,
+      "duration": 4.44,
+      "avg_logprob": -0.1288,
+      "no_speech_prob": 0.0258
+    },
+    {
+      "text": "and set up alerts on Dataflow jobs using cloud monitoring.",
+      "start": 123.9,
+      "duration": 4.3,
+      "avg_logprob": -0.1288,
+      "no_speech_prob": 0.0258
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

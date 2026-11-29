@@ -1,0 +1,140 @@
+{
+  "language": "en",
+  "language_probability": 0.958321750164032,
+  "segments": [
+    {
+      "text": "Apache Bean comes with a set of transforms that you can use as the building blocks of",
+      "start": 0.08,
+      "duration": 4.96,
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "your pipeline. Let's learn about those transforms. By combining these blocks you can build complex",
+      "start": 5.04,
+      "duration": 7.28,
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "processing logic that is applied at scale by Dataflow. ParDo lets you apply",
+      "start": 12.32,
+      "duration": 6.72,
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "a function to each one of the elements of a P collection. GroupByKey and Combine are similar.",
+      "start": 19.04,
+      "duration": 5.04,
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "With GroupByKey you put all the elements with the same key together in the same worker.",
+      "start": 24.08,
+      "duration": 4.16,
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "If your group is very large, or your data is very skewed, you have a so-called hotkey,",
+      "start": 28.8,
+      "duration": 4.88,
+      "avg_logprob": -0.1159,
+      "no_speech_prob": 0.0091
+    },
+    {
+      "text": "and you are going to apply a commutative and associative operation, you can use",
+      "start": 33.68,
+      "duration": 4.32,
+      "avg_logprob": -0.1159,
+      "no_speech_prob": 0.0091
+    },
+    {
+      "text": "combine instead. Combine will make the transformation in a hierarchy of several",
+      "start": 38.0,
+      "duration": 6.24,
+      "avg_logprob": -0.1159,
+      "no_speech_prob": 0.0091
+    },
+    {
+      "text": "steps. For large groups, this will have much better performance than group-by-key.",
+      "start": 44.24,
+      "duration": 5.6,
+      "avg_logprob": -0.1159,
+      "no_speech_prob": 0.0091
+    },
+    {
+      "text": "Co-group-by-key lets you join two peak collections by a common key.",
+      "start": 50.4,
+      "duration": 4.0,
+      "avg_logprob": -0.1159,
+      "no_speech_prob": 0.0091
+    },
+    {
+      "text": "You can create a left or right outer joint, inner joints and so on using Cogroup by key.",
+      "start": 54.4,
+      "duration": 7.0,
+      "avg_logprob": -0.1456,
+      "no_speech_prob": 0.0354
+    },
+    {
+      "text": "Flatten also receives two or more input P-collections and fuses them together.",
+      "start": 61.4,
+      "duration": 7.0,
+      "avg_logprob": -0.1456,
+      "no_speech_prob": 0.0354
+    },
+    {
+      "text": "But please do not confuse flatten with joints or with Cogroup by key.",
+      "start": 68.4,
+      "duration": 5.0,
+      "avg_logprob": -0.1456,
+      "no_speech_prob": 0.0354
+    },
+    {
+      "text": "If two P-collections contain exactly the same type, they can be fused together in just one P-collection using the flatten transform.",
+      "start": 73.4,
+      "duration": 9.0,
+      "avg_logprob": -0.1456,
+      "no_speech_prob": 0.0354
+    },
+    {
+      "text": "transform. However, with joins and with co-group by key, you have two p-collections but typically",
+      "start": 82.4,
+      "duration": 7.54,
+      "avg_logprob": -0.2103,
+      "no_speech_prob": 0.0595
+    },
+    {
+      "text": "with different value types that share a common key. Partition is in a way the opposite of",
+      "start": 89.94,
+      "duration": 6.7,
+      "avg_logprob": -0.2103,
+      "no_speech_prob": 0.0595
+    },
+    {
+      "text": "flatten. It divides your p-collection into several output p-collections by applying a",
+      "start": 96.64,
+      "duration": 6.72,
+      "avg_logprob": -0.2103,
+      "no_speech_prob": 0.0595
+    },
+    {
+      "text": "and a function that assigns a group ID to each element in the input P collection.",
+      "start": 103.36,
+      "duration": 6.0,
+      "avg_logprob": -0.4173,
+      "no_speech_prob": 0.0054
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

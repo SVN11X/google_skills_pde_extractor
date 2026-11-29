@@ -1,0 +1,56 @@
+{
+  "language": "en",
+  "language_probability": 0.9996730089187622,
+  "segments": [
+    {
+      "text": "In this module, first, you review the baseline Google Cloud data replication and migration",
+      "start": 2.46,
+      "duration": 4.6,
+      "avg_logprob": -0.1759,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "architecture.",
+      "start": 7.06,
+      "duration": 1.0,
+      "avg_logprob": -0.1759,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "Second, you will cover the options and use cases for the gcloud command line tool.",
+      "start": 8.06,
+      "duration": 4.96,
+      "avg_logprob": -0.1759,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "Then you will review the functionality and use cases for the storage transfer service.",
+      "start": 13.02,
+      "duration": 5.2,
+      "avg_logprob": -0.1759,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "The next topic addresses the functionality and use cases for the transfer appliance.",
+      "start": 18.22,
+      "duration": 4.44,
+      "avg_logprob": -0.1759,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "Finally, you will look at the features and deployment of DataStream.",
+      "start": 22.66,
+      "duration": 3.2,
+      "avg_logprob": -0.2149,
+      "no_speech_prob": 0.001
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

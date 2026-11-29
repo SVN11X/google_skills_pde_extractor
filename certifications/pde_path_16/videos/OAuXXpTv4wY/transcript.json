@@ -1,0 +1,123 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Hey there! My name is Omar Ismail, a solutions developer at Google Cloud. In this module,",
+      "start": 0.0,
+      "duration": 6.48
+    },
+    {
+      "text": "we learn how to troubleshoot and debug Dataflow pipelines.",
+      "start": 6.48,
+      "duration": 3.6799999999999997
+    },
+    {
+      "text": "We will begin by looking at the general troubleshooting workflow for Dataflow.",
+      "start": 12.85,
+      "duration": 3.92
+    },
+    {
+      "text": "The general troubleshooting workflow involves two steps. First, checking for errors in the job,",
+      "start": 18.05,
+      "duration": 6.640000000000001
+    },
+    {
+      "text": "and second, looking for anomalies in the Job Metrics tab.",
+      "start": 24.69,
+      "duration": 3.2799999999999976
+    },
+    {
+      "text": "Let us begin by looking at how to check for errors in a job.",
+      "start": 27.97,
+      "duration": 4.079999999999998
+    },
+    {
+      "text": "The most common first step is to look in the Dataflow jobs page and notice the status of the job",
+      "start": 33.17,
+      "duration": 5.519999999999996
+    },
+    {
+      "text": "in question. If the job is in the failed state, we can then click into the job and dive deeper into",
+      "start": 38.69,
+      "duration": 6.32
+    },
+    {
+      "text": "the root cause. It is also important to note that not all problematic jobs will be in a failed state.",
+      "start": 45.01,
+      "duration": 6.399999999999999
+    },
+    {
+      "text": "It is possible that certain problematic jobs are still in the running state.",
+      "start": 51.41,
+      "duration": 4.0
+    },
+    {
+      "text": "In the Job Graph View page, the most common place to look for errors is the error notification above",
+      "start": 56.21,
+      "duration": 5.68
+    },
+    {
+      "text": "the Job Graph. If the job failed then, you will also see the individual step in the Job Graph that",
+      "start": 61.89,
+      "duration": 6.640000000000001
+    },
+    {
+      "text": "failed. More detailed error messages can be found by expanding the Log section as shown below.",
+      "start": 68.53,
+      "duration": 6.239999999999995
+    },
+    {
+      "text": "Click the open icon to view the full logs in Cloud Logging. Cloud Logging provides a simple UI",
+      "start": 75.73,
+      "duration": 7.280000000000001
+    },
+    {
+      "text": "to filter and search for logs within the job. The next part of this section involves looking for",
+      "start": 83.01,
+      "duration": 5.839999999999989
+    },
+    {
+      "text": "anomalies in the job using the Job Metrics tab. Data freshness and system latency are good indicators",
+      "start": 88.85,
+      "duration": 6.320000000000007
+    },
+    {
+      "text": "of the performance of a streaming Dataflow job. Increasing data freshness indicates that the",
+      "start": 95.17,
+      "duration": 5.039999999999992
+    },
+    {
+      "text": "pipeline workers are unable to keep up with the data being ingested into the pipeline.",
+      "start": 100.21,
+      "duration": 4.560000000000002
+    },
+    {
+      "text": "Increasing system latency indicates that a certain work item within the pipeline is taking a",
+      "start": 105.73,
+      "duration": 5.439999999999998
+    },
+    {
+      "text": "long time to get processed. For all Dataflow jobs, the CPU utilization graph is a good indicator of the",
+      "start": 111.17,
+      "duration": 6.480000000000004
+    },
+    {
+      "text": "parallelism in a job and can also indicate if a job is CPU bound. The latter half of the CPU",
+      "start": 117.65,
+      "duration": 6.319999999999993
+    },
+    {
+      "text": "graph shown here is a good example of limited parallelism in a pipeline where only one or",
+      "start": 123.97,
+      "duration": 5.680000000000007
+    },
+    {
+      "text": "few workers have a high CPU utilization with others close to zero.",
+      "start": 129.65,
+      "duration": 4.400000000000006
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

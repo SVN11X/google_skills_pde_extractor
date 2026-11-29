@@ -1,0 +1,202 @@
+{
+  "url": "https://cloud.google.com/dataflow/docs/concepts/exactly-once",
+  "title": "Exactly-once in Dataflow Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "",
+  "extracted_at": "2026-11-04T13:24:58+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/streaming-modes",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/monitoring-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/concepts/streaming-with-cloud-pubsub",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/data-analytics/after-lambda-exactly-once-processing-in-google-cloud-dataflow-part-1",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/gcp/after-lambda-exactly-once-processing-in-cloud-dataflow-part-2-ensuring-low-latency",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/gcp/after-lambda-exactly-once-processing-in-cloud-dataflow-part-3-sources-and-sinks",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "kind": "link",
+      "label": "Cloud Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/overview",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/streaming-modes",
+      "kind": "link",
+      "label": "Set the pipeline streaming mode",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/documentation/programming-guide/",
+      "kind": "link",
+      "label": "idempotent",
+      "tag": "a"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bloom_filter",
+      "kind": "link",
+      "label": "Bloom filters",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/monitoring-overview",
+      "kind": "link",
+      "label": "Dataflow monitoring interface",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/concepts/streaming-with-cloud-pubsub",
+      "kind": "link",
+      "label": "Read from Pub/Sub to Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/documentation/io/connectors/",
+      "kind": "link",
+      "label": "built-in sinks",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/documentation/io/developing-io-overview/",
+      "kind": "link",
+      "label": "write your own sink",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/releases/javadoc/current/org/apache/beam/sdk/transforms/DoFn.RequiresStableInput.html",
+      "kind": "link",
+      "label": "RequiresStableInput",
+      "tag": "a"
+    },
+    {
+      "url": "https://medium.com/google-cloud/streaming-engine-execution-model-1eb2eef69a8e",
+      "kind": "link",
+      "label": "Streaming Engine: Execution Model for Highly Scalable, Low-Latency Data Processing",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/documentation/runtime/model/",
+      "kind": "link",
+      "label": "Apache Beam execution model",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/data-analytics/after-lambda-exactly-once-processing-in-google-cloud-dataflow-part-1",
+      "kind": "link",
+      "label": "After Lambda: Exactly-once processing in Dataflow, Part 1",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/gcp/after-lambda-exactly-once-processing-in-cloud-dataflow-part-2-ensuring-low-latency",
+      "kind": "link",
+      "label": "After Lambda: Exactly-once processing in Dataflow, Part 2 (Ensuring low latency)",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/gcp/after-lambda-exactly-once-processing-in-cloud-dataflow-part-3-sources-and-sinks",
+      "kind": "link",
+      "label": "After Lambda: Exactly-once processing in Dataflow, Part 3 (sources and sinks)",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "text_length": 12696
+}

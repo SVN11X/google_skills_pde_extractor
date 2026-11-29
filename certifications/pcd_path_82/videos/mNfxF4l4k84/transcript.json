@@ -1,0 +1,98 @@
+{
+  "language": "en",
+  "language_probability": 0.9996615648269653,
+  "segments": [
+    {
+      "text": "You'll now complete a lab on integrating Cloud Run functions with Firestore.",
+      "start": 0.0,
+      "duration": 4.0,
+      "avg_logprob": -0.1045,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "In this lab, you develop a Cloud Run function to read and write a document to and from a Firestore database",
+      "start": 5.0,
+      "duration": 7.0,
+      "avg_logprob": -0.1045,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "and update that document by responding to create events in Firestore.",
+      "start": 12.0,
+      "duration": 4.0,
+      "avg_logprob": -0.1045,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "You first set up Firestore by creating and initializing a Firebase project and database.",
+      "start": 17.0,
+      "duration": 5.0,
+      "avg_logprob": -0.1045,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "You then write and deploy an HTTP function that creates a document entity in the Firestore database.",
+      "start": 23.0,
+      "duration": 6.0,
+      "avg_logprob": -0.1045,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "Next, you write an event-driven function",
+      "start": 30.0,
+      "duration": 2.24,
+      "avg_logprob": -0.1385,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "that is triggered when a document is created",
+      "start": 32.24,
+      "duration": 2.0,
+      "avg_logprob": -0.1385,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "in the Firestore database.",
+      "start": 34.24,
+      "duration": 1.8,
+      "avg_logprob": -0.1385,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "This function will update the data in the document",
+      "start": 36.04,
+      "duration": 2.56,
+      "avg_logprob": -0.1385,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "that was originally created.",
+      "start": 38.6,
+      "duration": 1.46,
+      "avg_logprob": -0.1385,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "Finally, you create a secret using secret manager",
+      "start": 41.2,
+      "duration": 2.84,
+      "avg_logprob": -0.1385,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "and then access that secret in your Cloud Run function.",
+      "start": 44.04,
+      "duration": 2.84,
+      "avg_logprob": -0.1385,
+      "no_speech_prob": 0.0003
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": false,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

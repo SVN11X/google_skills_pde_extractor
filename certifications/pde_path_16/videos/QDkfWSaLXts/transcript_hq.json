@@ -1,0 +1,98 @@
+{
+  "language": "en",
+  "language_probability": 0.998683512210846,
+  "segments": [
+    {
+      "text": "next section is handling unprocessable or erroneous records in a pipeline when working",
+      "start": 0.16,
+      "duration": 6.72,
+      "avg_logprob": -0.0921,
+      "no_speech_prob": 0.0111
+    },
+    {
+      "text": "in a real world use case we should design our pipelines to handle data that is not in the",
+      "start": 6.88,
+      "duration": 6.08,
+      "avg_logprob": -0.0921,
+      "no_speech_prob": 0.0111
+    },
+    {
+      "text": "desired or expected format erroneous records may cause our pipeline to fail if not handled",
+      "start": 12.96,
+      "duration": 6.72,
+      "avg_logprob": -0.0921,
+      "no_speech_prob": 0.0111
+    },
+    {
+      "text": "properly when faced with erroneous records rather than just log the issue send the raw data into a",
+      "start": 19.68,
+      "duration": 6.56,
+      "avg_logprob": -0.0921,
+      "no_speech_prob": 0.0111
+    },
+    {
+      "text": "persistent storage medium such as BigQuery or cloud storage to handle them separately.",
+      "start": 26.24,
+      "duration": 5.76,
+      "avg_logprob": -0.1141,
+      "no_speech_prob": 0.0129
+    },
+    {
+      "text": "use tuple tags to access multiple outputs from the resulting p collection. Here we can see",
+      "start": 32.8,
+      "duration": 7.28,
+      "avg_logprob": -0.1141,
+      "no_speech_prob": 0.0129
+    },
+    {
+      "text": "the pseudo code to implement the dead letter sync pattern. Consider wrapping user code",
+      "start": 40.72,
+      "duration": 6.4,
+      "avg_logprob": -0.1141,
+      "no_speech_prob": 0.0129
+    },
+    {
+      "text": "inside a process element function with a try-catch block. Inside the try-catch block,",
+      "start": 47.12,
+      "duration": 5.76,
+      "avg_logprob": -0.1141,
+      "no_speech_prob": 0.0129
+    },
+    {
+      "text": "avoid logging every error exception as it may overwhelm the whole pipeline especially when the",
+      "start": 52.88,
+      "duration": 6.64,
+      "avg_logprob": -0.0879,
+      "no_speech_prob": 0.0032
+    },
+    {
+      "text": "percentage of errors increases instead send the erroneous records to an alternative",
+      "start": 59.52,
+      "duration": 7.28,
+      "avg_logprob": -0.0879,
+      "no_speech_prob": 0.0032
+    },
+    {
+      "text": "dead letter sync line 11 in this snippet shows the erroneous records is being sent",
+      "start": 66.8,
+      "duration": 7.52,
+      "avg_logprob": -0.0879,
+      "no_speech_prob": 0.0032
+    },
+    {
+      "text": "to a side output using dead letter tag finally it is written to a different sync at line 15.",
+      "start": 74.32,
+      "duration": 7.12,
+      "avg_logprob": -0.0879,
+      "no_speech_prob": 0.0032
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

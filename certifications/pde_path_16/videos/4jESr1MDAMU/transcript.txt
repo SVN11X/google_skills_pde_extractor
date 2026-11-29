@@ -1,0 +1,18 @@
+[0.0s] Apache Bin comes with a set of transforms that you can use as the building blocks of your pipeline.
+[6.4s] Let's learn about those transforms.
+[9.2s] By combining these blocks, you can build complex processing logic that is applied at scale by Dataflow.
+[16.1s] Part Do, parallel Do, lets you apply a function to each one of the elements of a P-collection.
+[22.0s] Group by Key and Combine are similar.
+[24.2s] With Group by Key, you put all the elements with the same key together in the same worker.
+[28.8s] If your group is very large or your data is very skewed, you have a so-called hotkey
+[33.7s] and you are going to apply a commutative and associative operation, you can use Combine instead.
+[39.9s] Combine will make the transformation in a hierarchy of several steps.
+[45.3s] For large groups, this will have much better performance than Group by Key.
+[50.5s] Co-Group by Key lets you join two P-collections by a common key.
+[55.2s] You can create a left or right outer join, inner joins and so on using Co-Group by Key.
+[62.2s] Flatten also receives two or more input P-collections and fuses them together.
+[69.0s] But please do not confuse Flatten with joins or with Co-Group by Key.
+[74.5s] If two P-collections contain exactly the same type, they can be fused together in just one P-collection using the Flatten transform.
+[83.2s] However, with joins and with Co-Group by Key, you have two P-collections, but typically with different value types, that share a common key.
+[93.9s] Partition is in a way the opposite of Flatten.
+[97.6s] It divides your P-collection into several output P-collections by applying a function that assigns a group ID to each element in the input P-collection.

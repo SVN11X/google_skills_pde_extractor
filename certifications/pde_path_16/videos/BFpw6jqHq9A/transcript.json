@@ -1,0 +1,528 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "text": "¡Hola! Soy yo de nuevo, Israel Rice, Eng. Estratégica de Cloud en Google.",
+      "start": 0.37,
+      "duration": 5.0
+    },
+    {
+      "text": "En este video, aprenderás cómo procesar data en streaming con Dataflow.",
+      "start": 5.37,
+      "duration": 4.999999999999999
+    },
+    {
+      "text": "Para eso, hay tres principales conceptos que necesitas aprender.",
+      "start": 10.37,
+      "duration": 4.0
+    },
+    {
+      "text": "¿Cómo agarrar data en Windows?",
+      "start": 14.37,
+      "duration": 2.0000000000000018
+    },
+    {
+      "text": "¿La importancia de los watermarks para saber cuando la Windows está listo para producir resultados?",
+      "start": 16.37,
+      "duration": 4.0
+    },
+    {
+      "text": "¿Y cómo puedes controlar cuándo y cuántas veces la Windows emitirá output?",
+      "start": 20.37,
+      "duration": 5.0
+    },
+    {
+      "text": "Vamos a comenzar hablando de Windows.",
+      "start": 25.37,
+      "duration": 3.0
+    },
+    {
+      "text": "Es probable que tu experiencia con data processing pipelines es procesar data en batch.",
+      "start": 28.37,
+      "duration": 5.9999999999999964
+    },
+    {
+      "text": "Batch pipelines son often run on schedule, por ejemplo, once a day,",
+      "start": 34.37,
+      "duration": 4.0
+    },
+    {
+      "text": "así que producen resultados frescos con frecuencia.",
+      "start": 38.37,
+      "duration": 4.0
+    },
+    {
+      "text": "Running batch pipelines with a certain frequency is also a way to chunk data,",
+      "start": 42.37,
+      "duration": 5.0
+    },
+    {
+      "text": "so when we have large amounts of data we can divide the processing",
+      "start": 47.37,
+      "duration": 4.0
+    },
+    {
+      "text": "and handle all the data by doing batches.",
+      "start": 51.37,
+      "duration": 4.0
+    },
+    {
+      "text": "In situations like this, what you probably need is a streaming pipeline.",
+      "start": 55.37,
+      "duration": 5.0
+    },
+    {
+      "text": "It is likely that your data is not stationary, despite being processed in batches.",
+      "start": 60.37,
+      "duration": 5.000000000000007
+    },
+    {
+      "text": "The batches are artificial splits to simplify the processing of data.",
+      "start": 65.37,
+      "duration": 6.0
+    },
+    {
+      "text": "If your data is not stationary, a patchy bin lets you handle it as a stream of continuous data.",
+      "start": 71.37,
+      "duration": 7.0
+    },
+    {
+      "text": "However, dealing with streams is not only a matter of continuity",
+      "start": 78.37,
+      "duration": 5.0
+    },
+    {
+      "text": "and making splits to process data that are other inherent problems to processing data and streaming.",
+      "start": 83.37,
+      "duration": 6.0
+    },
+    {
+      "text": "One of the main problems you have to deal with when processing data and streaming is the lack of order.",
+      "start": 89.37,
+      "duration": 7.0
+    },
+    {
+      "text": "Imagine a situation where you are processing events coming from a mobile application.",
+      "start": 96.37,
+      "duration": 5.0
+    },
+    {
+      "text": "One of your users, here shown as a green square,",
+      "start": 101.37,
+      "duration": 3.0
+    },
+    {
+      "text": "started using the application at home at 8 in the morning.",
+      "start": 104.37,
+      "duration": 3.0
+    },
+    {
+      "text": "You receive some messages in your pipeline. Good.",
+      "start": 107.37,
+      "duration": 4.0
+    },
+    {
+      "text": "Then another user, shown here as a yellow hexagon, did the same,",
+      "start": 111.37,
+      "duration": 5.0
+    },
+    {
+      "text": "but this user was riding the subway in a tunnel with no phone coverage.",
+      "start": 116.37,
+      "duration": 5.0
+    },
+    {
+      "text": "When the user returns to the surface and there is phone coverage,",
+      "start": 121.37,
+      "duration": 3.0
+    },
+    {
+      "text": "you get the message with some delay.",
+      "start": 124.37,
+      "duration": 2.0
+    },
+    {
+      "text": "But wait, it may be worse.",
+      "start": 126.37,
+      "duration": 3.0
+    },
+    {
+      "text": "Yet another user, the circling blue here,",
+      "start": 129.37,
+      "duration": 3.0
+    },
+    {
+      "text": "was using your fantastic application while flagging on a very long transcontinental flight",
+      "start": 132.37,
+      "duration": 6.0
+    },
+    {
+      "text": "using their mobile phone in airplane mode.",
+      "start": 138.37,
+      "duration": 4.0
+    },
+    {
+      "text": "This user enables the phone signal when they arrive at the destination",
+      "start": 142.37,
+      "duration": 4.0
+    },
+    {
+      "text": "and suddenly you start getting more messages that were produced at 8 in the morning",
+      "start": 146.37,
+      "duration": 5.0
+    },
+    {
+      "text": "but that you are only seeing hours later.",
+      "start": 151.37,
+      "duration": 4.0
+    },
+    {
+      "text": "How can you deal without the further data?",
+      "start": 155.37,
+      "duration": 3.0
+    },
+    {
+      "text": "And how can you make splits to process data?",
+      "start": 158.37,
+      "duration": 3.0
+    },
+    {
+      "text": "The answer to both is windows.",
+      "start": 161.37,
+      "duration": 3.0
+    },
+    {
+      "text": "But these windows are not just simple groups or batches of data.",
+      "start": 164.37,
+      "duration": 4.0
+    },
+    {
+      "text": "Let's see why.",
+      "start": 168.37,
+      "duration": 2.0
+    },
+    {
+      "text": "So a window is just a way to divide data in groups",
+      "start": 170.37,
+      "duration": 2.0
+    },
+    {
+      "text": "in order to do some transformations with the data.",
+      "start": 172.37,
+      "duration": 3.0
+    },
+    {
+      "text": "Window-wind divides data into time-based finite chunks.",
+      "start": 175.37,
+      "duration": 6.0
+    },
+    {
+      "text": "Windows are required when doing aggregations over unbounded data",
+      "start": 181.37,
+      "duration": 4.0
+    },
+    {
+      "text": "using beam primitives such as a group by key or combiners.",
+      "start": 185.37,
+      "duration": 4.0
+    },
+    {
+      "text": "However, you can also do aggregations using state and timers",
+      "start": 189.37,
+      "duration": 3.0
+    },
+    {
+      "text": "without having to use a window.",
+      "start": 192.37,
+      "duration": 2.0
+    },
+    {
+      "text": "In streaming pipelines, there are two dimensions of time.",
+      "start": 194.37,
+      "duration": 3.0
+    },
+    {
+      "text": "Processing time and event time.",
+      "start": 197.37,
+      "duration": 3.0
+    },
+    {
+      "text": "In processing time, Dataflow assigns the current time stamp",
+      "start": 200.37,
+      "duration": 4.0
+    },
+    {
+      "text": "to every new message.",
+      "start": 204.37,
+      "duration": 2.0
+    },
+    {
+      "text": "In event time, we use instead the time stamp of the messages",
+      "start": 206.37,
+      "duration": 4.0
+    },
+    {
+      "text": "as it was set in the original source when the message was produced.",
+      "start": 210.37,
+      "duration": 5.0
+    },
+    {
+      "text": "If you group messages by processing time,",
+      "start": 215.37,
+      "duration": 3.0
+    },
+    {
+      "text": "this is the same as micro batching.",
+      "start": 218.37,
+      "duration": 2.0
+    },
+    {
+      "text": "Messages that were produced around the same time",
+      "start": 220.37,
+      "duration": 3.0
+    },
+    {
+      "text": "if they arrive out of order will be assigned to different batches.",
+      "start": 223.37,
+      "duration": 4.0
+    },
+    {
+      "text": "Processing time is fine depending on the kind of calculations",
+      "start": 227.37,
+      "duration": 3.0
+    },
+    {
+      "text": "you want to perform,",
+      "start": 230.37,
+      "duration": 2.0
+    },
+    {
+      "text": "but event time enables you to apply a more complex aggregation logic",
+      "start": 232.37,
+      "duration": 5.0
+    },
+    {
+      "text": "to the data.",
+      "start": 237.37,
+      "duration": 2.0
+    },
+    {
+      "text": "In event time, messages are grouped together",
+      "start": 239.37,
+      "duration": 2.0
+    },
+    {
+      "text": "depending on their time stamps generated at the source,",
+      "start": 241.37,
+      "duration": 3.0
+    },
+    {
+      "text": "not depending on the moment of their arrival.",
+      "start": 244.37,
+      "duration": 4.0
+    },
+    {
+      "text": "For instance, one message may be late and arrive very closely",
+      "start": 248.37,
+      "duration": 5.0
+    },
+    {
+      "text": "to another on-time message.",
+      "start": 253.37,
+      "duration": 2.0
+    },
+    {
+      "text": "These two messages belong to different windows,",
+      "start": 255.37,
+      "duration": 3.0
+    },
+    {
+      "text": "but are arriving at approximately the same time.",
+      "start": 258.37,
+      "duration": 4.0
+    },
+    {
+      "text": "Dataflow reads the messages' time stamps,",
+      "start": 262.37,
+      "duration": 4.0
+    },
+    {
+      "text": "determines that one of the messages was actually late",
+      "start": 266.37,
+      "duration": 3.0
+    },
+    {
+      "text": "and assigns it back to the proper window,",
+      "start": 269.37,
+      "duration": 4.0
+    },
+    {
+      "text": "assuming the windows is still open or waiting for late data.",
+      "start": 273.37,
+      "duration": 3.0
+    },
+    {
+      "text": "By doing this, we can recover the order and groups of data",
+      "start": 276.37,
+      "duration": 5.0
+    },
+    {
+      "text": "as they were producing the source,",
+      "start": 281.37,
+      "duration": 2.0
+    },
+    {
+      "text": "even if they arrive out of order to Dataflow.",
+      "start": 283.37,
+      "duration": 3.0
+    },
+    {
+      "text": "This is a very powerful feature of Streaming Pipelines",
+      "start": 286.37,
+      "duration": 3.0
+    },
+    {
+      "text": "and herein lies the possibilities of doing complex",
+      "start": 289.37,
+      "duration": 4.0
+    },
+    {
+      "text": "and sophisticated calculations in Streaming Pipelines",
+      "start": 293.37,
+      "duration": 4.0
+    },
+    {
+      "text": "even in the case of out of order delivery.",
+      "start": 297.37,
+      "duration": 4.0
+    },
+    {
+      "text": "Apache Bin includes three different types of windows",
+      "start": 302.37,
+      "duration": 3.0
+    },
+    {
+      "text": "that are available by default.",
+      "start": 305.37,
+      "duration": 2.0
+    },
+    {
+      "text": "Fix, sliding, and sessions.",
+      "start": 307.37,
+      "duration": 3.0
+    },
+    {
+      "text": "We can also create custom window types.",
+      "start": 310.37,
+      "duration": 3.0
+    },
+    {
+      "text": "Fixed windows are those that are divided into tiny slices.",
+      "start": 313.37,
+      "duration": 4.0
+    },
+    {
+      "text": "For example, hourly, daily, monthly, fixed time windows",
+      "start": 317.37,
+      "duration": 4.0
+    },
+    {
+      "text": "consist of consistent non-overlapping intervals.",
+      "start": 321.37,
+      "duration": 5.0
+    },
+    {
+      "text": "Sliding time windows also represent time intervals",
+      "start": 326.37,
+      "duration": 4.0
+    },
+    {
+      "text": "in the data stream.",
+      "start": 330.37,
+      "duration": 1.0
+    },
+    {
+      "text": "However, sliding time windows may overlap.",
+      "start": 331.37,
+      "duration": 4.0
+    },
+    {
+      "text": "For example, each window will make captured 60 seconds",
+      "start": 335.37,
+      "duration": 4.0
+    },
+    {
+      "text": "worth of data, but a new window will start every 30 seconds.",
+      "start": 339.37,
+      "duration": 4.0
+    },
+    {
+      "text": "The frequency with which sliding windows begin",
+      "start": 343.37,
+      "duration": 3.0
+    },
+    {
+      "text": "is called a period.",
+      "start": 346.37,
+      "duration": 2.0
+    },
+    {
+      "text": "A typical application of sliding windows",
+      "start": 348.37,
+      "duration": 2.0
+    },
+    {
+      "text": "would be to calculate the moving average.",
+      "start": 350.37,
+      "duration": 3.0
+    },
+    {
+      "text": "Session-based windows capture bars of user activity.",
+      "start": 353.37,
+      "duration": 4.0
+    },
+    {
+      "text": "Session windows are defined by a minimum",
+      "start": 357.37,
+      "duration": 2.0
+    },
+    {
+      "text": "gap duration, and the timing is triggered",
+      "start": 359.37,
+      "duration": 3.0
+    },
+    {
+      "text": "by another element.",
+      "start": 362.37,
+      "duration": 2.0
+    },
+    {
+      "text": "Session windows are data-dependent windows.",
+      "start": 364.37,
+      "duration": 2.0
+    },
+    {
+      "text": "They are not known ahead of time.",
+      "start": 366.37,
+      "duration": 3.0
+    },
+    {
+      "text": "You need to look at the data to figure them out.",
+      "start": 369.37,
+      "duration": 3.0
+    },
+    {
+      "text": "Examples are user sessions, user navigating",
+      "start": 372.37,
+      "duration": 3.0
+    },
+    {
+      "text": "on a website, etc.",
+      "start": 375.37,
+      "duration": 2.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

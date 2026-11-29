@@ -1,0 +1,404 @@
+{
+  "source_url": "https://www.skills.google/paths/16/course_templates/53/html_bundles/592815",
+  "rise_lesson_id": "bmTsDdP5HobYFZ5KtDSKHCAyaQSgUOTL",
+  "rise_lesson_route": "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-BATCHD-I/3.0.0/T-BATCHD-I/index.html#/lessons/bmTsDdP5HobYFZ5KtDSKHCAyaQSgUOTL",
+  "lesson_title": "Alerts and troubleshooting",
+  "block_count_initial": 28,
+  "blocks_visited": 28,
+  "controls_detected": 14,
+  "controls_safe": 14,
+  "controls_activated": 22,
+  "new_text_states": 14,
+  "screenshots_saved": 12,
+  "visible_image_references": 1,
+  "images_saved": 1,
+  "images_failed": 0,
+  "images_limit_reached": false,
+  "blocks": [
+    {
+      "block_id": "Rrz2Gb5ZyT4byFvL15yBz-TLYRWYFK5J",
+      "visible_initial_text_characters": 18,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "dh-vjAqmz-bdemWhIFEBBsFoShucB9QU",
+      "visible_initial_text_characters": 652,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "F11bDg_ac17mPr5GpRZVCwcE6gHUp7-6",
+      "visible_initial_text_characters": 612,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmezei1jq01zs347g75f6fomz",
+      "visible_initial_text_characters": 77,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "fPi8caAwFhvJLv74ztlHrNSxIgXtXkRk",
+      "visible_initial_text_characters": 124,
+      "quiz_like_block": false,
+      "controls_detected": 3,
+      "controls_safe": 3,
+      "controls_activated": 6,
+      "unique_states": 4,
+      "states": [
+        {
+          "control": "Alerting on DAG Run Failures (Critical Alert)",
+          "visible_text_characters": 779,
+          "screenshot": "pages/paths__16__course_templates__53__html_bundles__592815/rise_deep/screenshots/fPi8caAwFhvJLv74ztlHrNSxIgXtXkRk_002.png"
+        },
+        {
+          "control": "Alerting on Performance Degradation (Slow Runs)",
+          "visible_text_characters": 675,
+          "screenshot": "pages/paths__16__course_templates__53__html_bundles__592815/rise_deep/screenshots/fPi8caAwFhvJLv74ztlHrNSxIgXtXkRk_003.png"
+        },
+        {
+          "control": "Alerting on DAG Parsing Errors",
+          "visible_text_characters": 521,
+          "screenshot": "pages/paths__16__course_templates__53__html_bundles__592815/rise_deep/screenshots/fPi8caAwFhvJLv74ztlHrNSxIgXtXkRk_004.png"
+        }
+      ],
+      "images": []
+    },
+    {
+      "block_id": "lsqydjEN-sjCXhscFIyMaZKV4FQOGAcb",
+      "visible_initial_text_characters": 410,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "Ia-omOKpWyEsJSiN5t7mPwr9bjRAllej",
+      "visible_initial_text_characters": 80,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "Oy7aaw5aCnSLM8EW9LwzVp0gTp8kn6r6",
+      "visible_initial_text_characters": 54,
+      "quiz_like_block": false,
+      "controls_detected": 2,
+      "controls_safe": 2,
+      "controls_activated": 4,
+      "unique_states": 3,
+      "states": [
+        {
+          "control": "Create the Log-based Metric",
+          "visible_text_characters": 586,
+          "screenshot": "pages/paths__16__course_templates__53__html_bundles__592815/rise_deep/screenshots/Oy7aaw5aCnSLM8EW9LwzVp0gTp8kn6r6_002.png"
+        },
+        {
+          "control": "Create the Alerting Policy",
+          "visible_text_characters": 630,
+          "screenshot": "pages/paths__16__course_templates__53__html_bundles__592815/rise_deep/screenshots/Oy7aaw5aCnSLM8EW9LwzVp0gTp8kn6r6_003.png"
+        }
+      ],
+      "images": []
+    },
+    {
+      "block_id": "alfuSXmPqHU4o3g20LK_-doooGPnZm5b",
+      "visible_initial_text_characters": 69,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "wk4bvACsEpM9QRLN_MO0RuhdppO1nIit",
+      "visible_initial_text_characters": 493,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "FPp25vSKSV1hLytdOLYZu71o84ctlc-_",
+      "visible_initial_text_characters": 134,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "JNipRavujD6o5Bwf4z8bLtxFbqFVqZ_u",
+      "visible_initial_text_characters": 0,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmezemyek001m07cwgbpqfgjf",
+      "visible_initial_text_characters": 20,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmezemq7z00bc07hnh7fl4f76",
+      "visible_initial_text_characters": 938,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "F6tTfmaDMW7NBMXDSmxGRslCA3NTuJ7I",
+      "visible_initial_text_characters": 198,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf7hkjr6005707bq4jkx4fb0",
+      "visible_initial_text_characters": 35,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf7hkbbm023r07i17ua28auk",
+      "visible_initial_text_characters": 384,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf7hkbbm023s07i15w2hcydt",
+      "visible_initial_text_characters": 263,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf7hkbbm023t07i1b7pk7uiq",
+      "visible_initial_text_characters": 629,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf7hkbbm023u07i13b0u94p4",
+      "visible_initial_text_characters": 36,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf7hkbbm023v07i12rae0xxs",
+      "visible_initial_text_characters": 525,
+      "quiz_like_block": false,
+      "controls_detected": 6,
+      "controls_safe": 6,
+      "controls_activated": 6,
+      "unique_states": 7,
+      "states": [
+        {
+          "control": "control 0",
+          "visible_text_characters": 525,
+          "screenshot": "pages/paths__16__course_templates__53__html_bundles__592815/rise_deep/screenshots/cmf7hkbbm023v07i12rae0xxs_002.png"
+        },
+        {
+          "control": "control 1",
+          "visible_text_characters": 525,
+          "screenshot": "pages/paths__16__course_templates__53__html_bundles__592815/rise_deep/screenshots/cmf7hkbbm023v07i12rae0xxs_003.png"
+        },
+        {
+          "control": "control 2",
+          "visible_text_characters": 525,
+          "screenshot": "pages/paths__16__course_templates__53__html_bundles__592815/rise_deep/screenshots/cmf7hkbbm023v07i12rae0xxs_004.png"
+        },
+        {
+          "control": "control 3",
+          "visible_text_characters": 525,
+          "screenshot": "pages/paths__16__course_templates__53__html_bundles__592815/rise_deep/screenshots/cmf7hkbbm023v07i12rae0xxs_005.png"
+        },
+        {
+          "control": "control 4",
+          "visible_text_characters": 525,
+          "screenshot": "pages/paths__16__course_templates__53__html_bundles__592815/rise_deep/screenshots/cmf7hkbbm023v07i12rae0xxs_006.png"
+        },
+        {
+          "control": "control 5",
+          "visible_text_characters": 525,
+          "screenshot": "pages/paths__16__course_templates__53__html_bundles__592815/rise_deep/screenshots/cmf7hkbbm023v07i12rae0xxs_007.png"
+        }
+      ],
+      "images": []
+    },
+    {
+      "block_id": "cmf7hkbbm023w07i1hplo3qws",
+      "visible_initial_text_characters": 140,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf7hkbbm023x07i11lm77n2f",
+      "visible_initial_text_characters": 55,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf7hkbbm023y07i1gre2guwr",
+      "visible_initial_text_characters": 63,
+      "quiz_like_block": false,
+      "controls_detected": 3,
+      "controls_safe": 3,
+      "controls_activated": 6,
+      "unique_states": 4,
+      "states": [
+        {
+          "control": "Task Execution Issues",
+          "visible_text_characters": 299,
+          "screenshot": "pages/paths__16__course_templates__53__html_bundles__592815/rise_deep/screenshots/cmf7hkbbm023y07i1gre2guwr_002.png"
+        },
+        {
+          "control": "Scheduling Issues",
+          "visible_text_characters": 783
+        },
+        {
+          "control": "Performance Bottlenecks",
+          "visible_text_characters": 268
+        }
+      ],
+      "images": []
+    },
+    {
+      "block_id": "cmf7hkbbm023z07i1cgha0vqv",
+      "visible_initial_text_characters": 138,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf7hkb2d005607bq33r030gb",
+      "visible_initial_text_characters": 642,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "VakbSwlF_stZCJKlJ2raVRJVqn5MGIF_",
+      "visible_initial_text_characters": 0,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-BATCHD-I/3.0.0/T-BATCHD-I/assets/WVRoCa/Divider_3d_shapes.png"
+      ]
+    },
+    {
+      "block_id": "cmfxc7wzz005207djd6aeeeiz",
+      "visible_initial_text_characters": 85,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    }
+  ],
+  "limitations": [],
+  "verified_full_coverage": false,
+  "note": "Verificación de ruta Rise y observaciones visibles, no garantía de cobertura exhaustiva."
+}

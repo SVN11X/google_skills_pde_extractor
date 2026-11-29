@@ -1,0 +1,91 @@
+{
+  "language": "en",
+  "language_probability": 0.9984117746353149,
+  "segments": [
+    {
+      "text": "You've reached the end of the course Service Orchestration",
+      "start": 0.0,
+      "duration": 2.76,
+      "avg_logprob": -0.1057,
+      "no_speech_prob": 0.0084
+    },
+    {
+      "text": "and Choreography in Google Cloud.",
+      "start": 2.76,
+      "duration": 2.64,
+      "avg_logprob": -0.1057,
+      "no_speech_prob": 0.0084
+    },
+    {
+      "text": "In this module, Choreography and Orchestration,",
+      "start": 5.4,
+      "duration": 3.0,
+      "avg_logprob": -0.1057,
+      "no_speech_prob": 0.0084
+    },
+    {
+      "text": "you learned about two popular microservices coordination",
+      "start": 8.4,
+      "duration": 2.88,
+      "avg_logprob": -0.1057,
+      "no_speech_prob": 0.0084
+    },
+    {
+      "text": "patterns, Choreography and Orchestration,",
+      "start": 11.28,
+      "duration": 3.48,
+      "avg_logprob": -0.1057,
+      "no_speech_prob": 0.0084
+    },
+    {
+      "text": "and you learned when you should use each pattern.",
+      "start": 14.76,
+      "duration": 2.68,
+      "avg_logprob": -0.1057,
+      "no_speech_prob": 0.0084
+    },
+    {
+      "text": "You learned about how PubSub and Event Arc support Choreography",
+      "start": 17.44,
+      "duration": 3.64,
+      "avg_logprob": -0.1057,
+      "no_speech_prob": 0.0084
+    },
+    {
+      "text": "and how Workflows allows for Service Orchestration.",
+      "start": 21.08,
+      "duration": 3.2,
+      "avg_logprob": -0.1057,
+      "no_speech_prob": 0.0084
+    },
+    {
+      "text": "We also discussed Cloud Tasks and Cloud Scheduler.",
+      "start": 24.28,
+      "duration": 3.24,
+      "avg_logprob": -0.1057,
+      "no_speech_prob": 0.0084
+    },
+    {
+      "text": "We finished with a lab that demonstrated these patterns and used these application integration",
+      "start": 27.52,
+      "duration": 4.68,
+      "avg_logprob": -0.1478,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "services to build an application.",
+      "start": 32.2,
+      "duration": 2.08,
+      "avg_logprob": -0.1478,
+      "no_speech_prob": 0.0006
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": false,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

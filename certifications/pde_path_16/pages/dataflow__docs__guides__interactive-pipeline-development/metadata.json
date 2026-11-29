@@ -1,0 +1,410 @@
+{
+  "url": "https://cloud.google.com/dataflow/docs/guides/interactive-pipeline-development",
+  "title": "Develop Apache Beam notebooks with the interactive runner Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "",
+  "extracted_at": "2026-11-04T13:00:53+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/specifying-exec-params",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/deploying-a-pipeline",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/notebook-advanced",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "kind": "link",
+      "label": "Cloud Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/overview",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vertex-ai/docs/workbench/instances",
+      "kind": "link",
+      "label": "Gemini Enterprise Agent Platform Workbench",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/documentation/programming-guide/",
+      "kind": "link",
+      "label": "Apache Beam programming guide",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/freetrial",
+      "kind": "link",
+      "label": "create an account",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/granting-changing-revoking-access",
+      "kind": "link",
+      "label": "Learn how to grant roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/projectselector2/home/dashboard",
+      "kind": "link",
+      "label": "Go to project selector",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/billing/docs/how-to/verify-billing-enabled",
+      "kind": "link",
+      "label": "Verify that billing is enabled for your Google Cloud project",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/apis/enableflow?apiid=compute.googleapis.com,notebooks.googleapis.com",
+      "kind": "link",
+      "label": "Enable the APIs",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/compute/docs/access/service-accounts",
+      "kind": "link",
+      "label": "default Compute Engine service account",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/dataflow/workbench",
+      "kind": "link",
+      "label": "Go to workbench",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/compute/docs/gpus",
+      "kind": "link",
+      "label": "GPU platforms",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vertex-ai/docs/workbench/instances/create-custom-container",
+      "kind": "link",
+      "label": "Create an instance using a custom container",
+      "tag": "a"
+    },
+    {
+      "url": "https://jupyterlab.readthedocs.io/en/latest/user/files.html",
+      "kind": "link",
+      "label": "Working with files",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/apache/beam/blob/master/sdks/python/apache_beam/runners/interactive/interactive_beam.py",
+      "kind": "link",
+      "label": "describe",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/show-method-output.png",
+      "kind": "image",
+      "label": "The show method visualizing a PCollection in tabular form.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/show-method-word-vis-output.png",
+      "kind": "image",
+      "label": "The show method visualizing a PCollection as a rich set of filterable UI elements.",
+      "tag": "img"
+    },
+    {
+      "url": "https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.html",
+      "kind": "link",
+      "label": "Pandas DataFrame",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/collect-method-output.png",
+      "kind": "image",
+      "label": "The collect method representing a PCollection in a Pandas DataFrame.",
+      "tag": "img"
+    },
+    {
+      "url": "https://www.npmjs.com/package/apache-beam-jupyterlab-sidepanel",
+      "kind": "link",
+      "label": "apache-beam-jupyterlab-sidepanel",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/ib-ext-open-inspector-thru-menu.png",
+      "kind": "image",
+      "label": "Open inspector through menu",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/ib-ext-open-inspector-thru-launcher.png",
+      "kind": "image",
+      "label": "Open inspector through launcher",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/ib-ext-open-inspector-thru-command-palette.png",
+      "kind": "image",
+      "label": "Open inspector through command palette",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/ib-ext-select-notebook.png",
+      "kind": "image",
+      "label": "Select the notebook to connect to",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/ib-ext-inspector-tabs-side-by-side.png",
+      "kind": "image",
+      "label": "Open 2 inspectors and arrange them side by side",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/ib-ext-inspector-pcollection.png",
+      "kind": "image",
+      "label": "Inspector page",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/ib-ext-inspector-pipeline.png",
+      "kind": "image",
+      "label": "Inspector page",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/ib-ext-inspector-left-toggled.png",
+      "kind": "image",
+      "label": "Toggel left list",
+      "tag": "img"
+    },
+    {
+      "url": "https://console.cloud.google.com/apis/library/dataflow.googleapis.com",
+      "kind": "link",
+      "label": "Enable the Dataflow API",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/specifying-exec-params",
+      "kind": "link",
+      "label": "pipeline\noptions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/deploying-a-pipeline",
+      "kind": "link",
+      "label": "deploy your\npipeline",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/compute/docs/instances/stop-start-instance",
+      "kind": "link",
+      "label": "reset",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vertex-ai/docs/workbench/instances/save-to-github",
+      "kind": "link",
+      "label": "save them to GitHub",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/compute/docs/disks/add-persistent-disk",
+      "kind": "link",
+      "label": "Persistent Disk",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/bind_mounted_pd.png",
+      "kind": "image",
+      "label": "Additional metadata needed to bind the mounted PD",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/reset_notebook_instance.png",
+      "kind": "image",
+      "label": "Reset a notebook instance",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/list_volume_bound.png",
+      "kind": "image",
+      "label": "List volume bound",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/vertex-ai/docs/workbench/instances/shut-down",
+      "kind": "link",
+      "label": "shutting down the notebook instance",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/notebook-advanced",
+      "kind": "link",
+      "label": "Disable external IP addresses",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/show-method-output.png",
+      "kind": "image",
+      "label": "The show method visualizing a PCollection in tabular form.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/show-method-word-vis-output.png",
+      "kind": "image",
+      "label": "The show method visualizing a PCollection as a rich set of filterable UI elements.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/collect-method-output.png",
+      "kind": "image",
+      "label": "The collect method representing a PCollection in a Pandas DataFrame.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/ib-ext-open-inspector-thru-menu.png",
+      "kind": "image",
+      "label": "Open inspector through menu",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/ib-ext-open-inspector-thru-launcher.png",
+      "kind": "image",
+      "label": "Open inspector through launcher",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/ib-ext-open-inspector-thru-command-palette.png",
+      "kind": "image",
+      "label": "Open inspector through command palette",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/ib-ext-select-notebook.png",
+      "kind": "image",
+      "label": "Select the notebook to connect to",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/ib-ext-inspector-tabs-side-by-side.png",
+      "kind": "image",
+      "label": "Open 2 inspectors and arrange them side by side",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/ib-ext-inspector-pcollection.png",
+      "kind": "image",
+      "label": "Inspector page",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/ib-ext-inspector-pipeline.png",
+      "kind": "image",
+      "label": "Inspector page",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/ib-ext-inspector-left-toggled.png",
+      "kind": "image",
+      "label": "Toggel left list",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/bind_mounted_pd.png",
+      "kind": "image",
+      "label": "Additional metadata needed to bind the mounted PD",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/reset_notebook_instance.png",
+      "kind": "image",
+      "label": "Reset a notebook instance",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/list_volume_bound.png",
+      "kind": "image",
+      "label": "List volume bound",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 23149
+}

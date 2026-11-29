@@ -1,0 +1,42 @@
+{
+  "language": "en",
+  "language_probability": 0.9981378316879272,
+  "segments": [
+    {
+      "text": "In this module, you learned how continuous integration and delivery can be used to build",
+      "start": 0.32,
+      "duration": 4.8,
+      "avg_logprob": -0.1207,
+      "no_speech_prob": 0.0053
+    },
+    {
+      "text": "a repeatable process for building and deploying your applications.",
+      "start": 5.12,
+      "duration": 4.32,
+      "avg_logprob": -0.1207,
+      "no_speech_prob": 0.0053
+    },
+    {
+      "text": "We also discussed how to build and maintain container images by using Cloud Build and",
+      "start": 9.44,
+      "duration": 4.68,
+      "avg_logprob": -0.1207,
+      "no_speech_prob": 0.0053
+    },
+    {
+      "text": "Artifact Registry.",
+      "start": 14.12,
+      "duration": 1.0,
+      "avg_logprob": -0.4409,
+      "no_speech_prob": 0.0861
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": false,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

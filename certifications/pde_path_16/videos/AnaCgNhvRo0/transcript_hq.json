@@ -1,0 +1,147 @@
+{
+  "language": "en",
+  "language_probability": 0.998391330242157,
+  "segments": [
+    {
+      "text": "The extract and load data pipeline pattern focuses on the tools and options to bring",
+      "start": 0.36,
+      "duration": 5.2,
+      "avg_logprob": -0.1208,
+      "no_speech_prob": 0.0078
+    },
+    {
+      "text": "data into BigQuery by eliminating the need for upfront transformation.",
+      "start": 5.56,
+      "duration": 7.32,
+      "avg_logprob": -0.1208,
+      "no_speech_prob": 0.0078
+    },
+    {
+      "text": "Extract and load greatly simplifies data ingestion into BigQuery.",
+      "start": 12.88,
+      "duration": 4.64,
+      "avg_logprob": -0.1208,
+      "no_speech_prob": 0.0078
+    },
+    {
+      "text": "Extract and load leverages tools like BQLoad and Data Transfer Service to directly load",
+      "start": 17.52,
+      "duration": 5.3,
+      "avg_logprob": -0.1208,
+      "no_speech_prob": 0.0078
+    },
+    {
+      "text": "data from various sources or uses external tables and lakehouse tables to make data accessible",
+      "start": 22.82,
+      "duration": 6.24,
+      "avg_logprob": -0.1208,
+      "no_speech_prob": 0.0078
+    },
+    {
+      "text": "via BigQuery.",
+      "start": 29.06,
+      "duration": 1.84,
+      "avg_logprob": -0.1208,
+      "no_speech_prob": 0.0078
+    },
+    {
+      "text": "This pattern also offers scheduling capabilities and eliminates the need for data copying,",
+      "start": 30.9,
+      "duration": 5.36,
+      "avg_logprob": -0.1165,
+      "no_speech_prob": 0.0049
+    },
+    {
+      "text": "promoting efficiency in data pipelines.",
+      "start": 36.26,
+      "duration": 4.52,
+      "avg_logprob": -0.1165,
+      "no_speech_prob": 0.0049
+    },
+    {
+      "text": "BigQuery provides extensive flexibility in data handling.",
+      "start": 40.78,
+      "duration": 3.56,
+      "avg_logprob": -0.1165,
+      "no_speech_prob": 0.0049
+    },
+    {
+      "text": "It supports loading data from various formats like Avro, Parquet, ORC, CSV, JSON, as well",
+      "start": 44.34,
+      "duration": 7.64,
+      "avg_logprob": -0.1165,
+      "no_speech_prob": 0.0049
+    },
+    {
+      "text": "as Firestore exports.",
+      "start": 51.98,
+      "duration": 1.88,
+      "avg_logprob": -0.1165,
+      "no_speech_prob": 0.0049
+    },
+    {
+      "text": "Similarly, you can export BigQuery artifacts, including query results and table data, into",
+      "start": 53.86,
+      "duration": 5.72,
+      "avg_logprob": -0.1165,
+      "no_speech_prob": 0.0049
+    },
+    {
+      "text": "formats like CSV, JSON, Avro, and Parquet, facilitating easy integration with other tools",
+      "start": 59.58,
+      "duration": 6.64,
+      "avg_logprob": -0.1387,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "and systems.",
+      "start": 66.22,
+      "duration": 2.86,
+      "avg_logprob": -0.1387,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "BigQuery offers two ways to load data – through its friendly user interface for file uploads",
+      "start": 69.08,
+      "duration": 5.96,
+      "avg_logprob": -0.1387,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "or via the load data SQL statement.",
+      "start": 75.04,
+      "duration": 3.66,
+      "avg_logprob": -0.1387,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "The UI simplifies the process, allowing you to select files, specify formats, and even",
+      "start": 78.7,
+      "duration": 5.78,
+      "avg_logprob": -0.1387,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "auto-detect schema.",
+      "start": 84.48,
+      "duration": 2.32,
+      "avg_logprob": -0.1387,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "data provides more control, ideal for automation and appending or overwriting existing tables.",
+      "start": 86.8,
+      "duration": 6.4,
+      "avg_logprob": -0.2971,
+      "no_speech_prob": 0.0219
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

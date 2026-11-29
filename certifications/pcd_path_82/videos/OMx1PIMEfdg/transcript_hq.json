@@ -1,0 +1,294 @@
+{
+  "language": "en",
+  "language_probability": 0.9998819828033447,
+  "segments": [
+    {
+      "text": "First, we start with Compute Engine.",
+      "start": 0.14,
+      "duration": 2.0,
+      "avg_logprob": -0.0854,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "Compute Engine is the most flexible option for running your applications,",
+      "start": 2.14,
+      "duration": 4.0,
+      "avg_logprob": -0.0854,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "but it requires the most operational effort to manage.",
+      "start": 6.14,
+      "duration": 3.0,
+      "avg_logprob": -0.0854,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "With Compute Engine, you create high-performance virtual machines",
+      "start": 9.14,
+      "duration": 4.0,
+      "avg_logprob": -0.0854,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "and then install and run your applications on them.",
+      "start": 13.14,
+      "duration": 3.0,
+      "avg_logprob": -0.0854,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "Compute Engine supports predefined machine types for popular configurations,",
+      "start": 16.14,
+      "duration": 4.0,
+      "avg_logprob": -0.0854,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "but also lets you create custom machine types to customize CPU and memory for your VMs.",
+      "start": 20.14,
+      "duration": 6.0,
+      "avg_logprob": -0.0854,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "Compute Engine lets you create and attach persistent disks and local SSDs.",
+      "start": 26.14,
+      "duration": 5.0,
+      "avg_logprob": -0.0842,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "These disks can be accessed like physical disks in a desktop or server.",
+      "start": 31.14,
+      "duration": 4.0,
+      "avg_logprob": -0.0842,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "Unlike typical physical disks, Compute Engine disks can be increased in size while they're running.",
+      "start": 35.14,
+      "duration": 7.0,
+      "avg_logprob": -0.0842,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "The performance and throughput of persistent disks increase when they increase in size.",
+      "start": 42.14,
+      "duration": 6.0,
+      "avg_logprob": -0.0842,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "Compute Engine provides preemptible VMs that are ideal for large compute and batch jobs.",
+      "start": 48.14,
+      "duration": 6.0,
+      "avg_logprob": -0.0842,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "If capacity must be reclaimed, Google Cloud can terminate preemptible VMs.",
+      "start": 54.14,
+      "duration": 5.0,
+      "avg_logprob": -0.0872,
+      "no_speech_prob": 0.007
+    },
+    {
+      "text": "For applications that can handle these interruptions,",
+      "start": 59.14,
+      "duration": 3.0,
+      "avg_logprob": -0.0872,
+      "no_speech_prob": 0.007
+    },
+    {
+      "text": "preemptible VMs are available at a discount of at least 60% compared to standard VMs.",
+      "start": 62.14,
+      "duration": 5.0,
+      "avg_logprob": -0.0872,
+      "no_speech_prob": 0.007
+    },
+    {
+      "text": "You can run your choice of operating system on your VMs,",
+      "start": 67.14,
+      "duration": 4.0,
+      "avg_logprob": -0.0872,
+      "no_speech_prob": 0.007
+    },
+    {
+      "text": "including Debian, Ubuntu, Red Hat Enterprise Linux,",
+      "start": 71.14,
+      "duration": 4.0,
+      "avg_logprob": -0.0872,
+      "no_speech_prob": 0.007
+    },
+    {
+      "text": "Rocky Linux, and various other flavors of Linux and Windows.",
+      "start": 75.14,
+      "duration": 4.0,
+      "avg_logprob": -0.0872,
+      "no_speech_prob": 0.007
+    },
+    {
+      "text": "You can also use a shared image from the Google Cloud community",
+      "start": 79.14,
+      "duration": 4.0,
+      "avg_logprob": -0.0872,
+      "no_speech_prob": 0.007
+    },
+    {
+      "text": "or bring your own operating system. Use Compute Engine when you want full",
+      "start": 83.14,
+      "duration": 5.46,
+      "avg_logprob": -0.0882,
+      "no_speech_prob": 0.0212
+    },
+    {
+      "text": "control of your infrastructure. Compute Engine enables you to create highly",
+      "start": 88.6,
+      "duration": 4.14,
+      "avg_logprob": -0.0882,
+      "no_speech_prob": 0.0212
+    },
+    {
+      "text": "customized VMs for specialized applications that have unique compute or",
+      "start": 92.74,
+      "duration": 4.08,
+      "avg_logprob": -0.0882,
+      "no_speech_prob": 0.0212
+    },
+    {
+      "text": "operating system requirements. You can install and patch software that runs on",
+      "start": 96.82,
+      "duration": 4.76,
+      "avg_logprob": -0.0882,
+      "no_speech_prob": 0.0212
+    },
+    {
+      "text": "a VM. You can create managed instance groups of VMs based on an instance",
+      "start": 101.58,
+      "duration": 4.48,
+      "avg_logprob": -0.0882,
+      "no_speech_prob": 0.0212
+    },
+    {
+      "text": "template and configure global load balancing and auto scaling of the",
+      "start": 106.06,
+      "duration": 3.76,
+      "avg_logprob": -0.0882,
+      "no_speech_prob": 0.0212
+    },
+    {
+      "text": "managed instance groups.",
+      "start": 109.82,
+      "duration": 2.16,
+      "avg_logprob": -0.0952,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "Compute Engine can perform health checks and replace unhealthy instances in an instance",
+      "start": 111.98,
+      "duration": 4.44,
+      "avg_logprob": -0.0952,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "group.",
+      "start": 116.42,
+      "duration": 1.34,
+      "avg_logprob": -0.0952,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "Compute Engine can also auto-scale the number of instances based on the traffic volume in",
+      "start": 117.76,
+      "duration": 4.04,
+      "avg_logprob": -0.0952,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "specific regions.",
+      "start": 121.8,
+      "duration": 2.64,
+      "avg_logprob": -0.0952,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "Compute Engine offers you the most flexibility to configure your resources for the specific",
+      "start": 124.44,
+      "duration": 4.8,
+      "avg_logprob": -0.0952,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "type of application that you need to run.",
+      "start": 129.24,
+      "duration": 2.64,
+      "avg_logprob": -0.0952,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "You can install and run any third-party license software on Compute Engine.",
+      "start": 131.88,
+      "duration": 5.18,
+      "avg_logprob": -0.0952,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "You can attach Graphics Processing Units and Tensor Processing Units",
+      "start": 137.06,
+      "duration": 6.76,
+      "avg_logprob": -0.1056,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "to Compute Engine VMs to accelerate parallel processing and machine learning workloads.",
+      "start": 143.82,
+      "duration": 6.28,
+      "avg_logprob": -0.1056,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "You can use Compute Engine for applications that require TCP network protocols other than",
+      "start": 150.1,
+      "duration": 4.98,
+      "avg_logprob": -0.1056,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "HTTP or HTTPS.",
+      "start": 155.08,
+      "duration": 4.22,
+      "avg_logprob": -0.1056,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "Compute Engine is ideal for lift-and-shift migrations.",
+      "start": 159.3,
+      "duration": 3.0,
+      "avg_logprob": -0.1056,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "You can move virtual machines from your on-premises data center or another cloud provider to",
+      "start": 162.3,
+      "duration": 4.76,
+      "avg_logprob": -0.1056,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "to Google Cloud without changing your application.",
+      "start": 167.06,
+      "duration": 3.0,
+      "avg_logprob": -0.3794,
+      "no_speech_prob": 0.014
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

@@ -1,0 +1,343 @@
+{
+  "language": "en",
+  "language_probability": 0.9998683929443359,
+  "segments": [
+    {
+      "text": "Hey there! My name is Omar Ismail, a solutions developer at Google Cloud. In this module,",
+      "start": 0.32,
+      "duration": 7.04,
+      "avg_logprob": -0.1022,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "we talk about the different ways you can enhance security while running Dataflow.",
+      "start": 7.36,
+      "duration": 5.12,
+      "avg_logprob": -0.1022,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "We discuss four security features in this module. Let us get started with data locality.",
+      "start": 12.48,
+      "duration": 6.32,
+      "avg_logprob": -0.1022,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "Data locality ensures that all data and metadata stay in one region. When you launch a Dataflow job,",
+      "start": 19.6,
+      "duration": 6.8,
+      "avg_logprob": -0.1022,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "A backend exists in a Google managed project that deploys and controls your pipeline.",
+      "start": 26.4,
+      "duration": 5.04,
+      "avg_logprob": -0.0795,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "As we discussed in the IAM module, the Dataflow service account communicates between your project",
+      "start": 32.24,
+      "duration": 6.4,
+      "avg_logprob": -0.0795,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "and the Dataflow backend. The Dataflow backend exists in a few regions across the globe and",
+      "start": 38.64,
+      "duration": 5.84,
+      "avg_logprob": -0.0795,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "can be different from the region in which your workers run. What metadata is transferred between",
+      "start": 44.48,
+      "duration": 5.52,
+      "avg_logprob": -0.0795,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "your project and the regional endpoint? There are regular health checks from the workers,",
+      "start": 50.0,
+      "duration": 5.52,
+      "avg_logprob": -0.0795,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "workers requesting a work item, and the regional endpoint responding with a work item,",
+      "start": 55.52,
+      "duration": 5.64,
+      "avg_logprob": -0.1505,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "the worker item status, and autoscaling events. Unexpected events are also transferred to the",
+      "start": 61.16,
+      "duration": 7.86,
+      "avg_logprob": -0.1505,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "regional endpoint. For example, unhandled exceptions in user code, jobs that failed",
+      "start": 69.02,
+      "duration": 6.18,
+      "avg_logprob": -0.1505,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "to launch because of permissions, worker item failures, and errors from another related system,",
+      "start": 75.2,
+      "duration": 6.96,
+      "avg_logprob": -0.1505,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "such as Compute Engine. These items are stored at the regional endpoint and are visible to you",
+      "start": 82.16,
+      "duration": 6.18,
+      "avg_logprob": -0.0649,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "on the Dataflow UI, along with any other info you see in the UI, such as pipeline parameter values,",
+      "start": 88.34,
+      "duration": 6.86,
+      "avg_logprob": -0.0649,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "job name, job ID, and start time. There are a couple of reasons for specifying a regional endpoint.",
+      "start": 95.62,
+      "duration": 7.26,
+      "avg_logprob": -0.0649,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "The first is to support your project's security and compliance needs. For example, if you work",
+      "start": 103.7,
+      "duration": 6.26,
+      "avg_logprob": -0.0649,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "for a bank in certain countries, regulatory rules mandate that data does not leave the",
+      "start": 109.96,
+      "duration": 5.58,
+      "avg_logprob": -0.0792,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "country of operation.",
+      "start": 115.54,
+      "duration": 1.96,
+      "avg_logprob": -0.0792,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "These rules can be met by specifying the regional endpoint.",
+      "start": 117.5,
+      "duration": 4.4,
+      "avg_logprob": -0.0792,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "You can also specify a regional endpoint to minimize network latency and network transport",
+      "start": 121.9,
+      "duration": 5.38,
+      "avg_logprob": -0.0792,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "costs.",
+      "start": 127.28,
+      "duration": 1.0,
+      "avg_logprob": -0.0792,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "If your pipeline sources, sinks, and staging locations are all in the same region, you",
+      "start": 128.28,
+      "duration": 4.96,
+      "avg_logprob": -0.0792,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "will not be charged for network egress because all the info remains in the same region.",
+      "start": 133.24,
+      "duration": 5.48,
+      "avg_logprob": -0.0792,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "If you have a pipeline with workers in North America Northeast and its regional endpoint",
+      "start": 138.72,
+      "duration": 5.26,
+      "avg_logprob": -0.1049,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "is set to US Central 1, your network egress charge will increase because of the metadata",
+      "start": 143.98,
+      "duration": 5.68,
+      "avg_logprob": -0.1049,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "that is transferred between your project and the regional endpoint.",
+      "start": 149.66,
+      "duration": 4.04,
+      "avg_logprob": -0.1049,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "In the next couple of slides, we will show you how to specify the regional endpoint you",
+      "start": 153.7,
+      "duration": 5.08,
+      "avg_logprob": -0.1049,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "want the dataflow service to run in.",
+      "start": 158.78,
+      "duration": 2.9,
+      "avg_logprob": -0.1049,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "If you want to use a supported regional endpoint and have no zone preference within the region,",
+      "start": 161.68,
+      "duration": 6.72,
+      "avg_logprob": -0.1049,
+      "no_speech_prob": 0.0004
+    },
+    {
+      "text": "Specify the region flag only.",
+      "start": 168.4,
+      "duration": 2.58,
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "In this case, the regional endpoint automatically selects the best zone based on available capacity.",
+      "start": 170.98,
+      "duration": 7.22,
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "In Apache Beam 2.15 and greater, specifying this flag is mandatory.",
+      "start": 178.2,
+      "duration": 6.38,
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "If you need worker processing to occur in a specific zone of a region that has a regional",
+      "start": 184.58,
+      "duration": 4.82,
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "endpoint, specify both region and worker zone flags.",
+      "start": 189.4,
+      "duration": 4.96,
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "Use the region flag to specify the regional endpoint, and use the worker zone flag to",
+      "start": 194.36,
+      "duration": 5.26,
+      "avg_logprob": -0.0644,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "specify the specific zone within that region.",
+      "start": 199.62,
+      "duration": 4.64,
+      "avg_logprob": -0.0644,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "If you need worker processing to occur in a specific region that does not have a regional",
+      "start": 204.26,
+      "duration": 4.86,
+      "avg_logprob": -0.0644,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "endpoint, specify both region and worker region flags.",
+      "start": 209.12,
+      "duration": 5.48,
+      "avg_logprob": -0.0644,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "Use the region flag to specify the supported regional endpoint that is closest to the region",
+      "start": 214.6,
+      "duration": 5.54,
+      "avg_logprob": -0.0644,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "where the worker processing must occur.",
+      "start": 220.14,
+      "duration": 3.54,
+      "avg_logprob": -0.0644,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "Use worker region flag to specify a region where worker processing must occur.",
+      "start": 223.68,
+      "duration": 6.02,
+      "avg_logprob": -0.0907,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "Compared to the scenarios on the two previous slides, specifying a different region for",
+      "start": 229.7,
+      "duration": 4.8,
+      "avg_logprob": -0.0907,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "the regional endpoint and the worker has the potential to create greater latency.",
+      "start": 234.5,
+      "duration": 5.68,
+      "avg_logprob": -0.0907,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "It is important to note that even if no regional endpoint exists in a region you want your",
+      "start": 240.18,
+      "duration": 5.38,
+      "avg_logprob": -0.0907,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "data to be kept in, only metadata is transferred.",
+      "start": 245.56,
+      "duration": 3.84,
+      "avg_logprob": -0.0907,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "Your application data stays in that region.",
+      "start": 249.4,
+      "duration": 2.56,
+      "avg_logprob": -0.291,
+      "no_speech_prob": 0.0038
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

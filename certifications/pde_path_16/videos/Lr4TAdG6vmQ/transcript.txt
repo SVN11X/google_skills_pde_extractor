@@ -1,0 +1,16 @@
+[0.7s] In this section, we'll review artifact building.
+[3.7s] Specifically, we'll cover how we should package Apache Beam with the rest of our pipeline artifacts.
+[9.7s] Apache Beam uses semantic versioning.
+[12.7s] Version numbers use the form major.minor.incremental and are incremented as follows.
+[17.7s] Major versions are incremented for incompatible API changes.
+[22.7s] Minor versions are incremented for new functionality added in a backward incompatible manner.
+[28.7s] Finally, the incremental version is incremented for forward compatible bug fixes.
+[34.7s] Build artifacts necessary for your Java pipelines are available on Maven Central.
+[39.7s] There are lots of packages available for Beam and you usually need more than just the core.
+[44.7s] The build system is Maven or Gradle.
+[46.7s] Here we're showing snippets of a Maven Palm.
+[49.7s] It's typical that you'll need to pull in more than just the core.
+[52.7s] Notice here that we're pulling in other dependencies for the Dataflow runner and for GCP IOs.
+[58.7s] We recommend that you use Beam 2.26 and higher.
+[62.7s] Versions from 2.26 use the Google Cloud Libraries bomb to specify Google-related library versions,
+[68.7s] which reduce the potential for dependency conflicts.

@@ -1,0 +1,48 @@
+[0.1s] Now, let's focus on what we see on the job graph.
+[4.0s] In the middle of the page, we see a visual representation of the steps from my Beam code.
+[9.4s] I am running a batch pipeline that reads data from a BigQuery table, reshuffles it, and
+[15.2s] writes it to a cloud storage bucket in TensorFlow record format.
+[20.4s] The records are split across training, validation, and test sets.
+[24.9s] In Beam, some steps are made up of sub-steps.
+[29.0s] We can see these by expanding each step.
+[32.0s] As this is a batch job, steps are executed sequentially.
+[36.0s] The next part should not start until the one before it finishes.
+[39.9s] Dataflow optimizes your pipeline for both streaming and batch pipelines.
+[43.9s] Part of the optimization includes fusing multiple steps in your pipeline into
+[48.8s] single steps.
+[49.8s] If we press on any step, we can see how Dataflow splits each stage into
+[54.9s] a number of optimized stages.
+[57.1s] Some stages will be shared between different steps.
+[60.0s] For example, if I press on the record to example step and view its stages, and
+[65.2s] then press on reshuffle results and view its stages, we can see they share a common stage.
+[71.8s] When that stage starts, the UI will show both record to example and
+[76.6s] reshuffle results running.
+[79.6s] If we were running a streaming job, all the stages and
+[82.6s] steps would run concurrently.
+[85.0s] Pressing on each step not only shows us the optimized stages, but also throughput
+[90.0s] info for each step across time.
+[93.0s] Below that, we see the total number of elements added and the estimated size.
+[99.5s] Another metric available at each step and sub-step is the wall time.
+[104.0s] This shows the total amount of time by the assigned workers to run each step.
+[109.0s] This can be a useful metric to look at when you want to see where your
+[113.0s] workers are spending the most amount of time.
+[117.0s] Eventually, the batch job will complete.
+[120.0s] In batch jobs, as we are dealing with a known amount of data, jobs do get completed.
+[125.0s] Once a job finishes, all steps should be marked with a green check mark, as shown here.
+[131.0s] If a job fails, the steps that failed will be shown in red with an error symbol.
+[136.0s] As streaming jobs process unbounded collections, there is no completion time
+[141.0s] for the job unless you cancel or drain it.
+[144.0s] Beam lets you set custom metrics for your pipeline.
+[147.0s] The metrics class has three methods that can be used.
+[151.0s] Counter, Distribution, Engage.
+[154.0s] The counter method lets you increment and decrement any variable or event
+[158.0s] you are interested in tracking.
+[160.0s] The distribution method is not a histogram, but tracks for you the count,
+[165.0s] minimum, maximum, and the mean.
+[168.0s] The gauge method lets you see the latest value of their variable.
+[172.0s] You set it to track.
+[174.0s] Please review our public docs to see which custom metric types are supported in Dataflow.
+[179.0s] The Dataflow UI displays any custom metric on the right pane of the Job Graph page.
+[185.0s] For example, this is a pipeline run of the Beam Java word count example.
+[190.0s] On the Dataflow UI, we see the custom metrics associated with the job here.
+[196.0s] We count the number of empty lines and the length distribution of each line.

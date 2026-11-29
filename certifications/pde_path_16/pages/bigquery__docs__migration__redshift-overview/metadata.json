@@ -1,0 +1,1025 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/migration/redshift-overview",
+  "title": "Amazon Redshift to BigQuery migration: Overview Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Describes the high-level workflow involved in migrating from Amazon Redshift to BigQuery.",
+  "extracted_at": "2026-11-04T13:54:16+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/quotas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/batch-sql-translator",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/interactive-sql-translator",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/slots",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reservations-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/monitoring",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/audit-logs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reservations-get-started",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/access-control",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/control-access-to-resources-iam",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/column-level-security-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/column-data-masking-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/row-level-security-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/docs/security/encryption/default-encryption",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/docs/security/encryption-in-transit",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/customer-managed-encryption",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/scan-with-dlp",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/dts-introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/bq-command-line-tool",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/libraries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/scheduling-queries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/migration/redshift",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/migration/pipelines",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/cloud-storage-transfer-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/provided-batch",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/bigquery-ready-partners",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/gcp/in-memory-query-execution-in-google-bigquery",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/gcp/inside-capacitor-bigquerys-next-generation-columnar-storage-format",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/gcp/separation-of-compute-and-state-in-google-bigquery-and-cloud-dataflow-and-why-it-matters",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/running-queries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reservations-tasks",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reservations-workload-management",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/creating-partitioned-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/partitioned-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/creating-integer-range-partitions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/clustered-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/external-data-cloud-storage",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/federated_query_functions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/external-data-sources",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/cloud-sql-federated-queries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/external-data-bigtable",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/external-data-drive",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-types",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/migration/redshift-sql",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/best-practices-performance-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/migration/redshift-vpc",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/quotas",
+      "kind": "link",
+      "label": "Reference",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/batch-sql-translator",
+      "kind": "link",
+      "label": "batch SQL translator",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/interactive-sql-translator",
+      "kind": "link",
+      "label": "interactive SQL translation",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/slots",
+      "kind": "link",
+      "label": "slots",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "kind": "link",
+      "label": "capacity-based pricing",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reservations-intro",
+      "kind": "link",
+      "label": "Workload management using Reservations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/monitoring",
+      "kind": "link",
+      "label": "BigQuery monitoring using Cloud Monitoring",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/audit-logs",
+      "kind": "link",
+      "label": "analyzing your audit logs using BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://lookerstudio.google.com/",
+      "kind": "link",
+      "label": "Data Studio",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/professional-services/tree/master/examples/bigquery-audit-log",
+      "kind": "link",
+      "label": "open source example",
+      "tag": "a"
+    },
+    {
+      "url": "https://looker.com/",
+      "kind": "link",
+      "label": "Looker",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/bigquery-utils/tree/master/dashboards/system_tables",
+      "kind": "link",
+      "label": "open source example",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reservations-get-started",
+      "kind": "link",
+      "label": "get started with BigQuery\nreservations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam",
+      "kind": "link",
+      "label": "Identity and Access Management (IAM)",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/access-control",
+      "kind": "link",
+      "label": "Predefined roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/understanding-custom-roles",
+      "kind": "link",
+      "label": "Custom roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/control-access-to-resources-iam",
+      "kind": "link",
+      "label": "table-level access control",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/column-level-security-intro",
+      "kind": "link",
+      "label": "Column-level access control",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/column-data-masking-intro",
+      "kind": "link",
+      "label": "Column-level dynamic data masking",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/row-level-security-intro",
+      "kind": "link",
+      "label": "Row-level security",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.aws.amazon.com/redshift/latest/mgmt/changing-cluster-encryption.html",
+      "kind": "link",
+      "label": "explicitly enabled",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.aws.amazon.com/redshift/latest/mgmt/security-encryption-in-transit.html",
+      "kind": "link",
+      "label": "explicitly enabled",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/docs/security/encryption/default-encryption",
+      "kind": "link",
+      "label": "data-at-rest encryption",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/docs/security/encryption-in-transit",
+      "kind": "link",
+      "label": "physical boundaries controlled by Google or on behalf of Google",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/customer-managed-encryption",
+      "kind": "link",
+      "label": "customer-managed encryption keys (CMEK)",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/kms/docs",
+      "kind": "link",
+      "label": "Cloud Key Management Service",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sensitive-data-protection/docs",
+      "kind": "link",
+      "label": "Sensitive Data Protection",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/scan-with-dlp",
+      "kind": "link",
+      "label": "mask, delete, or otherwise obscure",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/dts-introduction",
+      "kind": "link",
+      "label": "BigQuery Data Transfer Service",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/transfer",
+      "kind": "link",
+      "label": "Storage Transfer Service",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/storage",
+      "kind": "link",
+      "label": "gcloud CLI",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/bq-command-line-tool",
+      "kind": "link",
+      "label": "bq command-line tool",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/reference/libraries",
+      "kind": "link",
+      "label": "Cloud Storage client libraries",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/libraries",
+      "kind": "link",
+      "label": "BigQuery client libraries",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/scheduling-queries",
+      "kind": "link",
+      "label": "BigQuery query scheduler",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/composer",
+      "kind": "link",
+      "label": "Managed Service for Apache Airflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://sqoop.apache.org/",
+      "kind": "link",
+      "label": "Apache Sqoop",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/migration/redshift",
+      "kind": "link",
+      "label": "migrate schema and data from Amazon Redshift",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/migration/pipelines",
+      "kind": "link",
+      "label": "Migrate data pipelines",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.aws.amazon.com/redshift/latest/dg/t_Unloading_tables.html",
+      "kind": "link",
+      "label": "Export Amazon Redshift data to Amazon S3",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/cloud-storage-transfer-overview",
+      "kind": "link",
+      "label": "BigQuery Data Transfer Service",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.aws.amazon.com/redshift/latest/mgmt/configure-jdbc-connection.html",
+      "kind": "link",
+      "label": "Amazon Redshift JDBC driver",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs",
+      "kind": "link",
+      "label": "Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/provided-batch",
+      "kind": "link",
+      "label": "JDBC to BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/data-fusion/docs",
+      "kind": "link",
+      "label": "Cloud Data Fusion",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/data-fusion/docs/how-to/using-jdbc-drivers",
+      "kind": "link",
+      "label": "Using JDBC drivers",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataproc/docs",
+      "kind": "link",
+      "label": "Managed Service for Apache Spark",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.databricks.com/spark/latest/data-sources/aws/amazon-redshift.html",
+      "kind": "link",
+      "label": "Connect to Amazon Redshift through JDBC using Apache Spark",
+      "tag": "a"
+    },
+    {
+      "url": "https://spark.apache.org/docs/latest/sql-data-sources-jdbc.html",
+      "kind": "link",
+      "label": "Apache Spark examples",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataproc/docs/tutorials/bigquery-connector-spark-example",
+      "kind": "link",
+      "label": "Write to BigQuery with Apache Spark",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataproc/docs/concepts/connectors/bigquery",
+      "kind": "link",
+      "label": "Hadoop BigQuery Connector",
+      "tag": "a"
+    },
+    {
+      "url": "https://medium.com/google-cloud/moving-data-with-apache-sqoop-in-google-cloud-dataproc-4056b8fa2600",
+      "kind": "link",
+      "label": "Sqoop on Managed Service for Apache Spark example",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataproc/docs/tutorials/gcs-connector-spark-tutorial",
+      "kind": "link",
+      "label": "Read from Cloud Storage with Apache Spark",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataproc/docs/concepts/connectors/cloud-storage",
+      "kind": "link",
+      "label": "Hadoop Cloud Storage Connector",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/documentation/programming-guide/",
+      "kind": "link",
+      "label": "Apache Beam transforms",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/documentation/io/built-in/google-bigquery/",
+      "kind": "link",
+      "label": "Write to BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/data-fusion/docs/tutorials/targeting-campaign-pipeline",
+      "kind": "link",
+      "label": "Write to BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.trifacta.com/Dataprep/en/product-overview.html",
+      "kind": "link",
+      "label": "Dataprep by Trifacta",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.trifacta.com/Dataprep/en/platform/connections/connection-types/google-cloud-storage-access.html",
+      "kind": "link",
+      "label": "Read from Cloud Storage",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.trifacta.com/Dataprep/en/platform/connections/connection-types/bigquery-connections.html",
+      "kind": "link",
+      "label": "Write to BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cdap.io/resources/plugins/",
+      "kind": "link",
+      "label": "CDAP plugins",
+      "tag": "a"
+    },
+    {
+      "url": "https://spark.apache.org/docs/latest/sql-programming-guide.html",
+      "kind": "link",
+      "label": "Spark SQL",
+      "tag": "a"
+    },
+    {
+      "url": "https://spark.apache.org/docs/latest/api/scala/index.html",
+      "kind": "link",
+      "label": "Scala",
+      "tag": "a"
+    },
+    {
+      "url": "https://spark.apache.org/docs/latest/api/java/index.html",
+      "kind": "link",
+      "label": "Java",
+      "tag": "a"
+    },
+    {
+      "url": "https://spark.apache.org/docs/latest/api/python/index.html",
+      "kind": "link",
+      "label": "Python",
+      "tag": "a"
+    },
+    {
+      "url": "https://spark.apache.org/docs/latest/api/R/index.html",
+      "kind": "link",
+      "label": "R",
+      "tag": "a"
+    },
+    {
+      "url": "https://wikipedia.org/wiki/Change_data_capture",
+      "kind": "link",
+      "label": "Change data capture",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/bigquery-ready-partners",
+      "kind": "link",
+      "label": "BigQuery partner website",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.aws.amazon.com/redshift/latest/dg/c_high_level_system_architecture.html",
+      "kind": "link",
+      "label": "this diagram from the Amazon Redshift documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.aws.amazon.com/redshift/latest/mgmt/managing-cluster-operations.html",
+      "kind": "link",
+      "label": "resize an Amazon Redshift cluster",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/gcp/in-memory-query-execution-in-google-bigquery",
+      "kind": "link",
+      "label": "In-memory query execution in Google BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/gcp/inside-capacitor-bigquerys-next-generation-columnar-storage-format",
+      "kind": "link",
+      "label": "variations and advancements",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/files/storage_architecture_and_challenges.pdf",
+      "kind": "link",
+      "label": "Google's distributed file system",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/gcp/separation-of-compute-and-state-in-google-bigquery-and-cloud-dataflow-and-why-it-matters",
+      "kind": "link",
+      "label": "benefits of separating compute and storage",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/running-queries",
+      "kind": "link",
+      "label": "Batch queries",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reservations-tasks",
+      "kind": "link",
+      "label": "dynamically create and manage",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reservations-workload-management",
+      "kind": "link",
+      "label": "slot commitments",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/redshift-to-bq-slots.png",
+      "kind": "image",
+      "label": "How slot commitments, reservations, and assignments work together.",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.aws.amazon.com/redshift/latest/dg/automatic-wlm.html",
+      "kind": "link",
+      "label": "Automatic",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.aws.amazon.com/redshift/latest/dg/query-priority.html",
+      "kind": "link",
+      "label": "Query priority",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.aws.amazon.com/redshift/latest/dg/cm-c-defining-query-queues.html",
+      "kind": "link",
+      "label": "Manual",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.aws.amazon.com/redshift/latest/dg/concurrency-scaling.html",
+      "kind": "link",
+      "label": "Concurrency scaling candidates",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/creating-partitioned-tables",
+      "kind": "link",
+      "label": "Tables partitioned by ingestion time",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/partitioned-tables",
+      "kind": "link",
+      "label": "Introduction to partitioned tables",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/creating-integer-range-partitions",
+      "kind": "link",
+      "label": "Tables partitioned by integer range",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.aws.amazon.com/redshift/latest/dg/t_Sorting_data.html",
+      "kind": "link",
+      "label": "interleaved",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/clustered-tables",
+      "kind": "link",
+      "label": "Introduction to clustered tables",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.aws.amazon.com/redshift/latest/dg/r_VACUUM_command.html",
+      "kind": "link",
+      "label": "VACUUM",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.aws.amazon.com/redshift/latest/dg/c-using-spectrum.html",
+      "kind": "link",
+      "label": "Amazon Redshift Spectrum",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/external-data-cloud-storage",
+      "kind": "link",
+      "label": "query data directly from files on Cloud Storage",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/federated_query_functions",
+      "kind": "link",
+      "label": "federated query functions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/external-data-sources",
+      "kind": "link",
+      "label": "querying directly",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/cloud-sql-federated-queries",
+      "kind": "link",
+      "label": "Cloud SQL",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/external-data-bigtable",
+      "kind": "link",
+      "label": "Bigtable",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/external-data-drive",
+      "kind": "link",
+      "label": "Google Drive",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-types",
+      "kind": "link",
+      "label": "STRUCT",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql",
+      "kind": "link",
+      "label": "GoogleSQL",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.aws.amazon.com/redshift/latest/dg/c_redshift-and-postgres-sql.html",
+      "kind": "link",
+      "label": "Amazon Redshift documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/migration/redshift-sql",
+      "kind": "link",
+      "label": "Amazon Redshift SQL translation guide",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/best-practices-performance-overview",
+      "kind": "link",
+      "label": "Introduction to optimizing query performance",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/migration/redshift-vpc",
+      "kind": "link",
+      "label": "migrate Amazon Redshift to BigQuery with VPC",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/redshift-to-bq-slots.png",
+      "kind": "image",
+      "label": "How slot commitments, reservations, and assignments work together.",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 29407
+}

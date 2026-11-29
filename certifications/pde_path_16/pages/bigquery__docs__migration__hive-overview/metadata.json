@@ -1,0 +1,454 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/migration/hive-overview",
+  "title": "Migrate schema and data from Apache Hive Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Provides instructions for migrating table schemas and data from Apache Hive to BigQuery.",
+  "extracted_at": "2026-11-04T13:54:54+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/quotas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/batch-sql-translator",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/interactive-sql-translator",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/schemas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/biglake-quickstart",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/batch-loading-data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/datasets",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/bq-cli-reference",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/troubleshooting-errors",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/quotas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/table-access-controls",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/authorized-views",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/managing-row-level-security",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/column-level-security-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/column-data-masking-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/provided-templates",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/quotas",
+      "kind": "link",
+      "label": "Reference",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/batch-sql-translator",
+      "kind": "link",
+      "label": "batch SQL translator",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/interactive-sql-translator",
+      "kind": "link",
+      "label": "interactive SQL translator",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/schemas",
+      "kind": "link",
+      "label": "JSON schema",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/principals-overview",
+      "kind": "link",
+      "label": "Google account",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/overview",
+      "kind": "link",
+      "label": "Google group",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/biglake-quickstart",
+      "kind": "link",
+      "label": "connectors",
+      "tag": "a"
+    },
+    {
+      "url": "https://hadoop.apache.org/docs/current/hadoop-distcp/DistCp.html",
+      "kind": "link",
+      "label": "Hadoop DistCp",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/pricing",
+      "kind": "link",
+      "label": "Data storage pricing",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/batch-loading-data",
+      "kind": "link",
+      "label": "batch loading data",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/datasets",
+      "kind": "link",
+      "label": "dataset",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/bq-cli-reference",
+      "kind": "link",
+      "label": "bq load command",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/troubleshooting-errors",
+      "kind": "link",
+      "label": "troubleshooting errors",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/quotas",
+      "kind": "link",
+      "label": "quota",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "kind": "link",
+      "label": "storage pricing",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/tables",
+      "kind": "link",
+      "label": "table information",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/professional-services-data-validator",
+      "kind": "link",
+      "label": "Data validation tool",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sql/docs/mysql",
+      "kind": "link",
+      "label": "Cloud SQL",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-overview",
+      "kind": "link",
+      "label": "predefined roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/creating-custom-roles",
+      "kind": "link",
+      "label": "custom roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/table-access-controls",
+      "kind": "link",
+      "label": "tables",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/authorized-views",
+      "kind": "link",
+      "label": "Authorized views",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/managing-row-level-security",
+      "kind": "link",
+      "label": "row-level security",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/column-level-security-intro",
+      "kind": "link",
+      "label": "column-level security",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/column-data-masking-intro",
+      "kind": "link",
+      "label": "Data masking",
+      "tag": "a"
+    },
+    {
+      "url": "https://support.google.com/a/answer/53295",
+      "kind": "link",
+      "label": "Google domain",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataproc/docs/concepts/connectors/cloud-storage",
+      "kind": "link",
+      "label": "Cloud Storage connector",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage",
+      "kind": "link",
+      "label": "Cloud Storage",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/bigdata-interop/tree/master/gcs",
+      "kind": "link",
+      "label": "open source Java library",
+      "tag": "a"
+    },
+    {
+      "url": "https://hadoop.apache.org/",
+      "kind": "link",
+      "label": "Apache Hadoop",
+      "tag": "a"
+    },
+    {
+      "url": "https://spark.apache.org/",
+      "kind": "link",
+      "label": "Apache Spark",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataproc/docs/concepts/connectors/install-storage-connector",
+      "kind": "link",
+      "label": "Installing the Cloud Storage connector",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataproc/docs/tutorials/bigquery-connector-spark-example",
+      "kind": "link",
+      "label": "BigQuery connector with Apache Spark",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataproc/docs/concepts/connectors/bigquery",
+      "kind": "link",
+      "label": "BigQuery connector",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/",
+      "kind": "link",
+      "label": "Apache Beam",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/documentation/dsls/sql/overview/",
+      "kind": "link",
+      "label": "Apache Beam SQL",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/composer/docs",
+      "kind": "link",
+      "label": "Managed Service for Apache Airflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataproc/docs/concepts/workflows/overview",
+      "kind": "link",
+      "label": "Managed Service for Apache Spark Workflow Templates",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/oozie-to-airflow/",
+      "kind": "link",
+      "label": "tool",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs",
+      "kind": "link",
+      "label": "Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/provided-templates",
+      "kind": "link",
+      "label": "Google-provided template",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/documentation/dsls/sql/walkthrough/",
+      "kind": "link",
+      "label": "Beam SQL",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "text_length": 24878
+}

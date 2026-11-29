@@ -1,0 +1,313 @@
+{
+  "url": "https://cloud.google.com/pubsub/docs/quickstart-py-mac",
+  "title": "Build a one-to-many Pub/ Sub system Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "",
+  "extracted_at": "2026-11-04T12:24:38+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/pubsub-basics",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/pull",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/subscriber",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/support",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/batch-messaging",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/push",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/replay-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/publish-receive-messages-client-library",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs",
+      "kind": "link",
+      "label": "Pub/Sub",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/overview",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/pubsub-basics",
+      "kind": "link",
+      "label": "one-to-many",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/pubsub/images/qs-diag-final.svg",
+      "kind": "image",
+      "label": "Diagram of the\n  topic, its attached subscriptions, and the publisher and subscriber\n  applications that send message to and receive messages from Cloud\n  Pub/Sub",
+      "tag": "img"
+    },
+    {
+      "url": "https://console.cloud.google.com/freetrial",
+      "kind": "link",
+      "label": "create an account",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/docs/install",
+      "kind": "link",
+      "label": "Install",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/workforce-log-in-gcloud",
+      "kind": "link",
+      "label": "signed in to the gcloud CLI with your federated identity",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/docs/initializing",
+      "kind": "link",
+      "label": "initialize",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/resource-manager/docs/creating-managing-projects",
+      "kind": "link",
+      "label": "Create or select a Google Cloud project",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/granting-changing-revoking-access",
+      "kind": "link",
+      "label": "Learn how to grant roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/billing/docs/how-to/verify-billing-enabled",
+      "kind": "link",
+      "label": "Verify that billing is enabled for your Google Cloud project",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/python/docs/reference/pubsub/latest",
+      "kind": "link",
+      "label": "Pub/Sub Client Libraries",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/python/docs/setup",
+      "kind": "link",
+      "label": "Python virtual environment",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/pull",
+      "kind": "link",
+      "label": "StreamingPull",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/subscriber",
+      "kind": "link",
+      "label": "pull",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/pubsub/images/quickstart-sub-one.png",
+      "kind": "image",
+      "label": "Subscriber 1\n  application begins listening for messages on the sub_one subscription.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/pubsub/images/quickstart-publisher.png",
+      "kind": "image",
+      "label": "The Publisher\n  application publishes the message and assigns a message ID. The Subscriber 1\n  application receives the 'Hello World' message and sends an\n  acknowledgment",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/pubsub/images/quickstart-sub-two.png",
+      "kind": "image",
+      "label": "Subscriber 2\n  starts listening and receives the message that was waiting for it in\n  sub_two",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/support",
+      "kind": "link",
+      "label": "Pub/Sub support page",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/settings",
+      "kind": "link",
+      "label": "IAM & admin",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/googleapis/python-pubsub/blob/main/samples/snippets/quickstart/",
+      "kind": "link",
+      "label": "GitHub",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/batch-messaging",
+      "kind": "link",
+      "label": "batch messages",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/push",
+      "kind": "link",
+      "label": "Push",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/appengine/docs/flexible/python/writing-and-responding-to-pub-sub-messages",
+      "kind": "link",
+      "label": "App Engine endpoints",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/functions/docs/tutorials/pubsub",
+      "kind": "link",
+      "label": "Cloud Functions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/replay-overview",
+      "kind": "link",
+      "label": "replay",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/publish-receive-messages-client-library",
+      "kind": "link",
+      "label": "other languages",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cloud.google.com/static/pubsub/images/qs-diag-final.svg",
+      "kind": "image",
+      "label": "Diagram of the\n  topic, its attached subscriptions, and the publisher and subscriber\n  applications that send message to and receive messages from Cloud\n  Pub/Sub",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/pubsub/images/quickstart-sub-one.png",
+      "kind": "image",
+      "label": "Subscriber 1\n  application begins listening for messages on the sub_one subscription.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/pubsub/images/quickstart-publisher.png",
+      "kind": "image",
+      "label": "The Publisher\n  application publishes the message and assigns a message ID. The Subscriber 1\n  application receives the 'Hello World' message and sends an\n  acknowledgment",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/pubsub/images/quickstart-sub-two.png",
+      "kind": "image",
+      "label": "Subscriber 2\n  starts listening and receives the message that was waiting for it in\n  sub_two",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 13944
+}

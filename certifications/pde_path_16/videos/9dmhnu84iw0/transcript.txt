@@ -1,0 +1,317 @@
+[1.6s] So having tested, built, and established our environment,
+[4.6s] let's talk about deployment.
+[7.1s] We'll look at three distinct stages
+[8.7s] of the pipeline lifecycle, deployment,
+[11.5s] in-flight, and termination.
+[14.4s] Let's begin with deployment.
+[17.1s] There are two ways to deploy your Dataflow job.
+[20.0s] We can use a direct launch in which we run the pipeline
+[22.5s] directly from the development environment.
+[25.3s] For Java pipelines,
+[26.4s] this means running the pipeline from Gradle or Maven.
+[29.4s] For Python, this means running
+[31.1s] the Python script directly.
+[33.0s] This method can be used for both batch and streaming pipelines.
+[37.2s] We can also use templates.
+[39.2s] Templates allow us to launch a pipeline
+[41.3s] without having access to a developer environment.
+[44.6s] Templates are built and deployed as an artifact
+[47.0s] on cloud storage and can be used
+[48.8s] for both batch and streaming pipelines.
+[53.2s] Separating the development and execution environments
+[55.8s] makes it easy to automate your Dataflow deployments
+[58.3s] and enable non-technical users.
+[61.0s] If you're using an external scheduler like Airflow,
+[64.0s] you'll be able to use Airflow's built-in support
+[66.1s] for Dataflow, which calls a template when invoked.
+[69.7s] You would supply your pipeline options
+[71.3s] via the operator arguments.
+[73.7s] More generically, if you're operating the deployment
+[76.4s] via CLI tooling, you can provide the options
+[79.0s] via GCloud commands.
+[81.0s] You might notice that Dataflow SQL is not on this list.
+[84.2s] Dataflow SQL is a special case
+[85.9s] of a templated deployment.
+[87.7s] It's actually a user interface built
+[89.6s] on top of a flex template.
+[92.5s] When we're deploying our pipeline for the first time,
+[94.6s] we need to submit the pipelines
+[96.0s] at the Dataflow service with a unique name.
+[98.4s] This name will be used by the cloud monitoring tools
+[101.2s] when you look at the monitoring page in the console.
+[105.6s] Next, we'll move on to pipeline actions
+[107.6s] that can be taken on in-flight pipelines.
+[110.6s] These actions are only available to streaming pipelines
+[113.3s] since batch jobs can simply be relaunched.
+[116.6s] As a streaming pipeline processes data,
+[118.6s] it accumulates state.
+[120.3s] It's useful to have ways to preserve the state
+[122.5s] so that we can manage changes to our pipeline
+[124.7s] without the risk of permanent data loss.
+[127.7s] We can use snapshots for this.
+[129.7s] With snapshots, we can save the state
+[131.5s] of an executing pipeline
+[132.7s] before launching the new pipeline.
+[135.3s] This way, if we need to roll back our pipeline
+[137.7s] to a previous version,
+[138.9s] we can do that without losing the data processed
+[141.1s] by the version being rolled back.
+[144.3s] Since streaming pipelines are long-running applications,
+[146.9s] we're likely to need to modify our pipeline
+[149.1s] from time to time.
+[150.7s] Now that we've saved the state
+[152.1s] of the running pipeline with a snapshot,
+[154.2s] we can safely update it.
+[156.5s] When you update a job on a Dataflow service,
+[159.1s] you replace the existing job with a new job
+[161.3s] that runs your updated pipeline code.
+[163.8s] The Dataflow service retains the job name
+[166.2s] but runs the replacement job with an updated job ID.
+[170.5s] If for any reason you're not happy
+[172.1s] with how the replacement job is running,
+[174.1s] you can roll back the prior version
+[175.8s] by creating a job from a snapshot.
+[178.5s] Let's explore these two actions a little more deeply.
+[182.6s] Dataflow snapshots are useful for several scenarios.
+[185.9s] As mentioned, Dataflow snapshots provides a copy
+[188.7s] of intermediate state of your pipeline
+[190.3s] at the moment the snapshot is taken.
+[192.8s] You can use that snapshot to validate a pipeline update
+[195.9s] or use it as a checkpoint
+[197.1s] for you to roll back your pipeline
+[198.7s] in the event of an unhealthy release.
+[202.0s] You can also use snapshots for backups
+[203.9s] and recovery use cases.
+[205.7s] We'll explore this in more depth
+[207.1s] in the reliability module.
+[209.9s] Lastly, snapshots create a safe path
+[212.5s] for migrating pipelines to Streaming Engine.
+[215.8s] If you want to reap the benefits of smoother auto-scaling
+[218.5s] and superior performance,
+[220.1s] you can take a snapshot
+[221.4s] and create a job from that snapshot.
+[223.8s] The new job will run on Streaming Engine.
+[226.2s] The flip side of this is that jobs created from snapshots
+[229.2s] cannot be run with Streaming Engine disabled.
+[233.6s] Let's see how we use Dataflow snapshots.
+[236.5s] We'll cover two snapshot workflows,
+[238.6s] creating snapshots and creating a job from a snapshot.
+[242.4s] We can create a snapshot in the UI or using the CLI.
+[247.8s] We can navigate to the Job Details page
+[249.9s] of the pipeline of interest.
+[251.9s] You'll see a Create Snapshot button
+[253.7s] to initiate the snapshot.
+[256.3s] After you click on the button,
+[257.5s] you'll be prompted to select if your snapshot will
+[260.0s] or will not be created with a source snapshot.
+[262.9s] If you are using PubSub,
+[264.3s] creating a snapshot with source
+[266.3s] will allow you to create a coordinated snapshot
+[269.1s] between your unread messages and accumulated state.
+[272.2s] This makes it easier to roll back your pipeline
+[274.2s] to a known point in time.
+[276.1s] The pipeline will pause processing
+[277.6s] while the snapshot is being taken.
+[279.5s] Depending on how much state is buffered,
+[281.4s] it could take a matter of minutes.
+[283.4s] We recommend planning to take snapshots during periods
+[285.9s] of the day when latency can be tolerated,
+[288.1s] such as non-business hours.
+[290.7s] You can also create snapshots using the CLI or API.
+[294.4s] These methods allow you to automate snapshots
+[296.5s] of your Dataflow pipelines,
+[298.0s] which lends itself nicely to scheduling snapshots
+[300.4s] on a weekly cadence.
+[302.8s] To create a job from a snapshot,
+[304.5s] we have to pass in two extra parameters,
+[306.7s] as seen in the sample command here.
+[309.4s] We have to enable streaming engine
+[311.0s] with the dash dash enable streaming engine flag.
+[314.6s] Secondly, we pass in the snapshot ID
+[316.9s] into the create from snapshot parameter.
+[320.1s] If you're creating a job from the snapshot
+[322.0s] for a modified graph,
+[323.9s] the new graph must be compatible with the prior job.
+[327.4s] We'll discuss update compatibility shortly.
+[330.8s] Now that we've snapshotted our pipeline,
+[332.9s] we're ready to update our pipeline.
+[335.2s] There are various reasons why you might want
+[337.1s] to update your Dataflow job.
+[339.9s] One is to enhance
+[341.2s] or otherwise improve your pipeline code.
+[344.1s] Another is to fix bugs in your pipeline code.
+[347.5s] You might also want to update your pipeline
+[349.7s] to handle changes in the data format.
+[352.5s] Finally, you might want to change your pipeline
+[354.8s] to account for version and other changes in your data source.
+[358.8s] To update your pipeline,
+[359.9s] you'll need to do a couple of things.
+[361.8s] First, you need to pass the update
+[363.9s] and job name options when you submit the new pipeline.
+[367.6s] You'll have to set job name
+[368.9s] to the name of the existing pipeline,
+[370.9s] or else the old job will not be replaced.
+[373.6s] This tells Dataflow that you're updating the job
+[375.6s] rather than deploying a new pipeline.
+[377.9s] Second, if you added, removed,
+[379.7s] or changed any transform names,
+[381.6s] you'll need to tell Dataflow about these changes
+[383.9s] by providing a transform name mapping.
+[386.5s] The replacement job will preserve
+[387.9s] any intermediate state data from the prior job.
+[390.9s] Note, however, that changing the windowing
+[392.8s] or triggering strategies will not affect data
+[395.0s] that's already buffered
+[396.4s] or already being processed by the pipeline.
+[399.0s] In-flight data will still be processed
+[400.7s] by the transforms in your new pipeline.
+[403.3s] Additional transforms that you add
+[404.7s] in your replacement pipeline code
+[406.5s] may or may not take effect,
+[408.3s] depending on where the records are buffered.
+[410.8s] Updates can also be triggered via the API.
+[413.6s] This can enable continuous deployment
+[415.5s] contingent on other tests passing.
+[418.3s] When you update your job,
+[419.4s] the Dataflow service performs a compatibility check
+[422.3s] between your currently running job
+[423.9s] and your potential replacement job.
+[426.1s] The compatibility check ensures
+[427.7s] that things like intermediate state information
+[429.9s] and buffer data can be transferred
+[431.7s] from your prior job to your replacement job.
+[434.1s] This means that some changes are not possible
+[436.5s] with streaming update.
+[437.8s] Let's review the most common compatibility breaks.
+[441.4s] Modifying your pipeline
+[442.8s] without providing a transform mapping
+[444.5s] will fail the compatibility check.
+[446.6s] When you update a job,
+[448.0s] the Dataflow service tries to match your transforms
+[450.5s] from your prior job with your new job
+[452.4s] so that intermediate state data
+[453.9s] for each step can be fully processed.
+[456.5s] If your changes have renamed or removed any steps,
+[459.5s] you will have to provide a transform mapping
+[461.4s] so that Dataflow can match the state.
+[464.3s] Adding a removing side inputs
+[466.0s] will cause the check to fail.
+[467.9s] Changing coders.
+[469.5s] The Dataflow service isn't able to serialize
+[471.8s] or deserialize records if your updated job
+[474.5s] uses different data encoding.
+[477.1s] Running your job with a new zone and a new region
+[480.3s] will also cause your compatibility check to fail.
+[483.2s] Your replacement job must run in the same zone
+[485.3s] in which you ran your prior job.
+[487.6s] Lastly, removing stateful operations.
+[490.4s] Dataflow fuses multiple steps together for efficiency,
+[493.6s] but if you've removed a state dependent operation
+[496.2s] from within a fused step, the check will fail.
+[499.7s] If your pipeline requires any of these changes,
+[502.3s] we recommend draining your pipeline
+[504.2s] then launching a new job with the updated code.
+[507.6s] Now that we've discussed actions you can take
+[509.3s] on your streaming pipeline,
+[510.7s] we'll discuss two ways that you can terminate your pipeline.
+[513.9s] First, we start with drain.
+[515.8s] Selecting drain will tell the Dataflow service
+[517.9s] to stop consuming messages from your source
+[520.2s] and finish processing all buffered data.
+[523.0s] After the last record is processed,
+[524.9s] the Dataflow workers are torn down.
+[527.4s] This action is only applicable to streaming pipelines.
+[531.0s] Secondly, we can cancel the job.
+[533.7s] Using the cancel option ceases all data processing
+[536.5s] and drops any intermediate unprocessed data.
+[540.1s] We can cancel both batch and streaming jobs.
+[543.5s] Let's take a closer look at both of these options.
+[547.2s] We can terminate our job from the UI.
+[549.7s] When you navigate to the job details page of your job,
+[552.7s] you'll find a stop button in the menu bar.
+[555.8s] You'll be prompted between two options for stopping your job,
+[559.5s] canceling your job or draining the job.
+[562.0s] Let's explore each of these options.
+[564.7s] When we drain the pipeline,
+[565.9s] it will stop pulling data from the source
+[568.0s] and it will finish processing data
+[569.6s] that has already been read into the pipeline.
+[572.3s] This provides an advantage from canceling your job outright
+[575.2s] since no record is dropped.
+[577.2s] When you relaunch your streaming job,
+[579.1s] it'll continue to process unacknowledged messages
+[581.8s] from your source.
+[583.7s] However, when a streaming pipeline is drained,
+[586.4s] the watermark is moved to infinity,
+[588.2s] which closes all windows.
+[590.2s] Closing all the windows in this way
+[591.9s] will result in incomplete aggregations
+[594.3s] since draining the pipeline will not wait
+[596.2s] for open windows to be closed
+[597.8s] before stopping pulling from the source system.
+[601.0s] Consider the impact of incomplete aggregations
+[603.5s] on downstream systems when draining your pipelines.
+[607.0s] Beam attaches a pane info object
+[609.4s] that provides information about the pane
+[611.4s] an element belongs to,
+[612.9s] as every pane is implicitly associated with a window.
+[616.5s] You can use pane info to identify incomplete windows
+[620.1s] and choose to write that data elsewhere,
+[622.2s] which can save you the hassle of reconciling
+[624.3s] incomplete aggregations with your production dataset.
+[629.1s] When you cancel a job,
+[630.5s] Dataflow will immediately begin shutting down
+[632.5s] the resources associated with your job.
+[635.1s] The pipeline will stop pulling
+[636.5s] and processing data immediately,
+[638.4s] which means you may lose any data
+[640.1s] that was still being processed
+[641.5s] when the pipeline was canceled.
+[643.6s] If your use case can tolerate data loss,
+[645.8s] then canceling your job will fit your purpose.
+[649.4s] So to summarize the life cycle of a streaming pipeline,
+[652.5s] let's review our deployment options.
+[655.1s] First, if it's the first time deploying the pipeline,
+[657.7s] there's no existing state to consider,
+[659.6s] so you just deploy the pipeline.
+[662.4s] If there's an existing pipeline and you want to update it,
+[665.0s] you should take a snapshot of your pipeline.
+[667.4s] This ensures that you have a working state
+[669.3s] you can revert your pipeline to
+[670.9s] if you observe an issue with your new deployment.
+[674.6s] Once you've taken a snapshot,
+[676.0s] you're ready to update your job.
+[678.4s] You need to account for any changes
+[679.9s] to the names of the pipeline's transformations
+[682.1s] by providing the mapping from old names to the new.
+[685.2s] If the updated pipeline is compatible,
+[687.1s] the update will succeed
+[688.3s] and you'll get a new pipeline in place of the old
+[690.9s] without losing the state of the previous version
+[693.1s] of the pipeline.
+[695.0s] If the update is not possible,
+[696.9s] then you'll need to choose between drain and cancel options.
+[700.7s] If you can replay the source,
+[702.3s] then you can choose to cancel the pipeline,
+[704.3s] which will drop any in-flight data.
+[707.1s] You can then deploy the new pipeline
+[708.9s] and replay the data from the source.
+[711.4s] Note that we cannot use a Dataflow snapshot
+[713.7s] if the pipeline modifications are not update compatible,
+[717.0s] but taking a snapshot of the source
+[718.8s] with a PubSub snapshot,
+[720.6s] you can minimize unnecessary reprocessing.
+[724.9s] If replay is not possible,
+[726.4s] then you can drain the pipeline.
+[728.3s] This will not lose data,
+[729.7s] but you may end up with incomplete aggregations
+[732.1s] in your output sync.
+[733.9s] Your downstream business logic
+[735.2s] should inform the appropriate approach to handling this.
+[738.5s] Once the pipeline has been drained,
+[740.1s] you can relaunch the pipeline.
+[742.3s] This is the end of the module.
+[744.3s] You should now be able to execute test approaches
+[747.2s] with your Dataflow pipeline,
+[749.1s] snapshot and update your Dataflow pipelines
+[751.9s] and drain and cancel your Dataflow pipelines.

@@ -1,0 +1,73 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Cloud Run functions allow you to execute code in response to various Google Cloud events.",
+      "start": 0.59,
+      "duration": 7.85
+    },
+    {
+      "text": "These events can originate from sources like HTTP requests, pub sub messages,",
+      "start": 8.44,
+      "duration": 5.700000000000001
+    },
+    {
+      "text": "cloud storage changes, Firestore updates, or custom events through EventArc.",
+      "start": 14.14,
+      "duration": 5.699999999999999
+    },
+    {
+      "text": "When triggered, a Cloud Run function provides a serverless execution environment",
+      "start": 19.84,
+      "duration": 4.699999999999999
+    },
+    {
+      "text": "where your code runs, supporting multiple programming languages for flexibility.",
+      "start": 24.54,
+      "duration": 6.370000000000001
+    },
+    {
+      "text": "Cloud Run functions easily automate routine tasks on Google Cloud.",
+      "start": 31.01,
+      "duration": 4.800000000000001
+    },
+    {
+      "text": "In the example code, a managed service for Apache Spark workflow template",
+      "start": 35.81,
+      "duration": 4.299999999999997
+    },
+    {
+      "text": "is triggered after a file is uploaded to cloud storage.",
+      "start": 40.11,
+      "duration": 3.6000000000000014
+    },
+    {
+      "text": "A Cloud Run function is used to capture the cloud storage new file event",
+      "start": 43.71,
+      "duration": 4.100000000000001
+    },
+    {
+      "text": "and call the Dataproc API.",
+      "start": 47.81,
+      "duration": 2.3999999999999986
+    },
+    {
+      "text": "The Dataproc API then executes the specified workflow template",
+      "start": 50.21,
+      "duration": 3.8999999999999986
+    },
+    {
+      "text": "using the uploaded file as an input parameter.",
+      "start": 54.11,
+      "duration": 3.1000000000000014
+    },
+    {
+      "text": "The final result of the workflow execution is stored in cloud storage.",
+      "start": 57.21,
+      "duration": 4.5
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

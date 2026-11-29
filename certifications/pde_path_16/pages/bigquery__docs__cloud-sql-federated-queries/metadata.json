@@ -1,0 +1,242 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/cloud-sql-federated-queries",
+  "title": "Cloud SQL federated queries Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Shows how to query data in Cloud SQL from BigQuery using federated queries.",
+  "extracted_at": "2026-11-04T13:06:55+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/federated-queries-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/connect-to-sql",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/federated_query_functions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/bq-cli-reference",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/federated-queries-intro",
+      "kind": "link",
+      "label": "federated queries",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/datastream/docs/overview",
+      "kind": "link",
+      "label": "Datastream",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/data-fusion/docs/tutorials/replicating-data/mysql-to-bigquery",
+      "kind": "link",
+      "label": "Replicating data from\nMySQL to\nBigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/connect-to-sql",
+      "kind": "link",
+      "label": "Grant access to the service agent",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sql/docs/mysql/configure-private-ip",
+      "kind": "link",
+      "label": "Configure private IP",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/bigquery",
+      "kind": "link",
+      "label": "BigQuery Connection User",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/granting-changing-revoking-access",
+      "kind": "link",
+      "label": "Manage access to projects, folders, and organizations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/creating-custom-roles",
+      "kind": "link",
+      "label": "custom\n        roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-overview",
+      "kind": "link",
+      "label": "predefined\n        roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/federated_query_functions",
+      "kind": "link",
+      "label": "unsupported data types",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery",
+      "kind": "link",
+      "label": "Go to BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/?cloudshell=true",
+      "kind": "link",
+      "label": "Activate Cloud Shell",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/shell/docs/how-cloud-shell-works",
+      "kind": "link",
+      "label": "Cloud Shell",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/bq-cli-reference",
+      "kind": "link",
+      "label": "bq query",
+      "tag": "a"
+    },
+    {
+      "url": "https://dev.mysql.com/doc/refman/8.4/en/information-schema-introduction.html",
+      "kind": "link",
+      "label": "MySQL information_schema tables",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/current/information-schema.html",
+      "kind": "link",
+      "label": "PostgreSQL information_schema tables",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/logs/query",
+      "kind": "link",
+      "label": "Go to Logs Explorer",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sql/docs/mysql/instance-settings",
+      "kind": "link",
+      "label": "Cloud SQL instance",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/sql/instances",
+      "kind": "link",
+      "label": "Cloud SQL instances",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sql/docs/mysql/replication",
+      "kind": "link",
+      "label": "Cloud SQL read replica",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sql/docs/postgres/create-instance",
+      "kind": "link",
+      "label": "created the Cloud SQL instance",
+      "tag": "a"
+    },
+    {
+      "url": "https://dev.mysql.com/doc/refman/8.4/en/native-pluggable-authentication.html",
+      "kind": "link",
+      "label": "caching_sha2_password authentication",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "text_length": 14466
+}

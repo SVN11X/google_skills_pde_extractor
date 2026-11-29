@@ -1,0 +1,532 @@
+{
+  "language": "en",
+  "language_probability": 0.9999207258224487,
+  "segments": [
+    {
+      "text": "Let's move on to the different types of troubles seen in Dataflow pipelines.",
+      "start": 1.04,
+      "duration": 4.14,
+      "avg_logprob": -0.1825,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "Typically, a failed or problematic Apache Beam pipeline run can be attributed to one",
+      "start": 6.12,
+      "duration": 4.78,
+      "avg_logprob": -0.1825,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "of the following causes.",
+      "start": 10.9,
+      "duration": 1.06,
+      "avg_logprob": -0.1825,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "1.",
+      "start": 12.94,
+      "duration": 0.3,
+      "avg_logprob": -0.1825,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "Graph or pipeline construction errors when building the job graph.",
+      "start": 13.64,
+      "duration": 3.22,
+      "avg_logprob": -0.1825,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "2.",
+      "start": 17.48,
+      "duration": 0.3,
+      "avg_logprob": -0.1825,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "Errors in job validation by the Dataflow service.",
+      "start": 18.34,
+      "duration": 3.0,
+      "avg_logprob": -0.1825,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "3.",
+      "start": 21.82,
+      "duration": 0.36,
+      "avg_logprob": -0.1825,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "Exceptions during pipeline execution.",
+      "start": 22.42,
+      "duration": 1.98,
+      "avg_logprob": -0.1825,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "And finally, slow running pipelines or lack of output that affect the performance of the",
+      "start": 25.06,
+      "duration": 5.04,
+      "avg_logprob": -0.1825,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "pipeline.",
+      "start": 30.1,
+      "duration": 0.38,
+      "avg_logprob": -0.1825,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "Let's start by looking at the first type of trouble.",
+      "start": 31.04,
+      "duration": 4.34,
+      "avg_logprob": -0.0888,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "These types of errors occur while Apache Beam is building your Dataflow pipeline and validating",
+      "start": 35.38,
+      "duration": 4.8,
+      "avg_logprob": -0.0888,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "the Beam aspects as well as the input-output specifications of your pipeline.",
+      "start": 40.18,
+      "duration": 5.3,
+      "avg_logprob": -0.0888,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "These errors can typically be reproduced using the direct runner and can be tested against",
+      "start": 45.48,
+      "duration": 4.28,
+      "avg_logprob": -0.0888,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "using unit tests.",
+      "start": 49.76,
+      "duration": 1.8,
+      "avg_logprob": -0.0888,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "Keep in mind that no job will be created on the Dataflow service if there is an error",
+      "start": 51.56,
+      "duration": 4.6,
+      "avg_logprob": -0.0888,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "while building the pipeline.",
+      "start": 56.16,
+      "duration": 2.4,
+      "avg_logprob": -0.0888,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "The example shown here depicts an error where the pipeline code is performing an illegal",
+      "start": 58.56,
+      "duration": 4.28,
+      "avg_logprob": -0.1019,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "operation that is checked and caught while building the code on the Beam side.",
+      "start": 62.84,
+      "duration": 4.88,
+      "avg_logprob": -0.1019,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "This message should be visible in the console or terminal window where you ran your Apache",
+      "start": 67.72,
+      "duration": 4.72,
+      "avg_logprob": -0.1019,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "Beam pipeline.",
+      "start": 72.44,
+      "duration": 2.38,
+      "avg_logprob": -0.1019,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "Let's move on to the second type of job troubles.",
+      "start": 74.82,
+      "duration": 3.5,
+      "avg_logprob": -0.1019,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "Once the Dataflow service has received your pipeline's graph, the service will attempt",
+      "start": 78.32,
+      "duration": 4.0,
+      "avg_logprob": -0.1019,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "to validate your job.",
+      "start": 82.32,
+      "duration": 1.7,
+      "avg_logprob": -0.1019,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "This validation includes the following, making sure the service can access your job's associated",
+      "start": 84.02,
+      "duration": 5.3,
+      "avg_logprob": -0.0952,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "cloud storage buckets for file staging and temporary output, checking the required permissions",
+      "start": 89.32,
+      "duration": 5.6,
+      "avg_logprob": -0.0952,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "in your Google Cloud project, making sure the service can access input and output sources",
+      "start": 94.92,
+      "duration": 5.6,
+      "avg_logprob": -0.0952,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "such as files.",
+      "start": 100.52,
+      "duration": 1.58,
+      "avg_logprob": -0.0952,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "If your job fails the validation process, you'll see an error message in the data flow",
+      "start": 102.1,
+      "duration": 4.38,
+      "avg_logprob": -0.0952,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "monitoring interface, as well as in your console or terminal window if you are using blocking",
+      "start": 106.48,
+      "duration": 5.68,
+      "avg_logprob": -0.0952,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "execution. The error displayed is an example of a situation in which the pipeline code passed",
+      "start": 112.16,
+      "duration": 6.24,
+      "avg_logprob": -0.0649,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "its validation, but the pipeline was rejected by Dataflow due to lack of permissions in the",
+      "start": 118.4,
+      "duration": 5.3,
+      "avg_logprob": -0.0649,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "project where the job was tried to run. These errors cannot be reproduced with the direct",
+      "start": 123.7,
+      "duration": 5.16,
+      "avg_logprob": -0.0649,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "runner. They require the Dataflow runner and potentially the Dataflow service. To iterate",
+      "start": 128.86,
+      "duration": 5.5,
+      "avg_logprob": -0.0649,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "quickly and protect against regression, build a small test that runs your pipeline or a fragment",
+      "start": 134.36,
+      "duration": 5.04,
+      "avg_logprob": -0.0649,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "of it. Since the error does not depend on scale, running on a tiny amount of data so it isn't",
+      "start": 139.4,
+      "duration": 6.06,
+      "avg_logprob": -0.0372,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "costly. Let's move on to the third type of job troubles. While your job is running, you may",
+      "start": 145.46,
+      "duration": 6.86,
+      "avg_logprob": -0.0372,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "encounter errors or exceptions in your worker code. These errors generally mean that the do",
+      "start": 152.32,
+      "duration": 5.64,
+      "avg_logprob": -0.0372,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "functions in your pipeline code have generated unhandled exceptions, which result in failed",
+      "start": 157.96,
+      "duration": 5.7,
+      "avg_logprob": -0.0372,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "tasks in your Dataflow job. Exceptions in your user code are reported in the Dataflow monitoring",
+      "start": 163.66,
+      "duration": 6.48,
+      "avg_logprob": -0.0333,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "interface. You can investigate these exceptions using the general troubleshooting workflow",
+      "start": 170.14,
+      "duration": 5.92,
+      "avg_logprob": -0.0333,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "described in the beginning of this module. The above screenshot shows that using cloud",
+      "start": 176.06,
+      "duration": 4.4,
+      "avg_logprob": -0.0333,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "logging to see the error from the Dataflow interface gives us a more detailed stack",
+      "start": 180.46,
+      "duration": 4.8,
+      "avg_logprob": -0.0333,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "trace on the exception. Consider guarding against errors in your code by adding exception handlers.",
+      "start": 185.26,
+      "duration": 6.64,
+      "avg_logprob": -0.0333,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "For example, if you'd like to drop elements that fail some custom input validation done in a Pardew,",
+      "start": 191.9,
+      "duration": 6.32,
+      "avg_logprob": -0.1184,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "handle the exception within your DoFn and drop the elements or return it separately.",
+      "start": 198.22,
+      "duration": 5.2,
+      "avg_logprob": -0.1184,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "More details on this can be found in the Best Practices module of the Developing Pipelines",
+      "start": 203.42,
+      "duration": 5.12,
+      "avg_logprob": -0.1184,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "with Dataflow course. You can also track failing elements in a few different ways.",
+      "start": 208.54,
+      "duration": 4.96,
+      "avg_logprob": -0.1184,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "You can log the failing elements and check the output using cloud logging.",
+      "start": 214.14,
+      "duration": 3.68,
+      "avg_logprob": -0.1184,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "You can check the Dataflow worker and worker startup logs for warnings or errors related to work item failures.",
+      "start": 217.82,
+      "duration": 6.34,
+      "avg_logprob": -0.1332,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "And finally, you can have your PAR do write the failing elements to an additional output for later inspection.",
+      "start": 224.78,
+      "duration": 5.74,
+      "avg_logprob": -0.1332,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "It is important to note that batch and streaming pipelines have different behaviors and handle exceptions differently.",
+      "start": 230.92,
+      "duration": 5.36,
+      "avg_logprob": -0.1332,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "In batch pipelines, the Dataflow service retries failed tasks up to four times.",
+      "start": 236.92,
+      "duration": 4.58,
+      "avg_logprob": -0.1332,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "In streaming pipelines, your failed job may stall indefinitely.",
+      "start": 242.0,
+      "duration": 3.2,
+      "avg_logprob": -0.1332,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "You will need to use other signals to troubleshoot your job.",
+      "start": 245.2,
+      "duration": 3.74,
+      "avg_logprob": -0.1413,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "High data freshness, job logs, cloud monitoring, metrics for pipeline progress, and error counts.",
+      "start": 249.68,
+      "duration": 5.78,
+      "avg_logprob": -0.1413,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "Let's move on to the final type of job troubles.",
+      "start": 256.18,
+      "duration": 2.08,
+      "avg_logprob": -0.1413,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "Multiple factors such as pipeline design, data shape, interactions with sources,",
+      "start": 259.42,
+      "duration": 4.38,
+      "avg_logprob": -0.1413,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "sinks, and external systems can affect the performance of a pipeline.",
+      "start": 264.08,
+      "duration": 4.18,
+      "avg_logprob": -0.1413,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "These will be covered in further detail in the performance module of this course.",
+      "start": 268.96,
+      "duration": 3.9,
+      "avg_logprob": -0.1413,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "The user interface provides useful information to debug performance problems at a step level.",
+      "start": 273.66,
+      "duration": 5.2,
+      "avg_logprob": -0.1014,
+      "no_speech_prob": 0.0073
+    },
+    {
+      "text": "Use the user interface to identify expensive steps.",
+      "start": 279.66,
+      "duration": 3.36,
+      "avg_logprob": -0.1014,
+      "no_speech_prob": 0.0073
+    },
+    {
+      "text": "The step info section can provide useful information including",
+      "start": 283.58,
+      "duration": 4.24,
+      "avg_logprob": -0.1014,
+      "no_speech_prob": 0.0073
+    },
+    {
+      "text": "wall time, input elements, input bytes, output elements, and output bytes.",
+      "start": 287.82,
+      "duration": 4.88,
+      "avg_logprob": -0.1014,
+      "no_speech_prob": 0.0073
+    },
+    {
+      "text": "Wall time for a step provides the total approximate time spent",
+      "start": 293.34,
+      "duration": 3.6,
+      "avg_logprob": -0.1014,
+      "no_speech_prob": 0.0073
+    },
+    {
+      "text": "across all threads in all workers on the following actions.",
+      "start": 296.94,
+      "duration": 3.76,
+      "avg_logprob": -0.1014,
+      "no_speech_prob": 0.0073
+    },
+    {
+      "text": "initializing the step, processing data, shuffling data, and ending the step.",
+      "start": 300.7,
+      "duration": 4.88,
+      "avg_logprob": -0.0564,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "The input element count is the approximate number of elements that the step received,",
+      "start": 306.38,
+      "duration": 4.96,
+      "avg_logprob": -0.0564,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "and the estimated size provides the total volume of data that was received.",
+      "start": 311.34,
+      "duration": 4.16,
+      "avg_logprob": -0.0564,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "Similarly, the output element count is the approximate number of elements produced by",
+      "start": 316.38,
+      "duration": 4.64,
+      "avg_logprob": -0.0564,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "the step, and the estimated size provides the total volume of data that was produced.",
+      "start": 321.02,
+      "duration": 4.72,
+      "avg_logprob": -0.0564,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "This is the end of this module. You should now be able to use the structured approach",
+      "start": 325.74,
+      "duration": 6.0,
+      "avg_logprob": -0.1675,
+      "no_speech_prob": 0.0169
+    },
+    {
+      "text": "to debug data flow pipelines and examine common causes for pipeline failures.",
+      "start": 331.74,
+      "duration": 5.2,
+      "avg_logprob": -0.1675,
+      "no_speech_prob": 0.0169
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

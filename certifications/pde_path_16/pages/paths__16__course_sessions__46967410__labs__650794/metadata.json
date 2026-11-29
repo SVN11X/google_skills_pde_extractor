@@ -1,0 +1,794 @@
+{
+  "url": "https://www.skills.google/paths/16/course_sessions/46967410/labs/650794",
+  "title": "GSP1040",
+  "description": "In this lab, you will learn how to implement Lakehouse tables.",
+  "extracted_at": "2026-11-04T01:55:32+00:00",
+  "activities": [
+    {
+      "title": "Loading data into BigQuery",
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/labs/650778",
+      "description": "This lab focuses on how to ingest data into tables inside of BigQuery.",
+      "is_locked": false,
+      "id": "650778"
+    },
+    {
+      "title": "Datastream: PostgreSQL Replication to BigQuery",
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/labs/650786",
+      "description": "In this lab you will replicate data from a PostgreSQL database to BigQuery.",
+      "is_locked": false,
+      "id": "650786"
+    },
+    {
+      "title": "Lakehouse: Qwik Start",
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/labs/650794",
+      "description": "In this lab, you will learn how to implement Lakehouse tables.",
+      "is_locked": false,
+      "id": "650794"
+    },
+    {
+      "title": "Create and execute a SQL workflow in Dataform",
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/labs/650801",
+      "description": "This lab walks you through the process to create and execute a SQL workflow in Dataform to load data in BigQuery.",
+      "is_locked": false,
+      "id": "650801"
+    },
+    {
+      "title": "Use Serverless for Apache Spark to Load BigQuery",
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/labs/650808",
+      "description": "This hands-on lab shows you how to use Serverless for Apache Spark templates to load BigQuery.",
+      "is_locked": false,
+      "id": "650808"
+    },
+    {
+      "title": "Creating a Streaming Data Pipeline for a Real-Time Dashboard with Dataflow",
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/labs/650812",
+      "description": "Want to build streaming data pipelines that feed management dashboards? In this lab you will build a pipeline that streams large volumes of records into BigQuery for analysis and visualization.",
+      "is_locked": false,
+      "id": "650812"
+    },
+    {
+      "title": "Use Cloud Run Functions to Load BigQuery",
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/labs/650821",
+      "description": "This hands-on lab shows you how to use Cloud Run functions to load data into BigQuery.",
+      "is_locked": false,
+      "id": "650821"
+    },
+    {
+      "title": "",
+      "url": "https://www.skills.google/focuses/911164095/resume_on_desktop_email?parent=course_session",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/storage",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/working-with-connections",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/labs/Limitations",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/best-practices-policy-tags",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/managing-row-level-security",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/bq-cli-reference",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/external-table-definition",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/biglake-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/biglake-quickstart",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://www.skills.google/paths/16/course_templates/1157",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api2/anchor?ar=1&k=6LeOI8IUAAAAAPkHlMAE9NReCD_1WD81iYlBlCnV&co=aHR0cHM6Ly93d3cuc2tpbGxzLmdvb2dsZTo0NDM.&hl=en&v=bSuJ2xBC8cFy7pM4Z3Hu9boH&size=normal&anchor-ms=20000&execute-ms=30000&cb=qlp4226ai9p8",
+      "kind": "media",
+      "label": "",
+      "tag": "iframe"
+    },
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api/fallback?k=6LeOI8IUAAAAAPkHlMAE9NReCD_1WD81iYlBlCnV",
+      "kind": "media",
+      "label": "",
+      "tag": "iframe"
+    },
+    {
+      "url": "https://www.skills.google/focuses/911164095/resume_on_desktop_email?parent=course_session",
+      "kind": "link",
+      "label": "",
+      "tag": "ql-button"
+    },
+    {
+      "url": "https://cloud.google.com/products/lakehouse",
+      "kind": "link",
+      "label": "Lakehouse",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/storage",
+      "kind": "link",
+      "label": "BigQuery Storage API",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud",
+      "kind": "link",
+      "label": "the gcloud CLI overview guide",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/working-with-connections",
+      "kind": "link",
+      "label": "connection resource",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/access-control/iam-roles",
+      "kind": "link",
+      "label": "Storage Object Viewer",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/labs/Limitations",
+      "kind": "link",
+      "label": "Limitations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/best-practices-policy-tags",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/managing-row-level-security",
+      "kind": "link",
+      "label": "row-level security guide",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/bq-cli-reference",
+      "kind": "link",
+      "label": "bq mkdef",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/external-table-definition",
+      "kind": "link",
+      "label": "external table definition",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/biglake-intro",
+      "kind": "link",
+      "label": "Introduction to Lakehouse external tables",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/biglake-quickstart",
+      "kind": "link",
+      "label": "Query Cloud Storage data in Lakehouse tables",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/training",
+      "kind": "link",
+      "label": "Our classes",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/certification/",
+      "kind": "link",
+      "label": "Certifications",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650793",
+      "kind": "link",
+      "label": "Previous",
+      "tag": "ql-button"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/quizzes/650795",
+      "kind": "link",
+      "label": "Next",
+      "tag": "ql-button"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_templates/1157",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650769",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650770",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650771",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650772",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650773",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650774",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650775",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650776",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650777",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/labs/650778",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/quizzes/650779",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650780",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650781",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650782",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650783",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650784",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650785",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/labs/650786",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/quizzes/650787",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650788",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650789",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650790",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650791",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650792",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/labs/650794",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650796",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650797",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650798",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650799",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650800",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/labs/650801",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/quizzes/650802",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650803",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650804",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650805",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650806",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650807",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/labs/650808",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650809",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650810",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650811",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/labs/650812",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/quizzes/650813",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650814",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650815",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650816",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650817",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650818",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650819",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650820",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/labs/650821",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/quizzes/650822",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/video/650823",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.skills.google/paths/16/course_sessions/46967410/documents/650824",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api.js?render=6LeVI8IUAAAAAJNdox5eTkYrw9SbvhZ1TFyv3iHr",
+      "kind": "media",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api2/anchor?ar=1&k=6LeVI8IUAAAAAJNdox5eTkYrw9SbvhZ1TFyv3iHr&co=aHR0cHM6Ly93d3cuc2tpbGxzLmdvb2dsZTo0NDM.&hl=en&v=bSuJ2xBC8cFy7pM4Z3Hu9boH&size=normal&anchor-ms=20000&execute-ms=30000&cb=88a90lcxz6mr",
+      "kind": "media",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/lab-activity-shape-chip_dark_4f4a42a84f5e81d1ee6e34e7c996cf3ffa0624532f40d32957cda37a3ccf0fe7.svg",
+      "kind": "image",
+      "label": "lab icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api.js",
+      "kind": "media",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/assets/labs/send_link_image-5f833bd146929134c423c83e4bb520429ce72180.png",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/dW94pPHsWo4RxbyHDUVE7oyXDZS3QNm40RnYsQ9Mf2o%3D",
+      "kind": "image",
+      "label": "Google Cloud self-paced labs",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/%2FQE2SCK7phKDnIV75oadCSC2snVF2rqu%2BlnLqKTyOLI%3D",
+      "kind": "image",
+      "label": "Lakehouse overview diagram",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/9Fk8NYFp3quE9mF%2FilWF6%2FlXY9OUBi3UWtb2Ne4uXNU%3D",
+      "kind": "image",
+      "label": "Navigation menu icon and Search field",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/ep8HmqYGdD%2FkUncAAYpV47OYoHwC8%2Bg0WK%2F8sidHquE%3D",
+      "kind": "image",
+      "label": "Activate Cloud Shell icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/DfTvL7cMPfXz5ph%2F9I3h7P4ZS4eComWu7SEjMePnM84%3D",
+      "kind": "image",
+      "label": "my connection explorer",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/4nLlep2svw4dA7P7qBWUqn7uUvAVXkbuvQOxSQsTzVc%3D",
+      "kind": "image",
+      "label": "add principals dialogue box",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/Khk9Rz4DWLNG%2BAKAfecXNTTqUxeoTGZ9aRDk%2FhiWB9s%3D",
+      "kind": "image",
+      "label": "create dataset",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/v9TO3Nrm4TWmukACi5NtgstJ9dD4%2FBakTeNqZaWWUTM%3D",
+      "kind": "image",
+      "label": "create-table-1",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/axqq1UP9Hu4%2BSa2%2FzzL7lRgwvTUidbNsOzSN0OOk2Y4%3D",
+      "kind": "image",
+      "label": "destination table",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/0W9UaTrGb5IR2ayx4OaWkC2baBZC8TgQZiyxn66vNHY%3D",
+      "kind": "image",
+      "label": "add policy tag to columns",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/qwQA8ShY6kZZzTIQwdwDELFFOPLJMaX7uL9wK1bYaUc%3D",
+      "kind": "image",
+      "label": "attached policy tags",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/M%2F74ylN32%2BKXziYCijm5iCbLgvg7vNC3MuQKyw9M3eA%3D",
+      "kind": "image",
+      "label": "table schema updated",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/Gz3DfzE9CFOxq7JGwVc0aIoTBwririQRvMRZCnAoRtM%3D",
+      "kind": "image",
+      "label": "access denied error",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/raJ%2Fv27i2AJtoUEaenmD81RshuzTZG31CC5NA77c1t8%3D",
+      "kind": "image",
+      "label": "external data configuration",
+      "tag": "shadow-dom"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/lab-activity-shape-chip_dark_4f4a42a84f5e81d1ee6e34e7c996cf3ffa0624532f40d32957cda37a3ccf0fe7.svg",
+      "kind": "image",
+      "label": "lab icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/assets/labs/send_link_image-5f833bd146929134c423c83e4bb520429ce72180.png",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/dW94pPHsWo4RxbyHDUVE7oyXDZS3QNm40RnYsQ9Mf2o%3D",
+      "kind": "image",
+      "label": "Google Cloud self-paced labs",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/%2FQE2SCK7phKDnIV75oadCSC2snVF2rqu%2BlnLqKTyOLI%3D",
+      "kind": "image",
+      "label": "Lakehouse overview diagram",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/9Fk8NYFp3quE9mF%2FilWF6%2FlXY9OUBi3UWtb2Ne4uXNU%3D",
+      "kind": "image",
+      "label": "Navigation menu icon and Search field",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/ep8HmqYGdD%2FkUncAAYpV47OYoHwC8%2Bg0WK%2F8sidHquE%3D",
+      "kind": "image",
+      "label": "Activate Cloud Shell icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/DfTvL7cMPfXz5ph%2F9I3h7P4ZS4eComWu7SEjMePnM84%3D",
+      "kind": "image",
+      "label": "my connection explorer",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/4nLlep2svw4dA7P7qBWUqn7uUvAVXkbuvQOxSQsTzVc%3D",
+      "kind": "image",
+      "label": "add principals dialogue box",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/Khk9Rz4DWLNG%2BAKAfecXNTTqUxeoTGZ9aRDk%2FhiWB9s%3D",
+      "kind": "image",
+      "label": "create dataset",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/v9TO3Nrm4TWmukACi5NtgstJ9dD4%2FBakTeNqZaWWUTM%3D",
+      "kind": "image",
+      "label": "create-table-1",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/axqq1UP9Hu4%2BSa2%2FzzL7lRgwvTUidbNsOzSN0OOk2Y4%3D",
+      "kind": "image",
+      "label": "destination table",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/0W9UaTrGb5IR2ayx4OaWkC2baBZC8TgQZiyxn66vNHY%3D",
+      "kind": "image",
+      "label": "add policy tag to columns",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/qwQA8ShY6kZZzTIQwdwDELFFOPLJMaX7uL9wK1bYaUc%3D",
+      "kind": "image",
+      "label": "attached policy tags",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/M%2F74ylN32%2BKXziYCijm5iCbLgvg7vNC3MuQKyw9M3eA%3D",
+      "kind": "image",
+      "label": "table schema updated",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/Gz3DfzE9CFOxq7JGwVc0aIoTBwririQRvMRZCnAoRtM%3D",
+      "kind": "image",
+      "label": "access denied error",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/raJ%2Fv27i2AJtoUEaenmD81RshuzTZG31CC5NA77c1t8%3D",
+      "kind": "image",
+      "label": "external data configuration",
+      "tag": "shadow-dom"
+    }
+  ],
+  "videos": [],
+  "text_length": 18681
+}

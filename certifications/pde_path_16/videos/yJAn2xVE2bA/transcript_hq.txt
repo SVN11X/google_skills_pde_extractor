@@ -1,0 +1,10 @@
+[0.7s] Cloud Scheduler empowers you to automate tasks by invoking your workloads at specified, recurring intervals.
+[7.7s] It grants you the flexibility to define both the frequency and precise time of day for job execution.
+[16.0s] Triggers can be based on HTTPS calls, App Engine HTTP calls, PubSub messages, or workflows.
+[25.3s] Cloud Scheduler can be used to trigger a dataform SQL workflow.
+[29.3s] workflow.
+[30.3s] In the example code, a scheduled job in Cloud Scheduler initiates the process, defined in
+[35.4s] a YAML config file.
+[37.4s] The workflow involves two main steps, creating a compilation result from your dataform code,
+[43.1s] and then triggering a workflow invocation using that result, ensuring only specific
+[47.8s] parts of your Dataform project execute based on included tags.

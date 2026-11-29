@@ -1,0 +1,428 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/interactive-sql-translator",
+  "title": "Translate queries with the interactive SQL translator Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Describes how to translate a Teradata SQL query into a GoogleSQL query by using the BigQuery interactive SQL translator.",
+  "extracted_at": "2026-11-04T12:55:21+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/bigquery-web-ui",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/api-sql-translator",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/enable-sql-translations",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/migration-custom-org-policies",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/config-yaml-translation",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/generate-metadata",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/output-name-mapping",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/interactive-sql-translator",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/migration/migration-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/migration-assessment",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/migration/schema-data-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/batch-sql-translator",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/migration/pipelines",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/data-governance",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/bigquery-web-ui",
+      "kind": "link",
+      "label": "Google Cloud console",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/api-sql-translator",
+      "kind": "link",
+      "label": "BigQuery Migration API\nguide",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/enable-sql-translations",
+      "kind": "link",
+      "label": "location",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/bigquerymigration",
+      "kind": "link",
+      "label": "MigrationWorkflow Editor",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/granting-changing-revoking-access",
+      "kind": "link",
+      "label": "Manage access to projects, folders, and organizations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/creating-custom-roles",
+      "kind": "link",
+      "label": "custom roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-overview",
+      "kind": "link",
+      "label": "predefined roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/migration-custom-org-policies",
+      "kind": "link",
+      "label": "Custom Org Policies for BigQuery Migration Service",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/bigquery-utils/tree/master/udfs",
+      "kind": "link",
+      "label": "UDFs deployment guide on\nGitHub",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/config-yaml-translation",
+      "kind": "link",
+      "label": "Create a Gemini-based configuration YAML file",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/locations",
+      "kind": "link",
+      "label": "Google model endpoint locations",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery",
+      "kind": "link",
+      "label": "Go to BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/translated-teradata-query.png",
+      "kind": "image",
+      "label": "Displays a Teradata SQL query translated into GoogleSQL",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/terms/service-terms",
+      "kind": "link",
+      "label": "Service Specific\n        Terms",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/products/",
+      "kind": "link",
+      "label": "launch stage descriptions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/alpha/bq/translation/translate",
+      "kind": "link",
+      "label": "gcloud alpha bq translation translate command",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/products",
+      "kind": "link",
+      "label": "Preview",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/customize-translation-input.png",
+      "kind": "image",
+      "label": "Customize translation input",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/customize-translation-output.png",
+      "kind": "image",
+      "label": "Customize translation output",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/gemini-suggested-changes-1.png",
+      "kind": "image",
+      "label": "Apply changes from Gemini-based configuration YAML file",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/gemini-suggested-changes-2.png",
+      "kind": "image",
+      "label": "Apply changes from Gemini-based configuration YAML file",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/int-translate-explain.png",
+      "kind": "image",
+      "label": "Explain translation button.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/generate-metadata",
+      "kind": "link",
+      "label": "Global flags",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/output-name-mapping",
+      "kind": "link",
+      "label": "object name mapping",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/uploading-objects",
+      "kind": "link",
+      "label": "Upload objects from a filesystem",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/interactive-sql-translator",
+      "kind": "link",
+      "label": "interactive SQL translator",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "kind": "link",
+      "label": "Storage pricing",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/migration/migration-overview",
+      "kind": "link",
+      "label": "Migration overview",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/migration-assessment",
+      "kind": "link",
+      "label": "Migration assessment",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/migration/schema-data-overview",
+      "kind": "link",
+      "label": "Schema and data transfer overview",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/batch-sql-translator",
+      "kind": "link",
+      "label": "Batch SQL translation",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/migration/pipelines",
+      "kind": "link",
+      "label": "Data pipelines",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/data-governance",
+      "kind": "link",
+      "label": "Data security and governance",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/professional-services-data-validator",
+      "kind": "link",
+      "label": "Data validation tool",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/translated-teradata-query.png",
+      "kind": "image",
+      "label": "Displays a Teradata SQL query translated into GoogleSQL",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/customize-translation-input.png",
+      "kind": "image",
+      "label": "Customize translation input",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/customize-translation-output.png",
+      "kind": "image",
+      "label": "Customize translation output",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/gemini-suggested-changes-1.png",
+      "kind": "image",
+      "label": "Apply changes from Gemini-based configuration YAML file",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/gemini-suggested-changes-2.png",
+      "kind": "image",
+      "label": "Apply changes from Gemini-based configuration YAML file",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/int-translate-explain.png",
+      "kind": "image",
+      "label": "Explain translation button.",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 20957
+}

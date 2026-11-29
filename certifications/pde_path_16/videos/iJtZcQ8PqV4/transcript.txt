@@ -1,0 +1,32 @@
+[0.0s] Hey there, my name is Omar Ismail, a solutions developer at Google Cloud.
+[6.0s] You have launched your Apache Beam pipeline onto Dataflow and now you want to view its usage. What monitoring resources exist?
+[14.4s] There is a Dataflow monitoring page which you will learn to use for both batch and streaming jobs.
+[19.5s] Dataflow also integrates with cloud monitoring. Cloud monitoring is mostly used as a back-end to build the Dataflow UI
+[25.9s] and you can use it as well to build your own custom dashboards.
+[29.4s] Let's start by looking at the job list page in Dataflow.
+[33.4s] This is the first page you see when you visit Dataflow.
+[36.8s] The job list page shows all the jobs that have run over the last 30 days.
+[42.3s] If we click on the running button, we see only the jobs that are running. In my project, I currently have two.
+[56.2s] If we toggle back to show all jobs and
+[59.8s] enable sorting,
+[62.9s] the columns become sortable.
+[65.5s] For example, I can sort by the start time or by pipeline status.
+[77.9s] Let's switch off sorting
+[80.9s] and view how filtering works.
+[83.2s] Click into the filter text box and
+[86.2s] you can choose any of the columns to filter by.
+[90.1s] I am going to select status and that shows me all the available statuses.
+[101.2s] Let me select all the ones that failed.
+[107.6s] I can use more than one filter and set its relationship to the previous one and
+[116.4s] is implied by default.
+[118.4s] So if you want your condition to be an OR, you'll need to select the OR option.
+[125.1s] I am not going to set an OR. Instead, I'm going to filter by name and
+[132.1s] find jobs that have the word Wikipedia in them.
+[142.0s] Imagine a use case where you want to check the status of all of your failed jobs that ran with the word Wikipedia in them.
+[149.8s] Instead of having to add that filter every time, you can bookmark that link and revisit those jobs every time.
+[157.3s] If I take the link in the URL,
+[161.7s] copy it,
+[165.1s] open a new tab and
+[167.9s] then paste and go,
+[171.7s] we can see that it takes us back to the filtered view that we had.
+[176.4s] We can then go ahead and add the link as a bookmark.

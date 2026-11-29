@@ -1,0 +1,83 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Another security feature you can use with Dataflow is disabling external IP usage.",
+      "start": 0.0,
+      "duration": 6.0
+    },
+    {
+      "text": "This blocks the workers from accessing the Internet, thus securing your data processing infrastructure.",
+      "start": 6.0,
+      "duration": 7.0
+    },
+    {
+      "text": "By not using public IP addresses for your Dataflow workers,",
+      "start": 13.0,
+      "duration": 4.0
+    },
+    {
+      "text": "you also lower the number of public IP addresses you consume against your in-use IP address quota.",
+      "start": 17.0,
+      "duration": 7.0
+    },
+    {
+      "text": "With public IPs turned off, you can still perform administrative and monitoring tasks on Dataflow.",
+      "start": 24.0,
+      "duration": 7.0
+    },
+    {
+      "text": "By default, the Dataflow service assigns workers both public and private IP addresses.",
+      "start": 31.0,
+      "duration": 7.0
+    },
+    {
+      "text": "When you turn off public IP addresses, the Dataflow pipeline can access resources only in the following places.",
+      "start": 38.0,
+      "duration": 7.0
+    },
+    {
+      "text": "Another instance in the same VPC network, a shared VPC network, or a network with VPC network peering enabled.",
+      "start": 45.0,
+      "duration": 9.0
+    },
+    {
+      "text": "If your pipeline is communicating with other Google services and APIs and is in a custom network,",
+      "start": 54.0,
+      "duration": 7.0
+    },
+    {
+      "text": "private Google access must be enabled for the subnetwork your worker will be launched in.",
+      "start": 61.0,
+      "duration": 6.0
+    },
+    {
+      "text": "If you disable private Google access and have no other way of reaching the Internet, such as CloudNet,",
+      "start": 67.0,
+      "duration": 7.0
+    },
+    {
+      "text": "the VM instances can no longer reach Google Cloud APIs and services.",
+      "start": 74.0,
+      "duration": 5.0
+    },
+    {
+      "text": "To use private IPs only, two flags need to be added.",
+      "start": 79.0,
+      "duration": 4.0
+    },
+    {
+      "text": "The first flag to specify is either the network or subnetwork the workers should run in.",
+      "start": 83.0,
+      "duration": 6.0
+    },
+    {
+      "text": "The second flag, no use public IPs, lets Dataflow know that you want to launch the workers with internal IP addresses only.",
+      "start": 89.0,
+      "duration": 9.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

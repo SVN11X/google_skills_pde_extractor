@@ -1,0 +1,28 @@
+[0.0s] Hi and welcome back. Now you will learn about Beam Portability.
+[4.5s] This module is made up of four sections. In this video we talk about the Beam
+[9.0s] Portability framework. To better understand the purpose of Beam
+[13.5s] Portability we can start with the vision behind it. The Beam Vision is to
+[18.8s] provide a comprehensive Portability framework for data processing
+[22.4s] pipelines. One that allows you to write your pipeline once in the programming
+[27.2s] language of your choice and run it with minimal effort on the execution engine
+[31.8s] of your choice. With Apache Beam you can define your pipeline in popular languages
+[37.2s] like Java, Python, Go, SQL. With Beam you also have the flexibility to move your
+[44.0s] data processing pipeline from your own premise environment to dataflow on
+[47.9s] Google Cloud or any other clouds. There is no vendor lock-in. At the same time
+[53.6s] we believe that dataflow offers the most compelling experience across all of the
+[58.2s] runners. The Portability framework is a language agnostic way of representing and
+[63.1s] executing Beam pipelines. It introduces well-defined language neutral data
+[67.9s] structures and protocols between the SDKs and the runners. This interoperability
+[72.6s] layer is called Portability API and enables you to use the language of
+[76.8s] your choice with the runner of your choice. Thus ensuring that SDKs and
+[81.6s] runners can work with each other uniformly. Moreover, because Docker
+[85.8s] containerization is used you can customize the execution environment running on the
+[90.5s] worker nodes of the backend service. Portability brings several additional
+[95.0s] benefits. Let's review them together. With Portability every runner can work with
+[100.7s] every supported language. Containerization allows us a configurable
+[105.7s] aromatic worker environment. You can have multi-language pipelines and
+[110.2s] cross-language transforms because of the language agnostic representation of
+[114.1s] pipelines and the isolated environment of each operation. And all of this will
+[119.4s] bring you a faster delivery of new features available in the SDKs. Because
+[123.8s] with Portability every time a new functionality is added to a supported
+[127.9s] language it will automatically be available to all the orders.

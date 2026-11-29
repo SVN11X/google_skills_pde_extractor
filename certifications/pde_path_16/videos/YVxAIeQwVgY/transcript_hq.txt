@@ -1,0 +1,27 @@
+[0.5s] Hello!
+[1.6s] My name is Israel Erraiz and I work as a strategic cloud engineer at Google.
+[6.8s] In this video you will learn the main concepts of Apache Beam and how to apply them to write
+[12.2s] your own data processing pipelines.
+[15.5s] Let's start with the main concepts of Apache Beam.
+[18.4s] The genius of Beam is that it provides abstractions that unify traditional batch programming concepts
+[24.8s] and stream processing concepts.
+[27.4s] batch programming and stream processing is a big innovation in data engineering. The four
+[33.0s] main concepts are peak transforms, peak collections, pipelines, and pipeline runners.
+[42.3s] A pipeline identifies the data to be processed and the actions to be taken on the data.
+[49.5s] The data is held on a distributed data abstraction called a peak collection. A
+[55.4s] A p-collection is immutable. Any change that happens in a pipeline receives one p-collection as input and creates a new p-collection as output.
+[65.8s] It doesn't change the incoming p-collection.
+[68.5s] The actions are contained in an abstraction called a p-transform.
+[73.0s] A p-transform handles input, transformation, and output of the data.
+[78.7s] The data in a p-collection is passed along a graph from one p-transform to another.
+[84.8s] Pipeline runners are analogous to container hosts, such as Kubernetes Engine.
+[91.0s] The identical pipeline can be run on a local computer, in a virtual machine in a data center,
+[96.9s] or in a service in the cloud, such as Dataflow. The only differences are scale and access to
+[103.8s] platform-specific services, for instance, Google Cloud Storage.
+[107.8s] Immutable data is one of the key differences between batch programming and stream processing.
+[114.8s] The assumption in the von Neumann architecture was that data would be operated on and changed in place.
+[121.8s] This was very memory efficient, and this made sense when memory was expensive and scarce.
+[128.8s] So making a copy of data was expensive.
+[131.8s] Nowadays, in distributed systems, immutable data where each transform results in a new
+[139.4s] copy means that there is no need to coordinate access control or sharing of the original
+[145.0s] ingested data, so it enables or at least it simplifies distributed processing.

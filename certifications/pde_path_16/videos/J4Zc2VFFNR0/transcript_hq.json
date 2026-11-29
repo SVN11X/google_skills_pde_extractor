@@ -1,0 +1,413 @@
+{
+  "language": "en",
+  "language_probability": 0.9988608360290527,
+  "segments": [
+    {
+      "text": "Hi, and welcome to the third installment",
+      "start": 0.24,
+      "duration": 2.64,
+      "avg_logprob": -0.1359,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "of the Dataflow series, Dataflow Operations.",
+      "start": 2.88,
+      "duration": 3.12,
+      "avg_logprob": -0.1359,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "My name is Mehran Nazeer, and I'm a product manager",
+      "start": 6.0,
+      "duration": 2.68,
+      "avg_logprob": -0.1359,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "with Google Cloud Dataflow.",
+      "start": 8.68,
+      "duration": 2.56,
+      "avg_logprob": -0.1359,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "You have arrived at the final course of the Dataflow course",
+      "start": 11.24,
+      "duration": 2.76,
+      "avg_logprob": -0.1359,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "series, which seeks to provide you",
+      "start": 14.0,
+      "duration": 2.04,
+      "avg_logprob": -0.1359,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "all of the skills needed to build your modern data",
+      "start": 16.04,
+      "duration": 2.36,
+      "avg_logprob": -0.1359,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "platform on Dataflow.",
+      "start": 18.4,
+      "duration": 2.48,
+      "avg_logprob": -0.1359,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "In the foundations course, we learned",
+      "start": 20.88,
+      "duration": 1.68,
+      "avg_logprob": -0.1359,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "about the building blocks of Dataflow,",
+      "start": 22.56,
+      "duration": 1.88,
+      "avg_logprob": -0.1359,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "including Shuffle, Streaming Engine,",
+      "start": 24.44,
+      "duration": 2.4,
+      "avg_logprob": -0.1359,
+      "no_speech_prob": 0.0116
+    },
+    {
+      "text": "flexible resource scheduling, and Beam portability.",
+      "start": 26.84,
+      "duration": 3.66,
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "We also covered horizontal integrations with Dataflow,",
+      "start": 30.5,
+      "duration": 3.02,
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "including IAM, quotas, and security features.",
+      "start": 33.52,
+      "duration": 4.22,
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "We then moved to developing pipelines,",
+      "start": 37.74,
+      "duration": 1.78,
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "which explored how you can turn your business logic",
+      "start": 39.52,
+      "duration": 2.72,
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "into a Dataflow pipeline.",
+      "start": 42.24,
+      "duration": 2.16,
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "We re-examined the building blocks of the Beam SDK,",
+      "start": 44.4,
+      "duration": 3.32,
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "introduced advanced features like state and timers,",
+      "start": 47.72,
+      "duration": 2.84,
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "reviewed best practices,",
+      "start": 50.56,
+      "duration": 1.66,
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "and concluded with the deep dive",
+      "start": 52.22,
+      "duration": 1.9,
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "on SQL, DataFrames, and Notebooks.",
+      "start": 54.12,
+      "duration": 3.84,
+      "avg_logprob": -0.1128,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "In the last installment of the Dataflow course series,",
+      "start": 57.96,
+      "duration": 3.06,
+      "avg_logprob": -0.1128,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "we will introduce the components of the Dataflow operational",
+      "start": 61.02,
+      "duration": 3.1,
+      "avg_logprob": -0.1128,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "model.",
+      "start": 64.12,
+      "duration": 1.44,
+      "avg_logprob": -0.1128,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "These lessons will help ensure that your data platform is",
+      "start": 65.56,
+      "duration": 2.32,
+      "avg_logprob": -0.1128,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "stable and resilient to unanticipated circumstances.",
+      "start": 67.88,
+      "duration": 5.42,
+      "avg_logprob": -0.1128,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "Let's review the outline for the Dataflow operations course.",
+      "start": 73.3,
+      "duration": 3.64,
+      "avg_logprob": -0.1128,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "First, we'll explore Dataflow monitoring,",
+      "start": 76.94,
+      "duration": 2.7,
+      "avg_logprob": -0.1128,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "which includes a walkthrough of the various screens",
+      "start": 79.64,
+      "duration": 2.08,
+      "avg_logprob": -0.1128,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "of the Dataflow console experience.",
+      "start": 81.72,
+      "duration": 3.14,
+      "avg_logprob": -0.1181,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "Next, we'll discuss the logging and error reporting",
+      "start": 84.86,
+      "duration": 2.7,
+      "avg_logprob": -0.1181,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "integrations, a critical piece of the Dataflow operations",
+      "start": 87.56,
+      "duration": 2.82,
+      "avg_logprob": -0.1181,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "stack.",
+      "start": 90.38,
+      "duration": 1.84,
+      "avg_logprob": -0.1181,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "We will review our recommended approach",
+      "start": 92.22,
+      "duration": 1.84,
+      "avg_logprob": -0.1181,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "for troubleshooting and debugging Dataflow pipelines,",
+      "start": 94.06,
+      "duration": 2.94,
+      "avg_logprob": -0.1181,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "then explore common causes for pipeline errors.",
+      "start": 97.0,
+      "duration": 3.66,
+      "avg_logprob": -0.1181,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "From there, we will do a thorough examination",
+      "start": 100.66,
+      "duration": 2.6,
+      "avg_logprob": -0.1181,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "of performance optimization techniques",
+      "start": 103.26,
+      "duration": 2.04,
+      "avg_logprob": -0.1181,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "for Dataflow pipelines.",
+      "start": 105.3,
+      "duration": 2.04,
+      "avg_logprob": -0.1181,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "This module will help you get the most out",
+      "start": 107.34,
+      "duration": 1.86,
+      "avg_logprob": -0.1181,
+      "no_speech_prob": 0.0024
+    },
+    {
+      "text": "of your Dataflow jobs.",
+      "start": 109.2,
+      "duration": 2.8,
+      "avg_logprob": -0.1175,
+      "no_speech_prob": 0.0052
+    },
+    {
+      "text": "We will discuss testing and continuous integration,",
+      "start": 112.0,
+      "duration": 2.58,
+      "avg_logprob": -0.1175,
+      "no_speech_prob": 0.0052
+    },
+    {
+      "text": "continuous deployment, otherwise known as CICD,",
+      "start": 114.58,
+      "duration": 3.3,
+      "avg_logprob": -0.1175,
+      "no_speech_prob": 0.0052
+    },
+    {
+      "text": "with Dataflow, which will help you safely test and roll out",
+      "start": 117.88,
+      "duration": 2.94,
+      "avg_logprob": -0.1175,
+      "no_speech_prob": 0.0052
+    },
+    {
+      "text": "changes to your pipelines.",
+      "start": 120.82,
+      "duration": 3.16,
+      "avg_logprob": -0.1175,
+      "no_speech_prob": 0.0052
+    },
+    {
+      "text": "We will move on to reliability with Dataflow pipelines",
+      "start": 123.98,
+      "duration": 2.74,
+      "avg_logprob": -0.1175,
+      "no_speech_prob": 0.0052
+    },
+    {
+      "text": "and discuss methods for building systems",
+      "start": 126.72,
+      "duration": 2.16,
+      "avg_logprob": -0.1175,
+      "no_speech_prob": 0.0052
+    },
+    {
+      "text": "that are resilient to corrupted data and data center outages.",
+      "start": 128.88,
+      "duration": 4.66,
+      "avg_logprob": -0.1175,
+      "no_speech_prob": 0.0052
+    },
+    {
+      "text": "The final module of this course will",
+      "start": 133.54,
+      "duration": 2.04,
+      "avg_logprob": -0.1175,
+      "no_speech_prob": 0.0052
+    },
+    {
+      "text": "cover Flex Templates, a feature that",
+      "start": 135.58,
+      "duration": 2.08,
+      "avg_logprob": -0.1175,
+      "no_speech_prob": 0.0052
+    },
+    {
+      "text": "helps data engineering teams standardize and reuse",
+      "start": 137.66,
+      "duration": 3.42,
+      "avg_logprob": -0.1461,
+      "no_speech_prob": 0.0054
+    },
+    {
+      "text": "Dataflow pipeline code.",
+      "start": 141.08,
+      "duration": 2.26,
+      "avg_logprob": -0.1461,
+      "no_speech_prob": 0.0054
+    },
+    {
+      "text": "Many operational challenges can be solved with Flex Templates.",
+      "start": 143.34,
+      "duration": 4.64,
+      "avg_logprob": -0.1461,
+      "no_speech_prob": 0.0054
+    },
+    {
+      "text": "We will conclude the course with the recap of all the key",
+      "start": 147.98,
+      "duration": 2.44,
+      "avg_logprob": -0.1461,
+      "no_speech_prob": 0.0054
+    },
+    {
+      "text": "lessons from the modules.",
+      "start": 150.42,
+      "duration": 3.83,
+      "avg_logprob": -0.1461,
+      "no_speech_prob": 0.0054
+    },
+    {
+      "text": "Let's get started.",
+      "start": 154.25,
+      "duration": 0.7,
+      "avg_logprob": -0.1461,
+      "no_speech_prob": 0.0054
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

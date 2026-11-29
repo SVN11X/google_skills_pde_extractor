@@ -1,0 +1,51 @@
+[0.0s] En los videos previos, aprendiste sobre cómo usar estados y timers para implementar transformaciones estados.
+[6.8s] Recuerda, hay dos tipos de timers disponibles en Apachebin.
+[11.2s] Los timers de tiempo procesos son buenos para implementar tie-outs
+[15.0s] y los timers de tiempo eventos son buenos para output basados en completidad de data.
+[20.3s] El tiempo en el tiempo procesado es relativamente a los mensajes previos
+[25.2s] y tendrás output periódicos basados en ese tiempo relativamente.
+[30.0s] Los timers de tiempo eventos son basados en los timestamps de los procesos de mensajes.
+[34.7s] Si quieres asegurar que estás emitiendo output cuando la data es completa
+[39.9s] y no tienes más data, entonces utilijas los timers de tiempo eventos.
+[43.9s] Acabar de vernos con los timers de tiempo eventos,
+[46.3s] siempre asegúrate de aclarar el estado después de emitir el output.
+[51.7s] Si dejaste el estado detrás, la función tendrá que esperar para nuevo data
+[56.9s] y que consumirá recursos en tu pipeline.
+[59.9s] En resumen, para las latencias shortas y predictibles
+[63.1s] con los resultados completos de tiempo de procesos,
+[67.7s] para los output completos con las latencias posibles, utilijas los timers de tiempo eventos.
+[74.1s] Dependiendo del tipo de estado que quieres acumular,
+[77.7s] puedes usar un tipo diferente de variables de estado.
+[81.0s] El estado de valor es genético, puede obtener algún tipo de valor de algún tipo.
+[86.8s] Si quieres añadir varios elementos, utilijas un estado de valor de un estado más eficientemente.
+[92.4s] Un estado de valor retrasará los objetos que fueron añadidos anteriormente,
+[95.4s] pero con no garantía de orden.
+[97.9s] Dependiendo de objetos a un estado de valor, es muy rápido.
+[101.2s] Para cualquier tipo de agregación que es asociativa y commutativa,
+[105.6s] es mejor usar el estado de combinación.
+[107.8s] Y si quieres mantener un set de valores, un map de diccionario,
+[112.0s] utilijas el estado de valor de un mapa.
+[113.6s] Con un mapa, tienes acceso a randomes, dices un key.
+[116.6s] Un mapa de estado es más eficientemente que otros variables de estado de valor retrasado de especies específicos.
+[122.0s] Finalmente, el estado de set.
+[124.1s] Available en el modelo de programación de Apache Vim, pero no apoyado en el flow de data.
+[128.6s] Puedes usar el estado de valor de base, para propuestas similares.
+[133.9s] En un resumen, los timers y el estado ofrecen muchas nuevas posibilidades para tus funciones.
+[139.1s] Puedes implementar los resultados de triggers domain específicos,
+[142.7s] no solo en el tiempo, pero en lo que piensas.
+[146.6s] Hay también aplicaciones para lentamente cambiar las dimensiones, cuando tengas un table de dimensiones
+[151.4s] y solo un referencia a cada dimensione en una gran colección de data.
+[155.2s] ¿Cómo te updates tu gran colección de data cuando la dimensión cambia?
+[159.4s] Sí, con los timers y el estado.
+[161.8s] Joines en streaming o joining all the elements of a graph
+[164.8s] with all the elements of another graph, asociado by click.
+[169.4s] También puedes aplicar los timers y el estado, para implementar una logica joint.
+[173.1s] En cualquier situación en la que necesitas el control de cómo la agregación de los elementos
+[177.9s] es terminada, los timers y el estado permiten implementar una logica específica y complexa.
+[183.6s] En general, cualquier funcionario que se aplica por la quita,
+[187.5s] puede ser expresado como los timers y el estado.
+[191.1s] Los timers y el estado son un futuro muy poderoso de Apache Vim.
+[195.5s] Puedes implementar el logica complexa en función de la función
+[198.5s] y hacer mucho más que solo maplar y filtrar.
+[201.8s] Podríamos decir que el limitado de las diferencias
+[204.5s] puedes hacer con la imaginación de los timers y el estado.

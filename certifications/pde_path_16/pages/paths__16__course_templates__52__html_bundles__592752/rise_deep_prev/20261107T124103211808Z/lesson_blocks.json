@@ -1,0 +1,521 @@
+{
+  "source_url": "https://www.skills.google/paths/16/course_templates/52/html_bundles/592752",
+  "rise_lesson_id": "L-EsZgutRUexQO3UWqjAXoDHVc2ows6G",
+  "rise_lesson_route": "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/index.html#/lessons/L-EsZgutRUexQO3UWqjAXoDHVc2ows6G",
+  "lesson_title": "Dataflow: The processing powerhouse",
+  "block_count_initial": 36,
+  "blocks_visited": 36,
+  "controls_detected": 34,
+  "controls_safe": 14,
+  "controls_activated": 26,
+  "new_text_states": 16,
+  "screenshots_saved": 12,
+  "visible_image_references": 13,
+  "images_saved": 8,
+  "images_failed": 5,
+  "images_limit_reached": false,
+  "blocks": [
+    {
+      "block_id": "cmd6fgfkl001y07d492ahbkez",
+      "visible_initial_text_characters": 610,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfhduj5l004f07gofv1h0ldv",
+      "visible_initial_text_characters": 22,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf2muedl04o007l8146vbjdz",
+      "visible_initial_text_characters": 100,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/T-STREAM-I_M3_Pipeline%20architectures%20v3.0.1%20(2).svg"
+      ]
+    },
+    {
+      "block_id": "cmf2mumra003n07gkg7u11tk1",
+      "visible_initial_text_characters": 343,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmdno64az002x07fh4prsgbs2",
+      "visible_initial_text_characters": 463,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmdox5krz02vo08p09tdt1urk",
+      "visible_initial_text_characters": 72,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmdox5krz02vp08p09c6u2q3z",
+      "visible_initial_text_characters": 132,
+      "quiz_like_block": false,
+      "controls_detected": 3,
+      "controls_safe": 3,
+      "controls_activated": 6,
+      "unique_states": 4,
+      "states": [
+        {
+          "control": "JSON payloads (in-game sensor data)",
+          "visible_text_characters": 945,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592752/rise_deep/screenshots/cmdox5krz02vp08p09c6u2q3z_002.png"
+        },
+        {
+          "control": "User interaction schemas and dataflow processing",
+          "visible_text_characters": 1254,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592752/rise_deep/screenshots/cmdox5krz02vp08p09c6u2q3z_003.png"
+        },
+        {
+          "control": "Structured transaction events (in-game economy)",
+          "visible_text_characters": 920,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592752/rise_deep/screenshots/cmdox5krz02vp08p09c6u2q3z_004.png"
+        }
+      ],
+      "images": []
+    },
+    {
+      "block_id": "cmf317qe3001h07cx86p5fdet",
+      "visible_initial_text_characters": 9,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf317i0v00sv06mieeik5whv",
+      "visible_initial_text_characters": 194,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf32kf15001w07eo8olc7d40",
+      "visible_initial_text_characters": 151,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf32jz8y015407mmf2aj9z7e",
+      "visible_initial_text_characters": 41,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf32jz8y015507mm7vnncavk",
+      "visible_initial_text_characters": 89,
+      "quiz_like_block": false,
+      "controls_detected": 5,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/Dataflow_%20Processing%20strategies%20(micro-batch,%20streaming%20with%20refinement,%20and%20datasinks)%20(1).jpg"
+      ]
+    },
+    {
+      "block_id": "cmd6gvbfg01fl07hm78atatmf",
+      "visible_initial_text_characters": 69,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmd6gvbfg01fm07hm14g0bdn7",
+      "visible_initial_text_characters": 673,
+      "quiz_like_block": false,
+      "controls_detected": 3,
+      "controls_safe": 3,
+      "controls_activated": 5,
+      "unique_states": 5,
+      "states": [
+        {
+          "control": "WINDOWS AND TRIGGERS",
+          "visible_text_characters": 1317,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592752/rise_deep/screenshots/cmd6gvbfg01fm07hm14g0bdn7_002.png"
+        },
+        {
+          "control": "PARALLEL PROCESSING",
+          "visible_text_characters": 673,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592752/rise_deep/screenshots/cmd6gvbfg01fm07hm14g0bdn7_003.png"
+        },
+        {
+          "control": "DATASINKS",
+          "visible_text_characters": 789,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592752/rise_deep/screenshots/cmd6gvbfg01fm07hm14g0bdn7_004.png"
+        },
+        {
+          "control": "PARALLEL PROCESSING",
+          "visible_text_characters": 673,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592752/rise_deep/screenshots/cmd6gvbfg01fm07hm14g0bdn7_005.png"
+        }
+      ],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/Dataflow_%20Processing%20strategy%20reference%20architectures%20(7).svg",
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/Dataflow_%20Processing%20strategy%20reference%20architectures%20(5).svg",
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/Dataflow_%20Processing%20strategy%20reference%20architectures%20(6).svg"
+      ]
+    },
+    {
+      "block_id": "cmdozv4c40081078t1b5ueb46",
+      "visible_initial_text_characters": 352,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmdozxcdx007m06az9jgb1fcm",
+      "visible_initial_text_characters": 64,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmdp002ej03zd07pc2yzd3oq2",
+      "visible_initial_text_characters": 55,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmdp002ej03ze07pcaoxk47ka",
+      "visible_initial_text_characters": 113,
+      "quiz_like_block": false,
+      "controls_detected": 5,
+      "controls_safe": 5,
+      "controls_activated": 10,
+      "unique_states": 6,
+      "states": [
+        {
+          "control": "Latency and ordering",
+          "visible_text_characters": 384,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592752/rise_deep/screenshots/cmdp002ej03ze07pcaoxk47ka_002.png"
+        },
+        {
+          "control": "Scalability",
+          "visible_text_characters": 383,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592752/rise_deep/screenshots/cmdp002ej03ze07pcaoxk47ka_003.png"
+        },
+        {
+          "control": "Fault tolerance",
+          "visible_text_characters": 395,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592752/rise_deep/screenshots/cmdp002ej03ze07pcaoxk47ka_004.png"
+        },
+        {
+          "control": "Data quality and completeness",
+          "visible_text_characters": 934,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592752/rise_deep/screenshots/cmdp002ej03ze07pcaoxk47ka_005.png"
+        },
+        {
+          "control": "Predictive analytics and fair play",
+          "visible_text_characters": 989,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592752/rise_deep/screenshots/cmdp002ej03ze07pcaoxk47ka_006.png"
+        }
+      ],
+      "images": []
+    },
+    {
+      "block_id": "cmf250tcs09p107ix0jm70ieu",
+      "visible_initial_text_characters": 246,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf250tcs09p207ix8pazaegp",
+      "visible_initial_text_characters": 106,
+      "quiz_like_block": false,
+      "controls_detected": 5,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/Dataflow%201_%20Windowing,%20mapping,%20grouping,%20and%20turnkey%20transformations.jpg"
+      ]
+    },
+    {
+      "block_id": "cmdp0umgp009006gi6nss2jpr",
+      "visible_initial_text_characters": 29,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmdp0umgp009106gi3wye2sw5",
+      "visible_initial_text_characters": 219,
+      "quiz_like_block": false,
+      "controls_detected": 3,
+      "controls_safe": 3,
+      "controls_activated": 5,
+      "unique_states": 5,
+      "states": [
+        {
+          "control": "SLIDING WINDOWS (HOPPING)",
+          "visible_text_characters": 263
+        },
+        {
+          "control": "FIXED WINDOWS (TUMBLING)",
+          "visible_text_characters": 219
+        },
+        {
+          "control": "SESSION WINDOWS",
+          "visible_text_characters": 310
+        },
+        {
+          "control": "FIXED WINDOWS (TUMBLING)",
+          "visible_text_characters": 219
+        }
+      ],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/Screenshot%202025-07-29%202.11.07%20PM%20-%20Display%202.jpg",
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/Screenshot%202025-07-29%202.18.48%20PM%20-%20Display%202.jpg",
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/Screenshot%202025-07-29%202.09.15%20PM%20-%20Display%202.jpg"
+      ]
+    },
+    {
+      "block_id": "cmf4ahmb2000707en5pik1k6j",
+      "visible_initial_text_characters": 221,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmdp1vexx000d07eu9l0860ww",
+      "visible_initial_text_characters": 390,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmdp1vcca005507ht53g4biaw",
+      "visible_initial_text_characters": 48,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/Pipeline%20architectures%20(14).svg"
+      ]
+    },
+    {
+      "block_id": "cmdp0a5yi009o07a6egfia4qo",
+      "visible_initial_text_characters": 754,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmelpfkcq00nu07mj50dp6rq7",
+      "visible_initial_text_characters": 152,
+      "quiz_like_block": false,
+      "controls_detected": 5,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/Dataflow%E2%80%99s%20ML%20Transforms%20(1).jpg"
+      ]
+    },
+    {
+      "block_id": "cmeloyk3s001607d66u670zmh",
+      "visible_initial_text_characters": 603,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmflk0bgi005r078y8vutc6no",
+      "visible_initial_text_characters": 157,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf34gawe01ig06mi0yc543y5",
+      "visible_initial_text_characters": 108,
+      "quiz_like_block": false,
+      "controls_detected": 5,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/Continuous%20processing%20with%20Dataflow%20demo.jpg"
+      ]
+    },
+    {
+      "block_id": "cmfx0pwpt001u07dt1iz67tze",
+      "visible_initial_text_characters": 250,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfvfmv1n002o07era8ao8qbn",
+      "visible_initial_text_characters": 13,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfvfn2h102pn347h8pnx4sd0",
+      "visible_initial_text_characters": 755,
+      "quiz_like_block": true,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [],
+      "note": "No se pulsa ningún control de evaluación."
+    },
+    {
+      "block_id": "cmf3j36r600b007etdjjh4lwt",
+      "visible_initial_text_characters": 410,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf353z0p003r08fa89vte53c",
+      "visible_initial_text_characters": 385,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfvn9w55007308c354rc4w8y",
+      "visible_initial_text_characters": 0,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/Divider_3d_shapes.png"
+      ]
+    }
+  ],
+  "limitations": [],
+  "verified_full_coverage": false,
+  "note": "Verificación de ruta Rise y observaciones visibles, no garantía de cobertura exhaustiva."
+}

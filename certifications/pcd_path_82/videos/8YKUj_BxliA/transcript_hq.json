@@ -1,0 +1,112 @@
+{
+  "language": "en",
+  "language_probability": 0.9997357726097107,
+  "segments": [
+    {
+      "text": "Welcome to Developing Applications with Google Cloud Foundations.",
+      "start": 0.08,
+      "duration": 4.08,
+      "avg_logprob": -0.1225,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "Module 4 – Handling Authentication and Authorization",
+      "start": 4.16,
+      "duration": 4.24,
+      "avg_logprob": -0.1225,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "It can be daunting to implement user authentication and authorization from the beginning in your",
+      "start": 8.4,
+      "duration": 5.08,
+      "avg_logprob": -0.1225,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "application.",
+      "start": 13.48,
+      "duration": 1.0,
+      "avg_logprob": -0.1225,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "Writing your own code to secure user data leaves you vulnerable to attacks.",
+      "start": 14.48,
+      "duration": 4.44,
+      "avg_logprob": -0.1225,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "With Identity and Access Management, or IAM, and Identity Platform Authentication, you",
+      "start": 18.92,
+      "duration": 5.64,
+      "avg_logprob": -0.1225,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "have a simple and secure solution for authenticating and authorizing your application users.",
+      "start": 24.56,
+      "duration": 5.36,
+      "avg_logprob": -0.1225,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "In this module, you'll learn about IAM principles and how to specify the resources they can access and the operations they can perform on these resources.",
+      "start": 30.0,
+      "duration": 10.0,
+      "avg_logprob": -0.1112,
+      "no_speech_prob": 0.0052
+    },
+    {
+      "text": "You'll learn how to use service accounts and other methods to authenticate and authorize applications to invoke Google Cloud APIs, and when to use each method.",
+      "start": 40.0,
+      "duration": 9.0,
+      "avg_logprob": -0.1112,
+      "no_speech_prob": 0.0052
+    },
+    {
+      "text": "We discuss how you can use Identity Aware Proxy to control access to your application.",
+      "start": 49.0,
+      "duration": 6.0,
+      "avg_logprob": -0.1112,
+      "no_speech_prob": 0.0052
+    },
+    {
+      "text": "The Firebase SDK makes it really easy to implement federated identity management.",
+      "start": 55.0,
+      "duration": 5.0,
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "You learn how to use the Firebase SDK to validate users against credentials stored in an identity platform,",
+      "start": 60.0,
+      "duration": 7.0,
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "Google Cloud's enterprise-grade access management and identity platform.",
+      "start": 67.0,
+      "duration": 4.0,
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "Finally, you learn about Secret Manager and how it can be used to securely store credentials that are required by your application.",
+      "start": 71.0,
+      "duration": 7.0,
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.0019
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

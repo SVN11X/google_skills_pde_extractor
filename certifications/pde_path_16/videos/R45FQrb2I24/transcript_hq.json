@@ -1,0 +1,399 @@
+{
+  "language": "en",
+  "language_probability": 0.9997363686561584,
+  "segments": [
+    {
+      "text": "Welcome to the Sources and Syncs for Dataflow module.",
+      "start": 0.32,
+      "duration": 2.8,
+      "avg_logprob": -0.1172,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "My name is Wei Xia, and I'm a Customer Engineer for Google Cloud.",
+      "start": 3.92,
+      "duration": 3.2,
+      "avg_logprob": -0.1172,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "In this module, you will learn about what makes Sources and Syncs in Dataflow.",
+      "start": 8.08,
+      "duration": 3.84,
+      "avg_logprob": -0.1172,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "The module will go over some examples of Text I.O., File I.O., BigQuery I.O., PubSub I.O.,",
+      "start": 12.8,
+      "duration": 6.96,
+      "avg_logprob": -0.1172,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "Kafka I.O., Bigtable I.O., Avro I.O., and Splittable Do functions.",
+      "start": 19.76,
+      "duration": 5.04,
+      "avg_logprob": -0.1172,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "The module will also point out some useful features associated with each I.O.",
+      "start": 25.68,
+      "duration": 4.16,
+      "avg_logprob": -0.1172,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "In this video, we talk about sources and sinks.",
+      "start": 30.64,
+      "duration": 2.64,
+      "avg_logprob": -0.0696,
+      "no_speech_prob": 0.0276
+    },
+    {
+      "text": "In a data pipeline, there's generally an input and an output.",
+      "start": 33.84,
+      "duration": 3.52,
+      "avg_logprob": -0.0696,
+      "no_speech_prob": 0.0276
+    },
+    {
+      "text": "In Beam, these are called sources and sinks.",
+      "start": 38.16,
+      "duration": 2.8,
+      "avg_logprob": -0.0696,
+      "no_speech_prob": 0.0276
+    },
+    {
+      "text": "A source is when you read input data into a Beam pipeline.",
+      "start": 43.17,
+      "duration": 3.2,
+      "avg_logprob": -0.0696,
+      "no_speech_prob": 0.0276
+    },
+    {
+      "text": "Sources generally appear at the beginning of a pipeline,",
+      "start": 47.17,
+      "duration": 3.12,
+      "avg_logprob": -0.0696,
+      "no_speech_prob": 0.0276
+    },
+    {
+      "text": "but that doesn't necessarily need to be the case, as you will see later in this module.",
+      "start": 50.29,
+      "duration": 4.4,
+      "avg_logprob": -0.0696,
+      "no_speech_prob": 0.0276
+    },
+    {
+      "text": "A sink is where you would write output data from your Beam pipeline.",
+      "start": 56.77,
+      "duration": 3.44,
+      "avg_logprob": -0.0696,
+      "no_speech_prob": 0.0276
+    },
+    {
+      "text": "A sink is a P-transform that performs a write to the specified destination.",
+      "start": 60.99,
+      "duration": 4.24,
+      "avg_logprob": -0.1942,
+      "no_speech_prob": 0.0064
+    },
+    {
+      "text": "A P-transform is an operation that takes an input and provides an output.",
+      "start": 66.19,
+      "duration": 4.42,
+      "avg_logprob": -0.1942,
+      "no_speech_prob": 0.0064
+    },
+    {
+      "text": "A common output for a sink is P-done, which signals that the branch of the pipe is done.",
+      "start": 71.87,
+      "duration": 5.74,
+      "avg_logprob": -0.1942,
+      "no_speech_prob": 0.0064
+    },
+    {
+      "text": "A bounded output is a source that reads a finite amount of input.",
+      "start": 77.95,
+      "duration": 5.66,
+      "avg_logprob": -0.1942,
+      "no_speech_prob": 0.0064
+    },
+    {
+      "text": "This is commonly associated with batch processing.",
+      "start": 84.47,
+      "duration": 2.7,
+      "avg_logprob": -0.1942,
+      "no_speech_prob": 0.0064
+    },
+    {
+      "text": "A bounded source will be responsible for splitting up the work of reading an input into bundles.",
+      "start": 87.17,
+      "duration": 8.18,
+      "avg_logprob": -0.0826,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "Bundles are groupings of elements in the pipeline for a unit of work.",
+      "start": 95.35,
+      "duration": 5.44,
+      "avg_logprob": -0.0826,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "The bounded source will also provide estimates to the service and the number of bytes to",
+      "start": 100.79,
+      "duration": 4.62,
+      "avg_logprob": -0.0826,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "be processed.",
+      "start": 105.41,
+      "duration": 2.6,
+      "avg_logprob": -0.0826,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "Because the input is finite, there is a known start and a known end.",
+      "start": 108.01,
+      "duration": 5.28,
+      "avg_logprob": -0.0826,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "If the bundles can be broken down into smaller chunks, Dataflow will dynamically rebalance",
+      "start": 113.29,
+      "duration": 4.8,
+      "avg_logprob": -0.0826,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "work to achieve better performance.",
+      "start": 118.09,
+      "duration": 3.0,
+      "avg_logprob": -0.1084,
+      "no_speech_prob": 0.0076
+    },
+    {
+      "text": "An unbounded source is a source that",
+      "start": 121.09,
+      "duration": 2.18,
+      "avg_logprob": -0.1084,
+      "no_speech_prob": 0.0076
+    },
+    {
+      "text": "reads from an unbounded amount of input.",
+      "start": 123.27,
+      "duration": 2.62,
+      "avg_logprob": -0.1084,
+      "no_speech_prob": 0.0076
+    },
+    {
+      "text": "An unbounded source is commonly associated with streaming.",
+      "start": 125.89,
+      "duration": 5.08,
+      "avg_logprob": -0.1084,
+      "no_speech_prob": 0.0076
+    },
+    {
+      "text": "Checkpoints allow for the ability",
+      "start": 130.97,
+      "duration": 1.62,
+      "avg_logprob": -0.1084,
+      "no_speech_prob": 0.0076
+    },
+    {
+      "text": "to bookmark where the data has been read in the source, which",
+      "start": 132.59,
+      "duration": 3.46,
+      "avg_logprob": -0.1084,
+      "no_speech_prob": 0.0076
+    },
+    {
+      "text": "means that the data that has been processed in the stream",
+      "start": 136.05,
+      "duration": 2.56,
+      "avg_logprob": -0.1084,
+      "no_speech_prob": 0.0076
+    },
+    {
+      "text": "doesn't need to be reread.",
+      "start": 138.61,
+      "duration": 2.34,
+      "avg_logprob": -0.1084,
+      "no_speech_prob": 0.0076
+    },
+    {
+      "text": "Watermarks from sources can provide the point in time",
+      "start": 140.95,
+      "duration": 3.06,
+      "avg_logprob": -0.1084,
+      "no_speech_prob": 0.0076
+    },
+    {
+      "text": "estimates for pieces of data.",
+      "start": 144.01,
+      "duration": 2.58,
+      "avg_logprob": -0.1084,
+      "no_speech_prob": 0.0076
+    },
+    {
+      "text": "Finally, some unbounded sources, for example PubSubIO,",
+      "start": 146.59,
+      "duration": 4.44,
+      "avg_logprob": -0.1363,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "have the ability to pass a record ID to allow",
+      "start": 151.03,
+      "duration": 2.7,
+      "avg_logprob": -0.1363,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "deduplication of messages.",
+      "start": 153.73,
+      "duration": 2.64,
+      "avg_logprob": -0.1363,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "Dataflow will keep track of the message IDs for 10 minutes",
+      "start": 156.37,
+      "duration": 3.18,
+      "avg_logprob": -0.1363,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "and automatically discard the record if duplicated.",
+      "start": 159.55,
+      "duration": 3.78,
+      "avg_logprob": -0.1363,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "Syncs are often p transformations that write data",
+      "start": 163.33,
+      "duration": 2.7,
+      "avg_logprob": -0.1363,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "to an end system.",
+      "start": 166.03,
+      "duration": 1.62,
+      "avg_logprob": -0.1363,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "You can check the code out for various syncs to see this.",
+      "start": 167.65,
+      "duration": 5.16,
+      "avg_logprob": -0.1363,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "In general, syncs will emit a pdone value",
+      "start": 172.81,
+      "duration": 3.24,
+      "avg_logprob": -0.1363,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "to signify the completion of the transform.",
+      "start": 176.05,
+      "duration": 2.92,
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "There are some, such as BigtableIO,",
+      "start": 178.97,
+      "duration": 2.78,
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "that will also allow you to continue processing data",
+      "start": 181.75,
+      "duration": 3.3,
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "after the success, as you will see later.",
+      "start": 185.05,
+      "duration": 4.36,
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "If you have a need for continued processing,",
+      "start": 189.41,
+      "duration": 2.52,
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "you can also write your own P transformation sync",
+      "start": 191.93,
+      "duration": 2.44,
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "to write out the data and have an output.",
+      "start": 194.37,
+      "duration": 4.48,
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "Apache Beam is open source, so there",
+      "start": 198.85,
+      "duration": 2.72,
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "are many developments contributed by the community",
+      "start": 201.57,
+      "duration": 2.7,
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "and by Google.",
+      "start": 204.27,
+      "duration": 1.64,
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "There are various open source IOs, and the list continues to grow.",
+      "start": 205.91,
+      "duration": 5.5,
+      "avg_logprob": -0.2165,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "For an updated list of various IO connectors, refer to the official Apache Beam documentation page.",
+      "start": 211.41,
+      "duration": 6.9,
+      "avg_logprob": -0.2165,
+      "no_speech_prob": 0.001
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

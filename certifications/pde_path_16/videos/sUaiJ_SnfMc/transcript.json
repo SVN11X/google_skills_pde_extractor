@@ -1,0 +1,143 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "We've explored the Dataflow UI and its monitoring capabilities.",
+      "start": 0.34,
+      "duration": 3.7
+    },
+    {
+      "text": "Let's look at how Cloud Monitoring Metrics Explorer can be used with Dataflow.",
+      "start": 4.04,
+      "duration": 4.499999999999999
+    },
+    {
+      "text": "Cloud Monitoring Metrics Explorer is the sync into which all the Dataflow metrics we've seen are exported.",
+      "start": 8.54,
+      "duration": 7.100000000000001
+    },
+    {
+      "text": "You can explore Dataflow metrics using the Metrics Explorer and build custom dashboards to view them.",
+      "start": 15.64,
+      "duration": 5.5
+    },
+    {
+      "text": "The available metrics range from plotting the job status to custom metrics that you create.",
+      "start": 21.14,
+      "duration": 5.399999999999999
+    },
+    {
+      "text": "Here is an example of a custom dashboard using Cloud Monitoring.",
+      "start": 26.84,
+      "duration": 3.8000000000000007
+    },
+    {
+      "text": "This dashboard shows the data watermark lag across all pipelines that start with a specific name.",
+      "start": 30.64,
+      "duration": 5.899999999999999
+    },
+    {
+      "text": "What other metrics can be used?",
+      "start": 36.54,
+      "duration": 2.0
+    },
+    {
+      "text": "It depends on what you want to measure.",
+      "start": 38.54,
+      "duration": 2.0
+    },
+    {
+      "text": "Some metrics that can be used are shown on this page.",
+      "start": 40.54,
+      "duration": 3.0
+    },
+    {
+      "text": "For example, if you want to see if your job failed, set is failed to greater than zero and filter by job name.",
+      "start": 43.54,
+      "duration": 6.5
+    },
+    {
+      "text": "If you want to see if a dependency is failing, set up a counter to measure the number of times the dependency is called",
+      "start": 50.04,
+      "duration": 6.0
+    },
+    {
+      "text": "and plot the results using the user counter metric.",
+      "start": 56.04,
+      "duration": 3.5
+    },
+    {
+      "text": "You may have noticed that most of the graphs we looked at had a create alerting policy button.",
+      "start": 59.54,
+      "duration": 5.699999999999996
+    },
+    {
+      "text": "Cloud Monitoring gives you the ability to create alerts and be notified when a certain metric crosses a specific threshold.",
+      "start": 65.24,
+      "duration": 7.400000000000006
+    },
+    {
+      "text": "Where can this be useful?",
+      "start": 72.64,
+      "duration": 1.5
+    },
+    {
+      "text": "In streaming pipelines, if an element fails to get processed, it is retried indefinitely.",
+      "start": 74.14,
+      "duration": 5.0
+    },
+    {
+      "text": "Streaming pipelines have no concept of failure unless you specifically cancel or drain the job.",
+      "start": 79.14,
+      "duration": 5.599999999999994
+    },
+    {
+      "text": "You can catch indefinite retries by setting an alert if system latency increases over a predefined value.",
+      "start": 84.74,
+      "duration": 6.5
+    },
+    {
+      "text": "Every time an alert is triggered, an incident and a corresponding event are created.",
+      "start": 91.24,
+      "duration": 4.6000000000000085
+    },
+    {
+      "text": "If you specified a notification mechanism in the alert, such as an email or SMS, you will also receive a notification.",
+      "start": 95.84,
+      "duration": 7.5
+    },
+    {
+      "text": "The alerting policies provided are on a per pipeline basis,",
+      "start": 103.34,
+      "duration": 3.5999999999999943
+    },
+    {
+      "text": "but you can build your own custom alerting policy grouping more than one pipeline using Cloud Monitoring.",
+      "start": 106.94,
+      "duration": 6.6000000000000085
+    },
+    {
+      "text": "This is the end of this module.",
+      "start": 113.54,
+      "duration": 1.7999999999999972
+    },
+    {
+      "text": "You should now be able to navigate the Dataflow Job Details UI,",
+      "start": 115.34,
+      "duration": 4.799999999999997
+    },
+    {
+      "text": "interpret job metric graphs to diagnose pipeline regressions,",
+      "start": 120.14,
+      "duration": 4.099999999999994
+    },
+    {
+      "text": "and set up alerts on Dataflow jobs using Cloud Monitoring.",
+      "start": 124.24,
+      "duration": 4.6000000000000085
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

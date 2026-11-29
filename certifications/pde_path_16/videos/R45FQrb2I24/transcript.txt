@@ -1,0 +1,48 @@
+[0.0s] Welcome to the Sources and Syncs for Dataflow module.
+[4.0s] My name is Wei Xia, and I'm a customer engineer for Google Cloud.
+[8.0s] In this module, you will learn about what makes Sources and Syncs in Dataflow.
+[13.0s] The module will go over some examples of Text.io, File.io, BigQuery.io, Pub.sub.io, Kafka.io,
+[21.0s] Bigtable.io, Avril.io, and Splittable.do functions.
+[26.0s] The module will also point out some useful features associated with each IEL.
+[31.0s] In this video, we talk about Sources and Syncs.
+[34.0s] In a data pipeline, there's generally an input and an output.
+[38.0s] In Beam, these are called Sources and Syncs.
+[43.4s] A source is when you read input data into a Beam pipeline.
+[47.4s] Sources generally appear at the beginning of a pipeline,
+[50.4s] but that doesn't necessarily need to be the case,
+[53.4s] as you will see later in this module.
+[56.7s] A sync is where you would write output data from your Beam pipeline.
+[60.7s] A sync is a P-transform that performs a write to the specified destination.
+[65.7s] A P-transform is an operation that takes an input and provides an output.
+[71.7s] A common output for a sync is P-done,
+[74.7s] which signals that the branch of the pipe is done.
+[77.7s] A bounded output is a source that reads a finite amount of input.
+[84.2s] This is commonly associated with batch processing.
+[88.2s] A bounded source will be responsible for splitting up the work of reading an input into bundles.
+[94.2s] Bundles are groupings of elements in the pipeline for a unit of work.
+[100.6s] The bounded source will also provide estimates to the service
+[103.6s] and the number of bytes to be processed.
+[107.6s] Because the input is finite, there is a known start and a known end.
+[112.6s] If the bundles can be broken down into smaller chunks,
+[115.6s] Dataflow will dynamically rebalance work to achieve better performance.
+[120.6s] An unbounded source is a source that reads from an unbounded amount of input.
+[125.6s] An unbounded source is commonly associated with streaming.
+[130.6s] Checkpoints allow for the ability to bookmark where the data has been read in the source,
+[135.6s] which means that the data that has been processed in the stream doesn't need to be re-read.
+[140.6s] Watermarks from sources can provide the point-in-time estimates for pieces of data.
+[145.6s] Finally, some unbounded sources, for example PubSubIO,
+[150.6s] have the ability to pass a record ID to allow the duplication of messages.
+[155.6s] Dataflow will keep track of the message IDs for 10 minutes
+[159.6s] and automatically discard the record if duplicated.
+[162.6s] Syncs are often p-transformations that write data to an end system.
+[167.6s] You can check the code out for various syncs to see this.
+[172.9s] In general, syncs will emit a p-done value to signify the completion of the transform.
+[178.9s] There are some, such as BigtableIO,
+[181.9s] that will also allow you to continue processing data after the success, as you will see later.
+[188.9s] If you have a need for continued processing,
+[191.9s] you can also write your own p-transformation sync to write out the data and have an output.
+[197.9s] Apache Beam is open source,
+[200.9s] so there are many developments contributed by the community and by Google.
+[205.9s] There are various open source IOs and the list continues to grow.
+[210.9s] For an updated list of various IO connectors,
+[213.9s] refer to the official Apache Beam documentation page.

@@ -1,0 +1,42 @@
+[0.2s] Another managed service that can be used in your orchestration and choreography designs is Cloud Scheduler.
+[6.3s] Cloud Scheduler is a fully managed, enterprise-grade cron job scheduler which can be managed from a single dashboard.
+[13.4s] Cloud Scheduler is used to schedule jobs that should be executed on a defined schedule or at regular intervals.
+[20.2s] Jobs are specified using the familiar Unix cron job format,
+[24.1s] allowing a job to be run multiple times a day or on specific days and months.
+[28.9s] Jobs can be sent to PubSub topics, App Engine applications, or publicly accessible HTTP endpoints.
+[36.9s] Like Cloud Tasks, Cloud Scheduler can attach tokens associated with a specified service account to HTTP requests.
+[44.9s] Jobs also have guaranteed execution, and failed job executions can be retried.
+[50.9s] The Unix cron string format is a set of five space-separated fields on a single line that indicates when a job should be executed.
+[58.9s] The first field is the minute. A 15 in this field means that the job would execute 15 minutes past the hour.
+[65.9s] The second field is the hour. A zero in this field indicates that the job executes within the hour following midnight.
+[72.9s] The third and fourth fields are the day of the month and the month respectively.
+[77.9s] These fields limit execution to the specified days of the month and months.
+[82.9s] The last field is the day of the week, ranging between 0 for Sunday and 6 for Saturday.
+[88.9s] A field can contain a single number, a range of numbers, or a list of numbers and ranges.
+[94.9s] Ranges are two numbers separated by a hyphen, and the range is inclusive.
+[99.9s] An asterisk indicates the entire allowed range.
+[103.9s] Following a range with a slash and a number will skip that number of values throughout the range.
+[109.9s] An hour setting of asterisk slash two would indicate that the execution should occur every two hours.
+[116.9s] A list of numbers or ranges can be specified by separating the values with commas.
+[121.9s] Your job schedule can be specified for a specific time zone.
+[125.9s] The default time zone is UTC.
+[128.9s] Time zones with daylight savings time can cause jobs to be skipped
+[132.9s] when the clocks are set forward,
+[134.9s] or run twice when the clocks are set backward.
+[137.9s] Using the UTC time zone is recommended to avoid this issue.
+[141.9s] Cloud Scheduler is Google Cloud's solution
+[144.9s] for scheduling recurring jobs.
+[146.9s] Scheduled jobs are managed from a single dashboard.
+[150.9s] Jobs are created using the industry standard Unix cron format
+[154.9s] and can trigger PubSub messages
+[156.9s] and securely call Cloud Run functions,
+[159.4s] Cloud Run services, or HTTP endpoints.
+[162.9s] Many of the previous examples come from this sketchnote,
+[166.9s] Service Orchestration in Google Cloud.
+[169.4s] This sketchnote introduces the tools
+[171.4s] that make up the application integration toolbox.
+[174.4s] A full-featured application
+[176.4s] developed using a microservices architecture
+[178.9s] may benefit from any or all of these services.
+[181.9s] Now you understand when to use choreography and orchestration
+[185.4s] and how these application integration products can help you create compelling and maintainable applications.

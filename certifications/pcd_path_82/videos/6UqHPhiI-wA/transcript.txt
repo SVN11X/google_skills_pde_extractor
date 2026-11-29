@@ -1,0 +1,174 @@
+[0.0s] Next is Google Kubernetes Engine.
+[3.0s] Kubernetes is a leading open-source platform
+[5.0s] for deploying, scaling, and operating containers.
+[9.0s] Kubernetes, first developed at Google,
+[12.0s] is now a cloud-native computing foundation project
+[15.0s] with a large and active community.
+[17.0s] Kubernetes provides you with a framework
+[19.0s] to run distributed containerized systems
+[22.0s] resiliently and at scale.
+[24.0s] It manages many operational tasks,
+[27.0s] such as scaling application components,
+[29.0s] providing network abstractions, orchestrating failovers,
+[33.0s] rolling out deployments, storage orchestration,
+[36.0s] and management of secrets and configurations.
+[39.0s] A Kubernetes cluster contains control plane and worker nodes.
+[43.0s] The nodes in a cluster are the machines,
+[46.0s] virtual or physical, that run your applications.
+[50.0s] The Kubernetes control plane manages the worker nodes
+[53.0s] and the pods in the cluster.
+[55.0s] A pod is a group of containers that share networking
+[58.0s] share networking and storage resources on the node.
+[62.0s] Google Kubernetes Engine, or GKE,
+[64.8s] is a managed Kubernetes service on Google infrastructure.
+[68.7s] GKE helps you deploy, manage, and scale Kubernetes
+[72.0s] environments for your containerized applications
+[74.4s] on Google Cloud.
+[76.4s] More specifically, GKE is a component of the Google Cloud
+[79.9s] Compute offerings that facilitates
+[82.0s] bringing your Kubernetes workloads into the cloud.
+[85.7s] For an unmanaged cluster,
+[87.2s] you need to manage most of the operational aspects
+[89.6s] of the cluster yourself.
+[91.4s] GKE handles much of this operational effort
+[93.7s] for you automatically
+[94.9s] by eliminating many of the infrastructure tasks
+[97.7s] required to create and manage a Kubernetes cluster.
+[101.4s] With GKE, Google manages most of your cluster tasks.
+[105.9s] Google manages the control plane, scaling of pods,
+[109.2s] node patching and upgrades,
+[110.6s] and the monitoring, availability,
+[112.4s] and reliability of the cluster.
+[114.9s] By default, you manage the underlying nodes and node
+[117.6s] pools, including provisioning, maintenance, and lifecycle
+[120.9s] management.
+[122.4s] You're also responsible for selecting
+[124.0s] the security and networking configuration for your cluster.
+[127.9s] This level of management is the standard mode for GKE.
+[131.5s] GKE Autopilot is a mode of operation
+[133.9s] in which the entire cluster's infrastructure
+[136.0s] is managed for you, including control plane, node
+[138.9s] pools, and nodes.
+[141.3s] By managing the cluster infrastructure,
+[143.5s] Autopilot helps reduce operational and maintenance costs while improving resource utilization.
+[149.9s] Autopilot is a fully managed Kubernetes experience that lets you focus on your workloads instead of the management of the cluster's infrastructure.
+[157.9s] Autopilot automatically implements GKE hardening guidelines and security and networking best practices, and blocks less safe practices.
+[166.7s] GKE Standard Mode provides customers with advanced configuration flexibility over the cluster infrastructure.
+[172.6s] GKE Autopilot mode lets Google provision and manage the entire cluster and underlying infrastructure.
+[179.5s] You can use different modes for different clusters, depending on how much infrastructure
+[183.6s] control you need.
+[185.1s] GKE is fully managed, which means that you don't have to provision the underlying resources.
+[190.2s] GKE uses a container-optimized operating system to run your workloads.
+[195.0s] Google maintains this operating system, which is optimized to scale quickly with a minimal
+[199.3s] resource footprint.
+[200.8s] When you use GKE, you start by directing the service to instantiate a Kubernetes cluster
+[205.5s] for you.
+[206.6s] The GKE auto-upgrade feature, when enabled, ensures that your clusters are always automatically
+[212.1s] upgraded with the latest stable version of Kubernetes.
+[216.6s] The virtual machines that host your containers in a GKE cluster are called nodes.
+[222.5s] Autorepair can automatically repair unhealthy nodes for you.
+[226.3s] It performs periodic health checks on each node of the cluster.
+[230.0s] If a node is determined to be unhealthy and requires repair, GKE will drain the node,
+[235.5s] thus allowing workloads to gracefully exit.
+[238.2s] It will then recreate the node.
+[239.9s] GKE and Kubernetes both support the scaling of workloads within a cluster.
+[244.5s] GKE also supports scaling of the cluster itself.
+[248.3s] GKE uses cloud monitoring and cloud logging to help you monitor and understand your application's
+[254.1s] performance and behavior.
+[256.0s] GKE seamlessly integrates with many parts of Google Cloud.
+[259.9s] With Cloud Build, you can use private container images
+[262.8s] that you've securely stored in Artifact Registry
+[265.7s] to automate the deployment of your workloads.
+[268.5s] Identity and Access Management lets you control access
+[271.4s] by using accounts and role permissions.
+[274.2s] GKE is integrated with Virtual Private Clouds, or VPCs,
+[278.3s] which lets you use Google Cloud's networking features.
+[281.6s] And finally, the Google Cloud Console provides insights
+[284.7s] into GKE clusters and their resources,
+[287.6s] thus letting you view, inspect,
+[289.6s] and delete resources in those clusters.
+[292.9s] GKE supports any application runtime
+[295.2s] that you can package as a Docker image.
+[297.7s] GKE is ideally suited for containerized applications,
+[300.9s] including third-party containerized software.
+[303.4s] You can run your container image on Kubernetes
+[305.8s] in a hybrid or multi-cloud environment.
+[308.5s] This feature is especially helpful
+[310.3s] when some parts of your application run on-premises
+[313.5s] and other parts run in the cloud.
+[315.5s] You can use GKE to run containerized applications
+[318.8s] that use network protocols other than HTTP and HTTPS.
+[324.0s] Managing the infrastructure for Kubernetes environment
+[326.4s] can be complex.
+[328.2s] GKE simplifies many of the operational tasks
+[331.1s] associated with provisioning
+[332.6s] and managing the infrastructure.
+[334.5s] With GKE, Google Cloud persistent disks
+[337.6s] are automatically provisioned by default
+[339.7s] when you create Kubernetes persistent volumes
+[341.9s] to provide storage for stateful applications.
+[345.0s] GKE automatically provisions Google Cloud network load
+[347.8s] balancers when you deploy Kubernetes network load
+[350.6s] balancer services and provisions Google Cloud HTTP and HTTPS
+[355.9s] load balancing when you configure
+[357.6s] Kubernetes ingress resources.
+[360.3s] This auto-provisioning feature eliminates
+[362.5s] the need to configure and manage these resources manually.
+[366.2s] GKE has support for Google Cloud Observability,
+[369.8s] which provides integration with tools for troubleshooting
+[373.3s] and application and service monitoring.
+[376.6s] With GKE, you can implement a robust production-ready AI ML
+[380.8s] platform with all the benefits of managed Kubernetes.
+[385.1s] GKE provides infrastructure orchestration
+[388.1s] that supports GPUs and TPUs for training and service of AI ML
+[392.8s] workloads at scale.
+[395.5s] With GKE Standard Mode, you create node pools of VMs
+[399.3s] with attached GPUs or TPUs, and then allocate GPU or TPU
+[403.9s] resources to containerized workloads
+[406.4s] running on those nodes.
+[409.3s] With GKE Autopilot mode, you specify the GPU or TPU
+[413.5s] resources you need for your workloads,
+[416.1s] and GKE can automatically manage nodes
+[418.5s] that provide those resources.
+[421.9s] GKE simplifies cluster deployment and scaling.
+[425.7s] You can describe the compute, memory, network,
+[429.0s] and storage resources that you want
+[431.0s] to make available across all the containers required
+[433.6s] by your applications.
+[435.7s] GKE will provision and manage the underlying Google Cloud
+[438.7s] resources automatically.
+[441.0s] You can either deploy fixed-size clusters or configure clusters
+[444.6s] to automatically scale.
+[446.8s] Autoscaling adds or removes compute instances
+[449.7s] in response to changes in the resource requirements
+[452.1s] of the containers that run inside the cluster.
+[455.7s] You deploy and manage your containerized application
+[458.0s] for GKE the same way you would for any other Kubernetes
+[461.6s] environment.
+[462.8s] You can use the kubectl command to perform
+[465.2s] most operational tasks.
+[467.5s] Although you can deploy ad hoc resources directly
+[470.1s] by using kubectl commands, the recommended best practice
+[473.9s] is to use the YAML manifest files to define configurations.
+[478.3s] These files define the properties of the containers
+[480.5s] that are used for the components in your applications.
+[483.6s] Manifest files can also define the network services, security
+[486.6s] policies, and other Kubernetes objects
+[489.3s] that are used to deliver resilient, scalable,
+[491.7s] containerized applications.
+[494.7s] Applications can be deployed by using deployments,
+[497.5s] where Kubernetes continually ensures
+[499.7s] that a specified number of replicas for a pod or set
+[502.7s] of pods is running.
+[504.8s] The deployment shown here is for stateless components.
+[508.5s] You can also use stateful sets for applications
+[511.5s] where you need persistent storage.
+[513.6s] You can also use the YAML manifest
+[515.0s] to define a range of other resource types.
+[519.2s] As a part of a continuous integration
+[521.1s] and delivery CI-CD pipeline,
+[524.2s] you can generate a new Docker image for each code commit.
+[528.9s] The CI-CD pipeline can automatically deploy the image
+[531.8s] to development, test, and production environments.
+[535.9s] Cloud build, artifact registry, cloud deploy,
+[539.3s] and GKE can be used to create a strong CI-CD system.

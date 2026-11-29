@@ -1,0 +1,213 @@
+[0.5s] SPEAKER: Are you ingesting large
+amount of data for analysis
+[3.0s] or looking to simplify
+the development
+[4.8s] of event-driven applications?
+[6.8s] Then stay tuned to learn
+more about Cloud Pub/Sub.
+[16.4s] In the last episode, we looked
+at Cat-Out's asynchronous order
+[19.7s] processing service with
+and without Cloud pub/sub.
+[23.1s] We also learned
+how Cloud Pub/Sub
+[24.9s] is perfect for such use
+cases to scale seamlessly
+[28.0s] for millions of messages.
+[29.9s] Today, we will consider
+our Cat-Out example again,
+[32.8s] which is a simple
+case of a workflow
+[34.5s] application implemented as
+a set of services connected
+[38.0s] asynchronously by messages.
+[40.2s] We will also see how Cloud
+Pub/Sub helps Cat-Out expand
+[43.5s] their application globally.
+[45.5s] As the name Pub/Sub
+indicates, Cloud Pub/Sub
+[48.4s] supports a publisher
+subscriber model.
+[51.2s] A publisher application
+creates and sends messages
+[54.3s] to a topic which is
+a named resource.
+[57.0s] And the messages are
+stored until acknowledged
+[59.6s] by all subscribers.
+[61.5s] To receive these messages,
+a subscriber application
+[64.6s] creates a subscription
+to a topic.
+[67.3s] The subscriber
+receives a message
+[69.0s] by either Cloud
+Pub/Sub pushing them
+[71.3s] to the subscribers
+chosen endpoint
+[73.7s] or by subscriber pulling
+them from the service.
+[76.9s] When the message is
+acknowledged by the subscriber,
+[79.7s] it is removed from the
+subscription backlog
+[82.2s] and not delivered again.
+[84.3s] The message itself can contain
+the payload and optional
+[87.5s] attributes that describe
+the payload content.
+[91.2s] Communication can be
+one too many also called
+[94.1s] fan out, many to one or
+fan in, and many to many,
+[100.4s] which means if subscriber
+x wants to receive messages
+[104.1s] from two different
+publishers, a and b,
+[106.9s] it can be achieved by creating
+two subscriptions corresponding
+[110.5s] to the topics for
+each publisher, which
+[113.5s] is a many-to-one model.
+[115.8s] Similarly, if two
+different applications
+[118.0s] want to subscribe to the same
+message from a publisher,
+[121.4s] then it can be
+achieved by creating
+[123.2s] two different subscriptions
+from the same topic, which
+[126.5s] is a one-to-many model.
+[128.5s] Now, remember Cat-Out, the order
+processing and delivery service
+[132.0s] from the last episode?
+[133.8s] Let's see how Pub/Sub
+topic and subscriptions
+[136.2s] would be set up for this
+asynchronous functionality.
+[139.8s] The order service sends the
+messages to Pub/Sub topic
+[142.9s] where they get stored.
+[144.0s] The packaging and
+notification service
+[145.9s] subscribe to these messages
+through the respective Pub/Sub
+[149.3s] subscription in
+a fanout fashion,
+[152.1s] Packaging service will send
+messages to Pub/Sub topic.
+[155.4s] And the shipping and
+notification service
+[157.1s] will subscribe to the
+respective Pub/Sub subscription.
+[160.6s] Similarly, the shipping
+service will send the messages
+[163.7s] to Pub/Sub topic.
+[164.8s] And the order and
+notification service
+[166.5s] will subscribe to their
+respective Pub/Sub
+[168.3s] subscriptions.
+[169.6s] Now, Cat-Out is going
+to a global expansion
+[172.6s] with packaging service in
+Europe and order processing
+[175.4s] service in US.
+[176.8s] Because Cloud Pub/Sub
+is a global service,
+[179.5s] it ensures that messages
+get from one location
+[182.2s] to another no matter
+where these services are
+[185.1s] with consistent latency and
+no replication necessary.
+[189.0s] This is huge for
+the Cat-Out team,
+[191.1s] because they can focus
+on developing the service
+[193.6s] and leave the global
+scaling to Cloud Pub/Sub.
+[196.9s] What do we need to know about
+publisher and subscriber
+[199.5s] endpoints?
+[200.6s] Well, let's see.
+[201.8s] Publishers can be
+any application
+[204.0s] that can make https
+request to Google APIs.com.
+[208.3s] An App Engine app, a web service
+hosted on Google Compute Engine
+[212.2s] or any other third-party
+network and install an app
+[215.6s] for desktop or mobile
+devices or even a browser.
+[219.3s] Pull subscribers can
+also be any application
+[222.7s] that can make https
+requests to Google APIs.com,
+[226.9s] although Push subscribers must
+be web hook end points that
+[230.3s] can accept Post
+requests over https.
+[233.6s] Cloud Pub/Sub is all
+about service integration.
+[237.1s] Data is ingested
+into Cloud Pub/Sub
+[239.6s] from the front-end services
+databases and other event
+[242.5s] producers, then received
+by Cloud Dataflow
+[245.4s] or our other event
+processing service
+[247.7s] for de-duplication,
+ordering, and enrichment.
+[250.8s] From Cloud Dataflow,
+the event can
+[252.6s] be sent to multiple targets.
+[254.5s] It can be used to facilitate
+end user experiences,
+[257.7s] like managing notification
+via Firebase notifications
+[260.9s] and messaging, or storing
+end user state in Firestore
+[265.4s] or managing an IT device.
+[268.1s] Other targets could be data
+warehouse or data lakes,
+[270.9s] like BigQuery and GCS or
+event-driven and [? sololess ?]
+[274.9s] apps, like Cloud Functions,
+App Engine, and Cloud Run.
+[278.8s] Bigtable could
+also be your target
+[280.4s] for operational
+databases or just caches.
+[283.7s] Cloud Pub/Sub has
+lots of different use
+[285.9s] cases, which can be categorized
+into two broad buckets.
+[289.6s] It's great for streaming
+analytics or ingestion of data
+[292.8s] into analytical systems.
+[294.6s] It's also great for implementing
+asynchronous workflows,
+[298.1s] like the order
+processing application
+[299.9s] we saw earlier in
+the Cat-Out example.
+[303.1s] Let us know how you're use Cloud
+Pub/Sub in your environments
+[306.1s] in the comments below.
+[307.6s] All right.
+[308.1s] So today, we learned what is
+Cloud Pub/Sub, how it works,
+[311.7s] and some of the most
+common use cases.
+[313.8s] Join us next to dive deeper and
+actually build a Cloud Pub/Sub
+[317.6s] system from scratch.
+[319.7s] If you liked this
+video and would
+[321.3s] like to see more
+such content, don't
+[323.0s] forget to like and
+subscribe to our channel.

@@ -1,0 +1,168 @@
+{
+  "language": "en",
+  "language_probability": 0.9991288781166077,
+  "segments": [
+    {
+      "text": "Hey there! My name is Omar Ismail, a solutions developer at Google Cloud.",
+      "start": 0.34,
+      "duration": 5.2,
+      "avg_logprob": -0.0863,
+      "no_speech_prob": 0.0105
+    },
+    {
+      "text": "You have launched your Apache Beam pipeline onto Dataflow,",
+      "start": 6.34,
+      "duration": 3.68,
+      "avg_logprob": -0.0863,
+      "no_speech_prob": 0.0105
+    },
+    {
+      "text": "and now you want to view its usage. What monitoring resources exist?",
+      "start": 10.02,
+      "duration": 4.64,
+      "avg_logprob": -0.0863,
+      "no_speech_prob": 0.0105
+    },
+    {
+      "text": "There is a Dataflow monitoring page which you will learn to use for both batch and streaming jobs.",
+      "start": 14.66,
+      "duration": 4.8,
+      "avg_logprob": -0.0863,
+      "no_speech_prob": 0.0105
+    },
+    {
+      "text": "Dataflow also integrates with Cloud Monitoring. Cloud Monitoring is mostly used as a backend to",
+      "start": 19.46,
+      "duration": 5.28,
+      "avg_logprob": -0.0863,
+      "no_speech_prob": 0.0105
+    },
+    {
+      "text": "build the Dataflow UI, and you can use it as well to build your own custom dashboards.",
+      "start": 24.74,
+      "duration": 4.88,
+      "avg_logprob": -0.0863,
+      "no_speech_prob": 0.0105
+    },
+    {
+      "text": "Let's start by looking at the job list page in Dataflow. This is the first page you see when",
+      "start": 29.62,
+      "duration": 5.68,
+      "avg_logprob": -0.0569,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "you visit Dataflow. The job list page shows all the jobs that have run over the last 30 days.",
+      "start": 35.3,
+      "duration": 6.48,
+      "avg_logprob": -0.0569,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "If we click on the running button, we see only the jobs that are running. In my project,",
+      "start": 44.99,
+      "duration": 8.85,
+      "avg_logprob": -0.0569,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "I currently have two. If we toggle back to show all jobs and enable sorting,",
+      "start": 53.84,
+      "duration": 7.52,
+      "avg_logprob": -0.0569,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "the columns become sortable. For example, I can sort by the start time or by pipeline status.",
+      "start": 61.36,
+      "duration": 12.34,
+      "avg_logprob": -0.1217,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "Let's switch off sorting and view how filtering works. Click into the filter text box and you can",
+      "start": 73.7,
+      "duration": 13.24,
+      "avg_logprob": -0.1217,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "choose any of the columns to filter by. I am going to select status and that shows me all the",
+      "start": 86.94,
+      "duration": 12.56,
+      "avg_logprob": -0.1217,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "available statuses. Let me select all the ones that failed. I can use more than one filter,",
+      "start": 99.5,
+      "duration": 13.51,
+      "avg_logprob": -0.0881,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "and set its relationship to the previous one. AND is implied by default, so if you want your",
+      "start": 113.01,
+      "duration": 6.8,
+      "avg_logprob": -0.0881,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "condition to be an OR, you'll need to select the OR option. I am not going to set an OR, instead",
+      "start": 119.81,
+      "duration": 7.68,
+      "avg_logprob": -0.0881,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "I'm going to filter by name, and find jobs that have the word Wikipedia in them. Imagine a use",
+      "start": 127.49,
+      "duration": 15.37,
+      "avg_logprob": -0.0881,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "case where you want to check the status of all of your failed jobs that ran with the word wikipedia",
+      "start": 142.86,
+      "duration": 5.92,
+      "avg_logprob": -0.0771,
+      "no_speech_prob": 0.0052
+    },
+    {
+      "text": "in them instead of having to add that filter every time you can bookmark that link and revisit those",
+      "start": 148.78,
+      "duration": 6.8,
+      "avg_logprob": -0.0771,
+      "no_speech_prob": 0.0052
+    },
+    {
+      "text": "jobs every time if i take the link in the url copy it open a new tab and then paste and go we can see",
+      "start": 155.58,
+      "duration": 17.4,
+      "avg_logprob": -0.0771,
+      "no_speech_prob": 0.0052
+    },
+    {
+      "text": "that it takes us back to the filtered view that we had.",
+      "start": 172.98,
+      "duration": 4.56,
+      "avg_logprob": -0.2262,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "We can then go ahead and add the link as a bookmark.",
+      "start": 177.54,
+      "duration": 5.04,
+      "avg_logprob": -0.2262,
+      "no_speech_prob": 0.0036
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

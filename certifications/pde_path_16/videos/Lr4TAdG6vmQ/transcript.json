@@ -1,0 +1,88 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "In this section, we'll review artifact building.",
+      "start": 0.66,
+      "duration": 3.0
+    },
+    {
+      "text": "Specifically, we'll cover how we should package Apache Beam with the rest of our pipeline artifacts.",
+      "start": 3.66,
+      "duration": 6.0
+    },
+    {
+      "text": "Apache Beam uses semantic versioning.",
+      "start": 9.66,
+      "duration": 3.0
+    },
+    {
+      "text": "Version numbers use the form major.minor.incremental and are incremented as follows.",
+      "start": 12.66,
+      "duration": 5.0
+    },
+    {
+      "text": "Major versions are incremented for incompatible API changes.",
+      "start": 17.66,
+      "duration": 5.0
+    },
+    {
+      "text": "Minor versions are incremented for new functionality added in a backward incompatible manner.",
+      "start": 22.66,
+      "duration": 6.0
+    },
+    {
+      "text": "Finally, the incremental version is incremented for forward compatible bug fixes.",
+      "start": 28.66,
+      "duration": 5.9999999999999964
+    },
+    {
+      "text": "Build artifacts necessary for your Java pipelines are available on Maven Central.",
+      "start": 34.66,
+      "duration": 5.0
+    },
+    {
+      "text": "There are lots of packages available for Beam and you usually need more than just the core.",
+      "start": 39.66,
+      "duration": 5.0
+    },
+    {
+      "text": "The build system is Maven or Gradle.",
+      "start": 44.66,
+      "duration": 2.0
+    },
+    {
+      "text": "Here we're showing snippets of a Maven Palm.",
+      "start": 46.66,
+      "duration": 3.0
+    },
+    {
+      "text": "It's typical that you'll need to pull in more than just the core.",
+      "start": 49.66,
+      "duration": 3.0
+    },
+    {
+      "text": "Notice here that we're pulling in other dependencies for the Dataflow runner and for GCP IOs.",
+      "start": 52.66,
+      "duration": 6.0
+    },
+    {
+      "text": "We recommend that you use Beam 2.26 and higher.",
+      "start": 58.66,
+      "duration": 4.0
+    },
+    {
+      "text": "Versions from 2.26 use the Google Cloud Libraries bomb to specify Google-related library versions,",
+      "start": 62.66,
+      "duration": 6.0
+    },
+    {
+      "text": "which reduce the potential for dependency conflicts.",
+      "start": 68.66,
+      "duration": 3.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

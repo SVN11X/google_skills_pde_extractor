@@ -1,0 +1,490 @@
+{
+  "language": "en",
+  "language_probability": 0.9998838901519775,
+  "segments": [
+    {
+      "text": "Now we compare the platforms to understand their relative strengths.",
+      "start": 0.0,
+      "duration": 3.44,
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "After we've talked about those platforms, the question remains, where should I run my applications?",
+      "start": 4.88,
+      "duration": 5.1,
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "And the answer is still, it depends.",
+      "start": 10.76,
+      "duration": 2.02,
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "The first question that you might ask is, how much infrastructure control do I need?",
+      "start": 13.7,
+      "duration": 4.56,
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "If you want to lift and shift legacy systems to the cloud,",
+      "start": 19.58,
+      "duration": 3.0,
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "or you have specific licensing requirements that depend on specific hardware,",
+      "start": 23.0,
+      "duration": 4.2,
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "you might need to use Compute Engine.",
+      "start": 27.2,
+      "duration": 2.1,
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "If you can run containers and have hybrid systems on multiple clouds or data centers,",
+      "start": 30.0,
+      "duration": 5.6,
+      "avg_logprob": -0.1345,
+      "no_speech_prob": 0.0132
+    },
+    {
+      "text": "or if you have applications that are not HTTP-based, Google Kubernetes Engine might be the right choice.",
+      "start": 36.22,
+      "duration": 6.12,
+      "avg_logprob": -0.1345,
+      "no_speech_prob": 0.0132
+    },
+    {
+      "text": "If you want to run stateless containers but not manage the infrastructure at all,",
+      "start": 43.6,
+      "duration": 4.4,
+      "avg_logprob": -0.1345,
+      "no_speech_prob": 0.0132
+    },
+    {
+      "text": "or you just need to write event-driven functions to connect cloud services, Cloud Run is probably the best choice.",
+      "start": 48.48,
+      "duration": 6.24,
+      "avg_logprob": -0.1345,
+      "no_speech_prob": 0.0132
+    },
+    {
+      "text": "Gaining more control of infrastructure requires more operational effort.",
+      "start": 54.72,
+      "duration": 6.0,
+      "avg_logprob": -0.0834,
+      "no_speech_prob": 0.0071
+    },
+    {
+      "text": "When you create a Compute Engine virtual machine, you control the updates for the operating system and software.",
+      "start": 60.72,
+      "duration": 7.0,
+      "avg_logprob": -0.0834,
+      "no_speech_prob": 0.0071
+    },
+    {
+      "text": "With GKE, Google manages the virtual machine nodes for your cluster,",
+      "start": 67.72,
+      "duration": 4.0,
+      "avg_logprob": -0.0834,
+      "no_speech_prob": 0.0071
+    },
+    {
+      "text": "but you still manage the size of the cluster and decide how to scale each application within the cluster.",
+      "start": 71.72,
+      "duration": 6.0,
+      "avg_logprob": -0.0834,
+      "no_speech_prob": 0.0071
+    },
+    {
+      "text": "Cloud Run is serverless.",
+      "start": 77.72,
+      "duration": 2.0,
+      "avg_logprob": -0.0834,
+      "no_speech_prob": 0.0071
+    },
+    {
+      "text": "For Cloud Run, you just need to deploy your application,",
+      "start": 79.72,
+      "duration": 3.3,
+      "avg_logprob": -0.1671,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "and Google manages the infrastructure and auto-scaling.",
+      "start": 83.02,
+      "duration": 5.73,
+      "avg_logprob": -0.1671,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "Another question is, how are my teams structured?",
+      "start": 88.75,
+      "duration": 3.7,
+      "avg_logprob": -0.1671,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "If your teams are mostly developer-focused,",
+      "start": 92.45,
+      "duration": 3.1,
+      "avg_logprob": -0.1671,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "Cloud Run is probably best for you.",
+      "start": 95.55,
+      "duration": 2.6,
+      "avg_logprob": -0.1671,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "If you have both developers and operations teams,",
+      "start": 98.15,
+      "duration": 3.1,
+      "avg_logprob": -0.1671,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "you might still use Cloud Run services and functions when appropriate.",
+      "start": 101.25,
+      "duration": 4.3,
+      "avg_logprob": -0.1671,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "You might also decide to use Google Kubernetes Engine",
+      "start": 105.55,
+      "duration": 3.0,
+      "avg_logprob": -0.1671,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "to integrate with your hybrid systems",
+      "start": 108.55,
+      "duration": 2.1,
+      "avg_logprob": -0.1671,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "and have more control over your workloads.",
+      "start": 110.65,
+      "duration": 3.0,
+      "avg_logprob": -0.0991,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "Stateful applications and non-HCP network protocols",
+      "start": 113.65,
+      "duration": 4.0,
+      "avg_logprob": -0.0991,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "can also be used with GKE, but not with Cloud Run.",
+      "start": 117.65,
+      "duration": 4.0,
+      "avg_logprob": -0.0991,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "If you're modernizing your applications over time,",
+      "start": 121.65,
+      "duration": 3.0,
+      "avg_logprob": -0.0991,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "you might need to manage Compute Engine VMs",
+      "start": 124.65,
+      "duration": 3.0,
+      "avg_logprob": -0.0991,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "that have been migrated from on-premises data centers.",
+      "start": 127.65,
+      "duration": 3.0,
+      "avg_logprob": -0.0991,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "Your operations team must be able to manage the health and security",
+      "start": 130.65,
+      "duration": 3.0,
+      "avg_logprob": -0.0991,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "of these virtual machines.",
+      "start": 133.65,
+      "duration": 2.0,
+      "avg_logprob": -0.0991,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "Pricing for the platforms is different,",
+      "start": 135.65,
+      "duration": 3.67,
+      "avg_logprob": -0.0991,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "which might affect your choice as well.",
+      "start": 139.32,
+      "duration": 3.0,
+      "avg_logprob": -0.1073,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "Compute Engine and Google Kubernetes Engine charges",
+      "start": 142.32,
+      "duration": 3.0,
+      "avg_logprob": -0.1073,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "are based on the usage of dedicated VMs.",
+      "start": 145.32,
+      "duration": 3.0,
+      "avg_logprob": -0.1073,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "Charges are predictable, and these platforms can be ideal",
+      "start": 148.32,
+      "duration": 3.0,
+      "avg_logprob": -0.1073,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "when you require consistent capacity for your applications.",
+      "start": 151.32,
+      "duration": 5.0,
+      "avg_logprob": -0.1073,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "Cloud Run services and functions are pay-per-use,",
+      "start": 156.32,
+      "duration": 3.0,
+      "avg_logprob": -0.1073,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "which can result in significant savings,",
+      "start": 159.32,
+      "duration": 2.0,
+      "avg_logprob": -0.1073,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "especially when your traffic patterns are inconsistent.",
+      "start": 161.32,
+      "duration": 3.0,
+      "avg_logprob": -0.1073,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "App Engine is a fully managed serverless compute environment.",
+      "start": 164.32,
+      "duration": 6.04,
+      "avg_logprob": -0.1073,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "App Engine supports two environments, standard and flexible.",
+      "start": 170.36,
+      "duration": 4.0,
+      "avg_logprob": -0.0903,
+      "no_speech_prob": 0.0086
+    },
+    {
+      "text": "Cloud Run is the latest evolution of Google Cloud Serverless,",
+      "start": 174.36,
+      "duration": 5.0,
+      "avg_logprob": -0.0903,
+      "no_speech_prob": 0.0086
+    },
+    {
+      "text": "building on the experience of running App Engine for more than a decade.",
+      "start": 179.36,
+      "duration": 4.0,
+      "avg_logprob": -0.0903,
+      "no_speech_prob": 0.0086
+    },
+    {
+      "text": "Cloud Run services can handle the same workloads as App Engine services,",
+      "start": 183.36,
+      "duration": 5.0,
+      "avg_logprob": -0.0903,
+      "no_speech_prob": 0.0086
+    },
+    {
+      "text": "but Cloud Run offers customers much more flexibility in implementing these services.",
+      "start": 188.36,
+      "duration": 5.0,
+      "avg_logprob": -0.0903,
+      "no_speech_prob": 0.0086
+    },
+    {
+      "text": "This flexibility, along with improved integrations with Google Cloud and third-party services,",
+      "start": 193.36,
+      "duration": 6.0,
+      "avg_logprob": -0.0903,
+      "no_speech_prob": 0.0086
+    },
+    {
+      "text": "also enables Cloud Run to handle workloads that cannot run on App Engine.",
+      "start": 199.36,
+      "duration": 4.5,
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "Unlike App Engine, Cloud Run can scale up and down almost immediately in response to traffic spikes.",
+      "start": 203.86,
+      "duration": 6.5,
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "And, by default, you pay for Cloud Run services only when requests are being processed.",
+      "start": 210.36,
+      "duration": 6.5,
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "If you are creating a new service, you should use Cloud Run instead of App Engine.",
+      "start": 216.86,
+      "duration": 5.0,
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "Returning to the question, where should I run my applications?",
+      "start": 221.86,
+      "duration": 5.62,
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "The best answer is that you should run each workload on the platform that best fits its requirements.",
+      "start": 227.48,
+      "duration": 6.0,
+      "avg_logprob": -0.079,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "You don't need to standardize on a single platform, even within a single application.",
+      "start": 233.48,
+      "duration": 5.0,
+      "avg_logprob": -0.079,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "Larger applications might benefit from using multiple platforms that allow them to solve each problem with the correct tool.",
+      "start": 238.48,
+      "duration": 8.0,
+      "avg_logprob": -0.079,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "In general, as you move toward the left, you have more control over your application and infrastructure,",
+      "start": 246.48,
+      "duration": 6.0,
+      "avg_logprob": -0.079,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "but managing that infrastructure requires more operational cost and effort.",
+      "start": 252.48,
+      "duration": 4.52,
+      "avg_logprob": -0.1623,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "Most applications written with the cloud client libraries",
+      "start": 258.36,
+      "duration": 2.98,
+      "avg_logprob": -0.1623,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "can be easily moved from platform to platform,",
+      "start": 261.34,
+      "duration": 2.34,
+      "avg_logprob": -0.1623,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "so you can change your decision later.",
+      "start": 264.02,
+      "duration": 1.76,
+      "avg_logprob": -0.1623,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "If you do not have complex infrastructure requirements,",
+      "start": 266.32,
+      "duration": 2.78,
+      "avg_logprob": -0.1623,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "start with a serverless platform that lets you focus on the application",
+      "start": 269.62,
+      "duration": 3.38,
+      "avg_logprob": -0.1623,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "instead of the infrastructure.",
+      "start": 273.0,
+      "duration": 1.5,
+      "avg_logprob": -0.1623,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "If you later want more control over the infrastructure,",
+      "start": 275.18,
+      "duration": 2.6,
+      "avg_logprob": -0.1623,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "you can move your application to a platform",
+      "start": 278.16,
+      "duration": 1.94,
+      "avg_logprob": -0.1623,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "that requires more operational effort but provides the needed control or flexibility.",
+      "start": 280.1,
+      "duration": 4.54,
+      "avg_logprob": -0.1161,
+      "no_speech_prob": 0.0021
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": false,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

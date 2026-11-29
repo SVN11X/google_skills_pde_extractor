@@ -1,0 +1,45 @@
+[0.0s] In the previous videos, you have learned about how you can use state and timers to implement stateful transformations.
+[6.7s] Remember, there are two types of timers available in Apache Bean.
+[11.2s] ProcessingTimeTimers are good for implementing timeouts.
+[15.0s] And EventTimeTimers are good for output based on data completeness.
+[20.3s] The time in ProcessingTime is relative to the previous messages.
+[25.1s] And you will have periodic outputs based on that relative time.
+[29.6s] Event timers are based on the timestamps of the messages being processed.
+[34.5s] If you want to make sure that you are emitting output when data is complete
+[39.5s] and you don't expect more data, then use event timers.
+[43.5s] A word of warning with event timers.
+[46.0s] Always make sure to clear the state after emitting the output.
+[51.5s] If you leave the state behind, the do function will keep waiting for new data
+[56.7s] and that will consume resources in your pipeline.
+[59.7s] In summary, for short and predictable latencies with maybe incomplete results, use processing time.
+[67.7s] For complete outputs, with possible high latency, use event timers.
+[73.7s] Depending on the kind of state that you want to accumulate, you can use a different type of state variables.
+[80.7s] Value state is generic. It can hold any kind of value of any type.
+[86.3s] If you want to add several elements, use a back state for a more efficient pipeline.
+[92.4s] A back will return the objects that were added previously but with no guarantee of order.
+[97.9s] Appending objects to a back is very fast.
+[101.2s] For any kind of aggregation that is associative and commutative, it is better to use the combining state.
+[107.9s] And, if you are going to maintain a set of key values, a dictionary, a map, use mapState.
+[113.9s] With a map, you have random access given a key.
+[116.9s] MapState is more efficient than other state variables for retrieving specific keys.
+[121.7s] Finally, the setState.
+[124.7s] Available in the Apache Beam programming model, but not supported in Dataflow.
+[128.7s] You may use the backState for similar purposes instead.
+[134.1s] In summary, state and timers open a lot of new possibilities for your due functions.
+[139.2s] You could implement domain-specific triggering of results, not only based on time, but based
+[144.1s] on anything you may think of.
+[146.2s] There are also applications for slowly changing dimensions, when you keep a dimension table
+[151.3s] and only a reference to every dimension in a large collection of data.
+[155.3s] How do you update your large collection of data when the dimension changes?
+[159.2s] Yes, with state and timers.
+[162.0s] Coins in streaming or joining all the elements of a graph with all the elements of another
+[166.4s] graph .
+[169.4s] You can also apply state and timers to implement such a join logic.
+[173.2s] In any situation where you need fine control on how the aggregation of the elements is
+[177.9s] done, state and timers allow you to implement precise and complex logic.
+[183.7s] In general, any workflow that should be applied per key can be expressed as state and timers.
+[191.5s] State and timers are a very powerful feature of Apache Beam.
+[195.5s] You can implement the complex logic in the do function and do much more than just map
+[200.3s] and filters.
+[201.9s] We could almost say that the limit of the different things you can do with state and
+[205.6s] And timers is imagination.

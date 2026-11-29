@@ -1,0 +1,77 @@
+{
+  "language": "en",
+  "language_probability": 0.9998912811279297,
+  "segments": [
+    {
+      "text": "Now that we have seen where all the dataflow jobs are listed, let us explore how we can",
+      "start": 0.32,
+      "duration": 5.04,
+      "avg_logprob": -0.1086,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "monitor one job.",
+      "start": 5.36,
+      "duration": 2.32,
+      "avg_logprob": -0.1086,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "The first page you see when you click on a job is the job graph page.",
+      "start": 7.68,
+      "duration": 4.92,
+      "avg_logprob": -0.1086,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "Let's go over what we see on the screen.",
+      "start": 12.6,
+      "duration": 2.34,
+      "avg_logprob": -0.1086,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "To the right, we have the job info panel.",
+      "start": 14.94,
+      "duration": 2.94,
+      "avg_logprob": -0.1086,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "This shows basic metadata about the job, such as the regional endpoint being used, the worker",
+      "start": 17.88,
+      "duration": 5.44,
+      "avg_logprob": -0.1086,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "location, and the encryption type.",
+      "start": 23.32,
+      "duration": 3.04,
+      "avg_logprob": -0.1086,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "Below that, we see the number of resources that are in use, and below that, we see the",
+      "start": 26.36,
+      "duration": 4.96,
+      "avg_logprob": -0.1333,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "parameters used to run the pipeline.",
+      "start": 31.32,
+      "duration": 2.16,
+      "avg_logprob": -0.1333,
+      "no_speech_prob": 0.001
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

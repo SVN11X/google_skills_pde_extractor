@@ -1,0 +1,40 @@
+[0.7s] In this section, we will discuss the effects of data shape on a pipeline's performance.
+[7.7s] Unique characteristics of data you are processing also affects the performance of Dataflow pipelines.
+[14.7s] For example, Datasku often results in unbalanced data processing.
+[19.7s] As discussed in the serverless data processing with Dataflow course,
+[24.7s] operations like Group by Key merge multiple P collections into one.
+[28.7s] During a group by key or combined operation, keys will be shuffled to workers.
+[34.7s] All values related to one key will be sent to the same machine throughout the process.
+[39.7s] This can be a problem when the data you are processing is skewed.
+[44.7s] For example, columns used as keys that are nullable often end up being hotkeys.
+[52.7s] To mitigate the hotkey issue, we can use one of the following three techniques.
+[57.7s] The first one is to use the helper API with fan out.
+[62.7s] This allows for the definition of intermediate workers before the final combined step.
+[69.7s] Another similar API is with hotkey fan out.
+[73.7s] It is available for combined per key and allows for a function to determine intermediate steps.
+[81.7s] Using Dataflow shuffle for batch or streaming services also alleviates this issue.
+[88.7s] The Dataflow shuffle or streaming service offloads the shuffle operation to a backend service.
+[94.7s] This means that shuffle operation is not constrained by resources available on a single worker machine.
+[101.7s] The Dataflow service makes it easier to detect and surface hotkeys.
+[107.7s] To do so, set hotkey logging enabled flag to true.
+[111.7s] Enabling this flag will print the specific keys that are bottlenecked,
+[116.7s] which can help Dataflow developers to implement custom logic for those specific keys.
+[122.7s] Without the flag, Dataflow service will print if they think they detected a hotkey,
+[128.7s] but cannot reveal what the key is.
+[132.7s] Key space used in your pipeline also has an impact on its performance.
+[137.7s] For example, the maximum amount of parallelism is determined by the number of keys.
+[143.7s] More machines will not be able to do any more work if your key space is limited.
+[149.7s] Below are some general guidelines regarding key space.
+[153.7s] Too few keys is bad, it's hard to share workload,
+[157.7s] and per key ordering will keep performance if your pipeline key space is limited.
+[163.7s] Too many keys can also lead to issues, it can be bad too.
+[167.7s] Overhead starts to creep in if your key space is very large.
+[171.7s] If the key space is very large, consider using hashes separating keys out internally.
+[177.7s] This is especially useful if keys carry datetime information.
+[182.7s] In this case, you can reuse processing keys from the past that are no longer active,
+[187.7s] essentially for free.
+[190.7s] Pro tip, if windows are distinct, the window can be added
+[194.7s] as part of the key to shard work across more workers.
+[198.7s] Adding the window to the key improves the ability of the system
+[202.7s] to parallelize processing since those keys can now be processed
+[206.7s] in parallel on different machines since they are now recognized as unrelated.

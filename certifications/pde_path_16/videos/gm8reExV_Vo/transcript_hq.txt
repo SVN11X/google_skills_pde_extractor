@@ -1,0 +1,94 @@
+[0.3s] You've reached the end of the Developing Pipelines with Dataflow course.
+[4.3s] Let's do a brief recap of what we've covered.
+[7.3s] We started by reviewing core Apache Beam concepts, defining key terms like pipelines, P-collections, P-transforms, and runners.
+[16.3s] We also covered utility transforms like par-do, grouped by key and flatten, and concluded with the breakdown of the lifecycle of a do-fun.
+[25.3s] We can put these pieces together to build basic Beam pipelines.
+[29.3s] We looked at how Windows, watermarks, and triggers work together to deal with streaming data.
+[35.3s] With the flexibility of the Beam model, you can decide how your pipeline emits results and manages late arriving data.
+[42.3s] These concepts can help you translate your business logic into a streaming pipeline that will deliver real-time insights for your applications and end users.
+[51.3s] Dataflow jobs read from sources and write to syncs.
+[55.2s] And we covered a wide range of IOs
+[57.0s] available to you through the Beam SDK,
+[59.4s] from TextIO and FileIO for text and file sets
+[63.0s] respectively to Google Cloud IOs like BigQuery, PubSub,
+[68.0s] and Bigtable.
+[70.0s] We also covered popular open source connectors
+[72.3s] like KafkaIO and Avro.
+[75.5s] These sources and syncs almost all have their own nuances.
+[79.0s] So it's important to reference the documentation
+[81.5s] to review what tuning parameters are available to you
+[84.4s] for your use case.
+[86.2s] Your organization might also need
+[87.6s] to build their own connectors for proprietary IOs.
+[90.9s] With splittable do funds, you can write your own source
+[94.3s] that leverages the utilization benefits
+[96.3s] of distributed processing to maximize throughput.
+[100.4s] Schemas help express the structure of your data
+[102.7s] in the language of Beam, making your code easier to manage
+[106.5s] and more efficient to run.
+[108.6s] State and timers provide a way for developers
+[110.8s] to manage per-key state, which gives a more fine-grained
+[114.2s] control over aggregations.
+[116.7s] By manipulating the state of in-flight data
+[119.2s] and controlling when data is processed using timers,
+[122.6s] you can effectively enable any use case you can imagine,
+[125.8s] no longer limited by the limitations of Pardue
+[128.4s] and grouped by keys.
+[130.7s] We combine all of these building blocks in the Beam SDK
+[133.4s] to develop pipelines that are executed on the Dataflow
+[135.9s] service.
+[137.5s] We share a number of best practices
+[139.3s] based on years of experience working with data engineers
+[142.2s] across a wide range of use cases.
+[145.1s] Some of the highlights include implementing a dead letter
+[147.8s] queue, which can ensure that your pipeline does not
+[150.5s] stall indefinitely if it encounters
+[152.5s] corrupted input data, devising an error handling
+[156.0s] strategy for your due funds, handle JSON data using
+[159.9s] Beam's built-in JSON utility transforms,
+[163.5s] batch calls to external APIs so you don't disrupt
+[166.8s] external services, and employing various pipeline optimization
+[171.5s] techniques that are discussed in more details in the module.
+[175.8s] We explore an alternative way to launch Dataflow pipelines
+[178.7s] using SQL.
+[180.8s] Dataflow SQL provides an interface
+[182.7s] integrated into the BigQuery UI to select your sources,
+[186.7s] write a SQL statement with streaming extensions
+[189.1s] that describe your windowing logic,
+[191.0s] then write to a BigQuery table for further analysis.
+[194.5s] However, if you want to invoke Dataflow jobs
+[196.8s] via SQL programmatically, we also
+[199.0s] offer a command line interface to do just that.
+[202.1s] If you want to integrate SQL into your handcrafted Beam
+[204.6s] pipeline, you can do that with Beam SQL.
+[208.1s] We introduced Beam DataFrames, which
+[210.4s] allows you to convert a P collection to a DataFrame
+[213.9s] and interact with it using the standard methods available
+[216.8s] in the popular Pandas DataFrame API.
+[220.4s] If you are a Python developer or data scientist,
+[223.0s] this API can offer a familiar entry point into Beam
+[226.1s] In Dataflow, that looks like your existing toolkit.
+[229.2s] We finished the course by covering Beam Notebooks,
+[231.7s] which merges the Beam Python SDK with the JupyterLab interface,
+[235.9s] enabling a completely different way of authoring Beam pipelines.
+[240.0s] The interactive runner that is deployed on Beam Notebooks
+[243.1s] allow you to inspect an intermediate P collection
+[245.5s] so that you can validate your transformations
+[247.8s] before you launch your pipeline onto the Dataflow service.
+[251.6s] Beam Notebooks also contain source recording features
+[255.4s] that allow developers to prototype streaming pipelines
+[258.3s] that read from unbounded data sources.
+[261.0s] A Beam Notebook VM can be launched directly
+[262.9s] from the console UI.
+[265.3s] If you're just starting with the Python SDK,
+[267.7s] the Beam Notebook is the place to start.
+[270.4s] It comes preloaded with several tutorials
+[272.5s] and walkthroughs of the SDK,
+[274.2s] offering a learning path that is available
+[275.9s] in no other SDK.
+[278.4s] In summary, Apache Beam and Dataflow
+[281.3s] offers a compelling platform
+[282.7s] for all your data processing needs
+[284.7s] and without the fear of vendor lock-in.
+[287.5s] We're excited to see what applications you build
+[290.2s] with the concepts from this course.

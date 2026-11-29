@@ -1,0 +1,403 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "text": "Además de la API de Estado, puedes usar timers en tus transformaciones estatales.",
+      "start": 0.0,
+      "duration": 5.88
+    },
+    {
+      "text": "La combinación de ambos timers y estatales",
+      "start": 5.88,
+      "duration": 2.5200000000000005
+    },
+    {
+      "text": "te ayudará a obtener las transformaciones estatales ricas y complexas.",
+      "start": 8.4,
+      "duration": 3.6799999999999997
+    },
+    {
+      "text": "Veamos cómo los timers y estatales trabajan juntos.",
+      "start": 12.08,
+      "duration": 3.92
+    },
+    {
+      "text": "Timers utilizan combinaciones con variables estatales",
+      "start": 16.0,
+      "duration": 3.0
+    },
+    {
+      "text": "para asegurar que el estado esté claro en intervalos regulares de tiempo.",
+      "start": 19.0,
+      "duration": 4.800000000000001
+    },
+    {
+      "text": "Como con el caso de Windows y Triggers, podemos definir timers",
+      "start": 23.8,
+      "duration": 4.199999999999999
+    },
+    {
+      "text": "en event-time o processing-time.",
+      "start": 28.0,
+      "duration": 3.0
+    },
+    {
+      "text": "Event-time timers dependen de la valor de los watermarks.",
+      "start": 31.0,
+      "duration": 4.0
+    },
+    {
+      "text": "Processing-time timers dependen de la hora de los trabajadores",
+      "start": 35.0,
+      "duration": 4.0
+    },
+    {
+      "text": "y no en cualquier timestamp, incluidos en las noticias que están en proceso.",
+      "start": 39.0,
+      "duration": 5.0
+    },
+    {
+      "text": "Con el timer podemos resolver el problema de estado,",
+      "start": 44.0,
+      "duration": 3.0
+    },
+    {
+      "text": "siendo mantenido indefinitamente.",
+      "start": 47.0,
+      "duration": 2.0
+    },
+    {
+      "text": "Cuando la función de los dos es procesar las noticias del último bundle,",
+      "start": 49.0,
+      "duration": 5.0
+    },
+    {
+      "text": "es probable que el último buffer no llegará a la valor de los thresholds en el código.",
+      "start": 54.0,
+      "duration": 6.0
+    },
+    {
+      "text": "También, si las noticias vienen suavemente,",
+      "start": 60.0,
+      "duration": 3.0
+    },
+    {
+      "text": "puede llevar mucho tiempo para el buffer a cumplir.",
+      "start": 63.0,
+      "duration": 4.0
+    },
+    {
+      "text": "En todas las situaciones, probablemente querrás producir unos resultados",
+      "start": 67.0,
+      "duration": 4.0
+    },
+    {
+      "text": "en vez de esperar por mucho tiempo hasta que más noticias aparecen.",
+      "start": 71.0,
+      "duration": 4.0
+    },
+    {
+      "text": "Timers son útiles para eso.",
+      "start": 75.0,
+      "duration": 3.0
+    },
+    {
+      "text": "Veamos nuestro ejemplo,",
+      "start": 78.0,
+      "duration": 2.0
+    },
+    {
+      "text": "pero ahora vamos a agregar un timer para tener el estado de tiempo indefinitamente.",
+      "start": 80.0,
+      "duration": 5.0
+    },
+    {
+      "text": "Este ejemplo es en Python.",
+      "start": 85.0,
+      "duration": 3.0
+    },
+    {
+      "text": "La logica para el estado es lo mismo como en los exámenes.",
+      "start": 88.0,
+      "duration": 4.0
+    },
+    {
+      "text": "Pero ahora la función de los dos también tiene un event-time timer.",
+      "start": 92.0,
+      "duration": 4.0
+    },
+    {
+      "text": "Cuando el marker de los watermarks supone la valor de la latitud,",
+      "start": 96.0,
+      "duration": 4.0
+    },
+    {
+      "text": "el timer expirá.",
+      "start": 100.0,
+      "duration": 2.0
+    },
+    {
+      "text": "Luego, el estado será procesado y claro,",
+      "start": 102.0,
+      "duration": 3.0
+    },
+    {
+      "text": "incluso si el buffer no llegará a la valor del límite.",
+      "start": 105.0,
+      "duration": 5.0
+    },
+    {
+      "text": "Para usar un timer,",
+      "start": 110.0,
+      "duration": 2.0
+    },
+    {
+      "text": "asegúrate que el estado no se mantiene indefinitamente",
+      "start": 112.0,
+      "duration": 3.0
+    },
+    {
+      "text": "y que la función de los dos fina,",
+      "start": 115.0,
+      "duration": 2.0
+    },
+    {
+      "text": "incluso si no hay nuevas noticias,",
+      "start": 117.0,
+      "duration": 2.0
+    },
+    {
+      "text": "sin el timer,",
+      "start": 119.0,
+      "duration": 2.0
+    },
+    {
+      "text": "la función de los dos tendrá que esperar indefinitamente",
+      "start": 121.0,
+      "duration": 3.0
+    },
+    {
+      "text": "hasta que el tamaño del buffer llegue al límite.",
+      "start": 124.0,
+      "duration": 3.0
+    },
+    {
+      "text": "Note que necesitas agregar un método expiriente",
+      "start": 127.0,
+      "duration": 4.0
+    },
+    {
+      "text": "y anotarlo con el timer.",
+      "start": 131.0,
+      "duration": 2.0
+    },
+    {
+      "text": "Este es el método que se llama cuando el timer expira.",
+      "start": 133.0,
+      "duration": 5.0
+    },
+    {
+      "text": "Este es el mismo ejemplo, pero en Java.",
+      "start": 138.0,
+      "duration": 3.0
+    },
+    {
+      "text": "Necesitas usar la anotación de los timer ID",
+      "start": 141.0,
+      "duration": 3.0
+    },
+    {
+      "text": "para crear el timer",
+      "start": 144.0,
+      "duration": 1.0
+    },
+    {
+      "text": "y la anotación de los timer on timer",
+      "start": 145.0,
+      "duration": 2.0
+    },
+    {
+      "text": "para el método que se llama cuando el timer expira.",
+      "start": 147.0,
+      "duration": 3.0
+    },
+    {
+      "text": "La logica es lo mismo como en el ejemplo de Python.",
+      "start": 150.0,
+      "duration": 3.0
+    },
+    {
+      "text": "El método expiriente de los timer",
+      "start": 153.0,
+      "duration": 2.0
+    },
+    {
+      "text": "asegura que las banderas están procesadas",
+      "start": 155.0,
+      "duration": 3.0
+    },
+    {
+      "text": "incluso si el valor no llegará al límite.",
+      "start": 158.0,
+      "duration": 4.0
+    },
+    {
+      "text": "o si las noticias están llegando muy lentamente.",
+      "start": 162.0,
+      "duration": 4.0
+    },
+    {
+      "text": "En general,",
+      "start": 166.0,
+      "duration": 2.0
+    },
+    {
+      "text": "esta es la función de los dos implementados en los ejámenes.",
+      "start": 168.0,
+      "duration": 3.0
+    },
+    {
+      "text": "Además de los dos variables estados,",
+      "start": 171.0,
+      "duration": 2.0
+    },
+    {
+      "text": "la función de los dos tiene ahora un timer",
+      "start": 173.0,
+      "duration": 2.0
+    },
+    {
+      "text": "que se llama cuando el marco de agua",
+      "start": 175.0,
+      "duration": 2.0
+    },
+    {
+      "text": "cae sobre una cierta valor de la latitud.",
+      "start": 177.0,
+      "duration": 4.0
+    },
+    {
+      "text": "Este es el patrón típico",
+      "start": 181.0,
+      "duration": 2.0
+    },
+    {
+      "text": "combinando el variable estados y el timer.",
+      "start": 183.0,
+      "duration": 3.0
+    },
+    {
+      "text": "Recuerda que tienes dos opciones para los timers.",
+      "start": 186.0,
+      "duration": 3.0
+    },
+    {
+      "text": "El tiempo de evento y el tiempo de procesamiento.",
+      "start": 189.0,
+      "duration": 2.0
+    },
+    {
+      "text": "Debes usar el tiempo de evento",
+      "start": 191.0,
+      "duration": 2.0
+    },
+    {
+      "text": "cuando quieres hacer el callback",
+      "start": 193.0,
+      "duration": 2.0
+    },
+    {
+      "text": "basado en el marco de agua",
+      "start": 195.0,
+      "duration": 1.0
+    },
+    {
+      "text": "y los timestamps de tu data.",
+      "start": 196.0,
+      "duration": 2.0
+    },
+    {
+      "text": "Eso es, cuando la data se estale.",
+      "start": 198.0,
+      "duration": 3.0
+    },
+    {
+      "text": "El tiempo de evento",
+      "start": 201.0,
+      "duration": 2.0
+    },
+    {
+      "text": "será influenciado por el precio",
+      "start": 203.0,
+      "duration": 2.0
+    },
+    {
+      "text": "de el progreso de la data de la input.",
+      "start": 205.0,
+      "duration": 2.0
+    },
+    {
+      "text": "El tiempo de procesamiento",
+      "start": 207.0,
+      "duration": 2.0
+    },
+    {
+      "text": "expirará a pesar de el progreso",
+      "start": 209.0,
+      "duration": 2.0
+    },
+    {
+      "text": "de tu data.",
+      "start": 211.0,
+      "duration": 1.0
+    },
+    {
+      "text": "El tiempo de procesamiento",
+      "start": 212.0,
+      "duration": 1.0
+    },
+    {
+      "text": "se traerá a los intervalos regulares.",
+      "start": 213.0,
+      "duration": 2.0
+    },
+    {
+      "text": "O sea, el tiempo de procesamiento",
+      "start": 215.0,
+      "duration": 2.0
+    },
+    {
+      "text": "o el tiempo de procesamiento",
+      "start": 217.0,
+      "duration": 2.0
+    },
+    {
+      "text": "es usado para el ejemplo que ha hecho en los slides previos.",
+      "start": 219.0,
+      "duration": 2.0
+    },
+    {
+      "text": "Debes decidir si quieres",
+      "start": 221.0,
+      "duration": 2.0
+    },
+    {
+      "text": "siempre acceder a intervalos regulares",
+      "start": 223.0,
+      "duration": 2.0
+    },
+    {
+      "text": "o a pesar de los progreso de tu data",
+      "start": 225.0,
+      "duration": 2.0
+    },
+    {
+      "text": "y usar los timers de acuerdo.",
+      "start": 227.0,
+      "duration": 3.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

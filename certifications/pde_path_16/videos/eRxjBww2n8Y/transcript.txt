@@ -1,0 +1,15 @@
+[0.0s] Another security feature you can use with Dataflow is disabling external IP usage.
+[6.0s] This blocks the workers from accessing the Internet, thus securing your data processing infrastructure.
+[13.0s] By not using public IP addresses for your Dataflow workers,
+[17.0s] you also lower the number of public IP addresses you consume against your in-use IP address quota.
+[24.0s] With public IPs turned off, you can still perform administrative and monitoring tasks on Dataflow.
+[31.0s] By default, the Dataflow service assigns workers both public and private IP addresses.
+[38.0s] When you turn off public IP addresses, the Dataflow pipeline can access resources only in the following places.
+[45.0s] Another instance in the same VPC network, a shared VPC network, or a network with VPC network peering enabled.
+[54.0s] If your pipeline is communicating with other Google services and APIs and is in a custom network,
+[61.0s] private Google access must be enabled for the subnetwork your worker will be launched in.
+[67.0s] If you disable private Google access and have no other way of reaching the Internet, such as CloudNet,
+[74.0s] the VM instances can no longer reach Google Cloud APIs and services.
+[79.0s] To use private IPs only, two flags need to be added.
+[83.0s] The first flag to specify is either the network or subnetwork the workers should run in.
+[89.0s] The second flag, no use public IPs, lets Dataflow know that you want to launch the workers with internal IP addresses only.

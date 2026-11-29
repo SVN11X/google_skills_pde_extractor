@@ -1,0 +1,88 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Splitable Do Functions, or Do Funds, enhance the sources and generic Do Function capabilities.",
+      "start": 0.18,
+      "duration": 7.0
+    },
+    {
+      "text": "Sources, going forward, will be able to utilize Splitable Do Functions for both streaming and batch.",
+      "start": 7.18,
+      "duration": 7.0
+    },
+    {
+      "text": "This brings beams, unified batch, and streaming programming model closer to fruition.",
+      "start": 14.18,
+      "duration": 6.0
+    },
+    {
+      "text": "Splitable Do Functions are a generalization of a Do Function that gives it core capabilities of a source,",
+      "start": 20.18,
+      "duration": 7.0
+    },
+    {
+      "text": "splitability, and the ability to report back the metrics that you learned about earlier in this module, such as progress.",
+      "start": 27.18,
+      "duration": 8.0
+    },
+    {
+      "text": "Progress and other metrics then allow you to know how far along a bundle is and how far it has to go.",
+      "start": 35.18,
+      "duration": 7.0
+    },
+    {
+      "text": "This enables the ability for the work to be split into multiple bundles.",
+      "start": 42.18,
+      "duration": 5.0
+    },
+    {
+      "text": "The Splitable Do Functions also keeps the syntax, flexibility, modularity, and ease of coding from the Do Function syntax.",
+      "start": 47.18,
+      "duration": 9.0
+    },
+    {
+      "text": "When you read a file, the Splitable Do Function allows you to set the restrictions, such as a sequence of blocks, on where the files are read to.",
+      "start": 56.18,
+      "duration": 10.000000000000007
+    },
+    {
+      "text": "Splitable Do Functions allow you to build custom sources with ease.",
+      "start": 66.18,
+      "duration": 4.0
+    },
+    {
+      "text": "The Function is a Do Function with additional parameters, such as restriction tracker, as shown in this Java example.",
+      "start": 70.18,
+      "duration": 8.0
+    },
+    {
+      "text": "You need to define an initial restriction that will create a restriction describing a complete unit of work.",
+      "start": 78.18,
+      "duration": 7.0
+    },
+    {
+      "text": "This is shown with the Function Def Initial Restriction in this Python example.",
+      "start": 85.18,
+      "duration": 6.0
+    },
+    {
+      "text": "One way to accelerate your development of a dataflow pipeline is to refer to the open source code as a basis for your code.",
+      "start": 91.18,
+      "duration": 8.0
+    },
+    {
+      "text": "There are many examples in Python and in Java in the links provided.",
+      "start": 99.18,
+      "duration": 6.0
+    },
+    {
+      "text": "Thanks for listening.",
+      "start": 105.18,
+      "duration": 2.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

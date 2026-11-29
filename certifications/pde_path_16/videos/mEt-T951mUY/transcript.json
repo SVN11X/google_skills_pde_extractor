@@ -1,0 +1,148 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Hi and welcome back. Now you will learn about Beam Portability.",
+      "start": 0.0,
+      "duration": 4.5
+    },
+    {
+      "text": "This module is made up of four sections. In this video we talk about the Beam",
+      "start": 4.5,
+      "duration": 4.539999999999999
+    },
+    {
+      "text": "Portability framework. To better understand the purpose of Beam",
+      "start": 9.04,
+      "duration": 4.420000000000002
+    },
+    {
+      "text": "Portability we can start with the vision behind it. The Beam Vision is to",
+      "start": 13.46,
+      "duration": 5.34
+    },
+    {
+      "text": "provide a comprehensive Portability framework for data processing",
+      "start": 18.8,
+      "duration": 3.6400000000000006
+    },
+    {
+      "text": "pipelines. One that allows you to write your pipeline once in the programming",
+      "start": 22.44,
+      "duration": 4.719999999999999
+    },
+    {
+      "text": "language of your choice and run it with minimal effort on the execution engine",
+      "start": 27.16,
+      "duration": 4.640000000000001
+    },
+    {
+      "text": "of your choice. With Apache Beam you can define your pipeline in popular languages",
+      "start": 31.8,
+      "duration": 5.400000000000002
+    },
+    {
+      "text": "like Java, Python, Go, SQL. With Beam you also have the flexibility to move your",
+      "start": 37.2,
+      "duration": 6.759999999999998
+    },
+    {
+      "text": "data processing pipeline from your own premise environment to dataflow on",
+      "start": 43.96,
+      "duration": 3.960000000000001
+    },
+    {
+      "text": "Google Cloud or any other clouds. There is no vendor lock-in. At the same time",
+      "start": 47.92,
+      "duration": 5.640000000000001
+    },
+    {
+      "text": "we believe that dataflow offers the most compelling experience across all of the",
+      "start": 53.56,
+      "duration": 4.640000000000001
+    },
+    {
+      "text": "runners. The Portability framework is a language agnostic way of representing and",
+      "start": 58.2,
+      "duration": 4.919999999999995
+    },
+    {
+      "text": "executing Beam pipelines. It introduces well-defined language neutral data",
+      "start": 63.12,
+      "duration": 4.800000000000004
+    },
+    {
+      "text": "structures and protocols between the SDKs and the runners. This interoperability",
+      "start": 67.92,
+      "duration": 4.719999999999999
+    },
+    {
+      "text": "layer is called Portability API and enables you to use the language of",
+      "start": 72.64,
+      "duration": 4.200000000000003
+    },
+    {
+      "text": "your choice with the runner of your choice. Thus ensuring that SDKs and",
+      "start": 76.84,
+      "duration": 4.759999999999991
+    },
+    {
+      "text": "runners can work with each other uniformly. Moreover, because Docker",
+      "start": 81.64,
+      "duration": 4.159999999999997
+    },
+    {
+      "text": "containerization is used you can customize the execution environment running on the",
+      "start": 85.8,
+      "duration": 4.680000000000007
+    },
+    {
+      "text": "worker nodes of the backend service. Portability brings several additional",
+      "start": 90.48,
+      "duration": 4.560000000000002
+    },
+    {
+      "text": "benefits. Let's review them together. With Portability every runner can work with",
+      "start": 95.04,
+      "duration": 5.640000000000001
+    },
+    {
+      "text": "every supported language. Containerization allows us a configurable",
+      "start": 100.68,
+      "duration": 5.0
+    },
+    {
+      "text": "aromatic worker environment. You can have multi-language pipelines and",
+      "start": 105.68,
+      "duration": 4.519999999999996
+    },
+    {
+      "text": "cross-language transforms because of the language agnostic representation of",
+      "start": 110.2,
+      "duration": 3.9200000000000017
+    },
+    {
+      "text": "pipelines and the isolated environment of each operation. And all of this will",
+      "start": 114.12,
+      "duration": 5.239999999999995
+    },
+    {
+      "text": "bring you a faster delivery of new features available in the SDKs. Because",
+      "start": 119.36,
+      "duration": 4.480000000000004
+    },
+    {
+      "text": "with Portability every time a new functionality is added to a supported",
+      "start": 123.84,
+      "duration": 4.079999999999998
+    },
+    {
+      "text": "language it will automatically be available to all the orders.",
+      "start": 127.92,
+      "duration": 4.359999999999999
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

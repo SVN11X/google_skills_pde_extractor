@@ -1,0 +1,163 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "BigQuery I.O. is a useful connector for BigQuery, a scalable and serverless data warehouse.",
+      "start": 0.27,
+      "duration": 7.16
+    },
+    {
+      "text": "In this example, you read from BigQuery and use the standard SQL statement to retrieve",
+      "start": 7.43,
+      "duration": 5.280000000000001
+    },
+    {
+      "text": "results from BigQuery.",
+      "start": 12.71,
+      "duration": 2.76
+    },
+    {
+      "text": "When using standard SQL, Dataflow will submit the query to BigQuery and first retrieve",
+      "start": 15.47,
+      "duration": 4.880000000000001
+    },
+    {
+      "text": "metadata.",
+      "start": 20.35,
+      "duration": 2.3999999999999986
+    },
+    {
+      "text": "BigQuery will then export the results to a temporary staging location in cloud storage,",
+      "start": 22.75,
+      "duration": 4.68
+    },
+    {
+      "text": "and then Dataflow will read the contents from there, prioritizing throughput.",
+      "start": 27.43,
+      "duration": 6.369999999999997
+    },
+    {
+      "text": "Once in cloud storage, you can then map the results to be used in the data pipeline.",
+      "start": 33.8,
+      "duration": 6.1200000000000045
+    },
+    {
+      "text": "The BigQuery storage API is built to facilitate consumption from distributed",
+      "start": 39.92,
+      "duration": 4.759999999999998
+    },
+    {
+      "text": "processing frameworks, such as Beam.",
+      "start": 44.68,
+      "duration": 3.6799999999999997
+    },
+    {
+      "text": "This storage API allows you to achieve very high throughput when reading from BigQuery.",
+      "start": 48.36,
+      "duration": 5.719999999999999
+    },
+    {
+      "text": "To invoke the storage API read method, use the direct read method.",
+      "start": 54.08,
+      "duration": 5.399999999999999
+    },
+    {
+      "text": "In this example, you are using the column projection feature with selected fields",
+      "start": 59.48,
+      "duration": 5.080000000000005
+    },
+    {
+      "text": "to reduce the number of columns accessed by BigQuery.",
+      "start": 64.56,
+      "duration": 3.799999999999997
+    },
+    {
+      "text": "There is also a simple predicate filter that you can pass through for",
+      "start": 68.36,
+      "duration": 3.200000000000003
+    },
+    {
+      "text": "flow filtering by invoking the with bro restriction clause.",
+      "start": 71.56,
+      "duration": 7.030000000000001
+    },
+    {
+      "text": "You can write to BigQuery with BigQuery I.O.",
+      "start": 78.59,
+      "duration": 3.4399999999999977
+    },
+    {
+      "text": "There are multiple ways to specify schema.",
+      "start": 82.03,
+      "duration": 2.8799999999999955
+    },
+    {
+      "text": "But using the built-in schema functionality is a quick and efficient way to",
+      "start": 84.91,
+      "duration": 4.200000000000003
+    },
+    {
+      "text": "specify it.",
+      "start": 89.11,
+      "duration": 1.9599999999999937
+    },
+    {
+      "text": "You will be exploring schemas in more depth later on in this course.",
+      "start": 91.07,
+      "duration": 4.52000000000001
+    },
+    {
+      "text": "In this Java example, you are utilizing dynamic destinations to route your",
+      "start": 95.59,
+      "duration": 4.679999999999993
+    },
+    {
+      "text": "rights to various tables in BigQuery.",
+      "start": 100.27,
+      "duration": 2.6000000000000085
+    },
+    {
+      "text": "Dynamic destinations allow you to write your to multiple destinations,",
+      "start": 102.87,
+      "duration": 4.079999999999998
+    },
+    {
+      "text": "in this case tables, with varying schemas as well.",
+      "start": 106.95,
+      "duration": 3.719999999999999
+    },
+    {
+      "text": "BigQuery I.O. can write to BigQuery with streams or batches.",
+      "start": 110.67,
+      "duration": 4.719999999999999
+    },
+    {
+      "text": "Your streaming job can write to BigQuery in batches by windowing your data and",
+      "start": 115.39,
+      "duration": 4.640000000000001
+    },
+    {
+      "text": "using file loads method.",
+      "start": 120.03,
+      "duration": 3.8400000000000034
+    },
+    {
+      "text": "By default, your streaming job will default to the streaming write method.",
+      "start": 123.87,
+      "duration": 5.319999999999993
+    },
+    {
+      "text": "Here is a Python example of a BigQuery dynamic destination right.",
+      "start": 129.19,
+      "duration": 5.400000000000006
+    },
+    {
+      "text": "You can define the function to return the destination you would like the data",
+      "start": 134.59,
+      "duration": 3.4799999999999898
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

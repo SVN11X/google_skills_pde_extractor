@@ -1,0 +1,49 @@
+{
+  "language": "en",
+  "language_probability": 0.9974045157432556,
+  "segments": [
+    {
+      "text": "This is the end of the second module of the course,",
+      "start": 0.27,
+      "duration": 3.0,
+      "avg_logprob": -0.1355,
+      "no_speech_prob": 0.0093
+    },
+    {
+      "text": "Service Orchestration and Choreography in Google Cloud.",
+      "start": 3.27,
+      "duration": 4.0,
+      "avg_logprob": -0.1355,
+      "no_speech_prob": 0.0093
+    },
+    {
+      "text": "In this module, Event-Driven Applications,",
+      "start": 7.27,
+      "duration": 3.0,
+      "avg_logprob": -0.1355,
+      "no_speech_prob": 0.0093
+    },
+    {
+      "text": "you learned about event-driven architecture.",
+      "start": 10.27,
+      "duration": 3.0,
+      "avg_logprob": -0.1355,
+      "no_speech_prob": 0.0093
+    },
+    {
+      "text": "You also learned about the benefits of building event-driven applications.",
+      "start": 13.27,
+      "duration": 4.0,
+      "avg_logprob": -0.1355,
+      "no_speech_prob": 0.0093
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": false,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

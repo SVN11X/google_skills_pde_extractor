@@ -1,0 +1,112 @@
+[0.6s] In this module, we discuss how you can integrate your functions with cloud databases.
+[5.4s] You'll learn how to securely connect your functions to read and write data
+[9.4s] from and to Firestore and Memorystore databases in Google Cloud.
+[15.1s] In this module, we first discuss how to connect Cloud Run functions to Memorystore,
+[20.8s] Google Cloud's cache service, and discuss how you can use environment variables with Cloud Run
+[26.7s] functions. We'll then discuss how you can connect Cloud Run functions to Firestore
+[32.9s] and how you can use secrets with Cloud Run functions.
+[36.8s] You'll then complete a lab on integrating Cloud Run functions with Firestore.
+[42.6s] Finally, we review what was discussed in this module. Let's begin. You can integrate Cloud
+[49.8s] run functions with Firestore, Cloud SQL, Spanner, Bigtable, BigQuery, and with Memorystore,
+[58.1s] Google Cloud's in-memory cache service. In this module, we discuss how you can connect
+[64.1s] your Cloud Run functions to Memorystore and Firestore. For information about connecting
+[70.0s] to other cloud databases, refer to the documentation. Memorystore is a Google Cloud
+[76.5s] service that provides a highly available, scalable, and secure in-memory cache solution
+[82.1s] for Redis and Memcached. It's a fully managed service that automates provisioning, replication,
+[89.9s] failover, and patching. It's also integrated with IAM for secure access and with cloud monitoring
+[97.2s] for service monitoring and alerting. For a complete list of features, see the memory store
+[102.0s] documentation. Redis is an open source in-memory data structure store used as
+[107.9s] a database, cache, message broker, and streaming engine. Memcached is an
+[113.6s] open-source distributed memory object caching system.
+[118.0s] You can connect to a Redis instance from Cloud Run functions by using serverless
+[122.9s] VPC access. Once you've determined your Redis instance's authorized VPC network,
+[129.0s] you create a serverless VPC access connector in the same region as your function.
+[134.2s] Then, attach the connector to the Redis instance's authorized VPC network.
+[140.4s] Specify the network, region, and IP address range when the VPC connector is created.
+[147.8s] Ensure that the connector is in a ready state before using it.
+[152.5s] Deploy the function specifying the path and name of the connector,
+[156.2s] and environment variables for the Redis host IP address and port. Your function
+[163.7s] code can then use these environment variables to instantiate a client that
+[168.7s] connects to the Redis service. To invoke the function, send an HTTP GET request to
+[175.6s] the function's URL endpoint. The source code for this function can be found on
+[180.7s] GitHub. Cloud Run Functions supports the use of environment variables. Environment variables are
+[189.1s] key value pairs that can be set for Cloud Run Functions at deployment time. The variables are
+[195.4s] accessed by a function code at runtime or as configuration information for the buildpack system.
+[202.2s] They are stored in the Cloud Run Functions backend, are bound to a single function,
+[206.9s] and exist within the same function lifecycle.
+[210.2s] You can provide the environment variable key value pairs
+[213.3s] when you deploy your function with the Gcloud CLI or in the Google Cloud Console.
+[219.0s] You can store them in a YAML file in source control
+[222.4s] and provide the name of the file during function deployment.
+[226.2s] For more information on using environment variables with Cloud Run functions,
+[230.1s] see the documentation.
+[232.5s] To access runtime environment variables in your function written in Python,
+[236.4s] use the OS module. To access environment variables in other language runtimes,
+[241.9s] view the samples in the documentation on the Cloud Run Functions website.
+[247.5s] Let's now discuss how you can connect Cloud Run Functions to Firestore.
+[252.9s] Firestore is a Google Cloud service that provides a fully managed serverless
+[259.1s] NoSQL document database. It provides high availability, scalability with no maintenance
+[265.8s] Windows or downtime required, and multi-region replication.
+[271.6s] You store a set of key-value pairs, known as a document in Firestore, and all documents
+[277.8s] are stored in collections.
+[280.5s] For a complete list of features, see the Firestore documentation.
+[285.6s] You can extend Firestore's capabilities with Cloud Run functions by handling events that
+[290.3s] are triggered by changes in your Firestore database.
+[294.6s] By implementing function code to handle these events, you can easily add server-side functionality
+[300.3s] to your application without running your own servers.
+[305.1s] You can implement your function code to handle Firestore events that occur when a document
+[309.5s] is created, updated, deleted, or when any of these events occur.
+[316.9s] These events are exposed by the Cloud Run functions for Firebase SDK that you use in
+[321.6s] your function's source code.
+[324.1s] Triggers for Cloud Run functions are available only for Firestore in native mode.
+[329.6s] It is not available for Firestore in datastore mode.
+[333.7s] Functions that are triggered on Firestore events must specify a document path and an
+[339.3s] event type.
+[341.5s] The document path can reference a specific document or a wildcard pattern and must not
+[347.9s] contain a trailing slash.
+[351.3s] When a function is triggered, a snapshot of the data related to the event is available
+[357.1s] to the function.
+[359.2s] You can use this snapshot to read from or write to the document that triggered the event.
+[365.8s] The document snapshot data before and after the update is available to the function.
+[372.3s] Each function invocation is associated with a specific document in your Firestore database.
+[378.9s] You can access that document as a document reference in the ref property of the snapshot
+[385.1s] returned to your function.
+[387.6s] This document reference comes from the Firestore Node.js SDK and includes methods that enable
+[394.5s] you to modify the document that triggered the function.
+[398.5s] You can also read and write data of documents other than the one that triggered the function
+[404.1s] using the Firebase Admin SDK.
+[408.4s] function supports the use of secrets. Let's review how you can use secrets with Cloud Run functions.
+[415.7s] When your function code needs to access certain databases or APIs,
+[419.9s] it will need to provide credentials like a database username password or API key. This
+[426.0s] kind of sensitive information should be securely stored and accessed by the function when it
+[431.6s] executes. You can use secrets and Google Cloud secret manager to store this information.
+[437.9s] A secret is an object that contains a collection of metadata like replication locations, labels,
+[445.1s] permissions, and other information, and the secret versions.
+[449.5s] A secret version stores the actual secret data, such as an API key or password,
+[455.3s] as a text string or binary blob.
+[458.6s] To create and manage secrets, you must enable the Secret Manager API.
+[462.9s] To access a secret, your function must first be granted access to the secret. This is achieved
+[470.8s] by granting the appropriate role role slash secret manager dot secret accessor to the
+[477.1s] function's runtime service account on the secret. To make the secret available to your function,
+[483.0s] you can mount the secret as a volume so that the function can access it from a file. Mounting the
+[490.1s] secret as a volume allows your function to reference the latest version of the
+[494.4s] secret each time the file is read. You can also pass the secret to the function
+[499.6s] as an environment variable. Because environment variables are resolved at
+[503.9s] function instance start up time, with this method your function would have
+[508.1s] access to a specific version of the secret. To provide your function access
+[513.0s] to a secret that is in a different project than your function, grant your
+[517.3s] function's runtime service account access to the secret as previously described.
+[523.8s] Make the secret available to the function by specifying the secret's resource path
+[528.9s] that includes the project ID and secret name.
+[532.5s] A sample use case of using a secret is when your function must access an external service
+[538.1s] or API that requires an API key to identify the calling application.
+[544.3s] The key is considered a sensitive piece of information, so it is stored as a secret using
+[549.8s] Secrets Manager.
+[552.0s] Write your function code to access the secret by reading the contents of a file or environment
+[557.8s] variable.
+[559.6s] The file path is provided when the function is deployed.
+[563.9s] When deploying the function, provide the secret name and the method to access the secret.
+[569.5s] The method can be a mounted file path or environment variable.
+[574.1s] To access the secret, the function's runtime service account must be granted the secret
+[579.1s] manager secret accessor role on the secret.
+[582.6s] the API from the function with the secret value which is the API key.

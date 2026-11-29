@@ -1,0 +1,94 @@
+[0.3s] Hi again!
+[1.3s] My name is David Sabat at Inter, and I work as outbound product manager for data analytics
+[5.6s] at Google Cloud.
+[7.2s] This module is part of the Dataflow Developing Pipelines course, and we are going to introduce
+[12.1s] two new APIs to represent your business logic in Veeam, SQL and DataFrames.
+[19.5s] Let's start with SQL, available in our Dataflow runner and also within the Veeam SDK.
+[24.9s] You might remember this slide from the schema section, where one of the key takeaways was
+[29.4s] that by understanding the structure of pipelines records, we can provide much more concise
+[35.2s] APIs for data processing. Do you remember what API is used by database folks since the 70s?
+[42.9s] SQL, that's right. Have you ever wondered why? Let's discuss briefly. SQL reduces boilerplate
+[50.3s] code and is easy to understand by implementing simple SQL statements describing your
+[56.0s] transformations. It can also automatically optimize the pipeline execution. SQL planners
+[62.6s] can actually optimize on every execution, probably more so than our handwritten code.
+[68.5s] And workers are also able to perform further optimizations.
+[72.1s] SQL is a domain-specific language used in programming and designed for managing data
+[77.8s] held in a relational database management system. Or more relevant here, for stream processing in
+[84.1s] a relational data stream management system. The data is accessed through relational algebra,
+[90.2s] where, for example, projections are used to pick a subset of the columns to query,
+[96.2s] filters to apply certain conditions to the rows being returned, and finally, apply aggregation
+[102.7s] via the group by clause. It includes also syntax to operate on nested structures.
+[109.2s] Okay, don't worry about reading the code here. This is just to show you how verbose it can be
+[116.0s] to write a join in the Java SDK. You might remember the example that was used to introduce
+[122.5s] schemas in the other section. The important part is to understand what a join is. Fundamentally,
+[128.9s] this is joining two datasets to obtain one output dataset.
+[133.4s] Let's now show why Dataflow SQL can help you to implement your data processing pipelines. Again,
+[139.7s] see the amount of lines of code required to implement a join in the Java SDK
+[144.5s] without using schemas and SQL. Most of the extra code is required to annotate types,
+[150.2s] mapping key values, and so on. If we use instead the Scala SDK with SCIO, developed by Spotify and
+[157.6s] available as open source apache license we can reduce the code verbosity significantly
+[164.0s] thanks to lambdas and type inference features from scala with sql we are providing the ability
+[171.3s] to translate the business logic written in sql back to apache being primitives to be executed
+[177.4s] in our data flow serverless service in a scalable and overall concise way what are we trying to do
+[183.3s] here. We can see in this slide how these primitives are derived and chained together
+[189.3s] in a directed acyclic graph to execute our logic. Before we go into detail about Dataflow SQL,
+[196.5s] let's first distinguish some important components associated with the personas and their user
+[201.7s] journeys or how they interact with the service. First, a data analyst will typically start
+[206.9s] interacting with historical data in the BigQuery UI, running SQL statements on historical data
+[213.1s] to test their hypothesis about what happened right from the past typically reference referred as
+[219.3s] batch data after testing on historical data they will ideally want to test the same business logic
+[225.3s] in the form of sql statements over real time this time switching to the data flow sql ui to test the
+[232.1s] same logic over real time data involves very few changes nice lastly once the data analysis is
+[238.9s] happy with the logic, they will be able to pass those SQL statements to the data engineer,
+[244.1s] who will be able to implement them with little change in the form of SQL transforms
+[249.6s] inside the Beam Java SDK. Please note that Beam SQL and Dataflow SQL are effectively identical,
+[259.1s] but while Beam SQL offers a programmatic interface, Dataflow SQL also offers a UI interface.
+[266.4s] Let's work through this journey together.
+[268.5s] First, we begin with the common denominator, which is BIM SQL.
+[272.7s] It allows a BIM user to query bounded and unbounded P collections with SQL statements,
+[279.5s] also referred to as querying data in batch and streaming mode.
+[283.2s] Your SQL query is embedded using SQL transforms,
+[286.8s] an encapsulation segment of a BIM pipeline similar to P transforms.
+[290.7s] You can freely mix SQL transforms and other p-transforms in your pipeline if needed, so that's quite handy.
+[297.9s] It also supports UDF or user-defined functions.
+[301.8s] Beam SQL includes the following dialects to interpret SQL statements, which we will cover later.
+[309.1s] Apache Calcite SQL and Google Zeta SQL.
+[312.6s] Finally, it integrates schema p-collections and also supports windowing when aggregating unbounded data.
+[319.2s] As mentioned earlier, Beam SQL supports two dialects to understand the relational algebra.
+[325.7s] The Beam Calcite SQL is a variant of Apache Calcite, a dialect widespread in big data processing, compatible with Apache Flink SQL, for example.
+[337.0s] Beam Calcite SQL is the default Beam SQL dialect and supports Java UDFs, among other mature features.
+[344.9s] Beam's Zeta SQL is more compatible with BigQuery, so it's especially useful in pipelines that write
+[351.6s] to or read from BigQuery tables, for example when using the Dataflow SQL UI writing to BigQuery.
+[359.0s] Now, let's talk about Dataflow SQL. Dataflow SQL integrates with Apache Beam SQL
+[366.1s] and supports a variant of the Zeta SQL query syntax, using SQL transforms in a Dataflow
+[372.1s] Flex template, but all transparent to you, the user. You can actually write your SQL logic
+[378.1s] through the UI or gcloud client command line. Zeta SQL provides the same dialect as BigQuery
+[384.8s] standard SQL. And lastly, it can optionally be used as a long-running batch engine.
+[392.7s] As you might remember from the personas we described, one of the core use cases for
+[397.1s] DataFlow SQL is to help data analysts query streaming data using a common language, SQL.
+[403.7s] A typical use case will select from PubSub, join with the batch data,
+[411.3s] aggregate some metrics over a particular window, and finally publish to BigQuery or PubSub topic.
+[417.7s] It's also worth mentioning that the DataFlow SQL is not only restricted to GCP
+[422.8s] native services like BigQuery or PubSub. We are also planning to integrate with many others like
+[428.7s] Kafka and Bigtable or HBase. As we described earlier, data analysts can use their existing
+[435.5s] SQL skills to develop and run streaming pipelines from the BigQuery web UI. You don't need to set up
+[443.1s] an SDK environment or know how to program in Java or Python. By using the familiar BigQuery UI,
+[451.3s] one could easily join streams such as PubSub with snapshot datasets.
+[457.5s] BigQuery tables are an example, but Kafka and Bigtable are also coming soon as already mentioned.
+[465.1s] You can query your streams at static datasets with SQL by associating schemas with objects
+[471.6s] such as tables, files, and cloud PubSub topics. You create a job and specify the output location,
+[479.7s] For example, writing your results into BigQuery tables for analysis and dashboarding.
+[486.0s] This is just as simple as selecting Dataflow as the execution engine for SQL statements,
+[492.5s] using the BigQuery web UI and your destination dataset and table.
+[498.2s] Remember always to ensure the original endpoint, sources,
+[501.8s] and destination are within the same region if possible.
+[505.6s] You can directly access the Dataflow UI to monitor the underlying Dataflow job running your query.
+[512.1s] In case you want to launch Dataflow SQL jobs programmatically, instead of relying on the UI,
+[518.0s] there is also an option to use the gcloud command tool for authoring jobs through the Dataflow SQL
+[523.6s] client. The Dataflow SQL interface is integrated with gcloud to give you that capability
+[530.3s] through your command line interface. Finally, as described in the user journeys,
+[535.0s] the data engineer will be able to apply the SQL logic implemented by the data analyst within
+[540.5s] existing pipelines. In this case, note the use of pcollection as a table name.
+[546.7s] Named tuples can also be accessed by name. And before closing this section, you can see here
+[551.9s] a simplified version of the Dataflow template being submitted when using the Dataflow SQL UI.
+[557.7s] Actually, data engineers are free to actually implement a similar template to be able to encapsulate all that logic from the data analyst in a more programmatic and scalable way.

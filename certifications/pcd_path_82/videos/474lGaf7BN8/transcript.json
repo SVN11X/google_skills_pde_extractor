@@ -1,0 +1,711 @@
+{
+  "video_id": "474lGaf7BN8",
+  "language": "en",
+  "segments": [
+    {
+      "text": "SPEAKER: Caching content can\nimprove application performance",
+      "start": 0.0,
+      "duration": 3.59
+    },
+    {
+      "text": "and lower network latency,\ncache application data that",
+      "start": 3.59,
+      "duration": 3.48
+    },
+    {
+      "text": "is frequently accessed, or that\nis computationally intensive",
+      "start": 7.07,
+      "duration": 3.54
+    },
+    {
+      "text": "to calculate each time.",
+      "start": 10.61,
+      "duration": 1.98
+    },
+    {
+      "text": "When a user requests data,\nthe application component",
+      "start": 12.59,
+      "duration": 3.21
+    },
+    {
+      "text": "should check the cache first.",
+      "start": 15.8,
+      "duration": 2.16
+    },
+    {
+      "text": "If data exists in the\ncache, the application",
+      "start": 17.96,
+      "duration": 2.55
+    },
+    {
+      "text": "should return the\npreviously cached data.",
+      "start": 20.51,
+      "duration": 2.31
+    },
+    {
+      "text": "If the data is not in\nthe cache or has expired,",
+      "start": 22.82,
+      "duration": 3.19
+    },
+    {
+      "text": "the application should\nretrieve the data",
+      "start": 26.01,
+      "duration": 1.97
+    },
+    {
+      "text": "from backend data sources\nand recompute results.",
+      "start": 27.98,
+      "duration": 3.75
+    },
+    {
+      "text": "The application should\nalso update the cache",
+      "start": 31.73,
+      "duration": 1.92
+    },
+    {
+      "text": "with the new value.",
+      "start": 33.65,
+      "duration": 2.01
+    },
+    {
+      "text": "Memorystore is Google Cloud's\nfully managed, in-memory service",
+      "start": 35.66,
+      "duration": 3.75
+    },
+    {
+      "text": "for caching using\nRedis or Memcached.",
+      "start": 39.41,
+      "duration": 4.29
+    },
+    {
+      "text": "In addition to caching\napplication data in a cache,",
+      "start": 43.7,
+      "duration": 3.27
+    },
+    {
+      "text": "you can also use a Content\nDelivery Network, or CDN,",
+      "start": 46.97,
+      "duration": 3.51
+    },
+    {
+      "text": "to cache web content.",
+      "start": 50.48,
+      "duration": 2.58
+    },
+    {
+      "text": "Cloud CDN uses Google's\nglobal Edge network",
+      "start": 53.06,
+      "duration": 2.88
+    },
+    {
+      "text": "to serve content closer to\nusers, which accelerates",
+      "start": 55.94,
+      "duration": 3.21
+    },
+    {
+      "text": "your websites and applications.",
+      "start": 59.15,
+      "duration": 3.02
+    },
+    {
+      "text": "Static content can be served\nfrom cloud storage buckets,",
+      "start": 62.17,
+      "duration": 3.13
+    },
+    {
+      "text": "services and functions\nrunning on Cloud Run,",
+      "start": 65.3,
+      "duration": 2.63
+    },
+    {
+      "text": "or Compute Engine virtual\nmachine instance groups.",
+      "start": 67.93,
+      "duration": 4.62
+    },
+    {
+      "text": "Implement API gateways to make\nbackend functionality available",
+      "start": 72.55,
+      "duration": 3.72
+    },
+    {
+      "text": "to consumer applications.",
+      "start": 76.27,
+      "duration": 2.43
+    },
+    {
+      "text": "Apigee is a platform for\ndeveloping and managing APIs.",
+      "start": 78.7,
+      "duration": 3.72
+    },
+    {
+      "text": "By fronting services\nwith a proxy layer,",
+      "start": 82.42,
+      "duration": 3.01
+    },
+    {
+      "text": "Apigee acts as a facade\nfor your backend service",
+      "start": 85.43,
+      "duration": 2.51
+    },
+    {
+      "text": "APIs and provides security,\nrate limiting, quota, analytics,",
+      "start": 87.94,
+      "duration": 5.11
+    },
+    {
+      "text": "and more.",
+      "start": 93.05,
+      "duration": 0.98
+    },
+    {
+      "text": "If you have legacy applications\nthat cannot be refactor",
+      "start": 94.03,
+      "duration": 3.27
+    },
+    {
+      "text": "and moved to the cloud,\nconsider implementing APIs.",
+      "start": 97.3,
+      "duration": 4.14
+    },
+    {
+      "text": "Each consumer can then\ninvoke these modern APIs",
+      "start": 101.44,
+      "duration": 2.91
+    },
+    {
+      "text": "to retrieve information from the\nbackend instead of implementing",
+      "start": 104.35,
+      "duration": 3.06
+    },
+    {
+      "text": "functionality to communicate\nby using outdated protocols",
+      "start": 107.41,
+      "duration": 3.45
+    },
+    {
+      "text": "and disparate interfaces.",
+      "start": 110.86,
+      "duration": 3.39
+    },
+    {
+      "text": "You can minimize your effort\nfor a user administration",
+      "start": 114.25,
+      "duration": 2.64
+    },
+    {
+      "text": "by delegating\nidentity management.",
+      "start": 116.89,
+      "duration": 2.34
+    },
+    {
+      "text": "You can delegate\nuser authentication",
+      "start": 119.23,
+      "duration": 1.62
+    },
+    {
+      "text": "to Google or other\nexternal providers",
+      "start": 120.85,
+      "duration": 2.0
+    },
+    {
+      "text": "like Facebook or GitHub.",
+      "start": 122.85,
+      "duration": 1.93
+    },
+    {
+      "text": "Identity Platform provides\na drop-in, customizable",
+      "start": 124.78,
+      "duration": 3.259
+    },
+    {
+      "text": "authentication service for\nuser sign-up and sign-in.",
+      "start": 128.039,
+      "duration": 3.511
+    },
+    {
+      "text": "In addition to\nexternal providers,",
+      "start": 131.55,
+      "duration": 2.17
+    },
+    {
+      "text": "Identity Platform supports\nother authentication methods,",
+      "start": 133.72,
+      "duration": 2.84
+    },
+    {
+      "text": "like email/password,\nSAML, OpenID Connect,",
+      "start": 136.56,
+      "duration": 3.88
+    },
+    {
+      "text": "and multi-factor authentication.",
+      "start": 140.44,
+      "duration": 2.57
+    },
+    {
+      "text": "Firebase authentication\nwith Identity Platform",
+      "start": 143.01,
+      "duration": 2.46
+    },
+    {
+      "text": "provides backend services,\neasy-to-use SDKs,",
+      "start": 145.47,
+      "duration": 3.94
+    },
+    {
+      "text": "and ready-made UI libraries to\nauthenticate users to your app.",
+      "start": 149.41,
+      "duration": 4.85
+    },
+    {
+      "text": "With federated\nidentity management,",
+      "start": 154.26,
+      "duration": 2.2
+    },
+    {
+      "text": "you do not need to\nimplement, secure, and scale",
+      "start": 156.46,
+      "duration": 2.72
+    },
+    {
+      "text": "a proprietary solution\nfor authenticating users.",
+      "start": 159.18,
+      "duration": 4.26
+    },
+    {
+      "text": "Treat your logs\nas event streams.",
+      "start": 163.44,
+      "duration": 2.26
+    },
+    {
+      "text": "Logs constitute a\ncontinuous stream",
+      "start": 165.7,
+      "duration": 2.21
+    },
+    {
+      "text": "of events that keep occurring\nas long as the application is",
+      "start": 167.91,
+      "duration": 3.57
+    },
+    {
+      "text": "running.",
+      "start": 171.48,
+      "duration": 1.05
+    },
+    {
+      "text": "Do not manage log files\nin your application.",
+      "start": 172.53,
+      "duration": 3.57
+    },
+    {
+      "text": "Instead, write to\nan event stream,",
+      "start": 176.1,
+      "duration": 2.01
+    },
+    {
+      "text": "like standard out, and let\nthe underlying infrastructure",
+      "start": 178.11,
+      "duration": 3.21
+    },
+    {
+      "text": "collate all events for\nlater analysis and storage.",
+      "start": 181.32,
+      "duration": 3.95
+    },
+    {
+      "text": "With this approach, you can\nset up logs-based metrics",
+      "start": 185.27,
+      "duration": 3.06
+    },
+    {
+      "text": "and trace requests\nacross different services",
+      "start": 188.33,
+      "duration": 3.0
+    },
+    {
+      "text": "in your application.",
+      "start": 191.33,
+      "duration": 1.8
+    },
+    {
+      "text": "Logging by writing to standard\nout works especially well",
+      "start": 193.13,
+      "duration": 2.79
+    },
+    {
+      "text": "for serverless compute\noptions, like Cloud Run.",
+      "start": 195.92,
+      "duration": 3.78
+    },
+    {
+      "text": "With Google Cloud\nObservability, you",
+      "start": 199.7,
+      "duration": 2.07
+    },
+    {
+      "text": "can set up error reporting,\nlogging and logs-based metrics,",
+      "start": 201.77,
+      "duration": 4.21
+    },
+    {
+      "text": "and monitor applications running\nin a multi-cloud environment.",
+      "start": 205.98,
+      "duration": 5.57
+    },
+    {
+      "text": "Implement a strong DevOps\nmodel with automation",
+      "start": 211.55,
+      "duration": 2.61
+    },
+    {
+      "text": "by using CI/CD pipelines.",
+      "start": 214.16,
+      "duration": 2.76
+    },
+    {
+      "text": "Automation helps you\nincrease release velocity",
+      "start": 216.92,
+      "duration": 2.43
+    },
+    {
+      "text": "and reliability.",
+      "start": 219.35,
+      "duration": 2.13
+    },
+    {
+      "text": "With a robust\nCI/CD pipeline, you",
+      "start": 221.48,
+      "duration": 2.49
+    },
+    {
+      "text": "can test and roll out\nchanges incrementally",
+      "start": 223.97,
+      "duration": 2.46
+    },
+    {
+      "text": "instead of making large\nreleases with multiple changes.",
+      "start": 226.43,
+      "duration": 4.14
+    },
+    {
+      "text": "This approach enables you to\nlower the risk of regressions,",
+      "start": 230.57,
+      "duration": 3.28
+    },
+    {
+      "text": "debug issues quickly, and\nroll back to the last stable",
+      "start": 233.85,
+      "duration": 3.35
+    },
+    {
+      "text": "build if necessary.",
+      "start": 237.2,
+      "duration": 2.52
+    },
+    {
+      "text": "CI is Continuous Integration.",
+      "start": 239.72,
+      "duration": 2.67
+    },
+    {
+      "text": "And CD is Continuous Delivery\nor Continuous Deployment.",
+      "start": 242.39,
+      "duration": 5.48
+    },
+    {
+      "text": "In a continuous\nintegration system,",
+      "start": 247.87,
+      "duration": 2.17
+    },
+    {
+      "text": "developers can make code changes\nmade in their own feature branch",
+      "start": 250.04,
+      "duration": 3.32
+    },
+    {
+      "text": "into a shared branch\nin a code repository.",
+      "start": 253.36,
+      "duration": 3.69
+    },
+    {
+      "text": "When an update is made, the\napplication build is triggered.",
+      "start": 257.05,
+      "duration": 3.219
+    },
+    {
+      "text": "And automated testing\nconfirms that the new update",
+      "start": 260.269,
+      "duration": 2.481
+    },
+    {
+      "text": "hasn't broken existing\nunit in integration tests.",
+      "start": 262.75,
+      "duration": 4.77
+    },
+    {
+      "text": "In a continuous delivery\nsystem, the code change",
+      "start": 267.52,
+      "duration": 2.73
+    },
+    {
+      "text": "validated during\ncontinuous integration",
+      "start": 270.25,
+      "duration": 2.31
+    },
+    {
+      "text": "is automatically stored\nin a code repository.",
+      "start": 272.56,
+      "duration": 3.09
+    },
+    {
+      "text": "This validated code\nbase is ready to be",
+      "start": 275.65,
+      "duration": 2.7
+    },
+    {
+      "text": "deployed to production\nby the operations team.",
+      "start": 278.35,
+      "duration": 3.81
+    },
+    {
+      "text": "Continuous deployment\ntakes this one step further",
+      "start": 282.16,
+      "duration": 3.15
+    },
+    {
+      "text": "by automatically deploying the\nvalidated changes to production.",
+      "start": 285.31,
+      "duration": 4.5
+    },
+    {
+      "text": "Only a failed test\nprevents the change",
+      "start": 289.81,
+      "duration": 2.13
+    },
+    {
+      "text": "from being deployed\nto production.",
+      "start": 291.94,
+      "duration": 2.67
+    },
+    {
+      "text": "Continuous deployment means\nthat changes and fixes are",
+      "start": 294.61,
+      "duration": 3.18
+    },
+    {
+      "text": "available in production faster,\nand automated deployments",
+      "start": 297.79,
+      "duration": 3.85
+    },
+    {
+      "text": "reduce the work of\nyour operations team.",
+      "start": 301.64,
+      "duration": 3.43
+    },
+    {
+      "text": "There is no manual process\nfor validating the release",
+      "start": 305.07,
+      "duration": 2.55
+    },
+    {
+      "text": "to production, though.",
+      "start": 307.62,
+      "duration": 1.27
+    },
+    {
+      "text": "So your application,\ntests, and CI/CD pipeline",
+      "start": 308.89,
+      "duration": 4.07
+    },
+    {
+      "text": "must be well-designed to\nprevent issues in production.",
+      "start": 312.96,
+      "duration": 3.9
+    },
+    {
+      "text": "When you create a CI/CD\npipeline in Google Cloud,",
+      "start": 316.86,
+      "duration": 3.1
+    },
+    {
+      "text": "Cloud Build can detect\nrepository commits,",
+      "start": 319.96,
+      "duration": 3.39
+    },
+    {
+      "text": "trigger a build,\nand run unit tests.",
+      "start": 323.35,
+      "duration": 3.8
+    },
+    {
+      "text": "The build system produces\ndeployment artifacts that can",
+      "start": 327.15,
+      "duration": 3.06
+    },
+    {
+      "text": "be stored in Artifact Registry.",
+      "start": 330.21,
+      "duration": 2.91
+    },
+    {
+      "text": "Cloud Deploy can automatically\ntrigger the deployment",
+      "start": 333.12,
+      "duration": 2.52
+    },
+    {
+      "text": "of builds to test environments\nor directly to production.",
+      "start": 335.64,
+      "duration": 4.47
+    },
+    {
+      "text": "You can automatically execute\nintegration, security,",
+      "start": 340.11,
+      "duration": 3.46
+    },
+    {
+      "text": "and performance tests and\nthen deploy successful",
+      "start": 343.57,
+      "duration": 3.08
+    },
+    {
+      "text": "builds to your\nproduction environment.",
+      "start": 346.65,
+      "duration": 3.24
+    },
+    {
+      "text": "When rolling out builds to\nthe production environment,",
+      "start": 349.89,
+      "duration": 2.74
+    },
+    {
+      "text": "consider performing blue/green\ndeployments or canary testing.",
+      "start": 352.63,
+      "duration": 4.55
+    },
+    {
+      "text": "These types of\ndeployment strategies",
+      "start": 357.18,
+      "duration": 1.74
+    },
+    {
+      "text": "help ensure that unexpected\nissues with the new",
+      "start": 358.92,
+      "duration": 2.22
+    },
+    {
+      "text": "build do not affect most users.",
+      "start": 361.14,
+      "duration": 3.44
+    },
+    {
+      "text": "Consider using the\nstrangler pattern",
+      "start": 364.58,
+      "duration": 2.04
+    },
+    {
+      "text": "when re-architecting or\nmigrating large applications.",
+      "start": 366.62,
+      "duration": 3.57
+    },
+    {
+      "text": "In the early phases\nof migration,",
+      "start": 370.19,
+      "duration": 2.29
+    },
+    {
+      "text": "you might replace smaller\ncomponents of the legacy",
+      "start": 372.48,
+      "duration": 2.6
+    },
+    {
+      "text": "application with newer\napplication components",
+      "start": 375.08,
+      "duration": 2.91
+    },
+    {
+      "text": "or services.",
+      "start": 377.99,
+      "duration": 1.56
+    },
+    {
+      "text": "You can incrementally\nreplace more features",
+      "start": 379.55,
+      "duration": 2.28
+    },
+    {
+      "text": "of the original application\nwith new services.",
+      "start": 381.83,
+      "duration": 2.89
+    },
+    {
+      "text": "A strangler facade can receive\nrequests and direct them",
+      "start": 384.72,
+      "duration": 3.5
+    },
+    {
+      "text": "to the old application\nor new services.",
+      "start": 388.22,
+      "duration": 2.76
+    },
+    {
+      "text": "As your implementation\nevolves, the legacy application",
+      "start": 390.98,
+      "duration": 3.33
+    },
+    {
+      "text": "is strangled by the new\nservices and no longer required.",
+      "start": 394.31,
+      "duration": 3.99
+    },
+    {
+      "text": "This approach minimizes\nrisk by allowing",
+      "start": 398.3,
+      "duration": 2.52
+    },
+    {
+      "text": "you to learn from each\nservice implementation",
+      "start": 400.82,
+      "duration": 2.34
+    },
+    {
+      "text": "without affecting\nbusiness-critical operations.",
+      "start": 403.16,
+      "duration": 2.8
+    },
+    {
+      "text": "The term \"strangler\" comes\nfrom strangler vines.",
+      "start": 405.96,
+      "duration": 3.47
+    },
+    {
+      "text": "The vines seed and start\ngrowing on the upper branches",
+      "start": 409.43,
+      "duration": 2.67
+    },
+    {
+      "text": "of fig trees, gradually\nenveloping the tree.",
+      "start": 412.1,
+      "duration": 3.39
+    },
+    {
+      "text": "As you create your own\napplications in the cloud,",
+      "start": 415.49,
+      "duration": 2.47
+    },
+    {
+      "text": "always consider\nthese best practices.",
+      "start": 417.96,
+      "duration": 2.63
+    },
+    {
+      "text": "By following best practices\nof cloud development,",
+      "start": 420.59,
+      "duration": 2.74
+    },
+    {
+      "text": "you will set up your\napplications for success.",
+      "start": 423.33,
+      "duration": 3.34
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "language": "en",
+  "language_probability": 0.999619722366333,
+  "segments": [
+    {
+      "text": "In this lab, you use Datastream to replicate data from PostgreSQL to BigQuery.",
+      "start": 0.02,
+      "duration": 5.0,
+      "avg_logprob": -0.1236,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "You prepare and load a Cloud SQL for PostgreSQL instance.",
+      "start": 5.02,
+      "duration": 4.0,
+      "avg_logprob": -0.1236,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "You create Datastream connection profiles for the source and target.",
+      "start": 9.02,
+      "duration": 4.0,
+      "avg_logprob": -0.1236,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "You then create a Datastream processing stream and start replication.",
+      "start": 13.02,
+      "duration": 4.0,
+      "avg_logprob": -0.1236,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "Finally, you validate the replication in BigQuery.",
+      "start": 17.02,
+      "duration": 3.0,
+      "avg_logprob": -0.1236,
+      "no_speech_prob": 0.0007
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

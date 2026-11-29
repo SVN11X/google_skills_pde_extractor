@@ -1,0 +1,203 @@
+{
+  "language": "en",
+  "language_probability": 0.9228060841560364,
+  "segments": [
+    {
+      "text": "Hello!",
+      "start": 0.51,
+      "duration": 1.08,
+      "avg_logprob": -0.1653,
+      "no_speech_prob": 0.0201
+    },
+    {
+      "text": "My name is Israel Erraiz and I work as a strategic cloud engineer at Google.",
+      "start": 1.59,
+      "duration": 5.2,
+      "avg_logprob": -0.1653,
+      "no_speech_prob": 0.0201
+    },
+    {
+      "text": "In this video you will learn the main concepts of Apache Beam and how to apply them to write",
+      "start": 6.79,
+      "duration": 5.4,
+      "avg_logprob": -0.1653,
+      "no_speech_prob": 0.0201
+    },
+    {
+      "text": "your own data processing pipelines.",
+      "start": 12.19,
+      "duration": 3.28,
+      "avg_logprob": -0.1653,
+      "no_speech_prob": 0.0201
+    },
+    {
+      "text": "Let's start with the main concepts of Apache Beam.",
+      "start": 15.47,
+      "duration": 2.88,
+      "avg_logprob": -0.1653,
+      "no_speech_prob": 0.0201
+    },
+    {
+      "text": "The genius of Beam is that it provides abstractions that unify traditional batch programming concepts",
+      "start": 18.35,
+      "duration": 6.44,
+      "avg_logprob": -0.1653,
+      "no_speech_prob": 0.0201
+    },
+    {
+      "text": "and stream processing concepts.",
+      "start": 24.79,
+      "duration": 2.56,
+      "avg_logprob": -0.1653,
+      "no_speech_prob": 0.0201
+    },
+    {
+      "text": "batch programming and stream processing is a big innovation in data engineering. The four",
+      "start": 27.35,
+      "duration": 5.6,
+      "avg_logprob": -0.0955,
+      "no_speech_prob": 0.0172
+    },
+    {
+      "text": "main concepts are peak transforms, peak collections, pipelines, and pipeline runners.",
+      "start": 32.95,
+      "duration": 7.76,
+      "avg_logprob": -0.0955,
+      "no_speech_prob": 0.0172
+    },
+    {
+      "text": "A pipeline identifies the data to be processed and the actions to be taken on the data.",
+      "start": 42.31,
+      "duration": 6.0,
+      "avg_logprob": -0.0955,
+      "no_speech_prob": 0.0172
+    },
+    {
+      "text": "The data is held on a distributed data abstraction called a peak collection. A",
+      "start": 49.51,
+      "duration": 5.92,
+      "avg_logprob": -0.0955,
+      "no_speech_prob": 0.0172
+    },
+    {
+      "text": "A p-collection is immutable. Any change that happens in a pipeline receives one p-collection as input and creates a new p-collection as output.",
+      "start": 55.43,
+      "duration": 10.32,
+      "avg_logprob": -0.1584,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "It doesn't change the incoming p-collection.",
+      "start": 65.75,
+      "duration": 2.74,
+      "avg_logprob": -0.1584,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "The actions are contained in an abstraction called a p-transform.",
+      "start": 68.49,
+      "duration": 4.52,
+      "avg_logprob": -0.1584,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "A p-transform handles input, transformation, and output of the data.",
+      "start": 73.01,
+      "duration": 5.66,
+      "avg_logprob": -0.1584,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "The data in a p-collection is passed along a graph from one p-transform to another.",
+      "start": 78.67,
+      "duration": 6.14,
+      "avg_logprob": -0.1584,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "Pipeline runners are analogous to container hosts, such as Kubernetes Engine.",
+      "start": 84.81,
+      "duration": 4.96,
+      "avg_logprob": -0.1735,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "The identical pipeline can be run on a local computer, in a virtual machine in a data center,",
+      "start": 91.05,
+      "duration": 5.2,
+      "avg_logprob": -0.1735,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "or in a service in the cloud, such as Dataflow. The only differences are scale and access to",
+      "start": 96.89,
+      "duration": 6.88,
+      "avg_logprob": -0.1735,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "platform-specific services, for instance, Google Cloud Storage.",
+      "start": 103.77,
+      "duration": 4.08,
+      "avg_logprob": -0.1735,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "Immutable data is one of the key differences between batch programming and stream processing.",
+      "start": 107.85,
+      "duration": 7.0,
+      "avg_logprob": -0.1314,
+      "no_speech_prob": 0.0173
+    },
+    {
+      "text": "The assumption in the von Neumann architecture was that data would be operated on and changed in place.",
+      "start": 114.85,
+      "duration": 7.0,
+      "avg_logprob": -0.1314,
+      "no_speech_prob": 0.0173
+    },
+    {
+      "text": "This was very memory efficient, and this made sense when memory was expensive and scarce.",
+      "start": 121.85,
+      "duration": 7.0,
+      "avg_logprob": -0.1314,
+      "no_speech_prob": 0.0173
+    },
+    {
+      "text": "So making a copy of data was expensive.",
+      "start": 128.85,
+      "duration": 3.0,
+      "avg_logprob": -0.1314,
+      "no_speech_prob": 0.0173
+    },
+    {
+      "text": "Nowadays, in distributed systems, immutable data where each transform results in a new",
+      "start": 131.85,
+      "duration": 7.52,
+      "avg_logprob": -0.1708,
+      "no_speech_prob": 0.0148
+    },
+    {
+      "text": "copy means that there is no need to coordinate access control or sharing of the original",
+      "start": 139.37,
+      "duration": 5.62,
+      "avg_logprob": -0.1708,
+      "no_speech_prob": 0.0148
+    },
+    {
+      "text": "ingested data, so it enables or at least it simplifies distributed processing.",
+      "start": 144.99,
+      "duration": 5.22,
+      "avg_logprob": -0.1708,
+      "no_speech_prob": 0.0148
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

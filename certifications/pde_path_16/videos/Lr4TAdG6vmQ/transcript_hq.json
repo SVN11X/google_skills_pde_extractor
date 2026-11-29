@@ -1,0 +1,133 @@
+{
+  "language": "en",
+  "language_probability": 0.9996387958526611,
+  "segments": [
+    {
+      "text": "In this section, we'll review artifact building.",
+      "start": 0.66,
+      "duration": 3.0,
+      "avg_logprob": -0.1038,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "Specifically, we'll cover how we should package Apache Beam with the rest of our pipeline artifacts.",
+      "start": 3.66,
+      "duration": 6.0,
+      "avg_logprob": -0.1038,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "Apache Beam uses semantic versioning.",
+      "start": 9.66,
+      "duration": 3.0,
+      "avg_logprob": -0.1038,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "Version numbers use the form major.minor.incremental and are incremented as follows.",
+      "start": 12.66,
+      "duration": 5.0,
+      "avg_logprob": -0.1038,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "Major versions are incremented for incompatible API changes.",
+      "start": 17.66,
+      "duration": 5.0,
+      "avg_logprob": -0.1038,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "Minor versions are incremented for new functionality added in a backward incompatible manner.",
+      "start": 22.66,
+      "duration": 6.0,
+      "avg_logprob": -0.1038,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "Finally, the incremental version is incremented for forward compatible bug fixes.",
+      "start": 28.66,
+      "duration": 4.16,
+      "avg_logprob": -0.0905,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "Build artifacts necessary for your Java pipelines are available on Maven Central.",
+      "start": 34.74,
+      "duration": 4.56,
+      "avg_logprob": -0.0905,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "There are lots of packages available for Beam and you'll usually need more than just the core.",
+      "start": 39.3,
+      "duration": 4.08,
+      "avg_logprob": -0.0905,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "The build system is Maven or Gradle. Here we're showing snippets of a Maven POM.",
+      "start": 44.26,
+      "duration": 4.72,
+      "avg_logprob": -0.0905,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "It's typical that you'll need to pull in more than just the core.",
+      "start": 49.62,
+      "duration": 2.64,
+      "avg_logprob": -0.0905,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "Notice here that we're pulling in other dependencies for the Dataflow runner and",
+      "start": 53.06,
+      "duration": 3.52,
+      "avg_logprob": -0.0905,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "and for GCP IOs.",
+      "start": 56.58,
+      "duration": 2.58,
+      "avg_logprob": -0.1578,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "We recommend that you use Beam 2.26 and higher.",
+      "start": 59.16,
+      "duration": 3.48,
+      "avg_logprob": -0.1578,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "Versions from 2.26 use the Google Cloud Libraries",
+      "start": 62.64,
+      "duration": 3.42,
+      "avg_logprob": -0.1578,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "BOM to specify Google-related library versions, which",
+      "start": 66.06,
+      "duration": 3.3,
+      "avg_logprob": -0.1578,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "reduce the potential for dependency conflicts.",
+      "start": 69.36,
+      "duration": 3.18,
+      "avg_logprob": -0.1578,
+      "no_speech_prob": 0.0039
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

@@ -1,0 +1,306 @@
+{
+  "video_id": "Hd7jBA4iIFU",
+  "language": "en",
+  "segments": [
+    {
+      "text": "First, we review IAM authorization.",
+      "start": 0.16,
+      "duration": 3.61
+    },
+    {
+      "text": "IAM lets you manage access control by defining\nwho (the principal) has what access (role)",
+      "start": 3.77,
+      "duration": 6.499
+    },
+    {
+      "text": "for which resource.",
+      "start": 10.269,
+      "duration": 1.431
+    },
+    {
+      "text": "You can grant more granular access to Google\nCloud resources by using the security principle",
+      "start": 11.7,
+      "duration": 5.15
+    },
+    {
+      "text": "of least privilege, which means that you should\nonly grant access to resources that are necessary.",
+      "start": 16.85,
+      "duration": 5.64
+    },
+    {
+      "text": "You can specify who has access to your resources\nwith IAM principals.",
+      "start": 22.49,
+      "duration": 4.5
+    },
+    {
+      "text": "A Google Account represents a developer, an\nadministrator, or any other person who interacts",
+      "start": 26.99,
+      "duration": 5.479
+    },
+    {
+      "text": "with Google Cloud.",
+      "start": 32.469,
+      "duration": 1.211
+    },
+    {
+      "text": "A service account is an account for an application\nor compute workload instead of an individual",
+      "start": 33.68,
+      "duration": 5.32
+    },
+    {
+      "text": "end user.",
+      "start": 39.0,
+      "duration": 1.25
+    },
+    {
+      "text": "When you run code that's hosted on Google\nCloud, the code runs as the account you specify.",
+      "start": 40.25,
+      "duration": 5.16
+    },
+    {
+      "text": "You can create as many service accounts as\nneeded to represent the different logical",
+      "start": 45.41,
+      "duration": 4.1
+    },
+    {
+      "text": "components of your application.",
+      "start": 49.51,
+      "duration": 1.92
+    },
+    {
+      "text": "A Google group is a named collection of Google\nAccounts and service accounts.",
+      "start": 51.43,
+      "duration": 4.37
+    },
+    {
+      "text": "Every Google group has a unique email address\nthat's associated with the group.",
+      "start": 55.8,
+      "duration": 4.73
+    },
+    {
+      "text": "Google Groups are a convenient way to apply\naccess controls to a collection of users.",
+      "start": 60.53,
+      "duration": 4.86
+    },
+    {
+      "text": "You can grant and change access controls for\na whole group at once instead of one at a",
+      "start": 65.39,
+      "duration": 4.521
+    },
+    {
+      "text": "time for individual users or service accounts.",
+      "start": 69.911,
+      "duration": 3.049
+    },
+    {
+      "text": "Google Groups don't have login credentials,\nand you cannot use Google Groups to establish",
+      "start": 72.96,
+      "duration": 4.449
+    },
+    {
+      "text": "identity to make a request to access a resource.",
+      "start": 77.409,
+      "duration": 3.191
+    },
+    {
+      "text": "A Google Workspace account represents a virtual\ngroup of all Google Accounts that it contains.",
+      "start": 80.6,
+      "duration": 5.629
+    },
+    {
+      "text": "Google Workspace accounts are associated with\nyour organization's internet domain name,",
+      "start": 86.229,
+      "duration": 4.421
+    },
+    {
+      "text": "such as example.com.",
+      "start": 90.65,
+      "duration": 1.859
+    },
+    {
+      "text": "Like Google Groups, Google Workspace accounts\ncannot be used to establish identity, but",
+      "start": 92.509,
+      "duration": 4.43
+    },
+    {
+      "text": "they enable convenient permission management.",
+      "start": 96.939,
+      "duration": 2.081
+    },
+    {
+      "text": "A Cloud Identity domain is like a Google Workspace\naccount, because it represents a virtual group",
+      "start": 99.02,
+      "duration": 5.47
+    },
+    {
+      "text": "of all Google Accounts in an organization.",
+      "start": 104.49,
+      "duration": 3.07
+    },
+    {
+      "text": "However, Cloud Identity domain users don't\nhave access to Google Workspace applications",
+      "start": 107.56,
+      "duration": 4.53
+    },
+    {
+      "text": "and features.",
+      "start": 112.09,
+      "duration": 1.5
+    },
+    {
+      "text": "Like Google Workspace accounts, a Cloud Identity\ndomain cannot be used to establish identity.",
+      "start": 113.59,
+      "duration": 5.37
+    },
+    {
+      "text": "Google groups, Google Workspace accounts,\nand Cloud Identity domains are convenient",
+      "start": 118.96,
+      "duration": 4.35
+    },
+    {
+      "text": "ways to apply access policies to collection\nof users.",
+      "start": 123.31,
+      "duration": 3.75
+    },
+    {
+      "text": "You can grant access to principals for a Google\nCloud resource.",
+      "start": 127.06,
+      "duration": 3.78
+    },
+    {
+      "text": "Some examples of resources are projects, Compute\nEngine instances, Cloud Storage buckets, or",
+      "start": 130.84,
+      "duration": 6.001
+    },
+    {
+      "text": "Artifact Registry repositories.",
+      "start": 136.841,
+      "duration": 3.489
+    },
+    {
+      "text": "Permissions determine what operations are\nallowed on a resource.",
+      "start": 140.33,
+      "duration": 3.36
+    },
+    {
+      "text": "In the IAM world, permissions are represented\nin the form of ..,",
+      "start": 143.69,
+      "duration": 6.95
+    },
+    {
+      "text": "for example, pubsub.subscriptions.consume.",
+      "start": 150.64,
+      "duration": 6.459
+    },
+    {
+      "text": "You cannot assign a permission to a user directly.",
+      "start": 157.099,
+      "duration": 2.651
+    },
+    {
+      "text": "Instead, you grant the user a role.",
+      "start": 159.75,
+      "duration": 3.0
+    },
+    {
+      "text": "A role is a collection of permissions.",
+      "start": 162.75,
+      "duration": 2.379
+    },
+    {
+      "text": "When you grant a role to a user, you grant\nthem all the permissions that the role contains.",
+      "start": 165.129,
+      "duration": 4.921
+    },
+    {
+      "text": "In this example, all users in the Google group\nnamed \"staff\" are granted the InstanceAdmin",
+      "start": 170.05,
+      "duration": 5.29
+    },
+    {
+      "text": "role on project_a.",
+      "start": 175.34,
+      "duration": 2.259
+    },
+    {
+      "text": "Each user would have all permissions contained\nin the role.",
+      "start": 177.599,
+      "duration": 3.36
+    },
+    {
+      "text": "IAM supports three different types of roles.",
+      "start": 180.959,
+      "duration": 2.89
+    },
+    {
+      "text": "Basic roles are highly permissive roles with\nbroad access.",
+      "start": 183.849,
+      "duration": 3.761
+    },
+    {
+      "text": "For example, the viewer role gets read-only\naccess to all resources in a project.",
+      "start": 187.61,
+      "duration": 5.88
+    },
+    {
+      "text": "Because basic roles are so broad, they are\nusually not recommended for production environments.",
+      "start": 193.49,
+      "duration": 5.85
+    },
+    {
+      "text": "Predefined roles provide granular access to\nspecific Google Cloud resources.",
+      "start": 199.34,
+      "duration": 5.759
+    },
+    {
+      "text": "Predefined roles are created and maintained\nby Google.",
+      "start": 205.099,
+      "duration": 2.691
+    },
+    {
+      "text": "An example role is run.invoker, which lets\nthe user invoke Cloud Run services.",
+      "start": 207.79,
+      "duration": 6.99
+    },
+    {
+      "text": "Custom roles are user-defined and typically\nmaintained for specific needs.",
+      "start": 214.78,
+      "duration": 4.319
+    },
+    {
+      "text": "You should create and use custom roles when\nexisting predefined roles are too permissive",
+      "start": 219.099,
+      "duration": 4.601
+    },
+    {
+      "text": "for your use case.",
+      "start": 223.7,
+      "duration": 1.72
+    },
+    {
+      "text": "Because you have full control over the permissions\ngiven, custom roles can help enforce the principle",
+      "start": 225.42,
+      "duration": 4.86
+    },
+    {
+      "text": "of least privilege.",
+      "start": 230.28,
+      "duration": 1.599
+    },
+    {
+      "text": "The principle of least privilege says that\nyou should provide each principal exactly",
+      "start": 231.879,
+      "duration": 3.931
+    },
+    {
+      "text": "the permissions necessary for it to do its\njob.",
+      "start": 235.81,
+      "duration": 3.399
+    },
+    {
+      "text": "You can grant multiple roles to the same user.",
+      "start": 239.209,
+      "duration": 2.441
+    }
+  ]
+}

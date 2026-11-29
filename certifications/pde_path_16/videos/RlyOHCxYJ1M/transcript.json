@@ -1,0 +1,68 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "In this section, we'll explore best practices involved in handling JSON data.",
+      "start": 0.0,
+      "duration": 5.68
+    },
+    {
+      "text": "Processing JSON strings in Dataflow is a common need.",
+      "start": 5.68,
+      "duration": 3.92
+    },
+    {
+      "text": "For example, when processing clickstream information captured from web applications.",
+      "start": 9.6,
+      "duration": 5.120000000000001
+    },
+    {
+      "text": "To process JSON strings, you often need to convert them into either rows or plain old Java",
+      "start": 15.76,
+      "duration": 6.4
+    },
+    {
+      "text": "objects also known as pojos for the duration of the pipeline processing.",
+      "start": 22.16,
+      "duration": 4.48
+    },
+    {
+      "text": "The Apache Beam built-in transform JSON to row is a good solution for converting JSON strings",
+      "start": 27.36,
+      "duration": 7.600000000000001
+    },
+    {
+      "text": "to rows. If you need to convert JSON strings to a pojo using auto value, register a schema",
+      "start": 34.96,
+      "duration": 8.0
+    },
+    {
+      "text": "for the type by using the default schema annotation. Then use the convert utility class.",
+      "start": 42.96,
+      "duration": 7.439999999999998
+    },
+    {
+      "text": "So you end up with code similar to the following code snippet.",
+      "start": 51.04,
+      "duration": 4.800000000000004
+    },
+    {
+      "text": "The structure of JSON data may change frequently. Use that later pattern to handle unsuccessful",
+      "start": 56.56,
+      "duration": 6.559999999999995
+    },
+    {
+      "text": "messages resulting from unexpected structures or schemas for more details",
+      "start": 63.12,
+      "duration": 6.000000000000007
+    },
+    {
+      "text": "referred to queuing unprocessable data for further analysis.",
+      "start": 69.12,
+      "duration": 11.439999999999998
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

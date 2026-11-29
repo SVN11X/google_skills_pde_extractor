@@ -1,0 +1,203 @@
+{
+  "language": "en",
+  "language_probability": 0.9991951584815979,
+  "segments": [
+    {
+      "text": "Now, let's explore some Dataflow-specific performance optimization options.",
+      "start": 0.34,
+      "duration": 4.86,
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "Dataflow Shuffle is the base operation behind Dataflow Transforms such as GroupByKey, CoGroupByKey, and Combine.",
+      "start": 6.58,
+      "duration": 7.38,
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "The Dataflow Shuffle operation partitions and groups data by key in a scalable, efficient, and fault-tolerant manner.",
+      "start": 13.96,
+      "duration": 8.04,
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "Currently, Dataflow uses a shuffle implementation that runs entirely on worker virtual machines",
+      "start": 22.0,
+      "duration": 6.88,
+      "avg_logprob": -0.1411,
+      "no_speech_prob": 0.0052
+    },
+    {
+      "text": "and consumes worker CPU, memory, and persistent disk storage.",
+      "start": 28.88,
+      "duration": 6.1,
+      "avg_logprob": -0.1411,
+      "no_speech_prob": 0.0052
+    },
+    {
+      "text": "The service-based Dataflow shuffle feature available for batch pipelines only moves the",
+      "start": 34.98,
+      "duration": 5.08,
+      "avg_logprob": -0.1411,
+      "no_speech_prob": 0.0052
+    },
+    {
+      "text": "shuffle operation out of the worker into the Dataflow service backend.",
+      "start": 40.06,
+      "duration": 5.1,
+      "avg_logprob": -0.1411,
+      "no_speech_prob": 0.0052
+    },
+    {
+      "text": "The service-based Dataflow shuffle has the following benefits.",
+      "start": 45.16,
+      "duration": 4.32,
+      "avg_logprob": -0.1411,
+      "no_speech_prob": 0.0052
+    },
+    {
+      "text": "faster execution time of batch pipelines for majority of job types. A reduction in",
+      "start": 49.48,
+      "duration": 6.48,
+      "avg_logprob": -0.1689,
+      "no_speech_prob": 0.0091
+    },
+    {
+      "text": "consumed CPU, memory and persistent disk storage resources on the worker VMs.",
+      "start": 55.96,
+      "duration": 7.56,
+      "avg_logprob": -0.1689,
+      "no_speech_prob": 0.0091
+    },
+    {
+      "text": "It also results in better auto scaling since VMs no longer hold any shuffle data and",
+      "start": 63.52,
+      "duration": 4.96,
+      "avg_logprob": -0.1689,
+      "no_speech_prob": 0.0091
+    },
+    {
+      "text": "can therefore be scaled down earlier. It also gives better fault tolerance.",
+      "start": 68.48,
+      "duration": 6.32,
+      "avg_logprob": -0.1689,
+      "no_speech_prob": 0.0091
+    },
+    {
+      "text": "An unhealthy VM holding Dataflow Shuffle data will not cause the entire job to fail as would",
+      "start": 74.8,
+      "duration": 5.84,
+      "avg_logprob": -0.1363,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "happen if not using the feature.",
+      "start": 80.64,
+      "duration": 3.62,
+      "avg_logprob": -0.1363,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "Dataflow Shuffle and the Streaming Engine feature offloads the Windows state storage",
+      "start": 84.26,
+      "duration": 4.08,
+      "avg_logprob": -0.1363,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "operation from persistent disks attached to workers to a backend service.",
+      "start": 88.34,
+      "duration": 4.68,
+      "avg_logprob": -0.1363,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "It also implements an efficient shuffle for streaming cases.",
+      "start": 93.02,
+      "duration": 4.16,
+      "avg_logprob": -0.1363,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "The Dataflow Shuffle service is applicable to batch pipelines while the Streaming Engine",
+      "start": 97.18,
+      "duration": 4.76,
+      "avg_logprob": -0.1363,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "service is built for streaming pipelines.",
+      "start": 101.94,
+      "duration": 3.54,
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "No code changes are required to get the benefit of these features.",
+      "start": 105.48,
+      "duration": 4.76,
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "Worker nodes continue running your user code that implement data transforms and transparently",
+      "start": 110.24,
+      "duration": 6.18,
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "communicate with the streaming or shuffle engine to store the pipeline state.",
+      "start": 116.42,
+      "duration": 5.4,
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "Many scalability and auto scaling issues can be resolved by enabling shuffle and streaming",
+      "start": 121.82,
+      "duration": 5.14,
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "engine for your batch and streaming pipelines respectively.",
+      "start": 126.96,
+      "duration": 4.38,
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.0027
+    },
+    {
+      "text": "This is the end of this NERD module.",
+      "start": 131.94,
+      "duration": 3.0,
+      "avg_logprob": -0.2085,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "You should now be able to understand performance considerations for pipelines",
+      "start": 134.94,
+      "duration": 5.0,
+      "avg_logprob": -0.2085,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "and consider how the shape of your data can affect pipeline performance.",
+      "start": 139.94,
+      "duration": 5.0,
+      "avg_logprob": -0.2085,
+      "no_speech_prob": 0.0025
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

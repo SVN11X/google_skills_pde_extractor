@@ -1,0 +1,41 @@
+[0.1s] The last security feature we look at is CMEK.
+[3.5s] CMEK stands for Customer Managed Encryption Key.
+[7.5s] During a Dataflow jobs lifecycle,
+[10.1s] different storage locations are used to store data.
+[13.6s] When a Dataflow job is created,
+[15.6s] a cloud storage bucket is used to store binary files containing pipeline code.
+[21.1s] A cloud storage bucket is also used to temporarily store, export, or import data.
+[27.6s] While the job is running, persistent disks attached to Dataflow workers
+[31.6s] are used for persistent disk-based shuffle and streaming state storage.
+[37.5s] If a batch job is using Dataflow shuffle,
+[41.0s] the backend stores the batch pipeline state during execution.
+[45.5s] If a job is using Dataflow streaming engine,
+[48.5s] the backend stores the streaming pipeline state during execution.
+[53.0s] By default, when data is stored in any of these locations,
+[57.0s] a Google-managed key is used to encrypt the data.
+[60.5s] CMEK allows you to encrypt data at rest
+[63.5s] using one of your symmetric keys stored in Google Cloud Key Management System.
+[69.5s] This means that you can use CMEK in any of the data storage locations mentioned.
+[74.5s] When your pipeline starts and the data is loaded into the worker memory,
+[79.5s] data keys used in key-based operations,
+[82.5s] such as windowing, grouping, and joining,
+[86.0s] will be decrypted using your CMEK keys.
+[89.0s] For an additional layer of security, you can hash or transform the key.
+[94.0s] Job metadata is encrypted with Google encryption.
+[98.0s] Job metadata includes the following.
+[101.0s] User-supplied data such as job names, job parameter values, and pipeline graphs.
+[107.0s] And system-generated data such as job IDs and IP addresses of workers.
+[113.0s] Using CMEK requires both the Dataflow service account
+[117.0s] and the Controller Agent service account
+[119.5s] to have the Cloud KMS Crypto Key Encryptor Decryptor role.
+[125.0s] To use CMEK, two flags need to be specified.
+[129.1s] First, specify the Cloud Storage path for Dataflow to stage temporary files
+[134.6s] created during the execution of the pipeline using the temp location flag.
+[139.6s] Second, specify the location of the key in Google's Key Management service
+[145.1s] using the Dataflow KMS key flag.
+[148.6s] When you launch a job that uses CMEK,
+[151.1s] the region for your key and the regional endpoint for your Dataflow job must be the same.
+[157.1s] Global or multi-regional keys will not work.
+[161.1s] The bucket selected to temporarily store data must also be in the same region as the key.
+[167.6s] If you override the pipeline's worker region or zone to a different region
+[172.6s] than the region associated with your keys, regional keys will not work.

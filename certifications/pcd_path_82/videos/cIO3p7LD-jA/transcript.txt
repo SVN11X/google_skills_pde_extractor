@@ -1,0 +1,105 @@
+[0.0s] Cloud Logging is one of the tools that can be most valuable for app developers.
+[4.0s] Logs and metrics will help you understand how your application is working.
+[8.0s] A robust system of logging is crucial for developer productivity
+[12.0s] and to help you understand the state of your application.
+[16.0s] Cloud Logging is a real-time log management system with
+[20.0s] storage, search, analysis, and monitoring support.
+[24.0s] Cloud Logging automatically collects logs from Google Cloud resources.
+[28.0s] you can also collect logs from your applications logging is an important tool for developers
+[34.3s] logs can help you troubleshoot your application using the logs explorer you can view individual
+[39.9s] log entries and find related log entries logging details about the flow of calls within your
+[45.5s] application helps you understand how your application is working or why it's not working
+[50.3s] as intended logs can also be used to analyze application performance for example you can
+[57.0s] use the log analytics interface to perform aggregate operations on your logs. With this
+[62.6s] interface you use SQL to query your log data and help you understand performance. You can configure
+[69.0s] cloud logging to notify you when certain kinds of events occur in your logs. You can create a log
+[74.2s] based alert to send a notification when a particular pattern appears in a log entry.
+[79.5s] Alternatively you might want to monitor trends or the occurrence of events over time.
+[84.1s] time. For these situations, you can create a log-based metric.
+[89.7s] Log-based metrics are suitable whenever you want to count the occurrences of a message
+[93.5s] and be notified when the number of occurrences crosses a threshold.
+[98.4s] Metrics can also be used to observe trends in your data and receive a notification if
+[102.8s] the values change in an unacceptable way.
+[106.4s] You can install the Ops Agent on Compute Engine instances to stream logs and metrics from
+[111.2s] third-party applications into cloud logging. The OpsAgent uses FluentBit for high-throughput logging
+[117.1s] and the OpenTelemetry Collector for metrics. OpsAgent automatically collects logs from
+[123.0s] standard system log locations, like //var, //log, //syslog. File-based logs can also be configured
+[129.9s] with customizable paths and refresh interval. OpsAgent also supports flexible processing of
+[136.2s] log data. You can configure OpsAgent to parse text logs into structured logs, modify log entries by
+[143.2s] removing, renaming, or setting fields, or exclude logs based on labels and regular expressions.
+[150.0s] OpsAgent also supports collection of standard system metrics without any configuration.
+[155.5s] Collected system metrics include CPU, disk, memory, network, and processes. Curated third-party
+[163.4s] application metrics can also be collected. Apache Tomcat, Apache Web Server, and Nginx
+[169.1s] are examples of third-party applications that are supported by OpsAgent.
+[174.3s] Cloud logging is pre-configured in other compute environments.
+[178.6s] Cloud Run services and functions have built-in support for logging.
+[182.8s] Logs written by applications are automatically sent to cloud logging.
+[187.7s] You can also enable logging on Google Kubernetes Engine by enabling the observability for GKE
+[193.3s] integration for your cluster. Kubernetes logs are not stored permanently within GKE.
+[199.3s] For example, GKE container logs are removed when their host pod is removed.
+[205.0s] System logs are periodically removed to free up space for new logs, and cluster events are
+[210.5s] removed after one hour. Sending logs to cloud logging ensures that log entries are kept as
+[216.2s] long as you deem necessary. For Cloud Run services and functions, you can simply write to standard
+[223.1s] out in standard error, and the logs will be automatically delivered to cloud logging.
+[229.0s] Text strings are put into the text payload field of the log entry.
+[233.7s] Other fields like the time the log was received, the resource that produced the log entry,
+[238.7s] and the log name will also be logged with the text message.
+[243.0s] It's recommended to use structured logs instead of text logs.
+[247.5s] Text logs do not have a log level, so it can be hard to find the really important content
+[252.2s] inside the text logs.
+[254.7s] Fields within a structured log data can be searched using queries, which makes log analysis
+[259.7s] much easier.
+[261.9s] For a structured log entry, you log a single line of serialized JSON, which is placed in
+[266.8s] the JSON payload field of the log entry.
+[270.5s] When you use structured JSON data, some special fields are stripped from the JSON payload
+[275.1s] and written to the corresponding field in the generator log entry.
+[279.8s] For example, you can set the log level by specifying a severity field.
+[285.1s] The message property will be used as the main display text of the log when it's provided.
+[290.8s] In this example, the first line would create a text log entry.
+[295.0s] The rest of the code shows an example of how to create a structured log entry.
+[299.8s] The structured entry uses special fields to create labels, the log severity, and a component
+[305.3s] field within the log entry.
+[308.8s] Another tool you might want to consider for logging and alerting is Prometheus.
+[313.4s] Prometheus is an open-source systems monitoring and alerting toolkit.
+[318.2s] It can monitor services running on VMs and Kubernetes.
+[321.8s] It's a very popular solution for monitoring Kubernetes workloads and clusters,
+[325.7s] and alerting when the workloads and clusters are not healthy.
+[328.9s] Prometheus collects and stores metrics as time series data.
+[332.9s] This time series data can help you see trends in your application metrics.
+[337.5s] Prometheus also provides a powerful query language,
+[340.3s] PromQL, which can be used to create dashboards and alerts
+[344.0s] from your metrics.
+[345.6s] Prometheus provides many benefits,
+[347.7s] but it can be difficult to manage and scale
+[349.7s] Prometheus infrastructure.
+[351.7s] One solution to this problem is to use Google Cloud Managed
+[354.7s] Service for Prometheus.
+[356.8s] Google Cloud Managed Service for Prometheus
+[358.9s] is a fully managed Prometheus solution
+[361.2s] that removes the burden of manually managing
+[363.3s] and operating Prometheus at scale.
+[366.1s] The solution is also multi-cloud and cross-project.
+[369.6s] All of your applications,
+[370.9s] whether running in Google Cloud, other clouds,
+[373.8s] or on-premises, can be managed in a single pane of glass
+[377.6s] using cloud monitoring.
+[379.6s] There are many data collectors available.
+[382.1s] Managed collectors are recommended
+[383.5s] for all Kubernetes environments, including GKE.
+[387.3s] For managed collectors,
+[388.7s] operation of Prometheus is fully handled
+[390.8s] by the Kubernetes operator.
+[393.2s] Self-deployed collectors are drop-in replacements
+[395.5s] for the normal Prometheus binary.
+[398.2s] OpenTelemetry collectors and OpsAgent
+[400.9s] can also both collect metrics
+[402.5s] that can be used with Prometheus.
+[405.7s] Managed Service for Prometheus supports any query UI
+[409.0s] that can call the PromQL query API,
+[411.7s] including Cloud Monitoring and Grafana.
+[414.9s] Over 1500 free metrics available in Cloud Monitoring
+[417.9s] can also be queried,
+[419.5s] even without sending data to Managed Service for Prometheus.
+[423.4s] Managed Service for Prometheus also provides
+[425.6s] a fully cloud-based alerting pipeline
+[427.9s] for your cloud monitoring and Prometheus metrics.

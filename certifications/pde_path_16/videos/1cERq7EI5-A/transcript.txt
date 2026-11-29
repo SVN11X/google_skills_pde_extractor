@@ -1,0 +1,15 @@
+[0.2s] Now let's talk about the error reporting page.
+[3.2s] In the last module, we showed the different types of tabs available in the locks pane.
+[7.2s] One of them was the diagnostic tab, which shows you a list of frequently occurring errors for your job.
+[13.2s] Pressing on the error takes you to the error reporting page.
+[16.2s] Error reporting aggregates and displays errors produced in your running cloud services.
+[21.2s] For Dataflow, error reporting shows you your most frequent or new errors that occur across all the Dataflow pipelines in your project.
+[29.2s] You can see how many times the error occurred across a specific time frame
+[33.2s] by pressing on the different time ranges on the top right.
+[36.2s] You can view the jobs where the error occurred.
+[39.2s] We can see the error occurred in a couple of Dataflow jobs that I ran.
+[43.2s] If we scroll down, we can see the full stack trace for the error.
+[48.2s] If your company has an issue tracker, you can link this error reporting page to it by pasting your issue tracker link here.
+[55.2s] Once you've seen an error and have it handled, you can change its status from open to either acknowledged, resolved, or muted.
+[64.2s] This is the end of this module.
+[66.2s] You should now be able to use the Dataflow logs and diagnostic widgets to troubleshoot pipeline issues.

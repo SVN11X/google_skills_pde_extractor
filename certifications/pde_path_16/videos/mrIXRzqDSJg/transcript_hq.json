@@ -1,0 +1,161 @@
+{
+  "language": "en",
+  "language_probability": 0.9997848868370056,
+  "segments": [
+    {
+      "text": "Splittable do functions, or doFunds, enhance the sources and generic do function capabilities.",
+      "start": 0.18,
+      "duration": 6.54,
+      "avg_logprob": -0.164,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "Sources, going forward, will be able to utilize splittable do functions for both streaming and batch.",
+      "start": 7.88,
+      "duration": 6.16,
+      "avg_logprob": -0.164,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "This brings Beam's unified batch and streaming programming model closer to fruition.",
+      "start": 14.88,
+      "duration": 4.92,
+      "avg_logprob": -0.164,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "Splittable do functions are a generalization of a do function that gives it core capabilities of a source,",
+      "start": 20.84,
+      "duration": 6.5,
+      "avg_logprob": -0.164,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "splitability, and the ability to report back the metrics that you learned about earlier in this",
+      "start": 27.34,
+      "duration": 6.38,
+      "avg_logprob": -0.1025,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "module, such as progress. Progress and other metrics then allow you to know how far along",
+      "start": 33.72,
+      "duration": 5.88,
+      "avg_logprob": -0.1025,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "a bundle is and how far it has to go. This enables the ability for the work to be split into multiple",
+      "start": 39.6,
+      "duration": 6.54,
+      "avg_logprob": -0.1025,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "bundles. The splittable do functions also keep the syntax, flexibility, modularity, and ease",
+      "start": 46.14,
+      "duration": 7.98,
+      "avg_logprob": -0.1025,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "of coding from the do function syntax.",
+      "start": 54.12,
+      "duration": 3.82,
+      "avg_logprob": -0.1033,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "When you read a file, the splittable do function allows you to set the restrictions, such as",
+      "start": 57.94,
+      "duration": 4.78,
+      "avg_logprob": -0.1033,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "a sequence of blocks, on where the files are read to.",
+      "start": 62.72,
+      "duration": 4.9,
+      "avg_logprob": -0.1033,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "Splittable do functions allow you to build custom sources with ease.",
+      "start": 67.62,
+      "duration": 3.96,
+      "avg_logprob": -0.1033,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "The function is a do function with additional parameters, such as restriction tracker, as",
+      "start": 71.58,
+      "duration": 5.32,
+      "avg_logprob": -0.1033,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "shown in this Java example.",
+      "start": 76.9,
+      "duration": 2.46,
+      "avg_logprob": -0.1033,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "You need to define an initial restriction that will create a restriction describing",
+      "start": 79.36,
+      "duration": 4.52,
+      "avg_logprob": -0.1033,
+      "no_speech_prob": 0.0087
+    },
+    {
+      "text": "complete unit of work. This is shown with the function defInitialRestriction in this",
+      "start": 83.88,
+      "duration": 6.32,
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "Python example.",
+      "start": 90.2,
+      "duration": 2.14,
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "One way to accelerate your development of a dataflow pipeline is to refer to the open",
+      "start": 92.34,
+      "duration": 4.74,
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "source code as a basis for your code. There are many examples in Python and in Java in",
+      "start": 97.08,
+      "duration": 6.66,
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "the links provided.",
+      "start": 103.74,
+      "duration": 1.88,
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "Thanks for listening!",
+      "start": 105.62,
+      "duration": 0.8,
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.0019
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

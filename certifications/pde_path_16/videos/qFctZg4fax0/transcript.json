@@ -1,0 +1,63 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "The next section covers error handling. In this section, we'll explore best practices to handle",
+      "start": 0.0,
+      "duration": 6.24
+    },
+    {
+      "text": "errors and exceptions in a Dataflow pipeline. How should I handle errors and exceptions",
+      "start": 6.24,
+      "duration": 5.84
+    },
+    {
+      "text": "in my Dataflow pipeline? As you might already know, errors and exceptions are part of any",
+      "start": 12.08,
+      "duration": 5.6800000000000015
+    },
+    {
+      "text": "data processing pipeline. To write a performant fault tolerant pipeline, it is important to",
+      "start": 17.76,
+      "duration": 6.559999999999999
+    },
+    {
+      "text": "handle them appropriately. Always wrap the user code in dofun functions with a try",
+      "start": 24.32,
+      "duration": 6.039999999999999
+    },
+    {
+      "text": "catch block. Handle the different exceptions according to their severity. In the",
+      "start": 30.36,
+      "duration": 5.68
+    },
+    {
+      "text": "exception block, rather than just log the issue, send the raw data out as side",
+      "start": 36.04,
+      "duration": 6.520000000000003
+    },
+    {
+      "text": "output into a storage medium such as BigQuery or Quicktable using a string",
+      "start": 42.56,
+      "duration": 5.759999999999998
+    },
+    {
+      "text": "column to store the raw unprocessed data. You can use double tags to write output to",
+      "start": 48.32,
+      "duration": 7.119999999999997
+    },
+    {
+      "text": "multiple syncs. In case of error news records, you can use double tags to send",
+      "start": 55.44,
+      "duration": 5.560000000000002
+    },
+    {
+      "text": "data to a dead-letter queue.",
+      "start": 61.0,
+      "duration": 4.079999999999998
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

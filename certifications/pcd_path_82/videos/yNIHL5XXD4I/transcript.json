@@ -1,0 +1,539 @@
+{
+  "language": "en",
+  "language_probability": 0.99958735704422,
+  "segments": [
+    {
+      "text": "Let's review the process to build and deploy Cloud Run functions from source",
+      "start": 0.53,
+      "duration": 4.26,
+      "avg_logprob": -0.1257,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "code. The deployment process takes your function source code and configuration",
+      "start": 4.79,
+      "duration": 5.3,
+      "avg_logprob": -0.1257,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "settings and builds a runnable image. Cloud Run Functions automatically",
+      "start": 10.09,
+      "duration": 4.84,
+      "avg_logprob": -0.1257,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "manages the image in order to handle requests to your function. A user",
+      "start": 14.93,
+      "duration": 4.74,
+      "avg_logprob": -0.1257,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "deploying Cloud Run Functions must have the Cloud Functions developer IAM role",
+      "start": 19.67,
+      "duration": 4.9,
+      "avg_logprob": -0.1257,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "or a role that includes the same permissions. To deploy Cloud Run Functions",
+      "start": 24.57,
+      "duration": 5.36,
+      "avg_logprob": -0.1257,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "a user must also be assigned the service account user IAM role on the cloud run",
+      "start": 29.93,
+      "duration": 5.82,
+      "avg_logprob": -0.168,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "functions runtime service account. You can deploy a function from the Google",
+      "start": 35.75,
+      "duration": 4.84,
+      "avg_logprob": -0.168,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "Cloud console using cloud build using cloud code or with the gcloud CLI. To",
+      "start": 40.59,
+      "duration": 6.86,
+      "avg_logprob": -0.168,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "deploy cloud run functions specify the gen2 flag. The region flag specifies the",
+      "start": 47.45,
+      "duration": 5.26,
+      "avg_logprob": -0.168,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "region in which to deploy your function. The runtime flag specifies the language",
+      "start": 52.71,
+      "duration": 4.52,
+      "avg_logprob": -0.168,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "runtime of your function. The source flag specifies the location of your function",
+      "start": 57.23,
+      "duration": 4.38,
+      "avg_logprob": -0.0986,
+      "no_speech_prob": 0.0113
+    },
+    {
+      "text": "source code. The function can be located on your local machine, in cloud storage,",
+      "start": 61.61,
+      "duration": 5.1,
+      "avg_logprob": -0.0986,
+      "no_speech_prob": 0.0113
+    },
+    {
+      "text": "or in a source repository. Specify a function or class name in your source",
+      "start": 66.71,
+      "duration": 4.74,
+      "avg_logprob": -0.0986,
+      "no_speech_prob": 0.0113
+    },
+    {
+      "text": "code as the entry point of your cloud function with the entry point flag. The",
+      "start": 71.45,
+      "duration": 5.1,
+      "avg_logprob": -0.0986,
+      "no_speech_prob": 0.0113
+    },
+    {
+      "text": "function or class code is executed when your function runs. Cloud code is a tool",
+      "start": 76.55,
+      "duration": 5.3,
+      "avg_logprob": -0.0986,
+      "no_speech_prob": 0.0113
+    },
+    {
+      "text": "that simplifies the development and deployment of cloud run functions. It",
+      "start": 81.85,
+      "duration": 4.76,
+      "avg_logprob": -0.0986,
+      "no_speech_prob": 0.0113
+    },
+    {
+      "text": "It allows you to create, deploy, and invoke functions directly within your IDE, making",
+      "start": 86.61,
+      "duration": 5.24,
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "the process more efficient.",
+      "start": 91.85,
+      "duration": 2.14,
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "To specify the type of trigger and related configuration for your function, provide trigger",
+      "start": 93.99,
+      "duration": 4.52,
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "flags.",
+      "start": 98.51,
+      "duration": 1.32,
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "Refer to the Gcloud Functions Deploy Command documentation for more details.",
+      "start": 99.83,
+      "duration": 5.08,
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "You can specify the location of your function's source code for deployment with the source",
+      "start": 104.91,
+      "duration": 3.74,
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "flag.",
+      "start": 108.65,
+      "duration": 1.1,
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "You can deploy your function from a local machine.",
+      "start": 109.75,
+      "duration": 2.98,
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "The value of the source flag is a local file system path to the root directory of the function",
+      "start": 112.73,
+      "duration": 4.74,
+      "avg_logprob": -0.1227,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "source code.",
+      "start": 117.47,
+      "duration": 1.38,
+      "avg_logprob": -0.1227,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "Optionally, use the stage bucket flag to specify a cloud storage bucket to upload your source",
+      "start": 118.85,
+      "duration": 5.62,
+      "avg_logprob": -0.1227,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "code to as part of deployment.",
+      "start": 124.47,
+      "duration": 2.7,
+      "avg_logprob": -0.1227,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "You can exclude unnecessary files with the .gcloudignore file.",
+      "start": 127.17,
+      "duration": 5.38,
+      "avg_logprob": -0.1227,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "Cloud Storage The value of the source flag is the cloud",
+      "start": 132.55,
+      "duration": 3.3,
+      "avg_logprob": -0.1227,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "storage path to the bucket that contains the function source code, packaged as a zip file.",
+      "start": 135.85,
+      "duration": 6.08,
+      "avg_logprob": -0.1227,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "The function's source files must be located at the root of the zip file.",
+      "start": 141.93,
+      "duration": 4.28,
+      "avg_logprob": -0.1345,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "In Cloud Run Functions' first generation, the account performing the deployment needs",
+      "start": 146.21,
+      "duration": 4.34,
+      "avg_logprob": -0.1345,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "permission to read from the bucket.",
+      "start": 150.55,
+      "duration": 2.44,
+      "avg_logprob": -0.1345,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "In Cloud Run Functions, the Cloud Run Functions service agent needs permission to read from",
+      "start": 152.99,
+      "duration": 4.72,
+      "avg_logprob": -0.1345,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "the bucket.",
+      "start": 157.71,
+      "duration": 2.0,
+      "avg_logprob": -0.1345,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "Source Repository The value of the source flag is a source",
+      "start": 159.71,
+      "duration": 3.42,
+      "avg_logprob": -0.1345,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "repository reference to the location of your function's source code.",
+      "start": 163.13,
+      "duration": 4.5,
+      "avg_logprob": -0.1345,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "You can deploy a function source code from a revision in your repository by specifying",
+      "start": 167.63,
+      "duration": 4.3,
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.0053
+    },
+    {
+      "text": "a revision-slash-revision name in the source repository path.",
+      "start": 171.93,
+      "duration": 4.44,
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.0053
+    },
+    {
+      "text": "To specify the location of the source code other than the repository root, append the",
+      "start": 176.37,
+      "duration": 4.18,
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.0053
+    },
+    {
+      "text": "path-slash-source-underscore-directory-underscore-path to the source repository path.",
+      "start": 180.55,
+      "duration": 6.4,
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.0053
+    },
+    {
+      "text": "The Cloud Run function service agent must have the source repository reader role-slash-source-dot-reader",
+      "start": 186.95,
+      "duration": 6.74,
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.0053
+    },
+    {
+      "text": "IAM role on the repository.",
+      "start": 193.69,
+      "duration": 2.78,
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.0053
+    },
+    {
+      "text": "from cloud source repositories also enables you to deploy code hosted in a",
+      "start": 196.47,
+      "duration": 4.2,
+      "avg_logprob": -0.1092,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "GitHub or Bitbucket repository. You can also write and deploy a function",
+      "start": 200.67,
+      "duration": 5.18,
+      "avg_logprob": -0.1092,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "directly from the Google Cloud Console using the provided inline editor. The",
+      "start": 205.85,
+      "duration": 4.94,
+      "avg_logprob": -0.1092,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "editor contains a left pane to view and select source files and the right pane",
+      "start": 210.79,
+      "duration": 5.0,
+      "avg_logprob": -0.1092,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "to edit a source file. Let's review the build process for Cloud Run functions.",
+      "start": 215.79,
+      "duration": 5.44,
+      "avg_logprob": -0.1092,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "When you deploy a function source code to Cloud Run functions, that source is",
+      "start": 221.23,
+      "duration": 4.74,
+      "avg_logprob": -0.1092,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "stored in a Cloud Storage bucket.",
+      "start": 225.97,
+      "duration": 2.58,
+      "avg_logprob": -0.1182,
+      "no_speech_prob": 0.0243
+    },
+    {
+      "text": "Cloud Build is a service that executes builds on Google Cloud",
+      "start": 228.55,
+      "duration": 3.2,
+      "avg_logprob": -0.1182,
+      "no_speech_prob": 0.0243
+    },
+    {
+      "text": "infrastructure.",
+      "start": 231.75,
+      "duration": 1.42,
+      "avg_logprob": -0.1182,
+      "no_speech_prob": 0.0243
+    },
+    {
+      "text": "Cloud Build automatically builds your function source code",
+      "start": 233.17,
+      "duration": 2.8,
+      "avg_logprob": -0.1182,
+      "no_speech_prob": 0.0243
+    },
+    {
+      "text": "into a container image and pushes that image",
+      "start": 235.97,
+      "duration": 3.08,
+      "avg_logprob": -0.1182,
+      "no_speech_prob": 0.0243
+    },
+    {
+      "text": "to Artifact Registry.",
+      "start": 239.05,
+      "duration": 2.1,
+      "avg_logprob": -0.1182,
+      "no_speech_prob": 0.0243
+    },
+    {
+      "text": "Cloud Run Functions then accesses this image",
+      "start": 241.15,
+      "duration": 2.82,
+      "avg_logprob": -0.1182,
+      "no_speech_prob": 0.0243
+    },
+    {
+      "text": "when it needs to run the container",
+      "start": 243.97,
+      "duration": 1.48,
+      "avg_logprob": -0.1182,
+      "no_speech_prob": 0.0243
+    },
+    {
+      "text": "to execute your function.",
+      "start": 245.45,
+      "duration": 2.32,
+      "avg_logprob": -0.1182,
+      "no_speech_prob": 0.0243
+    },
+    {
+      "text": "The process of building the image is entirely automatic",
+      "start": 247.77,
+      "duration": 3.58,
+      "avg_logprob": -0.1182,
+      "no_speech_prob": 0.0243
+    },
+    {
+      "text": "and requires no direct input from you.",
+      "start": 251.35,
+      "duration": 3.12,
+      "avg_logprob": -0.1182,
+      "no_speech_prob": 0.0243
+    },
+    {
+      "text": "the Cloud Build API must be enabled for your project.",
+      "start": 254.47,
+      "duration": 3.62,
+      "avg_logprob": -0.1042,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "All the resources used in the build process",
+      "start": 258.09,
+      "duration": 2.98,
+      "avg_logprob": -0.1042,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "execute in your own user project,",
+      "start": 261.07,
+      "duration": 2.52,
+      "avg_logprob": -0.1042,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "and you have access to all the build logs",
+      "start": 263.59,
+      "duration": 2.46,
+      "avg_logprob": -0.1042,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "through Cloud Logging.",
+      "start": 266.05,
+      "duration": 2.22,
+      "avg_logprob": -0.1042,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "Cloud Run Functions uses Artifact Registry",
+      "start": 268.27,
+      "duration": 3.18,
+      "avg_logprob": -0.1042,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "to store the images built from your function's source code.",
+      "start": 271.45,
+      "duration": 3.6,
+      "avg_logprob": -0.1042,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "Artifact Registry is a service that",
+      "start": 275.05,
+      "duration": 2.28,
+      "avg_logprob": -0.1042,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "is used to store and manage software artifacts",
+      "start": 277.33,
+      "duration": 2.38,
+      "avg_logprob": -0.1042,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "in private repositories, including container images",
+      "start": 279.71,
+      "duration": 2.96,
+      "avg_logprob": -0.1042,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "and language packages.",
+      "start": 282.67,
+      "duration": 2.1,
+      "avg_logprob": -0.2268,
+      "no_speech_prob": 0.0156
+    },
+    {
+      "text": "Artifact Registry integrates with Cloud Build",
+      "start": 284.77,
+      "duration": 2.4,
+      "avg_logprob": -0.2268,
+      "no_speech_prob": 0.0156
+    },
+    {
+      "text": "to store the packages from your bills.",
+      "start": 287.17,
+      "duration": 1.94,
+      "avg_logprob": -0.2268,
+      "no_speech_prob": 0.0156
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": false,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

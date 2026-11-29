@@ -1,0 +1,161 @@
+{
+  "language": "en",
+  "language_probability": 0.9987871050834656,
+  "segments": [
+    {
+      "text": "Managing the communication between microservices in your application can be a challenging task,",
+      "start": 0.78,
+      "duration": 10.17,
+      "avg_logprob": -0.1566,
+      "no_speech_prob": 0.0322
+    },
+    {
+      "text": "especially as your application scales in size and complexity.",
+      "start": 10.95,
+      "duration": 4.34,
+      "avg_logprob": -0.1566,
+      "no_speech_prob": 0.0322
+    },
+    {
+      "text": "An event-based architecture and Google Cloud Managed Services for application integration",
+      "start": 15.29,
+      "duration": 4.76,
+      "avg_logprob": -0.1566,
+      "no_speech_prob": 0.0322
+    },
+    {
+      "text": "can help you address the complexity.",
+      "start": 20.05,
+      "duration": 3.06,
+      "avg_logprob": -0.1566,
+      "no_speech_prob": 0.0322
+    },
+    {
+      "text": "In the Service Orchestration and Choreography on Google Cloud course, learn how the orchestration",
+      "start": 23.11,
+      "duration": 5.2,
+      "avg_logprob": -0.1566,
+      "no_speech_prob": 0.0322
+    },
+    {
+      "text": "and choreography patterns can be used to coordinate service communication, and how four managed",
+      "start": 28.31,
+      "duration": 5.4,
+      "avg_logprob": -0.1566,
+      "no_speech_prob": 0.0322
+    },
+    {
+      "text": "services provided by Google Cloud can streamline the process.",
+      "start": 33.71,
+      "duration": 4.0,
+      "avg_logprob": -0.1108,
+      "no_speech_prob": 0.0575
+    },
+    {
+      "text": "Hi, my name is Mike, and I'm a Technical Curriculum Developer here",
+      "start": 37.71,
+      "duration": 4.0,
+      "avg_logprob": -0.1108,
+      "no_speech_prob": 0.0575
+    },
+    {
+      "text": "at Google Cloud. This course introduces you to the orchestration",
+      "start": 41.71,
+      "duration": 4.0,
+      "avg_logprob": -0.1108,
+      "no_speech_prob": 0.0575
+    },
+    {
+      "text": "and choreography patterns and the services in Google Cloud used to coordinate",
+      "start": 45.71,
+      "duration": 4.0,
+      "avg_logprob": -0.1108,
+      "no_speech_prob": 0.0575
+    },
+    {
+      "text": "microservices, workflows, event arc, cloud tasks,",
+      "start": 49.71,
+      "duration": 4.0,
+      "avg_logprob": -0.1108,
+      "no_speech_prob": 0.0575
+    },
+    {
+      "text": "and cloud scheduler. This content is for application developers,",
+      "start": 53.71,
+      "duration": 4.0,
+      "avg_logprob": -0.1108,
+      "no_speech_prob": 0.0575
+    },
+    {
+      "text": "architects, and cloud engineers who want to build applications",
+      "start": 57.71,
+      "duration": 4.0,
+      "avg_logprob": -0.1108,
+      "no_speech_prob": 0.0575
+    },
+    {
+      "text": "with microservices through a series of video lectures quizzes and hands-on labs you get an",
+      "start": 61.71,
+      "duration": 6.0,
+      "avg_logprob": -0.1059,
+      "no_speech_prob": 0.028
+    },
+    {
+      "text": "introduction to microservices event-driven applications and the use of service choreography",
+      "start": 67.71,
+      "duration": 5.36,
+      "avg_logprob": -0.1059,
+      "no_speech_prob": 0.028
+    },
+    {
+      "text": "and orchestration in google cloud you learn how to describe the benefits and challenges",
+      "start": 73.07,
+      "duration": 5.68,
+      "avg_logprob": -0.1059,
+      "no_speech_prob": 0.028
+    },
+    {
+      "text": "of microservices based architectures and the advantages of event-driven applications in",
+      "start": 78.75,
+      "duration": 6.72,
+      "avg_logprob": -0.1059,
+      "no_speech_prob": 0.028
+    },
+    {
+      "text": "addition you learn to identify the strengths of orchestration and choreography and use workflows",
+      "start": 85.47,
+      "duration": 6.16,
+      "avg_logprob": -0.1059,
+      "no_speech_prob": 0.028
+    },
+    {
+      "text": "Event Arc, Cloud Tasks, and Cloud Scheduler",
+      "start": 91.63,
+      "duration": 3.48,
+      "avg_logprob": -0.181,
+      "no_speech_prob": 0.053
+    },
+    {
+      "text": "to coordinate a microservices application on Google Cloud.",
+      "start": 95.11,
+      "duration": 4.02,
+      "avg_logprob": -0.181,
+      "no_speech_prob": 0.053
+    },
+    {
+      "text": "Let's get started.",
+      "start": 99.13,
+      "duration": 0.78,
+      "avg_logprob": -0.181,
+      "no_speech_prob": 0.053
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

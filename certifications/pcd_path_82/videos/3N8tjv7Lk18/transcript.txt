@@ -1,0 +1,73 @@
+[0.0s] Next, we discuss authentication in Google Cloud.
+[4.4s] IAM enables authorization for Google Cloud services,
+[7.9s] specifying what you're permitted to do.
+[10.7s] Authentication proves that you are who you say you are.
+[13.7s] You prove your identity by presenting some kind of credential.
+[17.6s] If you're an application developer on Google Cloud,
+[20.3s] you might need to use or create different types of authentication.
+[24.4s] Your application might need to authenticate to Google
+[27.0s] and allow access to Google services and resources.
+[30.7s] You might need to call apps hosted on Google Cloud Services,
+[33.4s] like Cloud Run.
+[35.3s] Usually, you want only authenticated callers
+[37.8s] to access your apps.
+[40.3s] You might also need to authenticate end users
+[42.7s] for your application.
+[45.5s] When you call a Google Cloud service,
+[47.1s] you're typically making an API call.
+[49.5s] There are three ways to authorize API calls
+[51.7s] to Google services.
+[53.3s] An API key is a string of characters
+[55.2s] that identifies the application.
+[57.6s] Using an API key associates a request with a Google Cloud
+[61.0s] project for billing and quota purposes.
+[64.3s] A compromised API key will allow full and long-lasting access
+[68.2s] to the API.
+[69.6s] So API keys are typically appropriate only
+[71.8s] for low-security, read-only APIs.
+[75.2s] Most Google APIs do not accept API keys.
+[78.7s] A user account represents a person.
+[81.5s] The account is identified by the email address of the person.
+[84.7s] The act of logging in uses the email address and a separate credential,
+[88.4s] usually a password, to create an OAuth token.
+[92.5s] The token allows limited access to the API based on the user's permissions
+[97.0s] and expires after a period of time.
+[100.0s] OAuth tokens are typically more secure than API keys.
+[103.5s] A service account represents a workload or application
+[107.2s] and is identified by its unique email address.
+[110.6s] An OAuth token for a service account provides access to the API
+[114.0s] based on the roles attached to the service account.
+[117.0s] We focus first on service account authentication.
+[120.0s] A service account acts as the identity
+[123.3s] for an application or a compute workload.
+[126.3s] The service account is used by your application
+[128.3s] to call a Google API or service
+[131.3s] so that users aren't directly involved
+[133.3s] in the authentication process.
+[135.3s] Each service account is identified
+[137.3s] by its unique email address.
+[140.3s] Service accounts enable authorization
+[143.3s] because you can assign specific IAM roles to a service account.
+[148.3s] Service accounts are authenticated by using an RSA private-public key pair.
+[154.3s] There is no password associated with a service account,
+[157.3s] so you can't use a service account to log in with the browser.
+[161.3s] You can assign specific IAM roles to a service account
+[164.3s] to provide the level of access required by the application.
+[168.3s] Unlike user accounts, service accounts do not have passwords.
+[171.3s] Instead, service accounts use RSA key pairs for authentication.
+[176.3s] The private key for a service account can be downloaded as a service account JSON file.
+[182.3s] In the early days of service accounts, downloaded service account keys were typically used whenever you needed to authenticate as an application.
+[189.3s] If you know the private key of a service account's key pair, you can use the private key to request an access token.
+[196.3s] The resulting access token can be used to interact with Google Cloud APIs on the service account's behalf.
+[203.2s] For this reason, having access to the private key is similar to knowing a user's password.
+[209.0s] Service account keys can become a security risk if not managed carefully.
+[213.5s] There are risks associated with using service account keys.
+[216.8s] The first risk is credential leakage.
+[219.8s] Consider what would happen if a developer committed a private key to a public code repository.
+[224.3s] A bad actor could use this key to gain access to resources in your environment.
+[229.3s] Another risk is privilege escalation.
+[232.3s] If a bad actor gets access to a service account key, they could use the key to escalate their own privileges.
+[238.3s] For example, the bad actor could use a service account with permission on a database to give themselves access to the database.
+[245.3s] Even after you managed to detect the danger and change the service account key, escalated privileges would remain.
+[252.3s] A third risk is identity masking. By authenticating as a service account, a bad actor might conceal their identity and actions.
+[261.3s] The best way to mitigate these risks is to avoid using downloaded service account keys and use other methods to authenticate service accounts whenever possible.

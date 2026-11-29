@@ -1,0 +1,233 @@
+{
+  "url": "https://cloud.google.com/dataflow/docs/concepts/execution-details",
+  "title": "Execution details Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "",
+  "extracted_at": "2026-11-04T13:01:57+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/pipeline-lifecycle",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/troubleshoot-batch-stragglers",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/using-monitoring-intf",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/troubleshoot-streaming-stragglers",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/troubleshooting-your-pipeline",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/monitoring-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "kind": "link",
+      "label": "Cloud Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/overview",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/pipeline-lifecycle",
+      "kind": "link",
+      "label": "fuse",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/dataflow/jobs",
+      "kind": "link",
+      "label": "Go to Jobs",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/exec-details-batch-stage-progress.png",
+      "kind": "image",
+      "label": "An example of the stage progress view for a batch job.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/troubleshoot-batch-stragglers",
+      "kind": "link",
+      "label": "stragglers",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/using-monitoring-intf",
+      "kind": "link",
+      "label": "Data freshness",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/exec-details-streaming-stage-progress.png",
+      "kind": "image",
+      "label": "The stage progress view for a streaming job, showing data freshness between 8 and 13 seconds.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/exec-details-streaming-stage-progress2.png",
+      "kind": "image",
+      "label": "The stage progress view for a streaming job, showing data freshness exceeding 4 minutes.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/monitoring/api/metrics_gcp_d_h",
+      "kind": "link",
+      "label": "Data watermark",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/troubleshoot-streaming-stragglers",
+      "kind": "link",
+      "label": "stragglers",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/exec-details-batch-stage-workflow.png",
+      "kind": "image",
+      "label": "Stage workflow view, showing the hierarchy of execution stages of a job.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/exec-details-batch-worker-progress.png",
+      "kind": "image",
+      "label": "The worker progress view. The workers have bars and sparklines that correspond to work item scheduling and CPU utilization.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/troubleshooting-your-pipeline",
+      "kind": "link",
+      "label": "troubleshooting Dataflow pipelines",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/monitoring-overview",
+      "kind": "link",
+      "label": "Dataflow's\nweb-based monitoring user interface",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/exec-details-batch-stage-progress.png",
+      "kind": "image",
+      "label": "An example of the stage progress view for a batch job.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/exec-details-streaming-stage-progress.png",
+      "kind": "image",
+      "label": "The stage progress view for a streaming job, showing data freshness between 8 and 13 seconds.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/exec-details-streaming-stage-progress2.png",
+      "kind": "image",
+      "label": "The stage progress view for a streaming job, showing data freshness exceeding 4 minutes.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/exec-details-batch-stage-workflow.png",
+      "kind": "image",
+      "label": "Stage workflow view, showing the hierarchy of execution stages of a job.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/exec-details-batch-worker-progress.png",
+      "kind": "image",
+      "label": "The worker progress view. The workers have bars and sparklines that correspond to work item scheduling and CPU utilization.",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 6449
+}

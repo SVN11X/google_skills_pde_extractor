@@ -1,0 +1,393 @@
+{
+  "url": "https://cloud.google.com/pubsub/docs/monitoring",
+  "title": "Monitor Pub/ Sub in Cloud Monitoring Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "",
+  "extracted_at": "2026-11-04T13:29:28+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/monitor-topic",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/monitor-subscription",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/metrics-autoscaling-best-practices",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/publish-receive-messages-console",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/quotas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/support",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/handling-failures",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/admin",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/replay-message",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/batch-messaging",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/push",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/filtering",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/pricing",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/smts/smts-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/dead-letter-topics",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/retry-requests",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs",
+      "kind": "link",
+      "label": "Pub/Sub",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/overview",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/monitoring/api/v3",
+      "kind": "link",
+      "label": "API Resources",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/monitor-topic",
+      "kind": "link",
+      "label": "Monitor topics",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/monitor-subscription",
+      "kind": "link",
+      "label": "Monitor subscriptions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/metrics-autoscaling-best-practices",
+      "kind": "link",
+      "label": "Best practices for using Pub/Sub metrics as a scaling signal",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/publish-receive-messages-console",
+      "kind": "link",
+      "label": "Quickstart using the Cloud console",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/monitoring",
+      "kind": "link",
+      "label": "Go to Monitoring",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/monitoring/charts/dashboards",
+      "kind": "link",
+      "label": "Manage custom dashboards",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/monitoring/docs",
+      "kind": "link",
+      "label": "Cloud Monitoring",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/monitoring/api/metrics_gcp_p_z",
+      "kind": "link",
+      "label": "topic/message_sizes",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/monitoring/api/resources",
+      "kind": "link",
+      "label": "consumer_quota",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/monitoring/promql",
+      "kind": "link",
+      "label": "PromQL",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/monitoring/promql/promql-in-monitoring",
+      "kind": "link",
+      "label": "Use the code editor for PromQL",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas?project=_&service=pubsub.googleapis.com",
+      "kind": "link",
+      "label": "IAM & Admin Quotas dashboard",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/quotas",
+      "kind": "link",
+      "label": "the number of outstanding messages",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/monitoring/alerts",
+      "kind": "link",
+      "label": "alerting policies",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/monitoring/alerts/using-quota-metrics",
+      "kind": "link",
+      "label": "Using quota metrics",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/support",
+      "kind": "link",
+      "label": "support",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/handling-failures",
+      "kind": "link",
+      "label": "dead-letter topic",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/admin",
+      "kind": "link",
+      "label": "message retention duration",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/replay-message",
+      "kind": "link",
+      "label": "Seeking",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/monitoring/metrics-explorer",
+      "kind": "link",
+      "label": "Metrics explorer",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/pubsub/images/delivery-latency.png",
+      "kind": "image",
+      "label": "Screenshot of the delivery latency metric",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/batch-messaging",
+      "kind": "link",
+      "label": "batches",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/push",
+      "kind": "link",
+      "label": "higher outstanding message limits",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/filtering",
+      "kind": "link",
+      "label": "filter",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/pricing",
+      "kind": "link",
+      "label": "Pub/Sub pricing page",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/smts/smts-overview",
+      "kind": "link",
+      "label": "SMT",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/dead-letter-topics",
+      "kind": "link",
+      "label": "forwards to a dead-letter topic",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/retry-requests",
+      "kind": "link",
+      "label": "Publishing messages",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/logging/docs/logs-based-metrics",
+      "kind": "link",
+      "label": "logs-based metric",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/monitoring/api/v3/aggregation",
+      "kind": "link",
+      "label": "count",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/monitoring/alerts/using-alerting-ui",
+      "kind": "link",
+      "label": "Managing metric-based alerting policies",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cloud.google.com/static/pubsub/images/delivery-latency.png",
+      "kind": "image",
+      "label": "Screenshot of the delivery latency metric",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 24500
+}

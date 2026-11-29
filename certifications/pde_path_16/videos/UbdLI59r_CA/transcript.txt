@@ -1,0 +1,9 @@
+[0.0s] Let's move now to see how we can apply streaming concepts like windowing in SQL
+[5.3s] We're going to see how we can implement the different types of windows for our aggregations as we stream data
+[11.6s] The first one you will remember from previous sections is the tumbling of fixed window
+[17.0s] We can see in this query how the tumbled term is included to incorporate that type of windowing
+[23.0s] Then for hoping or sliding window is
+[25.8s] The same approach can be done using the hop term in this case including two different intervals
+[32.4s] One defining the length of the window and the other when the new window begins
+[38.4s] Lastly, we can see how session windows will be implemented in SQL in this case
+[45.1s] Session will be used including the interval of time that determines when a new session window must be created

@@ -1,0 +1,547 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/write-api",
+  "title": "Introduction to the Storage Write API (g RPC) Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "",
+  "extracted_at": "2026-11-04T12:34:40+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/storage/rpc",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/access-control",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/docs/authentication",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/streaming-data-into-bigquery",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/storage/rpc/google.cloud.bigquery.storage.v1",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/write-api-streaming",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/batch-loading-data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/write-api-batch",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/write-api-best-practices",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/samples?api=bigquerystorage",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/partitioned-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/querying-partitioned-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/load-data-partitioned-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/biglake-iceberg-tables-in-bigquery",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/information-schema-write-api",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/data-manipulation-language",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/transactions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/change-data-capture",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/materialized-views-create",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/system-variables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/quotas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/write-api",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/provided-streaming",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/handling-failures",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/supported-data-types",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/storage/rpc",
+      "kind": "link",
+      "label": "BigQuery Storage Write API (gRPC)",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/access-control",
+      "kind": "link",
+      "label": "Predefined roles and permissions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/docs/authentication",
+      "kind": "link",
+      "label": "Authentication Overview",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/streaming-data-into-bigquery",
+      "kind": "link",
+      "label": "Storage Write API (REST)",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/storage/rpc/google.cloud.bigquery.storage.v1",
+      "kind": "link",
+      "label": "StorageErrorCode",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/write-api-streaming",
+      "kind": "link",
+      "label": "Stream data using the Storage Write API (gRPC)",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/batch-loading-data",
+      "kind": "link",
+      "label": "BigQuery load jobs",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/write-api-batch",
+      "kind": "link",
+      "label": "Batch load data using the Storage Write API (gRPC)",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/documentation/io/built-in/google-bigquery/",
+      "kind": "link",
+      "label": "Apache Beam BigQuery I/O connector",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/data-ingestion-decision-map.png",
+      "kind": "image",
+      "label": "image",
+      "tag": "img"
+    },
+    {
+      "url": "https://googleapis.dev/nodejs/memcache/latest/google.protobuf.DescriptorProto.html",
+      "kind": "link",
+      "label": "DescriptorProto",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/protocol-buffers/docs/overview",
+      "kind": "link",
+      "label": "Protocol Buffer Overview",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/googleapis/google-cloud-python/blob/main/packages/google-cloud-bigquery-storage/samples/snippets/sample_data.proto",
+      "kind": "link",
+      "label": "sample_data.proto",
+      "tag": "a"
+    },
+    {
+      "url": "https://arrow.apache.org/docs/index.html",
+      "kind": "link",
+      "label": "Apache Arrow",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/python/docs/reference/bigquerystorage/latest/google.cloud.bigquery_storage_v1.types.AppendRowsRequest",
+      "kind": "link",
+      "label": "AppendRowsRequest class",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/apis/design/errors",
+      "kind": "link",
+      "label": "Errors",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/write-api-best-practices",
+      "kind": "link",
+      "label": "Storage Write API (gRPC) best practices",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/samples?api=bigquerystorage",
+      "kind": "link",
+      "label": "All\nBigQuery code samples",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/protocol-buffers/docs/reference/proto2-spec",
+      "kind": "link",
+      "label": "proto2",
+      "tag": "a"
+    },
+    {
+      "url": "https://pkg.go.dev/cloud.google.com/go/bigquery/storage/managedwriter",
+      "kind": "link",
+      "label": "Go documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/googleapis/proto-plus-python",
+      "kind": "link",
+      "label": "dynamic proto message generation",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/protocol-buffers/docs/pythontutorial",
+      "kind": "link",
+      "label": "Protocol buffer basics in Python tutorial",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.npmjs.com/package/@google-cloud/bigquery-storage",
+      "kind": "link",
+      "label": "documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.rs/google-cloud-bigquery/latest/google_cloud_bigquery/client/struct.Write.html",
+      "kind": "link",
+      "label": "Rust documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/partitioned-tables",
+      "kind": "link",
+      "label": "integer-range partitioned",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/querying-partitioned-tables",
+      "kind": "link",
+      "label": "_PARTITIONTIME or _PARTITIONDATE",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/load-data-partitioned-tables",
+      "kind": "link",
+      "label": "Write data to a specific partition",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/fluentbit-bigquery-writeapi-sink/blob/main/README.md",
+      "kind": "link",
+      "label": "Fluent Bit Storage Write API (gRPC) output plugin",
+      "tag": "a"
+    },
+    {
+      "url": "https://fluentbit.io/",
+      "kind": "link",
+      "label": "Fluent Bit",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/biglake-iceberg-tables-in-bigquery",
+      "kind": "link",
+      "label": "Apache Iceberg managed tables",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/information-schema-write-api",
+      "kind": "link",
+      "label": "INFORMATION_SCHEMA.WRITE_API_TIMELINE view",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/monitoring/api/metrics_gcp_a_b",
+      "kind": "link",
+      "label": "Google Cloud metrics",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/data-manipulation-language",
+      "kind": "link",
+      "label": "Using data manipulation language",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/transactions",
+      "kind": "link",
+      "label": "multi-statement transaction",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/change-data-capture",
+      "kind": "link",
+      "label": "Change data capture max_staleness",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/materialized-views-create",
+      "kind": "link",
+      "label": "Materialized views with max_staleness",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/system-variables",
+      "kind": "link",
+      "label": "@@max_staleness_override",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/quotas",
+      "kind": "link",
+      "label": "BigQuery Storage Write API (gRPC) quotas and limits",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/quotas",
+      "kind": "link",
+      "label": "Google Cloud console Quotas page",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "kind": "link",
+      "label": "Data ingestion pricing",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/write-api",
+      "kind": "link",
+      "label": "Estimate the throughput of your network",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/provided-streaming",
+      "kind": "link",
+      "label": "recommended architecture",
+      "tag": "a"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Exponential_backoff",
+      "kind": "link",
+      "label": "truncated exponential backoff",
+      "tag": "a"
+    },
+    {
+      "url": "https://medium.com/google-cloud/google-cloud-pub-sub-reliability-user-guide-part-1-publishing-12577b9069fd",
+      "kind": "link",
+      "label": "Google Pub/Sub Reliability Guide",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/handling-failures",
+      "kind": "link",
+      "label": "dead letter queue",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/supported-data-types",
+      "kind": "link",
+      "label": "Supported protocol buffer and Arrow data types",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/data-ingestion-decision-map.png",
+      "kind": "image",
+      "label": "image",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 23811
+}

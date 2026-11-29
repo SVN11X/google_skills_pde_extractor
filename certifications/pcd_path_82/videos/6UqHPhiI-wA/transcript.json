@@ -1,0 +1,1232 @@
+{
+  "language": "en",
+  "language_probability": 0.9993915557861328,
+  "segments": [
+    {
+      "text": "Next is Google Kubernetes Engine.",
+      "start": 0.0,
+      "duration": 3.0,
+      "avg_logprob": -0.1089,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "Kubernetes is a leading open-source platform",
+      "start": 3.0,
+      "duration": 2.0,
+      "avg_logprob": -0.1089,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "for deploying, scaling, and operating containers.",
+      "start": 5.0,
+      "duration": 4.0,
+      "avg_logprob": -0.1089,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "Kubernetes, first developed at Google,",
+      "start": 9.0,
+      "duration": 3.0,
+      "avg_logprob": -0.1089,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "is now a cloud-native computing foundation project",
+      "start": 12.0,
+      "duration": 3.0,
+      "avg_logprob": -0.1089,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "with a large and active community.",
+      "start": 15.0,
+      "duration": 2.0,
+      "avg_logprob": -0.1089,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "Kubernetes provides you with a framework",
+      "start": 17.0,
+      "duration": 2.0,
+      "avg_logprob": -0.1089,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "to run distributed containerized systems",
+      "start": 19.0,
+      "duration": 3.0,
+      "avg_logprob": -0.1089,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "resiliently and at scale.",
+      "start": 22.0,
+      "duration": 2.0,
+      "avg_logprob": -0.1089,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "It manages many operational tasks,",
+      "start": 24.0,
+      "duration": 3.0,
+      "avg_logprob": -0.1089,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "such as scaling application components,",
+      "start": 27.0,
+      "duration": 2.0,
+      "avg_logprob": -0.1089,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "providing network abstractions, orchestrating failovers,",
+      "start": 29.0,
+      "duration": 4.0,
+      "avg_logprob": -0.0929,
+      "no_speech_prob": 0.0247
+    },
+    {
+      "text": "rolling out deployments, storage orchestration,",
+      "start": 33.0,
+      "duration": 3.0,
+      "avg_logprob": -0.0929,
+      "no_speech_prob": 0.0247
+    },
+    {
+      "text": "and management of secrets and configurations.",
+      "start": 36.0,
+      "duration": 3.0,
+      "avg_logprob": -0.0929,
+      "no_speech_prob": 0.0247
+    },
+    {
+      "text": "A Kubernetes cluster contains control plane and worker nodes.",
+      "start": 39.0,
+      "duration": 4.0,
+      "avg_logprob": -0.0929,
+      "no_speech_prob": 0.0247
+    },
+    {
+      "text": "The nodes in a cluster are the machines,",
+      "start": 43.0,
+      "duration": 3.0,
+      "avg_logprob": -0.0929,
+      "no_speech_prob": 0.0247
+    },
+    {
+      "text": "virtual or physical, that run your applications.",
+      "start": 46.0,
+      "duration": 4.0,
+      "avg_logprob": -0.0929,
+      "no_speech_prob": 0.0247
+    },
+    {
+      "text": "The Kubernetes control plane manages the worker nodes",
+      "start": 50.0,
+      "duration": 3.0,
+      "avg_logprob": -0.0929,
+      "no_speech_prob": 0.0247
+    },
+    {
+      "text": "and the pods in the cluster.",
+      "start": 53.0,
+      "duration": 2.0,
+      "avg_logprob": -0.0929,
+      "no_speech_prob": 0.0247
+    },
+    {
+      "text": "A pod is a group of containers that share networking",
+      "start": 55.0,
+      "duration": 3.0,
+      "avg_logprob": -0.0929,
+      "no_speech_prob": 0.0247
+    },
+    {
+      "text": "share networking and storage resources on the node.",
+      "start": 58.0,
+      "duration": 4.04,
+      "avg_logprob": -0.1152,
+      "no_speech_prob": 0.0103
+    },
+    {
+      "text": "Google Kubernetes Engine, or GKE,",
+      "start": 62.04,
+      "duration": 2.74,
+      "avg_logprob": -0.1152,
+      "no_speech_prob": 0.0103
+    },
+    {
+      "text": "is a managed Kubernetes service on Google infrastructure.",
+      "start": 64.78,
+      "duration": 3.94,
+      "avg_logprob": -0.1152,
+      "no_speech_prob": 0.0103
+    },
+    {
+      "text": "GKE helps you deploy, manage, and scale Kubernetes",
+      "start": 68.72,
+      "duration": 3.32,
+      "avg_logprob": -0.1152,
+      "no_speech_prob": 0.0103
+    },
+    {
+      "text": "environments for your containerized applications",
+      "start": 72.04,
+      "duration": 2.4,
+      "avg_logprob": -0.1152,
+      "no_speech_prob": 0.0103
+    },
+    {
+      "text": "on Google Cloud.",
+      "start": 74.44,
+      "duration": 1.92,
+      "avg_logprob": -0.1152,
+      "no_speech_prob": 0.0103
+    },
+    {
+      "text": "More specifically, GKE is a component of the Google Cloud",
+      "start": 76.36,
+      "duration": 3.54,
+      "avg_logprob": -0.1152,
+      "no_speech_prob": 0.0103
+    },
+    {
+      "text": "Compute offerings that facilitates",
+      "start": 79.9,
+      "duration": 2.1,
+      "avg_logprob": -0.1152,
+      "no_speech_prob": 0.0103
+    },
+    {
+      "text": "bringing your Kubernetes workloads into the cloud.",
+      "start": 82.0,
+      "duration": 3.68,
+      "avg_logprob": -0.1152,
+      "no_speech_prob": 0.0103
+    },
+    {
+      "text": "For an unmanaged cluster,",
+      "start": 85.68,
+      "duration": 1.48,
+      "avg_logprob": -0.0786,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "you need to manage most of the operational aspects",
+      "start": 87.16,
+      "duration": 2.48,
+      "avg_logprob": -0.0786,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "of the cluster yourself.",
+      "start": 89.64,
+      "duration": 1.8,
+      "avg_logprob": -0.0786,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "GKE handles much of this operational effort",
+      "start": 91.44,
+      "duration": 2.22,
+      "avg_logprob": -0.0786,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "for you automatically",
+      "start": 93.66,
+      "duration": 1.28,
+      "avg_logprob": -0.0786,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "by eliminating many of the infrastructure tasks",
+      "start": 94.94,
+      "duration": 2.76,
+      "avg_logprob": -0.0786,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "required to create and manage a Kubernetes cluster.",
+      "start": 97.7,
+      "duration": 3.74,
+      "avg_logprob": -0.0786,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "With GKE, Google manages most of your cluster tasks.",
+      "start": 101.44,
+      "duration": 4.42,
+      "avg_logprob": -0.0786,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "Google manages the control plane, scaling of pods,",
+      "start": 105.86,
+      "duration": 3.34,
+      "avg_logprob": -0.0786,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "node patching and upgrades,",
+      "start": 109.2,
+      "duration": 1.42,
+      "avg_logprob": -0.0786,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "and the monitoring, availability,",
+      "start": 110.62,
+      "duration": 1.74,
+      "avg_logprob": -0.0786,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "and reliability of the cluster.",
+      "start": 112.36,
+      "duration": 2.56,
+      "avg_logprob": -0.0786,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "By default, you manage the underlying nodes and node",
+      "start": 114.92,
+      "duration": 2.7,
+      "avg_logprob": -0.1074,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "pools, including provisioning, maintenance, and lifecycle",
+      "start": 117.62,
+      "duration": 3.3,
+      "avg_logprob": -0.1074,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "management.",
+      "start": 120.92,
+      "duration": 1.48,
+      "avg_logprob": -0.1074,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "You're also responsible for selecting",
+      "start": 122.4,
+      "duration": 1.58,
+      "avg_logprob": -0.1074,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "the security and networking configuration for your cluster.",
+      "start": 123.98,
+      "duration": 3.96,
+      "avg_logprob": -0.1074,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "This level of management is the standard mode for GKE.",
+      "start": 127.94,
+      "duration": 3.54,
+      "avg_logprob": -0.1074,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "GKE Autopilot is a mode of operation",
+      "start": 131.48,
+      "duration": 2.44,
+      "avg_logprob": -0.1074,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "in which the entire cluster's infrastructure",
+      "start": 133.92,
+      "duration": 2.06,
+      "avg_logprob": -0.1074,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "is managed for you, including control plane, node",
+      "start": 135.98,
+      "duration": 2.88,
+      "avg_logprob": -0.1074,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "pools, and nodes.",
+      "start": 138.86,
+      "duration": 2.46,
+      "avg_logprob": -0.1074,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "By managing the cluster infrastructure,",
+      "start": 141.32,
+      "duration": 2.16,
+      "avg_logprob": -0.1074,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "Autopilot helps reduce operational and maintenance costs while improving resource utilization.",
+      "start": 143.48,
+      "duration": 6.4,
+      "avg_logprob": -0.1207,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "Autopilot is a fully managed Kubernetes experience that lets you focus on your workloads instead of the management of the cluster's infrastructure.",
+      "start": 149.88,
+      "duration": 8.0,
+      "avg_logprob": -0.1207,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "Autopilot automatically implements GKE hardening guidelines and security and networking best practices, and blocks less safe practices.",
+      "start": 157.88,
+      "duration": 8.84,
+      "avg_logprob": -0.1207,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "GKE Standard Mode provides customers with advanced configuration flexibility over the cluster infrastructure.",
+      "start": 166.72,
+      "duration": 5.9,
+      "avg_logprob": -0.1207,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "GKE Autopilot mode lets Google provision and manage the entire cluster and underlying infrastructure.",
+      "start": 172.62,
+      "duration": 6.9,
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "You can use different modes for different clusters, depending on how much infrastructure",
+      "start": 179.52,
+      "duration": 4.04,
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "control you need.",
+      "start": 183.56,
+      "duration": 1.56,
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "GKE is fully managed, which means that you don't have to provision the underlying resources.",
+      "start": 185.12,
+      "duration": 5.1,
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "GKE uses a container-optimized operating system to run your workloads.",
+      "start": 190.22,
+      "duration": 4.78,
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "Google maintains this operating system, which is optimized to scale quickly with a minimal",
+      "start": 195.0,
+      "duration": 4.32,
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "resource footprint.",
+      "start": 199.32,
+      "duration": 1.44,
+      "avg_logprob": -0.131,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "When you use GKE, you start by directing the service to instantiate a Kubernetes cluster",
+      "start": 200.76,
+      "duration": 4.7,
+      "avg_logprob": -0.0781,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "for you.",
+      "start": 205.46,
+      "duration": 1.12,
+      "avg_logprob": -0.0781,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "The GKE auto-upgrade feature, when enabled, ensures that your clusters are always automatically",
+      "start": 206.58,
+      "duration": 5.54,
+      "avg_logprob": -0.0781,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "upgraded with the latest stable version of Kubernetes.",
+      "start": 212.12,
+      "duration": 4.44,
+      "avg_logprob": -0.0781,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "The virtual machines that host your containers in a GKE cluster are called nodes.",
+      "start": 216.56,
+      "duration": 5.9,
+      "avg_logprob": -0.0781,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "Autorepair can automatically repair unhealthy nodes for you.",
+      "start": 222.46,
+      "duration": 3.8,
+      "avg_logprob": -0.0781,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "It performs periodic health checks on each node of the cluster.",
+      "start": 226.26,
+      "duration": 3.78,
+      "avg_logprob": -0.0781,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "If a node is determined to be unhealthy and requires repair, GKE will drain the node,",
+      "start": 230.04,
+      "duration": 5.46,
+      "avg_logprob": -0.1727,
+      "no_speech_prob": 0.0048
+    },
+    {
+      "text": "thus allowing workloads to gracefully exit.",
+      "start": 235.5,
+      "duration": 2.7,
+      "avg_logprob": -0.1727,
+      "no_speech_prob": 0.0048
+    },
+    {
+      "text": "It will then recreate the node.",
+      "start": 238.2,
+      "duration": 1.72,
+      "avg_logprob": -0.1727,
+      "no_speech_prob": 0.0048
+    },
+    {
+      "text": "GKE and Kubernetes both support the scaling of workloads within a cluster.",
+      "start": 239.92,
+      "duration": 4.62,
+      "avg_logprob": -0.1727,
+      "no_speech_prob": 0.0048
+    },
+    {
+      "text": "GKE also supports scaling of the cluster itself.",
+      "start": 244.54,
+      "duration": 3.74,
+      "avg_logprob": -0.1727,
+      "no_speech_prob": 0.0048
+    },
+    {
+      "text": "GKE uses cloud monitoring and cloud logging to help you monitor and understand your application's",
+      "start": 248.28,
+      "duration": 5.86,
+      "avg_logprob": -0.1727,
+      "no_speech_prob": 0.0048
+    },
+    {
+      "text": "performance and behavior.",
+      "start": 254.14,
+      "duration": 1.9,
+      "avg_logprob": -0.1727,
+      "no_speech_prob": 0.0048
+    },
+    {
+      "text": "GKE seamlessly integrates with many parts of Google Cloud.",
+      "start": 256.04,
+      "duration": 3.84,
+      "avg_logprob": -0.1245,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "With Cloud Build, you can use private container images",
+      "start": 259.88,
+      "duration": 2.96,
+      "avg_logprob": -0.1245,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "that you've securely stored in Artifact Registry",
+      "start": 262.84,
+      "duration": 2.9,
+      "avg_logprob": -0.1245,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "to automate the deployment of your workloads.",
+      "start": 265.74,
+      "duration": 2.74,
+      "avg_logprob": -0.1245,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "Identity and Access Management lets you control access",
+      "start": 268.48,
+      "duration": 2.92,
+      "avg_logprob": -0.1245,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "by using accounts and role permissions.",
+      "start": 271.4,
+      "duration": 2.78,
+      "avg_logprob": -0.1245,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "GKE is integrated with Virtual Private Clouds, or VPCs,",
+      "start": 274.18,
+      "duration": 4.12,
+      "avg_logprob": -0.1245,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "which lets you use Google Cloud's networking features.",
+      "start": 278.3,
+      "duration": 3.3,
+      "avg_logprob": -0.1245,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "And finally, the Google Cloud Console provides insights",
+      "start": 281.6,
+      "duration": 3.14,
+      "avg_logprob": -0.1245,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "into GKE clusters and their resources,",
+      "start": 284.74,
+      "duration": 2.88,
+      "avg_logprob": -0.1052,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "thus letting you view, inspect,",
+      "start": 287.62,
+      "duration": 2.0,
+      "avg_logprob": -0.1052,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "and delete resources in those clusters.",
+      "start": 289.62,
+      "duration": 2.3,
+      "avg_logprob": -0.1052,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "GKE supports any application runtime",
+      "start": 292.88,
+      "duration": 2.32,
+      "avg_logprob": -0.1052,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "that you can package as a Docker image.",
+      "start": 295.2,
+      "duration": 2.5,
+      "avg_logprob": -0.1052,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "GKE is ideally suited for containerized applications,",
+      "start": 297.7,
+      "duration": 3.24,
+      "avg_logprob": -0.1052,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "including third-party containerized software.",
+      "start": 300.94,
+      "duration": 2.46,
+      "avg_logprob": -0.1052,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "You can run your container image on Kubernetes",
+      "start": 303.4,
+      "duration": 2.36,
+      "avg_logprob": -0.1052,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "in a hybrid or multi-cloud environment.",
+      "start": 305.76,
+      "duration": 2.7,
+      "avg_logprob": -0.1052,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "This feature is especially helpful",
+      "start": 308.46,
+      "duration": 1.88,
+      "avg_logprob": -0.1052,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "when some parts of your application run on-premises",
+      "start": 310.34,
+      "duration": 3.16,
+      "avg_logprob": -0.1052,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "and other parts run in the cloud.",
+      "start": 313.5,
+      "duration": 1.96,
+      "avg_logprob": -0.0851,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "You can use GKE to run containerized applications",
+      "start": 315.46,
+      "duration": 3.3,
+      "avg_logprob": -0.0851,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "that use network protocols other than HTTP and HTTPS.",
+      "start": 318.76,
+      "duration": 5.0,
+      "avg_logprob": -0.0851,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "Managing the infrastructure for Kubernetes environment",
+      "start": 323.96,
+      "duration": 2.4,
+      "avg_logprob": -0.0851,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "can be complex.",
+      "start": 326.36,
+      "duration": 1.8,
+      "avg_logprob": -0.0851,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "GKE simplifies many of the operational tasks",
+      "start": 328.16,
+      "duration": 2.98,
+      "avg_logprob": -0.0851,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "associated with provisioning",
+      "start": 331.14,
+      "duration": 1.48,
+      "avg_logprob": -0.0851,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "and managing the infrastructure.",
+      "start": 332.62,
+      "duration": 1.9,
+      "avg_logprob": -0.0851,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "With GKE, Google Cloud persistent disks",
+      "start": 334.52,
+      "duration": 3.04,
+      "avg_logprob": -0.0851,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "are automatically provisioned by default",
+      "start": 337.56,
+      "duration": 2.18,
+      "avg_logprob": -0.0851,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "when you create Kubernetes persistent volumes",
+      "start": 339.74,
+      "duration": 2.18,
+      "avg_logprob": -0.0851,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "to provide storage for stateful applications.",
+      "start": 341.92,
+      "duration": 3.06,
+      "avg_logprob": -0.1133,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "GKE automatically provisions Google Cloud network load",
+      "start": 344.98,
+      "duration": 2.84,
+      "avg_logprob": -0.1133,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "balancers when you deploy Kubernetes network load",
+      "start": 347.82,
+      "duration": 2.78,
+      "avg_logprob": -0.1133,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "balancer services and provisions Google Cloud HTTP and HTTPS",
+      "start": 350.6,
+      "duration": 5.3,
+      "avg_logprob": -0.1133,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "load balancing when you configure",
+      "start": 355.9,
+      "duration": 1.68,
+      "avg_logprob": -0.1133,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "Kubernetes ingress resources.",
+      "start": 357.58,
+      "duration": 2.74,
+      "avg_logprob": -0.1133,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "This auto-provisioning feature eliminates",
+      "start": 360.32,
+      "duration": 2.18,
+      "avg_logprob": -0.1133,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "the need to configure and manage these resources manually.",
+      "start": 362.5,
+      "duration": 3.66,
+      "avg_logprob": -0.1133,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "GKE has support for Google Cloud Observability,",
+      "start": 366.16,
+      "duration": 3.66,
+      "avg_logprob": -0.1133,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "which provides integration with tools for troubleshooting",
+      "start": 369.82,
+      "duration": 3.44,
+      "avg_logprob": -0.1194,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "and application and service monitoring.",
+      "start": 373.26,
+      "duration": 3.3,
+      "avg_logprob": -0.1194,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "With GKE, you can implement a robust production-ready AI ML",
+      "start": 376.56,
+      "duration": 4.22,
+      "avg_logprob": -0.1194,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "platform with all the benefits of managed Kubernetes.",
+      "start": 380.78,
+      "duration": 4.36,
+      "avg_logprob": -0.1194,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "GKE provides infrastructure orchestration",
+      "start": 385.14,
+      "duration": 2.94,
+      "avg_logprob": -0.1194,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "that supports GPUs and TPUs for training and service of AI ML",
+      "start": 388.08,
+      "duration": 4.74,
+      "avg_logprob": -0.1194,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "workloads at scale.",
+      "start": 392.82,
+      "duration": 2.72,
+      "avg_logprob": -0.1194,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "With GKE Standard Mode, you create node pools of VMs",
+      "start": 395.54,
+      "duration": 3.72,
+      "avg_logprob": -0.1194,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "with attached GPUs or TPUs, and then allocate GPU or TPU",
+      "start": 399.26,
+      "duration": 4.68,
+      "avg_logprob": -0.1059,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "resources to containerized workloads",
+      "start": 403.94,
+      "duration": 2.46,
+      "avg_logprob": -0.1059,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "running on those nodes.",
+      "start": 406.4,
+      "duration": 2.86,
+      "avg_logprob": -0.1059,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "With GKE Autopilot mode, you specify the GPU or TPU",
+      "start": 409.26,
+      "duration": 4.24,
+      "avg_logprob": -0.1059,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "resources you need for your workloads,",
+      "start": 413.5,
+      "duration": 2.56,
+      "avg_logprob": -0.1059,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "and GKE can automatically manage nodes",
+      "start": 416.06,
+      "duration": 2.48,
+      "avg_logprob": -0.1059,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "that provide those resources.",
+      "start": 418.54,
+      "duration": 3.38,
+      "avg_logprob": -0.1059,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "GKE simplifies cluster deployment and scaling.",
+      "start": 421.92,
+      "duration": 3.78,
+      "avg_logprob": -0.1059,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "You can describe the compute, memory, network,",
+      "start": 425.7,
+      "duration": 3.3,
+      "avg_logprob": -0.1059,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "and storage resources that you want",
+      "start": 429.0,
+      "duration": 1.96,
+      "avg_logprob": -0.1114,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "to make available across all the containers required",
+      "start": 430.96,
+      "duration": 2.64,
+      "avg_logprob": -0.1114,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "by your applications.",
+      "start": 433.6,
+      "duration": 2.1,
+      "avg_logprob": -0.1114,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "GKE will provision and manage the underlying Google Cloud",
+      "start": 435.7,
+      "duration": 2.96,
+      "avg_logprob": -0.1114,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "resources automatically.",
+      "start": 438.66,
+      "duration": 2.32,
+      "avg_logprob": -0.1114,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "You can either deploy fixed-size clusters or configure clusters",
+      "start": 440.98,
+      "duration": 3.6,
+      "avg_logprob": -0.1114,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "to automatically scale.",
+      "start": 444.58,
+      "duration": 2.22,
+      "avg_logprob": -0.1114,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "Autoscaling adds or removes compute instances",
+      "start": 446.8,
+      "duration": 2.9,
+      "avg_logprob": -0.1114,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "in response to changes in the resource requirements",
+      "start": 449.7,
+      "duration": 2.44,
+      "avg_logprob": -0.1114,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "of the containers that run inside the cluster.",
+      "start": 452.14,
+      "duration": 3.52,
+      "avg_logprob": -0.1114,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "You deploy and manage your containerized application",
+      "start": 455.66,
+      "duration": 2.3,
+      "avg_logprob": -0.1114,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "for GKE the same way you would for any other Kubernetes",
+      "start": 457.96,
+      "duration": 3.6,
+      "avg_logprob": -0.0828,
+      "no_speech_prob": 0.015
+    },
+    {
+      "text": "environment.",
+      "start": 461.56,
+      "duration": 1.24,
+      "avg_logprob": -0.0828,
+      "no_speech_prob": 0.015
+    },
+    {
+      "text": "You can use the kubectl command to perform",
+      "start": 462.8,
+      "duration": 2.44,
+      "avg_logprob": -0.0828,
+      "no_speech_prob": 0.015
+    },
+    {
+      "text": "most operational tasks.",
+      "start": 465.24,
+      "duration": 2.22,
+      "avg_logprob": -0.0828,
+      "no_speech_prob": 0.015
+    },
+    {
+      "text": "Although you can deploy ad hoc resources directly",
+      "start": 467.46,
+      "duration": 2.62,
+      "avg_logprob": -0.0828,
+      "no_speech_prob": 0.015
+    },
+    {
+      "text": "by using kubectl commands, the recommended best practice",
+      "start": 470.08,
+      "duration": 3.78,
+      "avg_logprob": -0.0828,
+      "no_speech_prob": 0.015
+    },
+    {
+      "text": "is to use the YAML manifest files to define configurations.",
+      "start": 473.86,
+      "duration": 4.4,
+      "avg_logprob": -0.0828,
+      "no_speech_prob": 0.015
+    },
+    {
+      "text": "These files define the properties of the containers",
+      "start": 478.26,
+      "duration": 2.26,
+      "avg_logprob": -0.0828,
+      "no_speech_prob": 0.015
+    },
+    {
+      "text": "that are used for the components in your applications.",
+      "start": 480.52,
+      "duration": 3.04,
+      "avg_logprob": -0.0828,
+      "no_speech_prob": 0.015
+    },
+    {
+      "text": "Manifest files can also define the network services, security",
+      "start": 483.56,
+      "duration": 3.0,
+      "avg_logprob": -0.0828,
+      "no_speech_prob": 0.015
+    },
+    {
+      "text": "policies, and other Kubernetes objects",
+      "start": 486.56,
+      "duration": 2.76,
+      "avg_logprob": -0.1237,
+      "no_speech_prob": 0.0216
+    },
+    {
+      "text": "that are used to deliver resilient, scalable,",
+      "start": 489.32,
+      "duration": 2.4,
+      "avg_logprob": -0.1237,
+      "no_speech_prob": 0.0216
+    },
+    {
+      "text": "containerized applications.",
+      "start": 491.72,
+      "duration": 2.94,
+      "avg_logprob": -0.1237,
+      "no_speech_prob": 0.0216
+    },
+    {
+      "text": "Applications can be deployed by using deployments,",
+      "start": 494.66,
+      "duration": 2.86,
+      "avg_logprob": -0.1237,
+      "no_speech_prob": 0.0216
+    },
+    {
+      "text": "where Kubernetes continually ensures",
+      "start": 497.52,
+      "duration": 2.18,
+      "avg_logprob": -0.1237,
+      "no_speech_prob": 0.0216
+    },
+    {
+      "text": "that a specified number of replicas for a pod or set",
+      "start": 499.7,
+      "duration": 3.0,
+      "avg_logprob": -0.1237,
+      "no_speech_prob": 0.0216
+    },
+    {
+      "text": "of pods is running.",
+      "start": 502.7,
+      "duration": 2.08,
+      "avg_logprob": -0.1237,
+      "no_speech_prob": 0.0216
+    },
+    {
+      "text": "The deployment shown here is for stateless components.",
+      "start": 504.78,
+      "duration": 3.68,
+      "avg_logprob": -0.1237,
+      "no_speech_prob": 0.0216
+    },
+    {
+      "text": "You can also use stateful sets for applications",
+      "start": 508.46,
+      "duration": 3.06,
+      "avg_logprob": -0.1237,
+      "no_speech_prob": 0.0216
+    },
+    {
+      "text": "where you need persistent storage.",
+      "start": 511.52,
+      "duration": 2.04,
+      "avg_logprob": -0.1237,
+      "no_speech_prob": 0.0216
+    },
+    {
+      "text": "You can also use the YAML manifest",
+      "start": 513.56,
+      "duration": 1.48,
+      "avg_logprob": -0.1237,
+      "no_speech_prob": 0.0216
+    },
+    {
+      "text": "to define a range of other resource types.",
+      "start": 515.04,
+      "duration": 2.9,
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.0075
+    },
+    {
+      "text": "As a part of a continuous integration",
+      "start": 519.18,
+      "duration": 1.9,
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.0075
+    },
+    {
+      "text": "and delivery CI-CD pipeline,",
+      "start": 521.08,
+      "duration": 3.14,
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.0075
+    },
+    {
+      "text": "you can generate a new Docker image for each code commit.",
+      "start": 524.22,
+      "duration": 3.1,
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.0075
+    },
+    {
+      "text": "The CI-CD pipeline can automatically deploy the image",
+      "start": 528.86,
+      "duration": 2.98,
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.0075
+    },
+    {
+      "text": "to development, test, and production environments.",
+      "start": 531.84,
+      "duration": 4.04,
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.0075
+    },
+    {
+      "text": "Cloud build, artifact registry, cloud deploy,",
+      "start": 535.88,
+      "duration": 3.4,
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.0075
+    },
+    {
+      "text": "and GKE can be used to create a strong CI-CD system.",
+      "start": 539.28,
+      "duration": 3.56,
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.0075
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": false,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

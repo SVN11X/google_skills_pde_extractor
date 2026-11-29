@@ -1,0 +1,166 @@
+[0.1s] Next is Cloud Run.
+[2.3s] Cloud Run is a fully managed compute platform
+[4.8s] that allows you to run request or event-driven stateless workloads
+[9.1s] without having to worry about servers.
+[12.2s] It abstracts away all infrastructure management,
+[15.2s] such as provisioning, configuring, and managing servers,
+[18.1s] so you can focus on writing code.
+[20.6s] It automatically scales up and down from zero,
+[23.6s] almost instantaneously, depending on traffic,
+[26.4s] so you never have to worry about scale configuration.
+[30.1s] Cloud Run also charges you only for the resources you use rounded up to the
+[34.7s] nearest hundred milliseconds so you never pay for over provision resources.
+[39.7s] Cloud Run services and functions can also use GPUs. GPU on Cloud Run is fully
+[46.5s] managed with no extra drivers or libraries needed. The GPU feature offers
+[52.6s] on-demand availability without requiring reservations. Instances of a Cloud Run
+[58.2s] service that has been configured to use GPU can scale down to zero for cost
+[63.1s] savings when not in use. You can configure one GPU per Cloud Run instance.
+[69.4s] Cloud Run services and functions with configured GPUs are well suited for
+[74.5s] running AI inference workloads with large language models. They are also
+[79.0s] appropriate for compute intensive non-AI use cases like video transcoding and 3D
+[84.5s] rendering. Many serverless platforms add constraints around support for languages
+[91.6s] and libraries or even restrict the way you code. Cloud Run enables you to write
+[96.7s] code your way by letting you easily deploy any stateless containers that
+[101.5s] listen for requests or events delivered over HTTP or gRPC. Containers offer
+[108.0s] flexibility and portability workloads. With Cloud Run you can build your
+[112.9s] applications in any language using whatever frameworks and tools you want
+[116.6s] and deploy them in seconds. You can use a single command to deploy containerized
+[122.8s] applications. After that, Cloud Run horizontally scales your container image
+[128.2s] automatically in order to handle receive requests, then scales it down when demand
+[132.4s] decreases. You only pay for the CPU, memory, and networking that are consumed
+[137.8s] during request handling.
+[140.4s] Cloud Run offers several deployment options.
+[143.2s] All deployment options result in a container image
+[145.9s] that runs on Google Cloud's fully managed and highly
+[148.5s] scalable infrastructure.
+[151.1s] The first deployment type is a container.
+[153.7s] You can supply any container that uses any base image
+[157.3s] and runs code written in the programming
+[159.6s] language of your choice, provided
+[161.8s] that the container and app it runs follow specific rules.
+[165.8s] For example, the container and app
+[167.6s] should listen for requests on a port at 0.0.0.0,
+[173.0s] and the container should use HTTP without Transport Layer
+[175.8s] Security, or TLS.
+[178.8s] TLS is terminated by Cloud Run, and requests
+[181.6s] are proxied to the container without TLS.
+[184.9s] You can directly deploy container images stored
+[187.2s] in Artifact Registry or Docker Hub.
+[191.1s] The second deployment type is source code.
+[194.4s] Cloud Run lets you build and deploy source code
+[197.1s] from a single gcloud run deploy command.
+[200.7s] When deploying source code, Cloud Build
+[203.1s] transforms the code into a container image
+[205.7s] stored in Artifact Registry.
+[208.2s] You can deploy sources that include a Docker file.
+[211.4s] If no Docker file is present in the source code directory,
+[214.7s] source code must be written in one of the languages supported
+[217.6s] by Google Cloud Buildpacks.
+[219.7s] The support languages are Python, Node.js, Go, Java,
+[224.7s] Ruby, PHP, or .NET.
+[228.3s] The deploy command uses Google Cloud Build Packs and Cloud
+[231.5s] Build to automatically build container images
+[234.5s] from your source code.
+[236.2s] If a Docker file is present in the source code directory,
+[239.5s] the uploaded source code is built using that Docker file.
+[242.9s] If no Docker file is present, the language you're using
+[245.7s] is automatically detected, dependencies of the code
+[248.8s] fetched, and a production-ready container image using a secure base image is built.
+[254.9s] The built container images are stored in Artifact Registry.
+[259.9s] Third, you can deploy single-purpose functions that trigger when events are emitted
+[264.1s] from your cloud infrastructure and services, or from supported third-party providers.
+[270.2s] For functions, you provide only the function code in one of the supported languages,
+[275.1s] and a build pack creates the container.
+[277.9s] Functions are deployed as Cloud Run services.
+[281.9s] Finally, you can use continuous source deployment
+[284.3s] from a GitHub repository
+[286.0s] to deploy a Cloud Run service or function.
+[289.7s] Cloud Build can automate builds and deployments to Cloud Run
+[293.0s] when new commits are pushed to a specific branch
+[295.3s] of a Git repository.
+[297.5s] You can deploy source code stored in the repository
+[300.2s] that includes a Dockerfile
+[301.8s] or is written in one of the programming languages
+[304.5s] supported by Google Cloud Build Packs.
+[307.2s] For other repository providers,
+[309.3s] you can use Cloud Build and Cloud Deploy
+[311.6s] to set up your own CI-CD continuous deployment
+[314.5s] to Cloud Run.
+[317.3s] The Cloud Run developer workflow
+[318.9s] is a straightforward three-step process.
+[321.6s] First, use your favorite programming language
+[324.1s] to write your application.
+[325.9s] This application should listen for web requests.
+[328.6s] Second, build and package your application
+[331.2s] into a container image.
+[333.2s] Finally, deploy the container image to Cloud Run.
+[337.1s] When you deploy your container image,
+[338.9s] you get a unique HTTPS URL.
+[342.1s] Cloud Run starts your container on demand
+[343.9s] to handle requests and dynamically adds
+[346.1s] and removes containers to ensure capacity
+[348.3s] to handle all incoming requests.
+[351.7s] When you build a container image,
+[353.4s] you have full control over how the software is built
+[356.3s] and how every file is added.
+[358.5s] Sometimes you need this control.
+[360.2s] However, building an application is difficult enough already, and sometimes you just want
+[366.6s] to turn source code into an HTTPS endpoint.
+[370.6s] You want to ensure that your container image is secure, well-configured, and built in a
+[374.8s] consistent way.
+[377.1s] With Cloud Run, you can choose either approach.
+[380.1s] You can use a container-based workflow or a source-based workflow.
+[385.0s] When you use the source-based approach, you deploy your source code instead of a container
+[389.2s] image. Cloud Run then builds your source and packages the application into a secure container
+[395.2s] image for you automatically. Cloud Run uses build packs to automatically build container images.
+[402.2s] Build packs transform your application source code into container images that can run on any cloud.
+[409.6s] Cloud Run can be used for many use cases. Cloud Run is an excellent choice for data processing
+[414.8s] applications. Because you pay for usage, not provisioned resources, you only pay
+[420.8s] when data is being processed. Cloud Run can also host small or large web
+[425.2s] applications and web APIs. Cloud Run scales up when necessary and scales down
+[430.2s] to zero when it's not in use. Jobs that must be run in response to PubSub or
+[434.8s] EventArc events are good candidates for Cloud Run. Functions deployed to Cloud
+[440.7s] Run are single-purpose and are appropriate for many use cases. You can
+[445.6s] use functions for lightweight extract transform load or ETL operations, or for processing
+[451.9s] messages that are published to a PubSub topic.
+[456.1s] Functions can also serve as a target for webhooks, which allow applications or services to make
+[460.7s] direct HTTP calls to invoke microservices.
+[465.4s] Functions are ideal for microservices that require a small piece of code to quickly process
+[470.1s] data in response to an event.
+[474.7s] Functions let you focus on code.
+[477.1s] Let's look at Node.js as an example.
+[480.2s] When you use the Node.js runtime,
+[482.6s] your function source code must be
+[484.6s] exported in a Node.js module.
+[488.3s] You do not need to upload zip files with package dependencies.
+[491.8s] You can specify any dependencies for your Node.js function
+[495.3s] in a package.json file.
+[497.8s] Cloud Run automatically installs all dependencies
+[500.8s] before running your code.
+[503.7s] You can use Cloud Client Libraries
+[505.7s] to programmatically interact with other Google Cloud
+[508.1s] services.
+[511.3s] Cloud Run jobs work differently from HTTP Cloud Run services.
+[515.8s] A Cloud Run job doesn't listen for and serve HTTP requests.
+[519.7s] There is no need to listen on a port or start a web server.
+[523.4s] Instead, the job is executed as a one-off task
+[526.7s] or as part of a workflow.
+[528.9s] You can also use Cloud Scheduler to run
+[530.6s] a job on a regular schedule.
+[532.8s] When a Cloud Run job finishes, the job exits.
+[536.6s] Each job can be composed of a single task
+[539.6s] or multiple independent tasks.
+[542.0s] Because multiple tasks within a job are independent,
+[544.9s] the task can be run in parallel.
+[547.2s] Each task execution is aware of its task index,
+[550.3s] which is provided to the task in an environment variable.
+[553.8s] In addition, tasks that fail can be automatically retried.
+[557.7s] The maximum number of parallel tasks can be specified
+[560.5s] so that you don't overwhelm backend services
+[562.6s] with too many concurrent tasks.
+[565.2s] Each task within a job runs a single container image.
+[569.1s] This container runs to completion.
+[571.4s] Like Cloud Run services, Cloud Run jobs
+[573.7s] run on a fully serverless platform.
+[576.5s] You don't need to manage any infrastructure
+[578.5s] to run your jobs.

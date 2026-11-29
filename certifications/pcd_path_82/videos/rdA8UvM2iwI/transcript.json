@@ -1,0 +1,154 @@
+{
+  "language": "en",
+  "language_probability": 0.999472439289093,
+  "segments": [
+    {
+      "text": "Congratulations on completing this course on developing applications with Cloud Run functions on Google Cloud.",
+      "start": 0.21,
+      "duration": 6.0,
+      "avg_logprob": -0.1224,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "Let's review the topics that were discussed and the skills you gained in this course.",
+      "start": 6.21,
+      "duration": 5.0,
+      "avg_logprob": -0.1224,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "By completing this course, you can now develop and test functions locally,",
+      "start": 11.21,
+      "duration": 4.0,
+      "avg_logprob": -0.1224,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "and deploy them to Cloud Run functions using the Google Cloud Console or the gcloud CLI.",
+      "start": 15.21,
+      "duration": 6.0,
+      "avg_logprob": -0.1224,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "You can use HTTP or event triggers to invoke and trigger your Cloud Run functions, based on your application requirements.",
+      "start": 21.21,
+      "duration": 8.0,
+      "avg_logprob": -0.1224,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "You have the knowledge and skills to connect Cloud Run functions with workflows, and to",
+      "start": 29.21,
+      "duration": 4.68,
+      "avg_logprob": -0.1104,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "project resources with serverless VPC access.",
+      "start": 33.89,
+      "duration": 4.08,
+      "avg_logprob": -0.1104,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "You learned how to secure access to Cloud Run functions with authentication and authorization,",
+      "start": 37.97,
+      "duration": 5.18,
+      "avg_logprob": -0.1104,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "and how to protect functions with customer-managed encryption keys.",
+      "start": 43.15,
+      "duration": 4.02,
+      "avg_logprob": -0.1104,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "You now have the skills to provide environment variable key-value pairs to Cloud Run functions",
+      "start": 47.17,
+      "duration": 4.36,
+      "avg_logprob": -0.1104,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "during deployment, and enable Cloud Run functions to access sensitive values stored as secrets",
+      "start": 51.53,
+      "duration": 6.32,
+      "avg_logprob": -0.1104,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "in Google Cloud. You also learned how to use event-driven functions to integrate Firestore",
+      "start": 57.85,
+      "duration": 5.34,
+      "avg_logprob": -0.1234,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "database events with Cloud Run functions, and how to connect Cloud Run functions to",
+      "start": 63.19,
+      "duration": 5.02,
+      "avg_logprob": -0.1234,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "memory store Google Cloud's in-memory cache service.",
+      "start": 68.21,
+      "duration": 4.54,
+      "avg_logprob": -0.1234,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "By completing this course, you have the knowledge to implement best practices when developing",
+      "start": 72.75,
+      "duration": 4.48,
+      "avg_logprob": -0.1234,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "and configuring functions for optimal performance. Now that you've completed this course on developing",
+      "start": 77.23,
+      "duration": 5.84,
+      "avg_logprob": -0.1234,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "applications with Cloud Run functions, you might consider learning about other services such as",
+      "start": 83.07,
+      "duration": 5.28,
+      "avg_logprob": -0.0839,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "Cloud Run, Google Kubernetes Engine, and about service orchestration and choreography on Google",
+      "start": 88.35,
+      "duration": 6.0,
+      "avg_logprob": -0.0839,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "Cloud. Some of these courses are part of a set of courses in the Cloud Developer Learning Path",
+      "start": 94.35,
+      "duration": 5.44,
+      "avg_logprob": -0.0839,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "that you can subscribe to and expand your knowledge and skills on Google Cloud.",
+      "start": 99.79,
+      "duration": 4.32,
+      "avg_logprob": -0.2364,
+      "no_speech_prob": 0.0154
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": false,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

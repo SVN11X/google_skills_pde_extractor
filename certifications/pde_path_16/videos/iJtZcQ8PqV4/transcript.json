@@ -1,0 +1,168 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Hey there, my name is Omar Ismail, a solutions developer at Google Cloud.",
+      "start": 0.02,
+      "duration": 5.36
+    },
+    {
+      "text": "You have launched your Apache Beam pipeline onto Dataflow and now you want to view its usage. What monitoring resources exist?",
+      "start": 5.98,
+      "duration": 8.2
+    },
+    {
+      "text": "There is a Dataflow monitoring page which you will learn to use for both batch and streaming jobs.",
+      "start": 14.38,
+      "duration": 4.799999999999999
+    },
+    {
+      "text": "Dataflow also integrates with cloud monitoring. Cloud monitoring is mostly used as a back-end to build the Dataflow UI",
+      "start": 19.54,
+      "duration": 6.359999999999999
+    },
+    {
+      "text": "and you can use it as well to build your own custom dashboards.",
+      "start": 25.9,
+      "duration": 3.4800000000000004
+    },
+    {
+      "text": "Let's start by looking at the job list page in Dataflow.",
+      "start": 29.38,
+      "duration": 3.2399999999999984
+    },
+    {
+      "text": "This is the first page you see when you visit Dataflow.",
+      "start": 33.42,
+      "duration": 2.9200000000000017
+    },
+    {
+      "text": "The job list page shows all the jobs that have run over the last 30 days.",
+      "start": 36.82,
+      "duration": 4.880000000000003
+    },
+    {
+      "text": "If we click on the running button, we see only the jobs that are running. In my project, I currently have two.",
+      "start": 42.3,
+      "duration": 12.82
+    },
+    {
+      "text": "If we toggle back to show all jobs and",
+      "start": 56.16,
+      "duration": 2.760000000000005
+    },
+    {
+      "text": "enable sorting,",
+      "start": 59.8,
+      "duration": 2.0
+    },
+    {
+      "text": "the columns become sortable.",
+      "start": 62.92,
+      "duration": 2.0
+    },
+    {
+      "text": "For example, I can sort by the start time or by pipeline status.",
+      "start": 65.52,
+      "duration": 8.180000000000007
+    },
+    {
+      "text": "Let's switch off sorting",
+      "start": 77.9,
+      "duration": 2.0
+    },
+    {
+      "text": "and view how filtering works.",
+      "start": 80.9,
+      "duration": 2.0
+    },
+    {
+      "text": "Click into the filter text box and",
+      "start": 83.18,
+      "duration": 2.239999999999995
+    },
+    {
+      "text": "you can choose any of the columns to filter by.",
+      "start": 86.22,
+      "duration": 3.200000000000003
+    },
+    {
+      "text": "I am going to select status and that shows me all the available statuses.",
+      "start": 90.06,
+      "duration": 10.599999999999994
+    },
+    {
+      "text": "Let me select all the ones that failed.",
+      "start": 101.22,
+      "duration": 6.359999999999999
+    },
+    {
+      "text": "I can use more than one filter and set its relationship to the previous one and",
+      "start": 107.58,
+      "duration": 8.070000000000007
+    },
+    {
+      "text": "is implied by default.",
+      "start": 116.37,
+      "duration": 2.0
+    },
+    {
+      "text": "So if you want your condition to be an OR, you'll need to select the OR option.",
+      "start": 118.37,
+      "duration": 5.560000000000002
+    },
+    {
+      "text": "I am not going to set an OR. Instead, I'm going to filter by name and",
+      "start": 125.09,
+      "duration": 5.0
+    },
+    {
+      "text": "find jobs that have the word Wikipedia in them.",
+      "start": 132.05,
+      "duration": 2.839999999999975
+    },
+    {
+      "text": "Imagine a use case where you want to check the status of all of your failed jobs that ran with the word Wikipedia in them.",
+      "start": 142.02,
+      "duration": 7.119999999999976
+    },
+    {
+      "text": "Instead of having to add that filter every time, you can bookmark that link and revisit those jobs every time.",
+      "start": 149.82,
+      "duration": 6.800000000000011
+    },
+    {
+      "text": "If I take the link in the URL,",
+      "start": 157.3,
+      "duration": 2.0
+    },
+    {
+      "text": "copy it,",
+      "start": 161.7,
+      "duration": 3.3600000000000136
+    },
+    {
+      "text": "open a new tab and",
+      "start": 165.06,
+      "duration": 2.0
+    },
+    {
+      "text": "then paste and go,",
+      "start": 167.86,
+      "duration": 2.0
+    },
+    {
+      "text": "we can see that it takes us back to the filtered view that we had.",
+      "start": 171.74,
+      "duration": 4.519999999999982
+    },
+    {
+      "text": "We can then go ahead and add the link as a bookmark.",
+      "start": 176.38,
+      "duration": 5.640000000000015
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

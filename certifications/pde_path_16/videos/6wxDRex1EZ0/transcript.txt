@@ -1,0 +1,31 @@
+[0.7s] In this section, we'll discuss the impact of external systems on a Dataflow pipeline.
+[8.4s] In the Dataflow service, most sources and syncs abstract the user from the need to deal with
+[13.9s] read stage parallelism.
+[16.2s] Sometimes, this hides underlying issues that impact a pipeline's performance.
+[22.6s] For example, if you are reading ggip files via text.io, ggip files can't be read
+[27.9s] in parallel.
+[29.2s] A single thread will deal with each file.
+[32.6s] This will have three negative effects.
+[36.0s] First one is that only one machine can do the read.io operation.
+[40.6s] After the read stage, all few stages will need to run on the same worker that read the data.
+[47.4s] In any shuffle stage, a single machine will need to push all the data from the file
+[53.0s] to all other machines.
+[54.9s] This single host network becomes the bottleneck.
+[58.6s] Switch to uncompressed files while using text.io or switch to compressed avro format.
+[66.0s] Beam runners are designed to be able to rapidly chew through parallel work.
+[70.6s] Pin up many threads across many machines to achieve this goal.
+[75.0s] This can easily swamp an external system.
+[78.2s] This is an issue for both batch and streaming pipelines.
+[82.3s] The effects on the external system are often more pronounced in batch or during
+[87.8s] backlog processing in a streaming pipeline.
+[90.9s] To elevate this issue, make use of a batch mechanism in the call to external system.
+[96.8s] And use a mechanism like group into batches, transforms, or start bundle and finish bundle.
+[104.2s] You should also provision external services to handle the peak volume of the Dataflow pipeline.
+[111.7s] While working in cloud, it's sometimes easy to forget the impact of the simple choices we
+[118.4s] make while developing applications.
+[121.6s] Collocation is one such aspect.
+[124.0s] Using services and resources from same region usually means relatively lower latency for
+[129.9s] inter-service communication.
+[132.0s] This lower latency may result in significant performance gains, especially when the pipeline
+[137.2s] involves significant interaction with external services like BigQuery, Bigtable, or any other
+[143.8s] service outside of Dataflow.

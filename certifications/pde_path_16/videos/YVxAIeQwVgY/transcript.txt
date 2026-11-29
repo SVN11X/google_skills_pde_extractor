@@ -1,0 +1,29 @@
+[0.1s] Hello, my name is Israeli Reith and I work as a strategic cloud engineer at Google.
+[6.8s] In this video you will learn the main concepts of Apache Bin and how to apply them to write
+[12.2s] your own data processing pipelines.
+[15.5s] Let's start with the main concepts of Apache Bin.
+[18.4s] The genius of Bin is that it provides abstractions that unify traditional batch programming concepts
+[24.8s] and stream processing concepts.
+[27.2s] Applying batch programming and stream processing is a big innovation in data engineering.
+[32.7s] The four main concepts are P-transforms, P-collections, Pipelines and Pipeline Runners.
+[42.5s] A pipeline identifies the data to be processed and the actions to be taken on the data.
+[49.8s] The data is held on a distributed data abstraction called a P-collection.
+[55.5s] The P-collection is immutable and it changes that happens when a pipeline receives one P-collection
+[61.7s] as input and creates a new P-collection as output.
+[66.0s] It doesn't change the incoming P-collection.
+[68.7s] The actions are contained in an abstraction called a P-transform.
+[73.1s] A P-transform handles input, transformation and output of the data.
+[78.9s] The data in a P-collection is passed along a graph from one P-transform to another.
+[85.2s] Pipeline Runners are analogous to container hosts such as Kubernetes Engine.
+[91.2s] The identical pipeline can be run on a local computer, in a virtual machine in the data
+[95.8s] center or in a service in the cloud such as Dataflow.
+[100.5s] The only differences are scale and access to platform-specific services, for instance
+[106.7s] Google Cloud Storage.
+[109.7s] Immutable data is one of the key differences between batch programming and stream processing.
+[115.4s] The assumption in the bone-newman architecture was that data would be operated on and changed
+[120.7s] in place.
+[122.3s] This was very memory efficient and this made sense when memory was expensive and scarce,
+[129.0s] so making a copy of data was expensive.
+[132.4s] Nowadays, in distributed systems, immutable data where each transform results in a new
+[139.4s] copy means that there is no need to coordinate access control or sharing of the original
+[145.0s] ingested data, so it enables or at least simplifies distributed processing.

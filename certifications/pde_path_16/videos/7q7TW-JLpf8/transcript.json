@@ -1,0 +1,313 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Hello, my name is Israel Reiz and I work as a static cloud engineer at Google.",
+      "start": 0.21,
+      "duration": 6.0
+    },
+    {
+      "text": "In this video you will learn about the state and timers,",
+      "start": 6.21,
+      "duration": 3.500000000000001
+    },
+    {
+      "text": "two powerful features that you can use in your do function to implement stateful transformations.",
+      "start": 9.71,
+      "duration": 7.5
+    },
+    {
+      "text": "Let's start learning about the state API.",
+      "start": 17.21,
+      "duration": 4.0
+    },
+    {
+      "text": "Apache Beam Pipelines can aggregate data with two main types of transforms using group by key or combine.",
+      "start": 21.21,
+      "duration": 6.5
+    },
+    {
+      "text": "Pardos cannot do aggregations. This is because normally Pardos is a stateless transform.",
+      "start": 27.71,
+      "duration": 6.0
+    },
+    {
+      "text": "You can map from 1 to 0, 1 to 1 or 1 to many elements, but you cannot aggregate them together.",
+      "start": 33.71,
+      "duration": 6.0
+    },
+    {
+      "text": "Or can you?",
+      "start": 39.71,
+      "duration": 2.0
+    },
+    {
+      "text": "For instance, if you want to count the number of messages you have seen per key, is it possible to do that with a Pardoo?",
+      "start": 41.71,
+      "duration": 7.5
+    },
+    {
+      "text": "Apache Beam comes with additional possibilities for Pardos, stateful transformations.",
+      "start": 49.21,
+      "duration": 5.5
+    },
+    {
+      "text": "You can have state variables that can be reused across elements to do any kind of calculation that requires accumulating state from several different messages.",
+      "start": 54.71,
+      "duration": 9.999999999999993
+    },
+    {
+      "text": "With stateful Pardos, there are many aggregations that can be implemented without having to use a combiner or a group by key.",
+      "start": 64.71,
+      "duration": 8.0
+    },
+    {
+      "text": "State is maintained per key, so the input should be pairs of key values.",
+      "start": 72.71,
+      "duration": 5.0
+    },
+    {
+      "text": "For streaming pipelines, the state is also maintained per window.",
+      "start": 77.71,
+      "duration": 4.0
+    },
+    {
+      "text": "The state can be read and mutated during the processing of each one of the elements.",
+      "start": 81.71,
+      "duration": 5.0
+    },
+    {
+      "text": "The state is local to each one of the transforms.",
+      "start": 86.71,
+      "duration": 3.0
+    },
+    {
+      "text": "For instance, two different keys processed in two different workers are not able to share a common state.",
+      "start": 89.71,
+      "duration": 8.0
+    },
+    {
+      "text": "But all elements in the same key can share a common state.",
+      "start": 97.71,
+      "duration": 4.0
+    },
+    {
+      "text": "In this Pardoo, we are receiving squares and we are doing element by element transform to circles.",
+      "start": 101.71,
+      "duration": 8.0
+    },
+    {
+      "text": "We are also calculating the total area of the squares seen so far.",
+      "start": 109.71,
+      "duration": 5.0
+    },
+    {
+      "text": "To do this calculation, we are accumulating the partial results in a state variable.",
+      "start": 114.71,
+      "duration": 5.0
+    },
+    {
+      "text": "The state variables are passed to the process element as any other variable and can be safely mutated from within the process element method.",
+      "start": 119.71,
+      "duration": 8.0
+    },
+    {
+      "text": "You might be wondering that if you create your own do-function class, why not using class members as state variables?",
+      "start": 127.71,
+      "duration": 7.000000000000014
+    },
+    {
+      "text": "In case of reprocessing, for instance, because of errors,",
+      "start": 134.71,
+      "duration": 5.0
+    },
+    {
+      "text": "data flow takes care of making sure that the mutation of the state is consistent and safe.",
+      "start": 139.71,
+      "duration": 7.0
+    },
+    {
+      "text": "It will discount any mutation that has not been fully processed.",
+      "start": 146.71,
+      "duration": 5.0
+    },
+    {
+      "text": "If you use normal class members for keeping that state, you would have to implement that logic to discount that",
+      "start": 151.71,
+      "duration": 7.0
+    },
+    {
+      "text": "and ensure that your state mutation is safe and consistent.",
+      "start": 158.71,
+      "duration": 3.0
+    },
+    {
+      "text": "And that's actually very complex.",
+      "start": 161.71,
+      "duration": 3.0
+    },
+    {
+      "text": "Finally, in step 3, after reaching the limit, the state value is read and we produce an output, circles,",
+      "start": 164.71,
+      "duration": 7.0
+    },
+    {
+      "text": "using the accumulated state value, triangles.",
+      "start": 171.71,
+      "duration": 3.0
+    },
+    {
+      "text": "We could have just produced the state value as output, but in general we can produce any output that requires that value.",
+      "start": 174.71,
+      "duration": 7.0
+    },
+    {
+      "text": "In this example, the pipeline is calling an external service to enrich the data that is being processed.",
+      "start": 181.71,
+      "duration": 7.599999999999994
+    },
+    {
+      "text": "If you are running a large pipeline in data flow, accessing an external service for every element",
+      "start": 190.31,
+      "duration": 6.0
+    },
+    {
+      "text": "that you are processing in a part 2 can be problematic.",
+      "start": 196.31,
+      "duration": 3.0
+    },
+    {
+      "text": "You would be making millions of calls per second from hundreds of different workers.",
+      "start": 199.31,
+      "duration": 6.0
+    },
+    {
+      "text": "It is very easy to overwarn an external service in that situation.",
+      "start": 205.31,
+      "duration": 5.0
+    },
+    {
+      "text": "How can you overcome this problem?",
+      "start": 210.31,
+      "duration": 3.0
+    },
+    {
+      "text": "The state variables allow you to batch the request by accumulating elements in a buffer",
+      "start": 213.31,
+      "duration": 6.0
+    },
+    {
+      "text": "and making batch calls to the external services.",
+      "start": 219.31,
+      "duration": 4.0
+    },
+    {
+      "text": "Thus, for example, you can make a call every 10 messages.",
+      "start": 223.31,
+      "duration": 4.0
+    },
+    {
+      "text": "Let's see the code for this example.",
+      "start": 227.31,
+      "duration": 3.0
+    },
+    {
+      "text": "This example is in Python.",
+      "start": 230.31,
+      "duration": 3.0
+    },
+    {
+      "text": "There are two state variables, buffer state and count state.",
+      "start": 233.31,
+      "duration": 5.0
+    },
+    {
+      "text": "These are passed to the process method of your do function as additional input arguments.",
+      "start": 238.31,
+      "duration": 7.0
+    },
+    {
+      "text": "In the buffer state, the do function is adding new elements.",
+      "start": 245.31,
+      "duration": 4.0
+    },
+    {
+      "text": "Right after the do function increases the count.",
+      "start": 249.31,
+      "duration": 4.0
+    },
+    {
+      "text": "When the count is passed the max buffer size, the call to the external service is made.",
+      "start": 253.31,
+      "duration": 6.0
+    },
+    {
+      "text": "In this example, we have omitted this call for simplicity.",
+      "start": 259.31,
+      "duration": 4.0
+    },
+    {
+      "text": "It is important to remember to clear the state once it has been used.",
+      "start": 263.31,
+      "duration": 4.0
+    },
+    {
+      "text": "The do function will not finish entirely unless the whole state has been cleared.",
+      "start": 267.31,
+      "duration": 7.3700000000000045
+    },
+    {
+      "text": "This is the same example, but in Java.",
+      "start": 274.68,
+      "duration": 3.0
+    },
+    {
+      "text": "In Java, you need to annotate the state variables using state ID.",
+      "start": 277.68,
+      "duration": 5.0
+    },
+    {
+      "text": "And they are also passed as additional input arguments to the process method of the do function.",
+      "start": 282.68,
+      "duration": 6.0
+    },
+    {
+      "text": "Again, we have omitted the actual call to the external service for the purpose of simplicity.",
+      "start": 288.68,
+      "duration": 6.0
+    },
+    {
+      "text": "Now, both this code and the Python version shown in the previous slide have a problem.",
+      "start": 294.68,
+      "duration": 7.0
+    },
+    {
+      "text": "For the last message that we received or for the last messages that we received,",
+      "start": 301.68,
+      "duration": 4.0
+    },
+    {
+      "text": "worry if the buffer does not reach this max buffer size.",
+      "start": 305.68,
+      "duration": 4.0
+    },
+    {
+      "text": "The do function would keep that state indefinitely and the do function would never finish.",
+      "start": 309.68,
+      "duration": 6.0
+    },
+    {
+      "text": "How can you solve that problem?",
+      "start": 315.68,
+      "duration": 2.0
+    },
+    {
+      "text": "Let's introduce the concept of timers.",
+      "start": 317.68,
+      "duration": 3.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

@@ -1,0 +1,72 @@
+[1.3s] The replicate and
+migrate stage of
+[3.9s] a data pipeline focuses on
+the tools and options to
+[6.6s] bring data from external
+or internal systems
+[9.1s] into Google Cloud for
+further refinement.
+[11.5s] Google Cloud provides
+a comprehensive suite
+[14.0s] of tools to migrate and
+replicate your data.
+[16.5s] Start replicating and
+migrating data by
+[18.9s] using tools like the
+'gcloud storage' command,
+[21.5s] Transfer Appliance, Storage
+[23.3s] Transfer Service, or Datastream.
+[25.4s] You can then transform
+the data as needed
+[27.7s] before finally storing
+it within Google Cloud.
+[30.7s] Data can originate from
+[32.5s] on-premises or
+multi-cloud environments,
+[35.0s] including file systems,
+object stores,
+[37.7s] HDFS, and relational databases.
+[41.1s] Google Cloud offers options for
+[42.9s] one-off transfers,
+scheduled replications,
+[45.3s] and change data capture,
+[46.9s] ultimately landing data in
+Cloud Storage or BigQuery.
+[50.7s] Google Cloud provides
+additional workload migration
+[53.9s] with options for
+various database types.
+[56.4s] Leverage Database
+Migration Service
+[58.7s] for seamless transitions
+from Oracle,
+[60.6s] MySQL, PostgreSQL,
+and SQL Server.
+[64.2s] For other data formats
+or complex migrations,
+[67.2s] use ETL tools like DataFlow
+with a wide range of
+[70.1s] templates that handle NoSQL
+or non-relational databases.
+[74.1s] Your target destination
+can be Cloud SQL,
+[76.8s] AlloyDB, or BigQuery,
+[78.5s] depending on your needs.
+[80.1s] The ease of migrating
+data depends
+[82.3s] heavily on data size
+and network bandwidth.
+[84.8s] With one terabyte of data,
+[86.5s] a 100 gigabits per
+[88.0s] second network takes about
+two minutes to transfer,
+[90.6s] while the same size on
+[92.0s] a 100 megabits per second
+network takes 30 hours.
+[95.4s] The 'gcloud storage' command
+or Storage Transfer Service
+[98.8s] are suitable for
+smaller datasets.
+[100.8s] For larger datasets, consider
+[103.0s] Transfer Appliance for
+faster offline transfer.

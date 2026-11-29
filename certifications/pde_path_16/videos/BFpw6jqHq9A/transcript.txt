@@ -1,0 +1,104 @@
+[0.4s] ¡Hola! Soy yo de nuevo, Israel Rice, Eng. Estratégica de Cloud en Google.
+[5.4s] En este video, aprenderás cómo procesar data en streaming con Dataflow.
+[10.4s] Para eso, hay tres principales conceptos que necesitas aprender.
+[14.4s] ¿Cómo agarrar data en Windows?
+[16.4s] ¿La importancia de los watermarks para saber cuando la Windows está listo para producir resultados?
+[20.4s] ¿Y cómo puedes controlar cuándo y cuántas veces la Windows emitirá output?
+[25.4s] Vamos a comenzar hablando de Windows.
+[28.4s] Es probable que tu experiencia con data processing pipelines es procesar data en batch.
+[34.4s] Batch pipelines son often run on schedule, por ejemplo, once a day,
+[38.4s] así que producen resultados frescos con frecuencia.
+[42.4s] Running batch pipelines with a certain frequency is also a way to chunk data,
+[47.4s] so when we have large amounts of data we can divide the processing
+[51.4s] and handle all the data by doing batches.
+[55.4s] In situations like this, what you probably need is a streaming pipeline.
+[60.4s] It is likely that your data is not stationary, despite being processed in batches.
+[65.4s] The batches are artificial splits to simplify the processing of data.
+[71.4s] If your data is not stationary, a patchy bin lets you handle it as a stream of continuous data.
+[78.4s] However, dealing with streams is not only a matter of continuity
+[83.4s] and making splits to process data that are other inherent problems to processing data and streaming.
+[89.4s] One of the main problems you have to deal with when processing data and streaming is the lack of order.
+[96.4s] Imagine a situation where you are processing events coming from a mobile application.
+[101.4s] One of your users, here shown as a green square,
+[104.4s] started using the application at home at 8 in the morning.
+[107.4s] You receive some messages in your pipeline. Good.
+[111.4s] Then another user, shown here as a yellow hexagon, did the same,
+[116.4s] but this user was riding the subway in a tunnel with no phone coverage.
+[121.4s] When the user returns to the surface and there is phone coverage,
+[124.4s] you get the message with some delay.
+[126.4s] But wait, it may be worse.
+[129.4s] Yet another user, the circling blue here,
+[132.4s] was using your fantastic application while flagging on a very long transcontinental flight
+[138.4s] using their mobile phone in airplane mode.
+[142.4s] This user enables the phone signal when they arrive at the destination
+[146.4s] and suddenly you start getting more messages that were produced at 8 in the morning
+[151.4s] but that you are only seeing hours later.
+[155.4s] How can you deal without the further data?
+[158.4s] And how can you make splits to process data?
+[161.4s] The answer to both is windows.
+[164.4s] But these windows are not just simple groups or batches of data.
+[168.4s] Let's see why.
+[170.4s] So a window is just a way to divide data in groups
+[172.4s] in order to do some transformations with the data.
+[175.4s] Window-wind divides data into time-based finite chunks.
+[181.4s] Windows are required when doing aggregations over unbounded data
+[185.4s] using beam primitives such as a group by key or combiners.
+[189.4s] However, you can also do aggregations using state and timers
+[192.4s] without having to use a window.
+[194.4s] In streaming pipelines, there are two dimensions of time.
+[197.4s] Processing time and event time.
+[200.4s] In processing time, Dataflow assigns the current time stamp
+[204.4s] to every new message.
+[206.4s] In event time, we use instead the time stamp of the messages
+[210.4s] as it was set in the original source when the message was produced.
+[215.4s] If you group messages by processing time,
+[218.4s] this is the same as micro batching.
+[220.4s] Messages that were produced around the same time
+[223.4s] if they arrive out of order will be assigned to different batches.
+[227.4s] Processing time is fine depending on the kind of calculations
+[230.4s] you want to perform,
+[232.4s] but event time enables you to apply a more complex aggregation logic
+[237.4s] to the data.
+[239.4s] In event time, messages are grouped together
+[241.4s] depending on their time stamps generated at the source,
+[244.4s] not depending on the moment of their arrival.
+[248.4s] For instance, one message may be late and arrive very closely
+[253.4s] to another on-time message.
+[255.4s] These two messages belong to different windows,
+[258.4s] but are arriving at approximately the same time.
+[262.4s] Dataflow reads the messages' time stamps,
+[266.4s] determines that one of the messages was actually late
+[269.4s] and assigns it back to the proper window,
+[273.4s] assuming the windows is still open or waiting for late data.
+[276.4s] By doing this, we can recover the order and groups of data
+[281.4s] as they were producing the source,
+[283.4s] even if they arrive out of order to Dataflow.
+[286.4s] This is a very powerful feature of Streaming Pipelines
+[289.4s] and herein lies the possibilities of doing complex
+[293.4s] and sophisticated calculations in Streaming Pipelines
+[297.4s] even in the case of out of order delivery.
+[302.4s] Apache Bin includes three different types of windows
+[305.4s] that are available by default.
+[307.4s] Fix, sliding, and sessions.
+[310.4s] We can also create custom window types.
+[313.4s] Fixed windows are those that are divided into tiny slices.
+[317.4s] For example, hourly, daily, monthly, fixed time windows
+[321.4s] consist of consistent non-overlapping intervals.
+[326.4s] Sliding time windows also represent time intervals
+[330.4s] in the data stream.
+[331.4s] However, sliding time windows may overlap.
+[335.4s] For example, each window will make captured 60 seconds
+[339.4s] worth of data, but a new window will start every 30 seconds.
+[343.4s] The frequency with which sliding windows begin
+[346.4s] is called a period.
+[348.4s] A typical application of sliding windows
+[350.4s] would be to calculate the moving average.
+[353.4s] Session-based windows capture bars of user activity.
+[357.4s] Session windows are defined by a minimum
+[359.4s] gap duration, and the timing is triggered
+[362.4s] by another element.
+[364.4s] Session windows are data-dependent windows.
+[366.4s] They are not known ahead of time.
+[369.4s] You need to look at the data to figure them out.
+[372.4s] Examples are user sessions, user navigating
+[375.4s] on a website, etc.

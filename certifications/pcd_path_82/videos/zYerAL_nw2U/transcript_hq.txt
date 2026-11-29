@@ -1,0 +1,94 @@
+[0.3s] Welcome to Developing Applications with Google Cloud Foundations, Module 1, Best Practices for Cloud Application Development.
+[9.2s] Before we discuss the details of Google Cloud Application Development, we look at some best practices for application development in the cloud.
+[19.2s] Applications that run in the cloud must be built to handle global reach.
+[24.8s] Your application should be responsive and accessible to users across the world.
+[29.5s] Scalability and High Availability
+[32.8s] Your application should be able to handle high traffic volumes reliably.
+[37.9s] The application architecture should use the capabilities of the underlying cloud platform
+[42.6s] to scale elastically in response to changes in load.
+[47.2s] Security
+[47.6s] Your application and the underlying infrastructure should implement security best practices.
+[54.3s] Depending on the use case, you might be required to isolate your user data
+[58.8s] in a specific region for security and compliance reasons.
+[62.8s] Here are some best practices for managing your application code and environment.
+[67.8s] First, store your code in a code repository in a version control system such as Git.
+[74.8s] Using a code repository will enable you to track changes to your source code
+[78.8s] and set up systems for continuous integration and delivery.
+[83.6s] Second, do not store external dependencies such as JAR files or external packages in your code
+[89.9s] repository. Instead, depending on your application platform, explicitly declare your dependencies
+[96.4s] with their versions and install them by using a dependency manager. For example, in a Node.js
+[103.9s] application, you can declare your application dependencies in a package.json file and later
+[110.0s] reinstall them by using the npm install command. Third, separate your configuration settings from
+[116.3s] your code. Do not store configuration settings as constants in your source code.
+[122.2s] Instead, specify configuration settings as environment variables. Passing configuration
+[127.8s] by using environment variables lets you modify settings between development, test,
+[132.8s] and production environments, which ensures that the tested code is used in production.
+[137.7s] application. Instead of implementing a monolithic application, consider implementing or refactoring
+[143.8s] your application as a set of microservices. Most applications are changed significantly
+[149.5s] over time. In a monolithic application, the codebase might become bloated. It can be difficult
+[155.6s] to determine all code that needs to change when implementing a new feature. Packages
+[161.1s] or components of the application can have tangled dependencies. The entire application
+[166.5s] must be deployed and tested, even if a change is only made to a small part of the codebase.
+[172.3s] Monolithic applications increase the effort and risk when feature changes and bug fixes
+[177.0s] are done.
+[179.3s] Microservices let you restructure your application components in relation to your business boundaries.
+[184.7s] Refactoring a monolithic application into microservices may require significant time
+[189.4s] and effort, but the benefits gained can be worth the cost.
+[193.1s] The codebase for each microservice is modular.
+[196.1s] It's easy to determine where the code needs to be changed.
+[200.2s] Each service can be updated, tested, and deployed independently, without requiring its customers
+[206.3s] to change simultaneously.
+[208.4s] Each service can be scaled independently, depending on the load.
+[212.3s] Ensure that you evaluate the costs and benefits of optimizing and converting a monolithic
+[217.1s] application into one that uses a microservices architecture.
+[222.5s] Cloud operations can have unpredictable response times and can make your application seem slow.
+[229.0s] Keep the operations that happen in the user thread at a minimum.
+[233.1s] Perform back-end operations asynchronously.
+[237.1s] Use event-driven processing where possible.
+[240.0s] For example, if your application processes uploaded images, you can use a cloud storage
+[245.3s] bucket to store the uploaded images.
+[248.1s] You can then implement a function or service in Cloud Run that is triggered whenever a
+[252.0s] new image is uploaded. The function processes the image and uploads the results to a different cloud
+[258.6s] storage location. Design application components so that they are loosely coupled at runtime.
+[265.2s] Tightly coupled components can make an application less resilient to failures,
+[269.6s] spikes in traffic, and changes to services. An event or message queue can be used to implement
+[275.7s] loose coupling, perform asynchronous processing, and buffer requests if traffic spikes.
+[281.3s] You can use an event arc trigger as an event queue or a PubSub topic as a message queue.
+[287.3s] The order and inventory services are loosely coupled, which allows them to operate independently.
+[293.3s] In the context of HTTP API payloads, customers of HTTP APIs should bind loosely with the publishers of the API.
+[302.3s] In the example, the email service retrieves information about each customer from the customer service.
+[309.3s] The customer service returns the name, age, and email address to the customer in its payload.
+[315.8s] To send an email, the email service should only reference the name and email fields in the payload.
+[321.7s] It should not attempt to bind with all fields in the payload.
+[325.5s] This method of loosely binding fields allows the publisher to evolve the API and add fields to the payload in a backward-compatible manner.
+[336.4s] Implement application components so that they do not store state internally or share state.
+[342.7s] Accessing a shared state is a common bottleneck for scalability.
+[346.7s] Design each application component so that it focuses on compute tasks only.
+[351.4s] This approach allows you to use a worker pattern to add or remove additional instances of the component for scalability.
+[359.9s] Application components should start up quickly to enable efficient scaling and then shut down
+[365.0s] gracefully when they receive a termination signal. For example, if traffic to your application can
+[371.9s] vary significantly, you can use Cloud Run for your application and scale capacity based on traffic.
+[378.9s] The Cloud Run services process the incoming requests but don't store or share state,
+[384.2s] so they can be shut down easily when traffic is reduced.
+[387.0s] Data should be persisted in a separate database like Firestore.
+[391.0s] When accessing services and resources in a distributed system,
+[395.0s] applications need to be resilient to temporary and long-lasting errors.
+[399.0s] Resources can sometimes become unavailable due to transient
+[403.0s] network errors. In this case, applications should implement
+[407.0s] retry logic with exponential backoff and fail gracefully
+[411.0s] if the errors persist. Exponential backoff helps ensure that
+[415.0s] that applications don't make the problem worse
+[417.9s] by overloading the back end or network.
+[421.0s] The cloud client libraries retry failed requests automatically.
+[425.7s] When services are down with long-lasting errors,
+[428.3s] the application should not generate traffic or waste CPU
+[431.0s] cycles attempting to retry their request.
+[434.5s] In this case, applications should implement a circuit breaker
+[437.8s] and handle the failure gracefully.
+[440.0s] For errors that are propagated back to the user,
+[442.4s] consider degrading the application gracefully
+[444.7s] instead of explicitly displaying the error message.
+[447.6s] For example, if the recommendation engine is down,
+[450.7s] consider hiding the recommendation section
+[453.3s] instead of displaying error messages
+[455.5s] every time the page is displayed.

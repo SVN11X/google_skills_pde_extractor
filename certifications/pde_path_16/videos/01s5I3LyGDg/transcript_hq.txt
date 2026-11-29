@@ -1,0 +1,11 @@
+[0.2s] Kafka.io is an unbounded source and is generally used for streaming.
+[6.1s] You are able to use checkpoints with Kafka to bookmark your read so you can resume where you
+[11.5s] left off. Kafka topics are where streams of records are stored. You can choose which topics
+[19.0s] to subscribe to with Kafka.io by submitting the parameter with topics and a list of topics of
+[25.5s] interest. Alternatively, you can use with topic to submit a read for a single topic.
+[33.2s] Kafka.io is built in Java, but Beam has a concept of cross-language transforms.
+[40.0s] Python's Kafka.io module uses the cross-language transform to enable Kafka.io on Python.
+[47.0s] The cross-language transformation enables transforms like sources and syncs
+[51.7s] across multiple software development kits or SDKs.
+[56.1s] You can see in this example that the call uses a Python function from a library that
+[61.0s] implements the external calls.

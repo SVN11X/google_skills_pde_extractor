@@ -1,0 +1,12 @@
+[0.2s] next section is handling unprocessable or erroneous records in a pipeline when working
+[6.9s] in a real world use case we should design our pipelines to handle data that is not in the
+[13.0s] desired or expected format erroneous records may cause our pipeline to fail if not handled
+[19.7s] properly when faced with erroneous records rather than just log the issue send the raw data into a
+[26.2s] persistent storage medium such as BigQuery or cloud storage to handle them separately.
+[32.8s] use tuple tags to access multiple outputs from the resulting p collection. Here we can see
+[40.7s] the pseudo code to implement the dead letter sync pattern. Consider wrapping user code
+[47.1s] inside a process element function with a try-catch block. Inside the try-catch block,
+[52.9s] avoid logging every error exception as it may overwhelm the whole pipeline especially when the
+[59.5s] percentage of errors increases instead send the erroneous records to an alternative
+[66.8s] dead letter sync line 11 in this snippet shows the erroneous records is being sent
+[74.3s] to a side output using dead letter tag finally it is written to a different sync at line 15.

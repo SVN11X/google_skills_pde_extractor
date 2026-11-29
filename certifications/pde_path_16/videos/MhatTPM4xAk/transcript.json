@@ -1,0 +1,88 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "EventARC enables the creation of a unified event-driven architecture for loosely coupled services.",
+      "start": 0.56,
+      "duration": 7.0
+    },
+    {
+      "text": "EventARC connects various event sources, including Google Cloud services, third-party systems,",
+      "start": 7.56,
+      "duration": 7.31
+    },
+    {
+      "text": "and custom events via PubSub to a range of event targets like Cloud Run functions and more.",
+      "start": 14.87,
+      "duration": 6.000000000000002
+    },
+    {
+      "text": "By using a standardized Cloud Event message format, EventARC simplifies the integration of diverse systems",
+      "start": 20.87,
+      "duration": 7.0
+    },
+    {
+      "text": "and facilitates the development of responsive, scalable applications.",
+      "start": 27.87,
+      "duration": 4.0
+    },
+    {
+      "text": "EventARC enables deep monitoring of logging and other events which occur less frequently on Google Cloud.",
+      "start": 31.87,
+      "duration": 8.470000000000002
+    },
+    {
+      "text": "In the example code, EventARC is used to trigger actions in response to data insertion events in BigQuery.",
+      "start": 40.34,
+      "duration": 7.0
+    },
+    {
+      "text": "When an insert operation occurs in a BigQuery table, it generates a Cloud Audit log event.",
+      "start": 47.34,
+      "duration": 6.0
+    },
+    {
+      "text": "EventARC can capture this event and initiate various actions, such as rebuilding a dashboard,",
+      "start": 53.34,
+      "duration": 6.0
+    },
+    {
+      "text": "retraining an ML model, or executing any other custom action based on the specific requirements.",
+      "start": 59.34,
+      "duration": 6.0
+    },
+    {
+      "text": "In summary, there are various Google Cloud data-related automation options.",
+      "start": 65.34,
+      "duration": 6.25
+    },
+    {
+      "text": "Cloud Scheduler and Managed Airflow are suitable for scheduled or manual triggers",
+      "start": 71.59,
+      "duration": 5.0
+    },
+    {
+      "text": "while Cloud Run functions and EventARC are event-driven.",
+      "start": 76.59,
+      "duration": 4.0
+    },
+    {
+      "text": "Cloud Scheduler offers low coding effort with YAML and Managed Airflow requires medium effort with Python.",
+      "start": 80.59,
+      "duration": 7.0
+    },
+    {
+      "text": "Cloud Run functions support multiple languages while EventARC is language agnostic.",
+      "start": 87.59,
+      "duration": 5.0
+    },
+    {
+      "text": "As a final note, all options except Managed Airflow are serverless.",
+      "start": 92.59,
+      "duration": 5.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

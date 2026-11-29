@@ -1,0 +1,119 @@
+{
+  "language": "en",
+  "language_probability": 0.9983225464820862,
+  "segments": [
+    {
+      "text": "Bigtable is an excellent choice for handling streaming data pipelines",
+      "start": 0.4,
+      "duration": 4.24,
+      "avg_logprob": -0.1181,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "that require millisecond-level latency analytics.",
+      "start": 4.64,
+      "duration": 2.96,
+      "avg_logprob": -0.1181,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "Bigtable utilizes a wide column data model with column families,",
+      "start": 9.68,
+      "duration": 4.64,
+      "avg_logprob": -0.1181,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "allowing for flexible schema design.",
+      "start": 14.32,
+      "duration": 1.92,
+      "avg_logprob": -0.1181,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "Row keys serve as efficient indexes for quick data access.",
+      "start": 16.96,
+      "duration": 3.6,
+      "avg_logprob": -0.1181,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "Bigtable's high throughput and low latency capabilities",
+      "start": 21.44,
+      "duration": 3.36,
+      "avg_logprob": -0.1181,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "make it suitable for applications like time series data,",
+      "start": 24.8,
+      "duration": 3.28,
+      "avg_logprob": -0.1181,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "IoT, financial data, and machine learning, especially when dealing with large datasets.",
+      "start": 28.08,
+      "duration": 5.52,
+      "avg_logprob": -0.0814,
+      "no_speech_prob": 0.0347
+    },
+    {
+      "text": "In summary, Google Cloud provides various services for ETL processing.",
+      "start": 35.76,
+      "duration": 4.64,
+      "avg_logprob": -0.0814,
+      "no_speech_prob": 0.0347
+    },
+    {
+      "text": "Dataprep is ideal for data wrangling tasks and offers a serverless option.",
+      "start": 41.12,
+      "duration": 4.32,
+      "avg_logprob": -0.0814,
+      "no_speech_prob": 0.0347
+    },
+    {
+      "text": "Cloud Data Fusion excels at data integration, particularly in hybrid and multi-cloud",
+      "start": 46.24,
+      "duration": 5.44,
+      "avg_logprob": -0.0814,
+      "no_speech_prob": 0.0347
+    },
+    {
+      "text": "environments, utilizing the open-source CDAP framework. Managed service for Apache Spark",
+      "start": 51.68,
+      "duration": 6.24,
+      "avg_logprob": -0.0814,
+      "no_speech_prob": 0.0347
+    },
+    {
+      "text": "handles ETL workloads with support for Hadoop, Spark, and other open-source tools,",
+      "start": 57.92,
+      "duration": 5.04,
+      "avg_logprob": -0.1498,
+      "no_speech_prob": 0.0509
+    },
+    {
+      "text": "with Serverless Spark as a serverless option. Lastly, Dataflow, built on Apache Beam, is",
+      "start": 62.96,
+      "duration": 6.24,
+      "avg_logprob": -0.1498,
+      "no_speech_prob": 0.0509
+    },
+    {
+      "text": "recommended for both batch and streaming ETL workloads and provides a serverless architecture.",
+      "start": 69.2,
+      "duration": 5.6,
+      "avg_logprob": -0.1498,
+      "no_speech_prob": 0.0509
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

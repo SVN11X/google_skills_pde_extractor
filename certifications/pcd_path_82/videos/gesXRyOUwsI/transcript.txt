@@ -1,0 +1,86 @@
+[0.0s] Next, we look at the Google Cloud CLI.
+[4.5s] The Google Cloud
+[5.3s] Command Line Interface, or gcloud CLI,
+[8.5s] provides tools to manage Google
+Cloud services from the command line
+[12.6s] or in automated scripts.
+These tools provide the functionality of the Cloud
+[16.8s] APIs in an easy-to-use
+command-line interface.
+[21.0s] They automate the process
+of sending credentials in the Cloud API
+[23.9s] calls and combine multiple Cloud API calls
+when required to
+[27.6s] complete a single common task.
+[29.5s] You can use the gcloud CLI to perform
+most tasks allowed by the Cloud APIs.
+[34.7s] For example, you can manage
+virtual machines or deploy applications
+[38.6s] to run on Google Cloud.
+The gcloud CLI includes many command-line tools.
+[43.5s] For example, gcloud interacts
+with Google Cloud services,
+[48.1s] and bq runs queries and manages
+data in BigQuery.
+[52.2s] Other command-line tools can be used
+to manage Kubernetes, emulate Google Cloud
+[56.1s] services like Firestore or Pub/Sub, or
+create infrastructure by using Terraform.
+[62.4s] The gcloud
+[63.1s] CLI tool lets you perform
+most common tasks on Google Cloud,
+[66.9s] including creating and managing resources
+for many services.
+[71.1s] This example command, gcloud
+compute instances
+[74.4s] list, shows the Compute Engine virtual
+machine instances for your project.
+[80.4s] The gcloud CLI tool also lets
+[82.7s] you manage the Google Cloud CLI tools.
+The command “gcloud components
+[86.9s] list” describes
+each of the CLI components.
+[90.3s] Each component is listed
+as not installed, update available,
+[94.6s] or installed at the latest version.
+To install a component at the current CLI
+[98.9s] version, use the “gcloud components
+install” command.
+[102.6s] For example, to install the Kubernetes
+cluster manager kubectl,
+[107.0s] you'd run the command “gcloud components
+install kubectl.”
+[111.1s] You can update your version
+of the Google Cloud CLI with the command
+[114.6s] “gcloud components update.” Next,
+[117.7s] we discuss the gcloud, and bq CLI tools.
+[122.6s] Cloud Storage provides
+[124.0s] reliable, secure, and highly performant
+object storage.
+[128.3s] gcloud storage can be used to create
+and manage
+[131.4s] buckets and objects.
+[134.6s] gcloud storage buckets creates,
+[137.1s] lists, deletes, and manages
+access control lists for buckets.
+[142.1s] gcloud storage objects manages objects
+and their access control lists.
+[147.4s] Other gcloud storage
+commands can be used to copy,
+[150.6s] move, list, and delete objects.
+[153.9s] This gcloud storage cp command
+example copies a file
+[157.5s] from your local machine
+into a Cloud Storage bucket.
+[161.7s] bq is a command-line tool for BigQuery,
+Google Cloud’s
+[165.7s] serverless, highly scalable,
+and cost-effective data warehouse.
+[169.9s] bq can be used to manage datasets, tables,
+and other BigQuery entities,
+[175.0s] but its primary purpose is running queries.
+This example query
+[178.6s] searches for all occurrences of a word
+in a sample public dataset
+[182.6s] that contains the complete word
+index of Shakespeare's works.

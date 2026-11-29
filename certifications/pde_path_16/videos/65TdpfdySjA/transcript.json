@@ -1,0 +1,343 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Let's move on to the different types of troubles seen in Dataflow pipelines.",
+      "start": 1.04,
+      "duration": 4.7
+    },
+    {
+      "text": "Typically, a failed or problematic Apache Beam pipeline run can be attributed to one of the following causes.",
+      "start": 5.74,
+      "duration": 6.799999999999999
+    },
+    {
+      "text": "1. Graph or pipeline construction errors when building the job graph.",
+      "start": 12.54,
+      "duration": 4.5
+    },
+    {
+      "text": "2. Errors in job validation by the Dataflow service.",
+      "start": 17.04,
+      "duration": 4.5
+    },
+    {
+      "text": "3. Exceptions during pipeline execution.",
+      "start": 21.54,
+      "duration": 3.0
+    },
+    {
+      "text": "And finally, slow running pipelines or lack of output that affect the performance of the pipeline.",
+      "start": 24.54,
+      "duration": 6.0
+    },
+    {
+      "text": "Let's start by looking at the first type of trouble.",
+      "start": 31.04,
+      "duration": 4.0
+    },
+    {
+      "text": "These types of errors occur while Apache Beam is building your Dataflow pipeline",
+      "start": 35.04,
+      "duration": 4.0
+    },
+    {
+      "text": "and validating the Beam aspects as well as the input-output specifications of your pipeline.",
+      "start": 39.04,
+      "duration": 6.0
+    },
+    {
+      "text": "These errors can typically be reproduced using the direct runner and can be tested against using unit tests.",
+      "start": 45.04,
+      "duration": 6.0
+    },
+    {
+      "text": "Keep in mind that no job will be created on the Dataflow service if there is an error while building the pipeline.",
+      "start": 51.04,
+      "duration": 7.0
+    },
+    {
+      "text": "The example shown here depicts an error where the pipeline code is performing an illegal operation",
+      "start": 58.54,
+      "duration": 5.0
+    },
+    {
+      "text": "that is checked and caught while building the code on the Beam side.",
+      "start": 63.54,
+      "duration": 4.000000000000007
+    },
+    {
+      "text": "This message should be visible in the console or terminal window where you ran your Apache Beam pipeline.",
+      "start": 67.54,
+      "duration": 6.0
+    },
+    {
+      "text": "Let's move on to the second type of job troubles.",
+      "start": 74.54,
+      "duration": 3.0
+    },
+    {
+      "text": "Once the Dataflow service has received your pipeline's graph, the service will attempt to validate your job.",
+      "start": 77.54,
+      "duration": 6.0
+    },
+    {
+      "text": "This validation includes the following.",
+      "start": 84.04,
+      "duration": 2.0
+    },
+    {
+      "text": "Making sure the service can access your job's associated cloud storage buckets for file staging and temporary output.",
+      "start": 86.04,
+      "duration": 7.0
+    },
+    {
+      "text": "Checking the required permissions in your Google Cloud project.",
+      "start": 93.04,
+      "duration": 4.0
+    },
+    {
+      "text": "Making sure the service can access input and output sources such as files.",
+      "start": 97.04,
+      "duration": 5.0
+    },
+    {
+      "text": "If your job fails the validation process, you'll see an error message in the Dataflow monitoring interface",
+      "start": 102.04,
+      "duration": 6.0
+    },
+    {
+      "text": "as well as in your console or terminal window if you are using blocking execution.",
+      "start": 108.04,
+      "duration": 5.5
+    },
+    {
+      "text": "The error displayed is an example of a situation in which the pipeline code passed its validation",
+      "start": 113.54,
+      "duration": 6.0
+    },
+    {
+      "text": "but the pipeline was rejected by Dataflow due to lack of permissions in the project where the job was tried to run.",
+      "start": 119.54,
+      "duration": 6.0
+    },
+    {
+      "text": "These errors cannot be reproduced with the direct runner.",
+      "start": 125.54,
+      "duration": 3.999999999999986
+    },
+    {
+      "text": "They require the Dataflow runner and potentially the Dataflow service.",
+      "start": 129.54,
+      "duration": 4.0
+    },
+    {
+      "text": "To iterate quickly and protect against regression, build a small test that runs your pipeline or a fragment of it",
+      "start": 133.54,
+      "duration": 6.5
+    },
+    {
+      "text": "since the error does not depend on scale running on a tiny amount of data so it isn't costly.",
+      "start": 140.04,
+      "duration": 6.0
+    },
+    {
+      "text": "Let's move on to the third type of job troubles.",
+      "start": 146.04,
+      "duration": 4.0
+    },
+    {
+      "text": "While your job is running, you may encounter errors or exceptions in your worker code.",
+      "start": 150.04,
+      "duration": 5.0
+    },
+    {
+      "text": "These errors generally mean that the do functions in your pipeline code have generated unhandled exceptions",
+      "start": 155.04,
+      "duration": 7.0
+    },
+    {
+      "text": "which result in failed tasks in your Dataflow job.",
+      "start": 162.54,
+      "duration": 3.0
+    },
+    {
+      "text": "Exceptions in your user code are reported in the Dataflow monitoring interface.",
+      "start": 165.54,
+      "duration": 6.0
+    },
+    {
+      "text": "You can investigate these exceptions using the general troubleshooting workflow described in the beginning of this module.",
+      "start": 171.54,
+      "duration": 7.0
+    },
+    {
+      "text": "The above screenshot shows that using cloud logging to see the error from the Dataflow interface",
+      "start": 178.54,
+      "duration": 5.0
+    },
+    {
+      "text": "gives us a more detailed stack trace on the exception.",
+      "start": 183.54,
+      "duration": 4.0
+    },
+    {
+      "text": "Consider guarding against errors in your code by adding exception handlers.",
+      "start": 187.54,
+      "duration": 4.5
+    },
+    {
+      "text": "For example, if you'd like to drop elements that fail some custom input validation done in a part do",
+      "start": 192.04,
+      "duration": 6.0
+    },
+    {
+      "text": "handle the exception within your do fun and drop the elements or return it separately.",
+      "start": 198.04,
+      "duration": 5.0
+    },
+    {
+      "text": "More details on this can be found in the best practices module of the developing pipelines with Dataflow course.",
+      "start": 203.04,
+      "duration": 7.0
+    },
+    {
+      "text": "You can also track failing elements in a few different ways.",
+      "start": 210.04,
+      "duration": 4.0
+    },
+    {
+      "text": "You can log the failing elements and check the output using cloud logging.",
+      "start": 214.04,
+      "duration": 4.5
+    },
+    {
+      "text": "You can check the Dataflow worker and worker startup logs for warnings or errors related to work item failures.",
+      "start": 218.54,
+      "duration": 6.0
+    },
+    {
+      "text": "And finally, you can have your part do write the failing elements to an additional output for later inspection.",
+      "start": 224.54,
+      "duration": 6.0
+    },
+    {
+      "text": "It is important to note that batch and streaming pipelines have different behaviors and handle exceptions differently.",
+      "start": 230.54,
+      "duration": 6.0
+    },
+    {
+      "text": "In batch pipelines, the Dataflow service retries failed tasks up to four times.",
+      "start": 236.54,
+      "duration": 5.0
+    },
+    {
+      "text": "In streaming pipelines, your failed job may stall indefinitely.",
+      "start": 242.04,
+      "duration": 4.0
+    },
+    {
+      "text": "You will need to use other signals to troubleshoot your job.",
+      "start": 246.04,
+      "duration": 3.0
+    },
+    {
+      "text": "High data freshness, job logs, cloud monitoring, metrics for pipeline progress and error counts.",
+      "start": 249.04,
+      "duration": 7.000000000000028
+    },
+    {
+      "text": "Let's move on to the final type of job troubles.",
+      "start": 256.04,
+      "duration": 3.0
+    },
+    {
+      "text": "Multiple factors such as pipeline design, data shape, interactions with sources, sinks and external systems",
+      "start": 259.04,
+      "duration": 7.0
+    },
+    {
+      "text": "can affect the performance of a pipeline.",
+      "start": 266.04,
+      "duration": 3.0
+    },
+    {
+      "text": "These will be covered in further detail in the performance module of this course.",
+      "start": 269.04,
+      "duration": 4.5
+    },
+    {
+      "text": "The user interface provides useful information to debug performance problems at a step level.",
+      "start": 273.54,
+      "duration": 6.0
+    },
+    {
+      "text": "Use the user interface to identify expensive steps.",
+      "start": 279.54,
+      "duration": 4.0
+    },
+    {
+      "text": "The step info section can provide useful information including",
+      "start": 283.54,
+      "duration": 4.0
+    },
+    {
+      "text": "wall time, input elements, input bytes, output elements and output bytes.",
+      "start": 287.54,
+      "duration": 6.0
+    },
+    {
+      "text": "Wall time for a step provides the total approximate time spent",
+      "start": 293.54,
+      "duration": 3.5
+    },
+    {
+      "text": "across all threads in all workers on the following actions.",
+      "start": 297.04,
+      "duration": 4.0
+    },
+    {
+      "text": "Initializing the step, processing data, shuffling data and ending the step.",
+      "start": 301.04,
+      "duration": 5.0
+    },
+    {
+      "text": "The input element count is the approximate number of elements that the step received",
+      "start": 306.04,
+      "duration": 5.0
+    },
+    {
+      "text": "and the estimated size provides the total volume of data that was received.",
+      "start": 311.04,
+      "duration": 5.0
+    },
+    {
+      "text": "Similarly, the output element count is the approximate number of elements produced by the step",
+      "start": 316.04,
+      "duration": 6.0
+    },
+    {
+      "text": "and the estimated size provides the total volume of data that was produced.",
+      "start": 322.04,
+      "duration": 4.5
+    },
+    {
+      "text": "This is the end of this module.",
+      "start": 326.54,
+      "duration": 2.0
+    },
+    {
+      "text": "You should now be able to use a structured approach to debug data flow pipelines",
+      "start": 328.54,
+      "duration": 5.0
+    },
+    {
+      "text": "and examine common causes for pipeline failures.",
+      "start": 333.54,
+      "duration": 4.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

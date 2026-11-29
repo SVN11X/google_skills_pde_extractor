@@ -1,0 +1,56 @@
+[0.3s] Error reporting notifies you of errors in your application and helps you investigate
+[4.6s] the cause.
+[7.0s] Error reporting counts, analyzes, and aggregates the crashes in your running cloud services.
+[14.2s] A centralized error management interface provides sorting and filtering capabilities and shows
+[19.6s] error details such as timing, occurrences, first and last seen dates, and number of affected
+[25.6s] users.
+[27.2s] You can opt-in to receive email and mobile alerts when new errors are found.
+[33.5s] Application error events are processed and displayed in the interface within seconds.
+[38.2s] Errors are either reported by the Error Reporting API, or inferred to be errors when Error Reporting
+[43.6s] inspects log entries for common text patterns such as stack traces.
+[49.0s] Error events are intelligently grouped into error groups and deduplicated by analyzing
+[53.9s] stack traces, helping you understand the different errors you're encountering, regardless of
+[58.8s] the number of occurrences.
+[61.0s] You can see your application's top or new errors in a clear dashboard.
+[66.0s] Stack traces are parsed and displayed in a way that helps you focus on what matters.
+[71.1s] The stack trace for an error event is displayed along with a list of occurrences within the
+[75.6s] error group, so it's easy to investigate similar error events at the same time.
+[80.7s] Gemini Cloud Assist can help you debug and resolve
+[83.9s] Google Cloud errors through in-console explanations,
+[87.5s] conversational debugging, and deployment and infrastructure
+[90.8s] diagnostics.
+[93.1s] You might need to enable error reporting,
+[95.1s] depending on where your service is running.
+[98.1s] Error reporting is automatically enabled for Cloud Run services
+[101.6s] and functions.
+[103.3s] You can enable error reporting on Google Kubernetes Engine
+[106.4s] by adding the Cloud Platform Access Scope
+[109.0s] when you create the cluster.
+[111.6s] Apps running on Compute Engine will report error events
+[115.0s] by granting the VM service account
+[117.2s] the error reporting writer role.
+[120.8s] Error reporting can be used in many popular languages,
+[123.8s] including Go, Java, Node.js, PHP, Python, Ruby, or .NET.
+[130.6s] You can use client libraries, the REST API,
+[133.2s] or send errors with cloud logging.
+[135.9s] Here's an example of using the client library
+[138.4s] to report errors in a node.js app.
+[141.4s] After including the error reporting library,
+[143.7s] you just need to create a client and a new error event,
+[147.1s] add the details to the error event,
+[148.9s] and then report the error.
+[150.9s] The error event is reported asynchronously
+[153.3s] so that your code can continue processing
+[155.4s] without waiting for delivery of the error event.
+[158.9s] To see your errors, open the error reporting page
+[161.6s] in the Google Cloud Console.
+[164.0s] By default, error reporting shows you a list
+[166.4s] recently occurring open and acknowledged errors in order of frequency. Errors are grouped and
+[172.9s] deduplicated by analyzing their stack traces. Error reporting recognizes the common frameworks
+[179.5s] used for your language and groups errors accordingly. You can sort errors based on
+[184.8s] number of occurrences or by first and last seen. You can also link an issue tracker link to an
+[190.9s] an error group. Selecting an error entry opens an error details page. On this page,
+[197.5s] you can examine information about the error group, including the number of
+[201.0s] occurrences over time, specific error events, and stack traces. To view the log
+[206.3s] entry associated with a sample error, click View Logs from any entry in the
+[210.7s] Recent Samples panel and you will be taken to Logs Explorer.

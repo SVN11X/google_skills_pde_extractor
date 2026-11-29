@@ -1,0 +1,112 @@
+{
+  "language": "en",
+  "language_probability": 0.9996910095214844,
+  "segments": [
+    {
+      "text": "Welcome to Developing Applications with Google Cloud Foundations, Module 5, Adding Intelligence to Your Application.",
+      "start": 0.0,
+      "duration": 7.34,
+      "avg_logprob": -0.1303,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "Machine learning is about teaching machines to recognize patterns like humans do.",
+      "start": 8.28,
+      "duration": 3.56,
+      "avg_logprob": -0.1303,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "Although even a two-year-old can easily distinguish between an apple and an orange, it's difficult to teach a computer to do the same thing.",
+      "start": 12.6,
+      "duration": 6.84,
+      "avg_logprob": -0.1303,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "Google has developed pre-trained machine learning models and made them available to you as easy-to-use Google Cloud APIs.",
+      "start": 20.36,
+      "duration": 6.64,
+      "avg_logprob": -0.1303,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "Now, with just a few lines of code, you can add artificial intelligence, or AI, to your",
+      "start": 27.0,
+      "duration": 6.5,
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.0067
+    },
+    {
+      "text": "own application.",
+      "start": 33.5,
+      "duration": 3.5,
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.0067
+    },
+    {
+      "text": "In this module, we explore Google's pre-trained machine learning APIs for vision, speech,",
+      "start": 37.0,
+      "duration": 5.0,
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.0067
+    },
+    {
+      "text": "video intelligence, and natural language processing.",
+      "start": 42.0,
+      "duration": 3.72,
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.0067
+    },
+    {
+      "text": "Generative AI takes artificial intelligence a step further.",
+      "start": 45.72,
+      "duration": 4.1,
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.0067
+    },
+    {
+      "text": "Generative AI is a type of artificial intelligence that creates new content based on what it",
+      "start": 49.82,
+      "duration": 4.36,
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.0067
+    },
+    {
+      "text": "has learned from existing content.",
+      "start": 54.18,
+      "duration": 2.98,
+      "avg_logprob": -0.109,
+      "no_speech_prob": 0.0067
+    },
+    {
+      "text": "Generative AI can make applications more powerful and the development experience more efficient.",
+      "start": 57.16,
+      "duration": 5.5,
+      "avg_logprob": -0.168,
+      "no_speech_prob": 0.0209
+    },
+    {
+      "text": "This module will introduce you to generative AI and explain why developers should care",
+      "start": 62.66,
+      "duration": 4.08,
+      "avg_logprob": -0.168,
+      "no_speech_prob": 0.0209
+    },
+    {
+      "text": "about it.",
+      "start": 66.74,
+      "duration": 0.5,
+      "avg_logprob": -0.168,
+      "no_speech_prob": 0.0209
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": false,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

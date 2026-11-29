@@ -1,0 +1,210 @@
+{
+  "language": "en",
+  "language_probability": 0.9996181726455688,
+  "segments": [
+    {
+      "text": "Hi and welcome back! Now you will learn about BIM Portability. This module is made up of four",
+      "start": 0.32,
+      "duration": 6.08,
+      "avg_logprob": -0.1177,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "sections. In this video we talk about the BIM Portability framework. To better understand",
+      "start": 6.4,
+      "duration": 6.08,
+      "avg_logprob": -0.1177,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "the purpose of BIM Portability we can start with the vision behind it. The BIM vision is to provide",
+      "start": 12.48,
+      "duration": 6.56,
+      "avg_logprob": -0.1177,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "a comprehensive portability framework for data processing pipelines. One that allows you to write",
+      "start": 19.04,
+      "duration": 6.0,
+      "avg_logprob": -0.1177,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "your pipeline once in the programming language of your choice and run it with minimal effort",
+      "start": 25.04,
+      "duration": 5.36,
+      "avg_logprob": -0.046,
+      "no_speech_prob": 0.0305
+    },
+    {
+      "text": "on the execution engine of your choice with apache beam you can define your pipeline in",
+      "start": 30.4,
+      "duration": 5.76,
+      "avg_logprob": -0.046,
+      "no_speech_prob": 0.0305
+    },
+    {
+      "text": "popular languages like java python go sql with beam you also have the flexibility to move your",
+      "start": 36.16,
+      "duration": 7.76,
+      "avg_logprob": -0.046,
+      "no_speech_prob": 0.0305
+    },
+    {
+      "text": "data processing pipeline from your on-premise environment to dataflow on google cloud or any",
+      "start": 43.92,
+      "duration": 5.44,
+      "avg_logprob": -0.046,
+      "no_speech_prob": 0.0305
+    },
+    {
+      "text": "other clouds there is no vendor lock-in at the same time we believe that dataflow offers the",
+      "start": 49.36,
+      "duration": 6.16,
+      "avg_logprob": -0.0514,
+      "no_speech_prob": 0.0153
+    },
+    {
+      "text": "most compelling experience across all of the runners the portability framework is a language",
+      "start": 55.52,
+      "duration": 5.76,
+      "avg_logprob": -0.0514,
+      "no_speech_prob": 0.0153
+    },
+    {
+      "text": "agnostic way of representing and executing beam pipelines it introduces well-defined language",
+      "start": 61.28,
+      "duration": 6.0,
+      "avg_logprob": -0.0514,
+      "no_speech_prob": 0.0153
+    },
+    {
+      "text": "neutral data structures and protocols between the sdks and the runners this interoperability layer",
+      "start": 67.28,
+      "duration": 6.08,
+      "avg_logprob": -0.0514,
+      "no_speech_prob": 0.0153
+    },
+    {
+      "text": "is called portability api and enables you to use the language of your choice with the runner of",
+      "start": 73.36,
+      "duration": 5.04,
+      "avg_logprob": -0.0514,
+      "no_speech_prob": 0.0153
+    },
+    {
+      "text": "your choice thus ensuring that sdks and runners can work with each other uniformly moreover because",
+      "start": 78.4,
+      "duration": 6.96,
+      "avg_logprob": -0.0678,
+      "no_speech_prob": 0.008
+    },
+    {
+      "text": "docker containerization is used you can customize the execution environment running on the worker",
+      "start": 85.36,
+      "duration": 5.44,
+      "avg_logprob": -0.0678,
+      "no_speech_prob": 0.008
+    },
+    {
+      "text": "nodes of the backend service portability brings several additional benefits let's review them",
+      "start": 90.8,
+      "duration": 5.52,
+      "avg_logprob": -0.0678,
+      "no_speech_prob": 0.008
+    },
+    {
+      "text": "together with portability every runner can work with every supported language containerization",
+      "start": 96.32,
+      "duration": 7.6,
+      "avg_logprob": -0.0678,
+      "no_speech_prob": 0.008
+    },
+    {
+      "text": "allows us a configurable hermetic worker environment.",
+      "start": 103.92,
+      "duration": 3.68,
+      "avg_logprob": -0.1231,
+      "no_speech_prob": 0.0048
+    },
+    {
+      "text": "You can have multi-language pipelines",
+      "start": 107.6,
+      "duration": 2.34,
+      "avg_logprob": -0.1231,
+      "no_speech_prob": 0.0048
+    },
+    {
+      "text": "and cross-language transforms",
+      "start": 109.94,
+      "duration": 1.66,
+      "avg_logprob": -0.1231,
+      "no_speech_prob": 0.0048
+    },
+    {
+      "text": "because of the language agnostic representation of pipelines",
+      "start": 111.6,
+      "duration": 3.32,
+      "avg_logprob": -0.1231,
+      "no_speech_prob": 0.0048
+    },
+    {
+      "text": "and the isolated environment of each operation.",
+      "start": 114.92,
+      "duration": 3.32,
+      "avg_logprob": -0.1231,
+      "no_speech_prob": 0.0048
+    },
+    {
+      "text": "And all of this will bring you a faster delivery",
+      "start": 118.24,
+      "duration": 2.82,
+      "avg_logprob": -0.1231,
+      "no_speech_prob": 0.0048
+    },
+    {
+      "text": "of new features available in the SDKs",
+      "start": 121.06,
+      "duration": 2.48,
+      "avg_logprob": -0.1231,
+      "no_speech_prob": 0.0048
+    },
+    {
+      "text": "because with portability,",
+      "start": 123.54,
+      "duration": 1.52,
+      "avg_logprob": -0.1231,
+      "no_speech_prob": 0.0048
+    },
+    {
+      "text": "every time a new functionality is added",
+      "start": 125.06,
+      "duration": 2.18,
+      "avg_logprob": -0.1231,
+      "no_speech_prob": 0.0048
+    },
+    {
+      "text": "to a supported language,",
+      "start": 127.24,
+      "duration": 1.52,
+      "avg_logprob": -0.1231,
+      "no_speech_prob": 0.0048
+    },
+    {
+      "text": "it will automatically be available to all the orders.",
+      "start": 128.76,
+      "duration": 3.72,
+      "avg_logprob": -0.1231,
+      "no_speech_prob": 0.0048
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

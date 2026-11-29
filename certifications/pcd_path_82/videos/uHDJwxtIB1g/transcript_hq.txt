@@ -1,0 +1,99 @@
+[0.0s] Finally, we look at Cloud Shell and Cloud Code.
+[4.2s] Cloud Shell is a free admin machine
+[6.5s] with browser-based command line access
+[8.9s] that is used from the Google Cloud console.
+[11.3s] It provides you with a temporary virtual machine instance
+[14.3s] that has five gigabytes of persistent disk storage.
+[17.4s] When you start Cloud Shell,
+[18.7s] it provisions a compute engine virtual machine
+[21.2s] that runs a Debian-based Linux operating system.
+[24.8s] Cloud Shell instances are provisioned
+[26.6s] on a per-user, per-session basis.
+[29.4s] The instances persist only while your Cloud Shell session is active
+[33.8s] and terminate after an hour of inactivity.
+[36.6s] When a new instance needs to be provisioned,
+[39.1s] it retains the persistent disk that was used with the previous instance.
+[43.4s] The Google Cloud SDK comes pre-installed in Cloud Shell
+[46.7s] with built-in authorization to your Google Cloud projects and resources.
+[51.0s] Cloud Shell comes with a built-in code editor based on Thea
+[54.0s] that you can use to browse directories and view and edit files within your VM.
+[59.8s] You can use Cloud Code to help you develop your cloud applications
+[63.4s] in your favorite integrated development environment or IDE.
+[67.3s] Cloud Code is a set of IDE plugins that make it easier to create,
+[71.8s] deploy, and debug cloud applications for Google Cloud.
+[76.4s] Cloud Code is available for the Cloud Shell Editor, Visual Studio Code,
+[81.0s] and the JetBrains IDEs which include IntelliJ for Java
+[84.8s] and PyCharm for Python development. Cloud Code streamlines common workflows
+[89.2s] within the IDE by merging non-trivial tasks into a simple user interface inside your IDE.
+[95.8s] Cloud Code integrates with Secret Manager, which is Google Cloud's service for securely
+[100.1s] storing passwords, keys, certificates, and other sensitive data.
+[105.2s] This integration lets you manage your sensitive data within the IDE.
+[109.5s] You can also manage cloud APIs from the IDE.
+[112.4s] You can browse the available cloud APIs and see Cloud Client Library documentation specific
+[117.5s] to your programming language.
+[119.2s] You can also find and copy code samples that use the cloud APIs.
+[124.6s] Cloud Code for Kubernetes lets you develop your Kubernetes application in your IDE.
+[129.6s] You can run and debug your applications in a local cluster or on Google Kubernetes Engine
+[134.8s] or GKE.
+[136.3s] Cloud Code's Kubernetes Explorer provides you with an easy way to visualize and manage
+[141.1s] your Kubernetes resources within the IDE.
+[144.2s] You don't need to remember the associated CLI commands.
+[147.4s] For example, you can right-click on a pod and stream its logs or open an interactive
+[152.6s] terminal.
+[153.8s] If you have developed or deployed Kubernetes applications, you know that YAML configuration
+[158.3s] files for Kubernetes can be complex and require detailed schemas.
+[163.5s] Cloud Code's YAML authoring assistance simplifies the process of creating and editing these
+[168.3s] configuration files by providing autocomplete and inline documentation.
+[174.5s] Cloud Code also works with Cloud Run.
+[176.9s] Google Cloud's fully managed serverless product
+[179.6s] with auto-scaling that scales down to zero.
+[182.5s] You can use Cloud Code to develop your Cloud Run service
+[186.2s] and then use the Cloud Run emulator
+[188.1s] to run and debug it locally.
+[190.7s] When you're ready to deploy your service,
+[192.8s] you can deploy it from the IDE.
+[194.8s] You can also use Cloud Run Explorer
+[196.7s] to manage your Cloud Run services from the IDE.
+[200.2s] The gcloud CLI includes local emulators
+[202.6s] for several of the Google Cloud services
+[204.5s] that you can use in your applications.
+[206.6s] you can use the gcloud beta emulators command
+[209.6s] to install and manage emulators.
+[212.2s] You do not need to change your application code
+[214.3s] when you switch between using a local emulator
+[216.8s] and the Google Cloud Service.
+[218.6s] When you set specified environment variables,
+[221.0s] cloud client libraries used by your application
+[223.8s] will automatically connect to the local emulator
+[226.1s] instead of the Google Cloud Service.
+[228.1s] The local emulators let you develop your code
+[230.5s] without requiring a connection
+[232.1s] to the corresponding services,
+[233.9s] and you will not consume project resources.
+[236.6s] Local emulators are currently available
+[238.8s] for Bigtable, Firestore, Firestore in Datastore mode,
+[243.4s] PubSub, and Spanner.
+[246.4s] Cloud Workstations provides fully managed
+[248.7s] and secure cloud-based development environments
+[251.3s] for Google Cloud.
+[253.0s] Instead of requiring your developers to install software
+[255.5s] and run setup scripts,
+[257.2s] you can create a workstation configuration
+[259.5s] that specifies your environment in a reproducible way.
+[262.9s] Developers can access fast and consistent
+[265.1s] development environments anytime and anywhere
+[268.3s] using a browser, SSH, or a local IDE.
+[272.9s] Cloud Workstations supports any code editors
+[275.5s] and applications that can be run in a container.
+[279.2s] IT admins can easily provision, scale, manage,
+[282.5s] and secure cloud development environments
+[285.0s] for all developers on the team.
+[287.2s] Environments are consistent,
+[288.8s] no matter where the developers are located
+[291.0s] or what type of computer and network they use.
+[294.0s] Cloud Workstations runs on ephemeral compute engine VMs
+[298.0s] and can be started or stopped on demand
+[300.4s] or when the IDE is idle to improve cost savings.
+[304.5s] The IDE runs on customer-owned VMs and persistent disks
+[308.2s] inside the customer VPC,
+[310.4s] ensuring that the developer machines and code are secure.

@@ -1,0 +1,301 @@
+{
+  "language": "en",
+  "language_probability": 0.9692137241363525,
+  "segments": [
+    {
+      "text": "In addition to the state API, you can also use timers in your stateful transformations.",
+      "start": 0.0,
+      "duration": 5.28,
+      "avg_logprob": -0.0683,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "The combination of both state and timers enables you to create rich and complex",
+      "start": 5.92,
+      "duration": 4.32,
+      "avg_logprob": -0.0683,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "stateful transformations. Let's see how state and timers work together.",
+      "start": 10.24,
+      "duration": 4.32,
+      "avg_logprob": -0.0683,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "Timers are used in combination with state variables to ensure that the state is clear",
+      "start": 16.0,
+      "duration": 5.12,
+      "avg_logprob": -0.0683,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "at regular intervals of time. As with the case of windows and triggers,",
+      "start": 21.12,
+      "duration": 5.36,
+      "avg_logprob": -0.0683,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "we can define timers either in event time or processing time. Event time timers depend on the",
+      "start": 26.48,
+      "duration": 7.68,
+      "avg_logprob": -0.0792,
+      "no_speech_prob": 0.0086
+    },
+    {
+      "text": "watermark value. Processing time timers depend on the clock of the workers and not on any timestamp",
+      "start": 34.16,
+      "duration": 7.2,
+      "avg_logprob": -0.0792,
+      "no_speech_prob": 0.0086
+    },
+    {
+      "text": "included in the messages that are being processed. With a timer we can solve the problem of state",
+      "start": 41.36,
+      "duration": 6.32,
+      "avg_logprob": -0.0792,
+      "no_speech_prob": 0.0086
+    },
+    {
+      "text": "being kept indefinitely. When the do function is processing the last messages of the last bundle,",
+      "start": 47.68,
+      "duration": 6.56,
+      "avg_logprob": -0.0792,
+      "no_speech_prob": 0.0086
+    },
+    {
+      "text": "It is likely that the last buffer will not reach the threshold value set in the code.",
+      "start": 54.24,
+      "duration": 5.76,
+      "avg_logprob": -0.1059,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "Also, if messages are coming slowly, it may take a long time for the buffer to fill up.",
+      "start": 60.0,
+      "duration": 6.08,
+      "avg_logprob": -0.1059,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "In both situations, you probably will want to produce some results,",
+      "start": 66.8,
+      "duration": 4.16,
+      "avg_logprob": -0.1059,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "rather than wait for a long time until more messages show up. Timers are useful for that.",
+      "start": 70.96,
+      "duration": 6.0,
+      "avg_logprob": -0.1059,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "Let's revisit our example, but now let's add a timer to avoid having the state wait indefinitely.",
+      "start": 77.84,
+      "duration": 6.64,
+      "avg_logprob": -0.0967,
+      "no_speech_prob": 0.0128
+    },
+    {
+      "text": "This example is in Python. The logic for the state is the same as in the previous examples.",
+      "start": 86.0,
+      "duration": 5.44,
+      "avg_logprob": -0.0967,
+      "no_speech_prob": 0.0128
+    },
+    {
+      "text": "But now the do function has also an event time timer.",
+      "start": 92.16,
+      "duration": 3.2,
+      "avg_logprob": -0.0967,
+      "no_speech_prob": 0.0128
+    },
+    {
+      "text": "When the watermark trespasses the value of allowed lateness, the timer expires.",
+      "start": 96.16,
+      "duration": 5.44,
+      "avg_logprob": -0.0967,
+      "no_speech_prob": 0.0128
+    },
+    {
+      "text": "Then the state will be processed and clear even if the buffer has not reached the limit size yet.",
+      "start": 101.6,
+      "duration": 8.0,
+      "avg_logprob": -0.0707,
+      "no_speech_prob": 0.0174
+    },
+    {
+      "text": "By using a timer, you ensure that your state is not kept indefinitely and that the do function will finish even if no new messages are coming.",
+      "start": 109.6,
+      "duration": 9.0,
+      "avg_logprob": -0.0707,
+      "no_speech_prob": 0.0174
+    },
+    {
+      "text": "Without the timer, the do function would have to be waiting indefinitely until the size of the buffer reaches the limit.",
+      "start": 118.6,
+      "duration": 8.0,
+      "avg_logprob": -0.0707,
+      "no_speech_prob": 0.0174
+    },
+    {
+      "text": "Note that you need to add an expiring method and annotate it with onTimer.",
+      "start": 126.6,
+      "duration": 6.38,
+      "avg_logprob": -0.1778,
+      "no_speech_prob": 0.0076
+    },
+    {
+      "text": "This is the method that is called when the timer expires.",
+      "start": 132.98,
+      "duration": 3.94,
+      "avg_logprob": -0.1778,
+      "no_speech_prob": 0.0076
+    },
+    {
+      "text": "This is the same example but in Java.",
+      "start": 136.92,
+      "duration": 3.88,
+      "avg_logprob": -0.1778,
+      "no_speech_prob": 0.0076
+    },
+    {
+      "text": "You need to use the timerId annotation to create the timer",
+      "start": 140.8,
+      "duration": 4.42,
+      "avg_logprob": -0.1778,
+      "no_speech_prob": 0.0076
+    },
+    {
+      "text": "and the onTimer annotation for the method that is called when the timer expires.",
+      "start": 145.22,
+      "duration": 4.7,
+      "avg_logprob": -0.1778,
+      "no_speech_prob": 0.0076
+    },
+    {
+      "text": "The logic is the same as in the Python example.",
+      "start": 149.92,
+      "duration": 3.34,
+      "avg_logprob": -0.1778,
+      "no_speech_prob": 0.0076
+    },
+    {
+      "text": "The timerExpiring method ensures that the bundles are processed even if the count does not reach the minimum count size,",
+      "start": 153.26,
+      "duration": 8.2,
+      "avg_logprob": -0.1867,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "or if the messages are coming in very slowly.",
+      "start": 161.46,
+      "duration": 3.3,
+      "avg_logprob": -0.1867,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "In summary, this is the do function implemented in the examples.",
+      "start": 165.76,
+      "duration": 5.0,
+      "avg_logprob": -0.1867,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "In addition to the two state variables, the do function has now a timer,",
+      "start": 170.76,
+      "duration": 4.0,
+      "avg_logprob": -0.1867,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "which is called when the watermark goes over a certain value of allowed lateness.",
+      "start": 174.76,
+      "duration": 6.0,
+      "avg_logprob": -0.1867,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "This is the typical pattern combining state variables and timers.",
+      "start": 180.76,
+      "duration": 4.68,
+      "avg_logprob": -0.179,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "Remember that you have two options for timers, event time and processing time.",
+      "start": 185.44,
+      "duration": 5.82,
+      "avg_logprob": -0.179,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "You should use event time timers when you want to do the callback based on the watermark and the timestamps of your data,",
+      "start": 191.26,
+      "duration": 7.26,
+      "avg_logprob": -0.179,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "that is, when data is stale.",
+      "start": 198.52,
+      "duration": 2.92,
+      "avg_logprob": -0.179,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "Event time timers will be influenced by the rate of progress of the input data.",
+      "start": 201.44,
+      "duration": 5.88,
+      "avg_logprob": -0.179,
+      "no_speech_prob": 0.0039
+    },
+    {
+      "text": "Processing time timers will expire regardless of the progress of your data.",
+      "start": 207.32,
+      "duration": 5.0,
+      "avg_logprob": -0.0828,
+      "no_speech_prob": 0.024
+    },
+    {
+      "text": "The timer will trigger at regular intervals.",
+      "start": 212.32,
+      "duration": 3.0,
+      "avg_logprob": -0.0828,
+      "no_speech_prob": 0.024
+    },
+    {
+      "text": "Either event or processing time timers can be used for the example shown in the previous slides.",
+      "start": 215.32,
+      "duration": 6.0,
+      "avg_logprob": -0.0828,
+      "no_speech_prob": 0.024
+    },
+    {
+      "text": "You need to decide whether you want to fire always at regular intervals",
+      "start": 221.32,
+      "duration": 4.0,
+      "avg_logprob": -0.0828,
+      "no_speech_prob": 0.024
+    },
+    {
+      "text": "or depending on the pace of progress of your data and use the timers accordingly.",
+      "start": 225.32,
+      "duration": 5.0,
+      "avg_logprob": -0.0828,
+      "no_speech_prob": 0.024
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

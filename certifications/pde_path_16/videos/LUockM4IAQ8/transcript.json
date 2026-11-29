@@ -1,0 +1,423 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Hi, and welcome to the second installment of the serverless data",
+      "start": 0.02,
+      "duration": 4.680000000000001
+    },
+    {
+      "text": "processing with Dataflow series, developing pipelines",
+      "start": 4.7,
+      "duration": 3.5599999999999996
+    },
+    {
+      "text": "on Dataflow.",
+      "start": 8.26,
+      "duration": 1.7599999999999998
+    },
+    {
+      "text": "My name is Moran Nazir, and I'm a product manager with Dataflow.",
+      "start": 10.02,
+      "duration": 4.84
+    },
+    {
+      "text": "If you've been following the data engineering progression",
+      "start": 14.86,
+      "duration": 2.379999999999999
+    },
+    {
+      "text": "thus far, you've learned about different Google Cloud services",
+      "start": 17.24,
+      "duration": 3.740000000000002
+    },
+    {
+      "text": "that you can use for your data processing needs.",
+      "start": 20.98,
+      "duration": 3.16
+    },
+    {
+      "text": "You might have picked to go deeper on Dataflow,",
+      "start": 24.14,
+      "duration": 2.599999999999998
+    },
+    {
+      "text": "Google Cloud's unified batch and streaming processing",
+      "start": 26.74,
+      "duration": 2.520000000000003
+    },
+    {
+      "text": "engine that's serverless, fast, and cost-effective.",
+      "start": 29.26,
+      "duration": 4.800000000000001
+    },
+    {
+      "text": "If you've taken the Dataflow Foundations course,",
+      "start": 34.06,
+      "duration": 2.280000000000001
+    },
+    {
+      "text": "the first part of this course series,",
+      "start": 36.34,
+      "duration": 2.1999999999999957
+    },
+    {
+      "text": "you likely understand Dataflow's IAM, quotas,",
+      "start": 38.54,
+      "duration": 3.280000000000001
+    },
+    {
+      "text": "and security model, as well as hold",
+      "start": 41.82,
+      "duration": 2.1199999999999974
+    },
+    {
+      "text": "a conceptual grasp of the beam portability framework",
+      "start": 43.94,
+      "duration": 3.480000000000004
+    },
+    {
+      "text": "and how Dataflow separates compute and storage",
+      "start": 47.42,
+      "duration": 2.1199999999999974
+    },
+    {
+      "text": "with shuffle and streaming engine.",
+      "start": 49.54,
+      "duration": 2.520000000000003
+    },
+    {
+      "text": "If you remember, there are three ways",
+      "start": 52.06,
+      "duration": 2.280000000000001
+    },
+    {
+      "text": "to launch a Dataflow pipeline.",
+      "start": 54.34,
+      "duration": 2.239999999999995
+    },
+    {
+      "text": "One, launching a template using the Create Job Wizard",
+      "start": 56.62,
+      "duration": 3.6400000000000006
+    },
+    {
+      "text": "in Cloud Console.",
+      "start": 60.26,
+      "duration": 2.200000000000003
+    },
+    {
+      "text": "You don't have to write code with this option.",
+      "start": 62.46,
+      "duration": 2.0800000000000054
+    },
+    {
+      "text": "All you have to do is select your desired template",
+      "start": 64.54,
+      "duration": 2.039999999999992
+    },
+    {
+      "text": "from a dropdown menu, fill out a few fields,",
+      "start": 66.58,
+      "duration": 3.1599999999999966
+    },
+    {
+      "text": "and your job can be deployed.",
+      "start": 69.74,
+      "duration": 2.3599999999999994
+    },
+    {
+      "text": "We covered this workflow briefly in the Building Batch",
+      "start": 72.1,
+      "duration": 2.760000000000005
+    },
+    {
+      "text": "Pipelines course in the data engineering curriculum.",
+      "start": 74.86,
+      "duration": 3.6400000000000006
+    },
+    {
+      "text": "Two, authoring a pipeline using the Apache Beam SDK",
+      "start": 78.5,
+      "duration": 3.8799999999999955
+    },
+    {
+      "text": "and launching from your development environment.",
+      "start": 82.38,
+      "duration": 2.5600000000000023
+    },
+    {
+      "text": "This can mean writing a pipeline using the Java SDK",
+      "start": 84.94,
+      "duration": 3.240000000000009
+    },
+    {
+      "text": "in an interactive development environment like IntelliJ,",
+      "start": 88.18,
+      "duration": 3.3599999999999994
+    },
+    {
+      "text": "or using a read-eval print loop workflow",
+      "start": 91.54,
+      "duration": 3.1599999999999966
+    },
+    {
+      "text": "with the Python SDK using a Jupyter Notebook.",
+      "start": 94.7,
+      "duration": 3.1599999999999966
+    },
+    {
+      "text": "We introduced the building blocks of the Apache Beam SDK",
+      "start": 97.86,
+      "duration": 2.9200000000000017
+    },
+    {
+      "text": "in the data engineering course.",
+      "start": 100.78,
+      "duration": 1.9200000000000017
+    },
+    {
+      "text": "And three, writing a SQL statement",
+      "start": 102.7,
+      "duration": 2.5999999999999943
+    },
+    {
+      "text": "and launching it in the Dataflow SQL UI.",
+      "start": 105.3,
+      "duration": 3.719999999999999
+    },
+    {
+      "text": "Dataflow SQL lets you launch Dataflow jobs",
+      "start": 109.02,
+      "duration": 2.680000000000007
+    },
+    {
+      "text": "using the familiar semantics of SQL.",
+      "start": 111.7,
+      "duration": 2.719999999999999
+    },
+    {
+      "text": "It includes streaming extensions that",
+      "start": 114.42,
+      "duration": 1.7999999999999972
+    },
+    {
+      "text": "allow you to express logic for handling data in real time.",
+      "start": 116.22,
+      "duration": 5.599999999999994
+    },
+    {
+      "text": "In this second installment of the Dataflow course series,",
+      "start": 121.82,
+      "duration": 3.160000000000011
+    },
+    {
+      "text": "we are going to be diving deeper on number two,",
+      "start": 124.98,
+      "duration": 3.1599999999999824
+    },
+    {
+      "text": "developing pipelines using the Beam SDK,",
+      "start": 128.14,
+      "duration": 2.7600000000000193
+    },
+    {
+      "text": "and we'll dedicate one module to number three,",
+      "start": 130.9,
+      "duration": 2.6399999999999864
+    },
+    {
+      "text": "Dataflow SQL.",
+      "start": 133.54,
+      "duration": 3.1599999999999966
+    },
+    {
+      "text": "Developing your pipelines using the SDK",
+      "start": 136.7,
+      "duration": 2.240000000000009
+    },
+    {
+      "text": "allows you to tap into the full suite of possibilities",
+      "start": 138.94,
+      "duration": 3.039999999999992
+    },
+    {
+      "text": "afforded by the Beam model.",
+      "start": 141.98,
+      "duration": 2.0
+    },
+    {
+      "text": "And it's often the choice of our most advanced users.",
+      "start": 143.98,
+      "duration": 5.230000000000018
+    },
+    {
+      "text": "Let's take a look at what we'll be covering",
+      "start": 149.21,
+      "duration": 1.9199999999999875
+    },
+    {
+      "text": "in the developing pipelines with Dataflow course.",
+      "start": 151.13,
+      "duration": 3.0800000000000125
+    },
+    {
+      "text": "We will first spend some time refreshing the concepts",
+      "start": 154.21,
+      "duration": 2.4000000000000057
+    },
+    {
+      "text": "covered in earlier courses.",
+      "start": 156.61,
+      "duration": 2.039999999999992
+    },
+    {
+      "text": "More specifically, we will be reviewing the building blocks",
+      "start": 158.65,
+      "duration": 2.960000000000008
+    },
+    {
+      "text": "of the Beam programming model.",
+      "start": 161.61,
+      "duration": 2.3999999999999773
+    },
+    {
+      "text": "We will then review Windows, watermarks, and triggers",
+      "start": 164.01,
+      "duration": 3.4000000000000057
+    },
+    {
+      "text": "introduced in our building streaming analytics systems",
+      "start": 167.41,
+      "duration": 2.920000000000016
+    },
+    {
+      "text": "course and expanded upon in this course.",
+      "start": 170.33,
+      "duration": 3.519999999999982
+    },
+    {
+      "text": "Next, we will review sources and sinks,",
+      "start": 173.85,
+      "duration": 2.7600000000000193
+    },
+    {
+      "text": "which represent the extract and the load",
+      "start": 176.61,
+      "duration": 3.1999999999999886
+    },
+    {
+      "text": "of your extract transform load or ETL pattern.",
+      "start": 179.81,
+      "duration": 4.319999999999993
+    },
+    {
+      "text": "From there, we'll introduce schemas,",
+      "start": 184.13,
+      "duration": 2.640000000000015
+    },
+    {
+      "text": "which give developers a way to express structure",
+      "start": 186.77,
+      "duration": 2.5999999999999943
+    },
+    {
+      "text": "data in their Beam pipelines.",
+      "start": 189.37,
+      "duration": 3.1200000000000045
+    },
+    {
+      "text": "In the next module, we will cover state and timers.",
+      "start": 192.49,
+      "duration": 3.519999999999982
+    },
+    {
+      "text": "These powerful primitives unlock new use cases",
+      "start": 196.01,
+      "duration": 2.719999999999999
+    },
+    {
+      "text": "by giving developers fine-grained control over in-flight data.",
+      "start": 198.73,
+      "duration": 4.800000000000011
+    },
+    {
+      "text": "After we have laid the foundations of the Beam SDK,",
+      "start": 203.53,
+      "duration": 2.8799999999999955
+    },
+    {
+      "text": "we will discuss best practices and review common patterns",
+      "start": 206.41,
+      "duration": 3.4799999999999898
+    },
+    {
+      "text": "that maximize performance for your Dataflow pipelines.",
+      "start": 209.89,
+      "duration": 3.3600000000000136
+    },
+    {
+      "text": "We will dive into two domain-specific languages,",
+      "start": 213.25,
+      "duration": 3.319999999999993
+    },
+    {
+      "text": "SQL and DataFrames.",
+      "start": 216.57,
+      "duration": 2.1599999999999966
+    },
+    {
+      "text": "We'll explore how SQL is implemented with Beam and Dataflow,",
+      "start": 218.73,
+      "duration": 3.8000000000000114
+    },
+    {
+      "text": "then examine Beam DataFrames, an API that",
+      "start": 222.53,
+      "duration": 3.240000000000009
+    },
+    {
+      "text": "gives developers a similar interface",
+      "start": 225.77,
+      "duration": 2.1599999999999966
+    },
+    {
+      "text": "to the popular Pandas open source project.",
+      "start": 227.93,
+      "duration": 3.1599999999999966
+    },
+    {
+      "text": "Our last module will cover Beam notebooks,",
+      "start": 231.09,
+      "duration": 2.4000000000000057
+    },
+    {
+      "text": "an interface for Python developers",
+      "start": 233.49,
+      "duration": 1.5999999999999943
+    },
+    {
+      "text": "to onboard onto the Beam SDK and develop their pipelines",
+      "start": 235.09,
+      "duration": 3.759999999999991
+    },
+    {
+      "text": "iteratively in a Jupyter notebook environment.",
+      "start": 238.85,
+      "duration": 3.1200000000000045
+    },
+    {
+      "text": "We'll wrap up the course with the summary",
+      "start": 241.97,
+      "duration": 1.8400000000000034
+    },
+    {
+      "text": "of all the concepts covered.",
+      "start": 243.81,
+      "duration": 2.4000000000000057
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

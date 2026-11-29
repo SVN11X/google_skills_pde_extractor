@@ -1,0 +1,161 @@
+{
+  "language": "en",
+  "language_probability": 0.9985966086387634,
+  "segments": [
+    {
+      "text": "Hi, I'm Federico Patota, a cloud consultant here at Google.",
+      "start": 0.16,
+      "duration": 3.2,
+      "avg_logprob": -0.1124,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "In this section, we will revisit some concepts on the relationship between Apache Beam",
+      "start": 3.92,
+      "duration": 4.72,
+      "avg_logprob": -0.1124,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "and Dataflow, and we will see why customers value Dataflow so much.",
+      "start": 8.64,
+      "duration": 3.6,
+      "avg_logprob": -0.1124,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "Apache Beam is an open-source unified programming model to define both batch",
+      "start": 13.04,
+      "duration": 4.08,
+      "avg_logprob": -0.1124,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "and streaming processing pipelines. To create a pipeline, you can use the Beam",
+      "start": 17.12,
+      "duration": 4.16,
+      "avg_logprob": -0.1124,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "SDK of the language of your choice to build a program that defines your data processing pipeline.",
+      "start": 21.28,
+      "duration": 5.52,
+      "avg_logprob": -0.1124,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "BIM SDKs use the same classes to represent both batch and streaming data sources,",
+      "start": 26.8,
+      "duration": 5.28,
+      "avg_logprob": -0.0593,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "and the same transforms to operate on that data.",
+      "start": 32.08,
+      "duration": 2.48,
+      "avg_logprob": -0.0593,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "We will talk more about this in the next course on developing pipelines.",
+      "start": 35.28,
+      "duration": 3.6,
+      "avg_logprob": -0.0593,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "A pipeline can be run locally on your computer, remotely on a virtual machine in a data center,",
+      "start": 39.76,
+      "duration": 5.12,
+      "avg_logprob": -0.0593,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "or by using the services of a cloud provider.",
+      "start": 44.88,
+      "duration": 2.96,
+      "avg_logprob": -0.0593,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "To decide which will be the engine powering your pipeline, you need to specify a runner.",
+      "start": 47.84,
+      "duration": 4.88,
+      "avg_logprob": -0.0593,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "Each runner has its own configuration and it is associated with a backend service.",
+      "start": 52.72,
+      "duration": 4.32,
+      "avg_logprob": -0.0823,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "As you might know already, Dataflow is one of the runners available in Apache Beam.",
+      "start": 57.68,
+      "duration": 4.56,
+      "avg_logprob": -0.0823,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "It is a fully managed data processing service",
+      "start": 62.24,
+      "duration": 2.72,
+      "avg_logprob": -0.0823,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "with automated provisioning and management of processing resources.",
+      "start": 64.96,
+      "duration": 3.44,
+      "avg_logprob": -0.0823,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "Dataflow includes resource autoscaling and dynamic work rebalancing",
+      "start": 69.36,
+      "duration": 3.76,
+      "avg_logprob": -0.0823,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "to maximize resource usage and automatically optimize your pipeline execution.",
+      "start": 73.12,
+      "duration": 4.32,
+      "avg_logprob": -0.0823,
+      "no_speech_prob": 0.004
+    },
+    {
+      "text": "It is part of the Google Cloud ecosystem and uses horizontal services like logging and monitoring.",
+      "start": 78.16,
+      "duration": 5.28,
+      "avg_logprob": -0.1765,
+      "no_speech_prob": 0.0163
+    },
+    {
+      "text": "Dataflow allows you to separate compute and storage resources.",
+      "start": 84.16,
+      "duration": 3.28,
+      "avg_logprob": -0.1765,
+      "no_speech_prob": 0.0163
+    },
+    {
+      "text": "We will cover this more in detail in another module of this course.",
+      "start": 87.44,
+      "duration": 4.0,
+      "avg_logprob": -0.1765,
+      "no_speech_prob": 0.0163
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

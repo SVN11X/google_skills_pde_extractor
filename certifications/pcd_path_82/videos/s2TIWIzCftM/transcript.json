@@ -1,0 +1,490 @@
+{
+  "language": "en",
+  "language_probability": 0.9979850053787231,
+  "segments": [
+    {
+      "text": "Hey Martin, how's it going?",
+      "start": 0.34,
+      "duration": 1.44,
+      "avg_logprob": -0.1672,
+      "no_speech_prob": 0.0431
+    },
+    {
+      "text": "Hey Abby. Well, I'm having a European wine party with a group of friends soon,",
+      "start": 3.08,
+      "duration": 3.94,
+      "avg_logprob": -0.1672,
+      "no_speech_prob": 0.0431
+    },
+    {
+      "text": "and we each want to buy a vintage wine from a small wine store in Paris.",
+      "start": 7.18,
+      "duration": 3.66,
+      "avg_logprob": -0.1672,
+      "no_speech_prob": 0.0431
+    },
+    {
+      "text": "The website shows how many euros it is, but it doesn't convert to US dollars.",
+      "start": 11.22,
+      "duration": 4.68,
+      "avg_logprob": -0.1672,
+      "no_speech_prob": 0.0431
+    },
+    {
+      "text": "You know, I think we could build you a new tool with Python that'll save you and your friends some conversion time.",
+      "start": 16.92,
+      "duration": 5.22,
+      "avg_logprob": -0.1672,
+      "no_speech_prob": 0.0431
+    },
+    {
+      "text": "I'll show you how.",
+      "start": 22.42,
+      "duration": 0.7,
+      "avg_logprob": -0.1672,
+      "no_speech_prob": 0.0431
+    },
+    {
+      "text": "Python is one of the most popular programming languages and growing.",
+      "start": 33.24,
+      "duration": 3.54,
+      "avg_logprob": -0.1672,
+      "no_speech_prob": 0.0431
+    },
+    {
+      "text": "It's well suited for a number of use cases, including web applications, machine learning and big data.",
+      "start": 36.78,
+      "duration": 6.0,
+      "avg_logprob": -0.1098,
+      "no_speech_prob": 0.0217
+    },
+    {
+      "text": "Cloud Run lets you use any runtime you want, making it easy to deploy Python in a serverless way.",
+      "start": 42.78,
+      "duration": 6.0,
+      "avg_logprob": -0.1098,
+      "no_speech_prob": 0.0217
+    },
+    {
+      "text": "Cloud Run is also fully managed, meaning you don't have to worry about infrastructure scaling if your server starts getting a ton of traffic.",
+      "start": 48.78,
+      "duration": 7.0,
+      "avg_logprob": -0.1098,
+      "no_speech_prob": 0.0217
+    },
+    {
+      "text": "That sounds awesome. Do I have to change my Python code to get it to run on Cloud Run?",
+      "start": 55.78,
+      "duration": 6.0,
+      "avg_logprob": -0.1098,
+      "no_speech_prob": 0.0217
+    },
+    {
+      "text": "If you have an existing stateless Python app, all you need to do is add one file to deploy",
+      "start": 61.78,
+      "duration": 5.0,
+      "avg_logprob": -0.1375,
+      "no_speech_prob": 0.0135
+    },
+    {
+      "text": "a service to Cloud Run.",
+      "start": 66.78,
+      "duration": 1.4,
+      "avg_logprob": -0.1375,
+      "no_speech_prob": 0.0135
+    },
+    {
+      "text": "No code change is needed.",
+      "start": 68.18,
+      "duration": 1.76,
+      "avg_logprob": -0.1375,
+      "no_speech_prob": 0.0135
+    },
+    {
+      "text": "We like to use Flask for small services like this because it's a lightweight framework",
+      "start": 69.94,
+      "duration": 3.96,
+      "avg_logprob": -0.1375,
+      "no_speech_prob": 0.0135
+    },
+    {
+      "text": "that's easy to set up.",
+      "start": 73.9,
+      "duration": 1.9,
+      "avg_logprob": -0.1375,
+      "no_speech_prob": 0.0135
+    },
+    {
+      "text": "Our service has the basics, an HTML file where we create a form to get user input, a simple",
+      "start": 75.8,
+      "duration": 6.3,
+      "avg_logprob": -0.1375,
+      "no_speech_prob": 0.0135
+    },
+    {
+      "text": "CSS file, and an app.py file where we set routes and define functions.",
+      "start": 82.1,
+      "duration": 5.6,
+      "avg_logprob": -0.1375,
+      "no_speech_prob": 0.0135
+    },
+    {
+      "text": "Okay, that looks exactly like the web apps I've built before.",
+      "start": 87.7,
+      "duration": 3.62,
+      "avg_logprob": -0.1429,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "What is that extra file I need for Cloud Run?",
+      "start": 91.82,
+      "duration": 2.56,
+      "avg_logprob": -0.1429,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "The last file we need to define is the Dockerfile.",
+      "start": 94.9,
+      "duration": 2.72,
+      "avg_logprob": -0.1429,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "This allows us to customize the runtime of our container to suit our needs exactly.",
+      "start": 98.02,
+      "duration": 4.28,
+      "avg_logprob": -0.1429,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "Containers are a way to isolate our application to make it run the same no matter where it's deployed.",
+      "start": 103.08,
+      "duration": 4.56,
+      "avg_logprob": -0.1429,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "When creating a Dockerfile, we first need to specify a base Docker image with the from command.",
+      "start": 108.42,
+      "duration": 4.92,
+      "avg_logprob": -0.1429,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "This is where we set our Python runtime.",
+      "start": 113.82,
+      "duration": 1.82,
+      "avg_logprob": -0.1429,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "The copy command adds files from your docker client's current directory.",
+      "start": 115.64,
+      "duration": 4.0,
+      "avg_logprob": -0.0992,
+      "no_speech_prob": 0.0099
+    },
+    {
+      "text": "The run command installs flask, gunicorn, and currency converter dependencies for our service.",
+      "start": 119.64,
+      "duration": 7.0,
+      "avg_logprob": -0.0992,
+      "no_speech_prob": 0.0099
+    },
+    {
+      "text": "And finally, cmd is the command to start our application inside the container and binds it to a port.",
+      "start": 126.64,
+      "duration": 6.0,
+      "avg_logprob": -0.0992,
+      "no_speech_prob": 0.0099
+    },
+    {
+      "text": "The app app at the end means import our app from the app.py file.",
+      "start": 132.64,
+      "duration": 5.0,
+      "avg_logprob": -0.0992,
+      "no_speech_prob": 0.0099
+    },
+    {
+      "text": "What if I want to use a different version of Python?",
+      "start": 137.64,
+      "duration": 3.0,
+      "avg_logprob": -0.0992,
+      "no_speech_prob": 0.0099
+    },
+    {
+      "text": "one of the advantages of cloud run is that you can run any python version you want as long as",
+      "start": 140.64,
+      "duration": 5.76,
+      "avg_logprob": -0.0714,
+      "no_speech_prob": 0.0319
+    },
+    {
+      "text": "there is a base docker image available for it i can even use the newest version of python version",
+      "start": 146.4,
+      "duration": 4.78,
+      "avg_logprob": -0.0714,
+      "no_speech_prob": 0.0319
+    },
+    {
+      "text": "3.8 if i want to now that we have our docker file we can build our container with cloud build this",
+      "start": 151.18,
+      "duration": 6.0,
+      "avg_logprob": -0.0714,
+      "no_speech_prob": 0.0319
+    },
+    {
+      "text": "bundles up our code along with everything we've added in our docker file and pushes it to the",
+      "start": 157.18,
+      "duration": 4.58,
+      "avg_logprob": -0.0714,
+      "no_speech_prob": 0.0319
+    },
+    {
+      "text": "container registry a place to store container images and finally we deploy the surface to",
+      "start": 161.76,
+      "duration": 5.46,
+      "avg_logprob": -0.0714,
+      "no_speech_prob": 0.0319
+    },
+    {
+      "text": "Cloud Run.",
+      "start": 167.22,
+      "duration": 1.56,
+      "avg_logprob": -0.0992,
+      "no_speech_prob": 0.011
+    },
+    {
+      "text": "It only takes two commands to get this service out",
+      "start": 168.78,
+      "duration": 2.4,
+      "avg_logprob": -0.0992,
+      "no_speech_prob": 0.011
+    },
+    {
+      "text": "to the world.",
+      "start": 171.18,
+      "duration": 1.0,
+      "avg_logprob": -0.0992,
+      "no_speech_prob": 0.011
+    },
+    {
+      "text": "In our terminal, we first build the container",
+      "start": 172.18,
+      "duration": 2.3,
+      "avg_logprob": -0.0992,
+      "no_speech_prob": 0.011
+    },
+    {
+      "text": "using the builds command, and then we",
+      "start": 174.48,
+      "duration": 2.36,
+      "avg_logprob": -0.0992,
+      "no_speech_prob": 0.011
+    },
+    {
+      "text": "deploy the service using the container image we just built.",
+      "start": 176.84,
+      "duration": 3.42,
+      "avg_logprob": -0.0992,
+      "no_speech_prob": 0.011
+    },
+    {
+      "text": "If we check out the Cloud Run section of Google Cloud Console,",
+      "start": 180.26,
+      "duration": 3.04,
+      "avg_logprob": -0.0992,
+      "no_speech_prob": 0.011
+    },
+    {
+      "text": "we now see our Cloud Run service.",
+      "start": 183.3,
+      "duration": 2.48,
+      "avg_logprob": -0.0992,
+      "no_speech_prob": 0.011
+    },
+    {
+      "text": "If we click the service, we can see important info,",
+      "start": 185.78,
+      "duration": 2.5,
+      "avg_logprob": -0.0992,
+      "no_speech_prob": 0.011
+    },
+    {
+      "text": "like metrics and the URL of our service.",
+      "start": 188.28,
+      "duration": 2.76,
+      "avg_logprob": -0.0992,
+      "no_speech_prob": 0.011
+    },
+    {
+      "text": "We can also redirect or split user traffic",
+      "start": 191.04,
+      "duration": 2.4,
+      "avg_logprob": -0.0992,
+      "no_speech_prob": 0.011
+    },
+    {
+      "text": "to previous revisions if we discover our latest revision has",
+      "start": 193.44,
+      "duration": 3.24,
+      "avg_logprob": -0.0992,
+      "no_speech_prob": 0.011
+    },
+    {
+      "text": "breaking change wow this sounds great let me test it out oh wait I think I'm",
+      "start": 196.68,
+      "duration": 7.98,
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.0347
+    },
+    {
+      "text": "doing something wrong I'm being taken to an error page how can I find out what's",
+      "start": 204.66,
+      "duration": 4.86,
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.0347
+    },
+    {
+      "text": "going on that's where cloud monitoring comes to the rescue everything that",
+      "start": 209.52,
+      "duration": 4.32,
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.0347
+    },
+    {
+      "text": "happens within this service is logged in cloud monitoring including errors you",
+      "start": 213.84,
+      "duration": 4.54,
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.0347
+    },
+    {
+      "text": "can see the logs of our service from the cloud monitoring powered logs tab I",
+      "start": 218.38,
+      "duration": 3.86,
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.0347
+    },
+    {
+      "text": "I think this is showing a little too much info though.",
+      "start": 222.24,
+      "duration": 3.34,
+      "avg_logprob": -0.2163,
+      "no_speech_prob": 0.0451
+    },
+    {
+      "text": "If I head to the metrics tab,",
+      "start": 225.58,
+      "duration": 1.46,
+      "avg_logprob": -0.2163,
+      "no_speech_prob": 0.0451
+    },
+    {
+      "text": "I can see the latest errors filtering out",
+      "start": 227.04,
+      "duration": 2.1,
+      "avg_logprob": -0.2163,
+      "no_speech_prob": 0.0451
+    },
+    {
+      "text": "all the other noise.",
+      "start": 229.14,
+      "duration": 1.08,
+      "avg_logprob": -0.2163,
+      "no_speech_prob": 0.0451
+    },
+    {
+      "text": "Let's take a look.",
+      "start": 230.22,
+      "duration": 1.56,
+      "avg_logprob": -0.2163,
+      "no_speech_prob": 0.0451
+    },
+    {
+      "text": "Hmm, looks like an error,",
+      "start": 231.78,
+      "duration": 3.48,
+      "avg_logprob": -0.2163,
+      "no_speech_prob": 0.0451
+    },
+    {
+      "text": "a value error was triggered on line 20.",
+      "start": 235.26,
+      "duration": 2.96,
+      "avg_logprob": -0.2163,
+      "no_speech_prob": 0.0451
+    },
+    {
+      "text": "Ah, I didn't account for submitting an empty string.",
+      "start": 239.62,
+      "duration": 2.8,
+      "avg_logprob": -0.2163,
+      "no_speech_prob": 0.0451
+    },
+    {
+      "text": "Let's fix that, build and deploy one more time.",
+      "start": 242.42,
+      "duration": 3.38,
+      "avg_logprob": -0.2163,
+      "no_speech_prob": 0.0451
+    },
+    {
+      "text": "Ah, that should do the trick.",
+      "start": 245.8,
+      "duration": 4.41,
+      "avg_logprob": -0.2163,
+      "no_speech_prob": 0.0451
+    },
+    {
+      "text": "Awesome, looks like it's now working.",
+      "start": 250.21,
+      "duration": 2.04,
+      "avg_logprob": -0.2163,
+      "no_speech_prob": 0.0451
+    },
+    {
+      "text": "Let me see how much this wine is going to cost me.",
+      "start": 252.25,
+      "duration": 2.6,
+      "avg_logprob": -0.2163,
+      "no_speech_prob": 0.0451
+    },
+    {
+      "text": "oh I think I need to take some money out of my savings account oh no I'm sure",
+      "start": 254.85,
+      "duration": 8.69,
+      "avg_logprob": -0.1211,
+      "no_speech_prob": 0.011
+    },
+    {
+      "text": "it'll be worth it though but anyways thanks I can't wait to share this",
+      "start": 263.54,
+      "duration": 4.12,
+      "avg_logprob": -0.1211,
+      "no_speech_prob": 0.011
+    },
+    {
+      "text": "service with my friends I think it'll come in handy if you want to check out",
+      "start": 267.66,
+      "duration": 4.46,
+      "avg_logprob": -0.1211,
+      "no_speech_prob": 0.011
+    },
+    {
+      "text": "the code for this video look in the description below until next time",
+      "start": 272.12,
+      "duration": 5.18,
+      "avg_logprob": -0.1211,
+      "no_speech_prob": 0.011
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": false,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

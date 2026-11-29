@@ -1,0 +1,7 @@
+[0.0s] Let's talk about DataflowRunner V2. To use the portability features mentioned earlier,
+[5.0s] you must use the DataflowRunner V2. This new version of the DataflowRunner uses a more efficient
+[10.7s] and portable worker architecture based on the Apache Beam portability framework.
+[15.8s] As we will discuss in detail in a moment, it supports custom containers, multi-language
+[20.7s] pipelines and cross-language transforms. This runner is packaged together with the Dataflow
+[26.1s] Shuffle service and the streaming engine that you will see more in-depth in the next module.
+[30.6s] To enable it, please refer to Dataflow official documentation.

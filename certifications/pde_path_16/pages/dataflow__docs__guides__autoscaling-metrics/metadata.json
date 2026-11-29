@@ -1,0 +1,226 @@
+{
+  "url": "https://cloud.google.com/dataflow/docs/guides/autoscaling-metrics",
+  "title": "Monitor Dataflow autoscaling Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "",
+  "extracted_at": "2026-11-04T13:02:16+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/deploying-a-pipeline",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/monitoring-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/tune-horizontal-autoscaling",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/horizontal-autoscaling",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/troubleshoot-autoscaling",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "kind": "link",
+      "label": "Cloud Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/overview",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/deploying-a-pipeline",
+      "kind": "link",
+      "label": "Autotuning features",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/monitoring-overview",
+      "kind": "link",
+      "label": "Use the Dataflow monitoring interface",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/",
+      "kind": "link",
+      "label": "Sign in",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/tune-horizontal-autoscaling",
+      "kind": "link",
+      "label": "Tune Horizontal Autoscaling for streaming pipelines",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/autoscaling-chart2.png",
+      "kind": "image",
+      "label": "A data visualization showing the number of workers in a pipeline.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/autoscaling-table.png",
+      "kind": "image",
+      "label": "Table showing the worker history of a pipeline.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/autoscaling-rationale.png",
+      "kind": "image",
+      "label": "A data visualization showing the autoscaling rationale.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/autoscaling-rationale-hover.png",
+      "kind": "image",
+      "label": "A data visualization showing a descriptions of the autoscaling rationale.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/mean-cpu.png",
+      "kind": "image",
+      "label": "A data visualization showing the average CPU utilization for all Dataflow\nworkers.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/horizontal-autoscaling",
+      "kind": "link",
+      "label": "streaming autoscaling",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/max-backlog.png",
+      "kind": "image",
+      "label": "A data visualization showing the maximum backlog chart in a\nstreaming pipeline.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/troubleshoot-autoscaling",
+      "kind": "link",
+      "label": "Troubleshoot Dataflow autoscaling",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/autoscaling-chart2.png",
+      "kind": "image",
+      "label": "A data visualization showing the number of workers in a pipeline.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/autoscaling-table.png",
+      "kind": "image",
+      "label": "Table showing the worker history of a pipeline.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/autoscaling-rationale.png",
+      "kind": "image",
+      "label": "A data visualization showing the autoscaling rationale.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/autoscaling-rationale-hover.png",
+      "kind": "image",
+      "label": "A data visualization showing a descriptions of the autoscaling rationale.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/mean-cpu.png",
+      "kind": "image",
+      "label": "A data visualization showing the average CPU utilization for all Dataflow\nworkers.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/max-backlog.png",
+      "kind": "image",
+      "label": "A data visualization showing the maximum backlog chart in a\nstreaming pipeline.",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 7564
+}

@@ -1,0 +1,301 @@
+{
+  "url": "https://cloud.google.com/dataflow/docs/guides/profiling-a-pipeline",
+  "title": "Monitoring pipeline performance using Cloud Profiler Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "",
+  "extracted_at": "2026-11-04T13:25:23+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/troubleshooting-your-pipeline",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/concepts/security-and-permissions",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/portable-runner",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/concepts/dataflow-templates",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/provided-templates",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/reference/rest/v1b3/RuntimeEnvironment",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/reference/rest/v1b3/projects.locations.flexTemplates/launch",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/support/sdk-version-support-status",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "kind": "link",
+      "label": "Cloud Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/overview",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/profiler/docs/concepts-profiling",
+      "kind": "link",
+      "label": "profiling concepts",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/troubleshooting-your-pipeline",
+      "kind": "link",
+      "label": "Troubleshooting and debugging pipelines",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/profiler/docs/selecting-profiles",
+      "kind": "link",
+      "label": "Select the profiles to analyze",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/profiler/docs/measure-app-performance",
+      "kind": "link",
+      "label": "visit the Profiler\npage",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/profiler/docs/profiling-python",
+      "kind": "link",
+      "label": "service-name argument",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/profiler/quotas",
+      "kind": "link",
+      "label": "Quotas and Limits",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/concepts/security-and-permissions",
+      "kind": "link",
+      "label": "worker service account",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/profiler/docs/iam",
+      "kind": "link",
+      "label": "Access control with IAM",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/portable-runner",
+      "kind": "link",
+      "label": "Runner v2",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/concepts/dataflow-templates",
+      "kind": "link",
+      "label": "Dataflow templates",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/provided-templates",
+      "kind": "link",
+      "label": "Google-provided\ntemplate",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/dataflow/jobs/run",
+      "kind": "link",
+      "label": "gcloud\ndataflow jobs run",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/dataflow/flex-template/run",
+      "kind": "link",
+      "label": "gcloud dataflow flex-template run",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/reference/rest/v1b3/RuntimeEnvironment",
+      "kind": "link",
+      "label": "RuntimeEnvironment",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/reference/rest/v1b3/projects.locations.flexTemplates/launch",
+      "kind": "link",
+      "label": "FlexTemplateRuntimeEnvironment",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/profiler-link.png",
+      "kind": "image",
+      "label": "The Job page with a link to the Profiler page.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/profiler-setup.png",
+      "kind": "image",
+      "label": "Shows the Service and Version values for profiling a Dataflow job.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/profiler/docs/concepts-flame",
+      "kind": "link",
+      "label": "flame graph",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/profiler-marker-frame.png",
+      "kind": "image",
+      "label": "An example Profiler flame graph showing a marker frame.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/profiler-long-running-operations.png",
+      "kind": "image",
+      "label": "An example marker frame stack trace showing slowest running operations.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/support/sdk-version-support-status",
+      "kind": "link",
+      "label": "supported SDK versions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/profiler-log.png",
+      "kind": "image",
+      "label": "A page showing the Cloud Profiler logs with an open menu highlighting the navigation path: dataflow.googleapis.com/worker-startup.",
+      "tag": "img"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/profiler-link.png",
+      "kind": "image",
+      "label": "The Job page with a link to the Profiler page.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/profiler-setup.png",
+      "kind": "image",
+      "label": "Shows the Service and Version values for profiling a Dataflow job.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/profiler-marker-frame.png",
+      "kind": "image",
+      "label": "An example Profiler flame graph showing a marker frame.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/profiler-long-running-operations.png",
+      "kind": "image",
+      "label": "An example marker frame stack trace showing slowest running operations.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/profiler-log.png",
+      "kind": "image",
+      "label": "A page showing the Cloud Profiler logs with an open menu highlighting the navigation path: dataflow.googleapis.com/worker-startup.",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 8460
+}

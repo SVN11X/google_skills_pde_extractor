@@ -1,0 +1,461 @@
+{
+  "video_id": "OxXu8C9PM7M",
+  "language": "en",
+  "segments": [
+    {
+      "text": "First, we look at the different managed storage\nservices that might be useful in your applications.",
+      "start": 0.166,
+      "duration": 5.167
+    },
+    {
+      "text": "You have a full range of cost-effective storage\nservices to choose from ",
+      "start": 5.958,
+      "duration": 3.917
+    },
+    {
+      "text": "when developing with \nGoogle Cloud.",
+      "start": 9.875,
+      "duration": 1.625
+    },
+    {
+      "text": "No one size fits all, and your choice of storage\nand database solutions",
+      "start": 12.333,
+      "duration": 4.167
+    },
+    {
+      "text": " will depend on your application \nand workload.",
+      "start": 16.5,
+      "duration": 2.416
+    },
+    {
+      "text": "Cloud Storage is a unified object storage\nthat lets you serve, analyze, and archive",
+      "start": 19.666,
+      "duration": 5.5
+    },
+    {
+      "text": "data anywhere in the world.",
+      "start": 25.166,
+      "duration": 1.875
+    },
+    {
+      "text": "Objects are accessed by using \nHTTP requests,",
+      "start": 27.541,
+      "duration": 3.042
+    },
+    {
+      "text": "including ranged GETs to retrieve \nportions of the data.",
+      "start": 30.583,
+      "duration": 3.25
+    },
+    {
+      "text": "The only key is the object name.",
+      "start": 34.833,
+      "duration": 1.875
+    },
+    {
+      "text": "There is object metadata but the object itself\nis treated as unstructured bytes.",
+      "start": 37.291,
+      "duration": 4.5
+    },
+    {
+      "text": "The scale of the system allows for serving\nlarge static content and accepting user uploaded",
+      "start": 42.166,
+      "duration": 5.0
+    },
+    {
+      "text": "content including videos, photos, and files.",
+      "start": 47.166,
+      "duration": 3.375
+    },
+    {
+      "text": "Objects can be up to 5 TB each.",
+      "start": 51.041,
+      "duration": 2.334
+    },
+    {
+      "text": "Cloud Storage is built for availability, durability,\nscalability, and consistency.",
+      "start": 53.958,
+      "duration": 5.125
+    },
+    {
+      "text": "It's an ideal solution for hosting static\nwebsites and storing images, videos, objects",
+      "start": 59.875,
+      "duration": 5.583
+    },
+    {
+      "text": "and blobs, and any unstructured data.",
+      "start": 65.458,
+      "duration": 2.583
+    },
+    {
+      "text": "Firestore is a fast, fully managed, serverless,\nNoSQL document database built for automatic",
+      "start": 68.625,
+      "duration": 6.5
+    },
+    {
+      "text": "scaling, high performance, and ease of application\ndevelopment.",
+      "start": 75.125,
+      "duration": 3.875
+    },
+    {
+      "text": "Firestore provides features such as:\nA strongly consistent storage layer,",
+      "start": 79.375,
+      "duration": 5.0
+    },
+    {
+      "text": "A hierarchical collection and document-based\ndata model,",
+      "start": 84.375,
+      "duration": 5.333
+    },
+    {
+      "text": "Real-time updates and offline features, and\nMobile and Web client libraries.",
+      "start": 89.708,
+      "duration": 5.958
+    },
+    {
+      "text": "Firestore is built to scale and takes advantage\nof Google Cloud’s powerful infrastructure,",
+      "start": 95.666,
+      "duration": 5.084
+    },
+    {
+      "text": "with automatic scaling, in response to your\napplication's load.",
+      "start": 100.75,
+      "duration": 4.0
+    },
+    {
+      "text": "Firestore is an excellent choice for mobile\nand web apps, especially those that require",
+      "start": 104.75,
+      "duration": 4.583
+    },
+    {
+      "text": "flexible data storage or have external user\naccounts.",
+      "start": 109.333,
+      "duration": 4.167
+    },
+    {
+      "text": "The data model for Firestore supports flexible,\nhierarchical data structures.",
+      "start": 113.5,
+      "duration": 5.0
+    },
+    {
+      "text": "Store your data in documents, organized into\ncollections.",
+      "start": 118.5,
+      "duration": 3.166
+    },
+    {
+      "text": "Documents can contain complex nested objects\nin addition to subcollections.",
+      "start": 122.416,
+      "duration": 4.667
+    },
+    {
+      "text": "Bigtable is a high-performance, NoSQL\ndatabase service.",
+      "start": 128.25,
+      "duration": 3.291
+    },
+    {
+      "text": "It’s a sparsely populated table that can\nscale to billions of rows",
+      "start": 132.208,
+      "duration": 3.917
+    },
+    {
+      "text": "and thousands of columns.",
+      "start": 136.125,
+      "duration": 1.416
+    },
+    {
+      "text": "Bigtable can store terabytes to \npetabytes of data.",
+      "start": 137.916,
+      "duration": 3.084
+    },
+    {
+      "text": "Bigtable is built for fast key-value lookup\nand supports consistent sub-10ms latency.",
+      "start": 141.416,
+      "duration": 6.042
+    },
+    {
+      "text": "Due to the fast lookup and write speed of\nBigtable, it's great for storing user behavior.",
+      "start": 148.041,
+      "duration": 4.459
+    },
+    {
+      "text": "Bigtable is ideal for operational and\nanalytical applications and is ideal for storing",
+      "start": 153.25,
+      "duration": 5.083
+    },
+    {
+      "text": "large amounts of single-keyed data and performing\nMapReduce operations.",
+      "start": 158.333,
+      "duration": 4.5
+    },
+    {
+      "text": "Bigtable offers seamless scaling:",
+      "start": 162.833,
+      "duration": 2.083
+    },
+    {
+      "text": "changes to the deployment configuration\n are immediate,",
+      "start": 165.625,
+      "duration": 3.0
+    },
+    {
+      "text": "so there’s no downtime \nduring reconfiguration.",
+      "start": 168.625,
+      "duration": 3.0
+    },
+    {
+      "text": "Bigtable supports the open source industry\nstandard HBase API.",
+      "start": 172.166,
+      "duration": 4.5
+    },
+    {
+      "text": "Cloud SQL is Google Cloud’s managed relational\ndatabase service.",
+      "start": 177.375,
+      "duration": 3.583
+    },
+    {
+      "text": "With Cloud SQL, Google manages replication,\nfailover, and backups of your databases so",
+      "start": 181.458,
+      "duration": 6.375
+    },
+    {
+      "text": "you can focus on your MySQL, PostgreSQL, or\nSQL Server-compatible applications.",
+      "start": 187.833,
+      "duration": 7.417
+    },
+    {
+      "text": "Cloud SQL lets you easily configure replication\nand backups to protect your data.",
+      "start": 195.25,
+      "duration": 4.666
+    },
+    {
+      "text": "You can replicate a primary instance to one\nor more read replicas.",
+      "start": 199.916,
+      "duration": 4.459
+    },
+    {
+      "text": "A read replica is a copy of the primary that\nreflects changes to the primary instance in",
+      "start": 204.375,
+      "duration": 4.958
+    },
+    {
+      "text": "almost-real time.",
+      "start": 209.333,
+      "duration": 1.792
+    },
+    {
+      "text": "You can enable automatic failover to make\nyour database highly available.",
+      "start": 211.125,
+      "duration": 5.541
+    },
+    {
+      "text": "The Cloud SQL Auth Proxy works by having a\nlocal client, called the proxy, running in",
+      "start": 216.666,
+      "duration": 5.292
+    },
+    {
+      "text": "the local environment.",
+      "start": 221.958,
+      "duration": 2.083
+    },
+    {
+      "text": "An application communicates with the proxy\nby using the standard database protocol for",
+      "start": 224.041,
+      "duration": 4.125
+    },
+    {
+      "text": "your database.",
+      "start": 228.166,
+      "duration": 1.334
+    },
+    {
+      "text": "The proxy uses a secure tunnel to communicate\nwith its companion process running on the",
+      "start": 229.5,
+      "duration": 5.041
+    },
+    {
+      "text": "server.",
+      "start": 234.541,
+      "duration": 1.0
+    },
+    {
+      "text": "Cloud SQL Auth Proxy provides secure access\nto your Cloud SQL instances without you having",
+      "start": 235.541,
+      "duration": 5.625
+    },
+    {
+      "text": "to configure allowed IP addresses or SSL certificates.",
+      "start": 241.166,
+      "duration": 3.75
+    },
+    {
+      "text": "Cloud SQL is ideal for web frameworks, applications\nrequiring structured data, and online transaction",
+      "start": 244.916,
+      "duration": 6.334
+    },
+    {
+      "text": "processing (OLTP) workloads.",
+      "start": 251.25,
+      "duration": 4.083
+    },
+    {
+      "text": "It is ideal for applications using MySQL,\nPostgreSQL, or SQL Server, with minimal refactoring",
+      "start": 255.333,
+      "duration": 6.708
+    },
+    {
+      "text": "required for migration to Google Cloud.",
+      "start": 262.041,
+      "duration": 2.375
+    },
+    {
+      "text": "AlloyDB is a fully managed, high performance\nPostgreSQL database service from Google Cloud.",
+      "start": 265.583,
+      "duration": 6.583
+    },
+    {
+      "text": "It combines the best of Google with PostgreSQL.",
+      "start": 272.166,
+      "duration": 3.459
+    },
+    {
+      "text": "Historically, a PostgreSQL database runs on\na single VM with an attached disk.",
+      "start": 275.625,
+      "duration": 7.208
+    },
+    {
+      "text": "Scaling this type of architecture is difficult.",
+      "start": 282.833,
+      "duration": 3.167
+    },
+    {
+      "text": "With AlloyDB, Google separates the compute\nand storage for the database.",
+      "start": 286.0,
+      "duration": 4.583
+    },
+    {
+      "text": "Google databases like Bigtable and Spanner\nhave traditionally used this same approach,",
+      "start": 291.333,
+      "duration": 5.167
+    },
+    {
+      "text": "allowing them to scale extremely well.",
+      "start": 296.5,
+      "duration": 2.291
+    },
+    {
+      "text": "AlloyDB gains the same benefits, allowing\nthe database to scale while maintaining high",
+      "start": 298.791,
+      "duration": 5.209
+    },
+    {
+      "text": "performance for both reads and writes.",
+      "start": 304.0,
+      "duration": 3.083
+    },
+    {
+      "text": "AlloyDB is four times faster than standard PostgreSQL\nfor transactional workloads.",
+      "start": 307.083,
+      "duration": 6.583
+    },
+    {
+      "text": "The Columnar Engine of AlloyDB results in\n100 times faster performance than standard",
+      "start": 313.666,
+      "duration": 5.667
+    },
+    {
+      "text": "PostgreSQL for analytical queries, with zero\nimpact on performance when running business",
+      "start": 319.333,
+      "duration": 5.5
+    },
+    {
+      "text": "intelligence, reporting, and hybrid transactional\nand analytical processing workloads.",
+      "start": 324.833,
+      "duration": 5.333
+    },
+    {
+      "text": "AlloyDB has full PostgreSQL compatibility\nand high availability with automatic scaling.",
+      "start": 331.375,
+      "duration": 6.833
+    },
+    {
+      "text": "Google manages replication, failover, and\nbackups of your databases so you can focus",
+      "start": 338.208,
+      "duration": 5.292
+    },
+    {
+      "text": "on your applications.",
+      "start": 343.5,
+      "duration": 2.666
+    },
+    {
+      "text": "The AlloyDB Auth Proxy, which is similar to\nthe Cloud SQL Auth Proxy, provides secure",
+      "start": 346.166,
+      "duration": 5.459
+    },
+    {
+      "text": "access to the database without having to configure\nallowed IP addresses or SSL certificates.",
+      "start": 351.625,
+      "duration": 6.125
+    },
+    {
+      "text": "AlloyDB is ideal for applications requiring\nhigh performance and PostgreSQL compatibility.",
+      "start": 359.083,
+      "duration": 5.375
+    },
+    {
+      "text": "The predictable and high performance is perfect\nfor applications that want to perform a mix",
+      "start": 365.375,
+      "duration": 5.125
+    },
+    {
+      "text": "of transactional and analytical processing.",
+      "start": 370.5,
+      "duration": 2.75
+    },
+    {
+      "text": "Spanner is Google Cloud’s fully managed\nrelational database service that offers both",
+      "start": 374.625,
+      "duration": 5.125
+    },
+    {
+      "text": "strong consistency and horizontal scalability.",
+      "start": 379.75,
+      "duration": 3.583
+    },
+    {
+      "text": "It's designed for mission-critical online\ntransactional processing, or OLTP, applications.",
+      "start": 383.333,
+      "duration": 6.292
+    },
+    {
+      "text": "Spanner provides automatic, synchronous\nreplication for high availability.",
+      "start": 389.625,
+      "duration": 4.833
+    },
+    {
+      "text": "Spanner is built for multi-region \nreplication and offers",
+      "start": 394.458,
+      "duration": 3.042
+    },
+    {
+      "text": "one of the highest SLAs \nin the industry: 99.999%.",
+      "start": 397.5,
+      "duration": 5.166
+    },
+    {
+      "text": "Spanner is ideal for applications with\nrelational, structured,",
+      "start": 402.833,
+      "duration": 3.667
+    },
+    {
+      "text": "and semi-structured data \nthat require high availability,",
+      "start": 406.5,
+      "duration": 3.625
+    },
+    {
+      "text": "strong consistency, \nand transactional reads and writes.",
+      "start": 410.125,
+      "duration": 3.916
+    }
+  ]
+}

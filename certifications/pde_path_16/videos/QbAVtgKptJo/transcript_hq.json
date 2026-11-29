@@ -1,0 +1,182 @@
+{
+  "language": "en",
+  "language_probability": 0.9989247918128967,
+  "segments": [
+    {
+      "text": "In this section we'll talk about how selecting the location of your Dataflow processing can impact the reliability of your pipeline.",
+      "start": 0.18,
+      "duration": 7.0,
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "Dataflow is a regional service.",
+      "start": 7.18,
+      "duration": 3.0,
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "When a user submits a job to a regional endpoint without explicitly specifying a zone,",
+      "start": 10.18,
+      "duration": 6.0,
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "the Dataflow service routes the job to a zone in a despecified region based on resource availability.",
+      "start": 16.18,
+      "duration": 6.0,
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "In other words, Dataflow will pick the best zone for the job based on available capacity.",
+      "start": 22.18,
+      "duration": 6.0,
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "If you explicitly specify a zone, you will not get this benefit.",
+      "start": 28.18,
+      "duration": 4.0,
+      "avg_logprob": -0.0954,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "If a job submission fails due to a zone issue, retrying without explicitly specifying a zone will usually fix the issue.",
+      "start": 32.18,
+      "duration": 8.0,
+      "avg_logprob": -0.0954,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "This is a helpful technique in the event of a zonal outage.",
+      "start": 40.18,
+      "duration": 5.0,
+      "avg_logprob": -0.0954,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "Note that you cannot change the location of a job after it has started.",
+      "start": 45.18,
+      "duration": 4.0,
+      "avg_logprob": -0.0954,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "If it is a streaming job, you will have to drain or cancel the pipeline first before launching it again.",
+      "start": 49.18,
+      "duration": 6.0,
+      "avg_logprob": -0.0954,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "This applies to when you relaunch a job in the same region without the zone specified",
+      "start": 55.74,
+      "duration": 4.48,
+      "avg_logprob": -0.1009,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "or if you choose to relaunch a job in an entirely different region.",
+      "start": 60.22,
+      "duration": 3.2,
+      "avg_logprob": -0.1009,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "When thinking about the locations of your dataflow job, there are three elements to be aware.",
+      "start": 65.1,
+      "duration": 5.2,
+      "avg_logprob": -0.1009,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "Your sources, your processing, and your sinks.",
+      "start": 70.3,
+      "duration": 2.72,
+      "avg_logprob": -0.1009,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "You should always locate your resources in the same region.",
+      "start": 73.9,
+      "duration": 3.28,
+      "avg_logprob": -0.1009,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "For an additional layer of reliability,",
+      "start": 78.22,
+      "duration": 2.32,
+      "avg_logprob": -0.1009,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "you can also elect to use multi-regional sources and sinks.",
+      "start": 80.54,
+      "duration": 3.68,
+      "avg_logprob": -0.1009,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "Services like Google Cloud Storage, BigQuery and PubSub provide geo-reductant options that make your data seamlessly accessible in multiple regions.",
+      "start": 84.22,
+      "duration": 10.0,
+      "avg_logprob": -0.1374,
+      "no_speech_prob": 0.0096
+    },
+    {
+      "text": "Data flow processing can only occur in one region, but in the event of a regional outage, using multi-regional sources and sinks allows you to move your data processing to a different region without suffering from performance penalties.",
+      "start": 94.22,
+      "duration": 14.0,
+      "avg_logprob": -0.1374,
+      "no_speech_prob": 0.0096
+    },
+    {
+      "text": "You should try to avoid any configurations that have critical cross-region dependencies.",
+      "start": 108.22,
+      "duration": 5.0,
+      "avg_logprob": -0.1374,
+      "no_speech_prob": 0.0096
+    },
+    {
+      "text": "If you have a pipeline that has a critical dependency on services from multiple regions,",
+      "start": 113.22,
+      "duration": 6.0,
+      "avg_logprob": -0.1228,
+      "no_speech_prob": 0.0072
+    },
+    {
+      "text": "your pipeline is likely to be affected by a failure in any of those regions.",
+      "start": 119.22,
+      "duration": 5.0,
+      "avg_logprob": -0.1228,
+      "no_speech_prob": 0.0072
+    },
+    {
+      "text": "For example, a pipeline that is reading from a cloud storage bucket in US central 1",
+      "start": 124.22,
+      "duration": 5.0,
+      "avg_logprob": -0.1228,
+      "no_speech_prob": 0.0072
+    },
+    {
+      "text": "and writing to a BigQuery table in US east 4 could go down if either one of those two regions are down.",
+      "start": 129.22,
+      "duration": 6.0,
+      "avg_logprob": -0.1228,
+      "no_speech_prob": 0.0072
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

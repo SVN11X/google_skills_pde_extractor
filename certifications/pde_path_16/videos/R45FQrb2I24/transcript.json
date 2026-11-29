@@ -1,0 +1,248 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Welcome to the Sources and Syncs for Dataflow module.",
+      "start": 0.0,
+      "duration": 4.0
+    },
+    {
+      "text": "My name is Wei Xia, and I'm a customer engineer for Google Cloud.",
+      "start": 4.0,
+      "duration": 4.0
+    },
+    {
+      "text": "In this module, you will learn about what makes Sources and Syncs in Dataflow.",
+      "start": 8.0,
+      "duration": 5.0
+    },
+    {
+      "text": "The module will go over some examples of Text.io, File.io, BigQuery.io, Pub.sub.io, Kafka.io,",
+      "start": 13.0,
+      "duration": 8.0
+    },
+    {
+      "text": "Bigtable.io, Avril.io, and Splittable.do functions.",
+      "start": 21.0,
+      "duration": 5.0
+    },
+    {
+      "text": "The module will also point out some useful features associated with each IEL.",
+      "start": 26.0,
+      "duration": 5.0
+    },
+    {
+      "text": "In this video, we talk about Sources and Syncs.",
+      "start": 31.0,
+      "duration": 3.0
+    },
+    {
+      "text": "In a data pipeline, there's generally an input and an output.",
+      "start": 34.0,
+      "duration": 4.0
+    },
+    {
+      "text": "In Beam, these are called Sources and Syncs.",
+      "start": 38.0,
+      "duration": 5.409999999999997
+    },
+    {
+      "text": "A source is when you read input data into a Beam pipeline.",
+      "start": 43.41,
+      "duration": 4.0
+    },
+    {
+      "text": "Sources generally appear at the beginning of a pipeline,",
+      "start": 47.41,
+      "duration": 3.0
+    },
+    {
+      "text": "but that doesn't necessarily need to be the case,",
+      "start": 50.41,
+      "duration": 3.0
+    },
+    {
+      "text": "as you will see later in this module.",
+      "start": 53.41,
+      "duration": 3.280000000000001
+    },
+    {
+      "text": "A sync is where you would write output data from your Beam pipeline.",
+      "start": 56.69,
+      "duration": 4.0
+    },
+    {
+      "text": "A sync is a P-transform that performs a write to the specified destination.",
+      "start": 60.69,
+      "duration": 5.0
+    },
+    {
+      "text": "A P-transform is an operation that takes an input and provides an output.",
+      "start": 65.69,
+      "duration": 6.0
+    },
+    {
+      "text": "A common output for a sync is P-done,",
+      "start": 71.69,
+      "duration": 3.0
+    },
+    {
+      "text": "which signals that the branch of the pipe is done.",
+      "start": 74.69,
+      "duration": 3.0
+    },
+    {
+      "text": "A bounded output is a source that reads a finite amount of input.",
+      "start": 77.69,
+      "duration": 6.5
+    },
+    {
+      "text": "This is commonly associated with batch processing.",
+      "start": 84.19,
+      "duration": 4.0
+    },
+    {
+      "text": "A bounded source will be responsible for splitting up the work of reading an input into bundles.",
+      "start": 88.19,
+      "duration": 6.0
+    },
+    {
+      "text": "Bundles are groupings of elements in the pipeline for a unit of work.",
+      "start": 94.19,
+      "duration": 6.439999999999998
+    },
+    {
+      "text": "The bounded source will also provide estimates to the service",
+      "start": 100.63,
+      "duration": 3.0
+    },
+    {
+      "text": "and the number of bytes to be processed.",
+      "start": 103.63,
+      "duration": 4.0
+    },
+    {
+      "text": "Because the input is finite, there is a known start and a known end.",
+      "start": 107.63,
+      "duration": 5.0
+    },
+    {
+      "text": "If the bundles can be broken down into smaller chunks,",
+      "start": 112.63,
+      "duration": 3.0
+    },
+    {
+      "text": "Dataflow will dynamically rebalance work to achieve better performance.",
+      "start": 115.63,
+      "duration": 5.0
+    },
+    {
+      "text": "An unbounded source is a source that reads from an unbounded amount of input.",
+      "start": 120.63,
+      "duration": 5.0
+    },
+    {
+      "text": "An unbounded source is commonly associated with streaming.",
+      "start": 125.63,
+      "duration": 5.0
+    },
+    {
+      "text": "Checkpoints allow for the ability to bookmark where the data has been read in the source,",
+      "start": 130.63,
+      "duration": 5.0
+    },
+    {
+      "text": "which means that the data that has been processed in the stream doesn't need to be re-read.",
+      "start": 135.63,
+      "duration": 5.0
+    },
+    {
+      "text": "Watermarks from sources can provide the point-in-time estimates for pieces of data.",
+      "start": 140.63,
+      "duration": 5.0
+    },
+    {
+      "text": "Finally, some unbounded sources, for example PubSubIO,",
+      "start": 145.63,
+      "duration": 5.0
+    },
+    {
+      "text": "have the ability to pass a record ID to allow the duplication of messages.",
+      "start": 150.63,
+      "duration": 5.0
+    },
+    {
+      "text": "Dataflow will keep track of the message IDs for 10 minutes",
+      "start": 155.63,
+      "duration": 4.0
+    },
+    {
+      "text": "and automatically discard the record if duplicated.",
+      "start": 159.63,
+      "duration": 3.0
+    },
+    {
+      "text": "Syncs are often p-transformations that write data to an end system.",
+      "start": 162.63,
+      "duration": 5.0
+    },
+    {
+      "text": "You can check the code out for various syncs to see this.",
+      "start": 167.63,
+      "duration": 5.280000000000001
+    },
+    {
+      "text": "In general, syncs will emit a p-done value to signify the completion of the transform.",
+      "start": 172.91,
+      "duration": 6.0
+    },
+    {
+      "text": "There are some, such as BigtableIO,",
+      "start": 178.91,
+      "duration": 3.0
+    },
+    {
+      "text": "that will also allow you to continue processing data after the success, as you will see later.",
+      "start": 181.91,
+      "duration": 7.0
+    },
+    {
+      "text": "If you have a need for continued processing,",
+      "start": 188.91,
+      "duration": 3.0
+    },
+    {
+      "text": "you can also write your own p-transformation sync to write out the data and have an output.",
+      "start": 191.91,
+      "duration": 6.0
+    },
+    {
+      "text": "Apache Beam is open source,",
+      "start": 197.91,
+      "duration": 3.0
+    },
+    {
+      "text": "so there are many developments contributed by the community and by Google.",
+      "start": 200.91,
+      "duration": 5.0
+    },
+    {
+      "text": "There are various open source IOs and the list continues to grow.",
+      "start": 205.91,
+      "duration": 5.0
+    },
+    {
+      "text": "For an updated list of various IO connectors,",
+      "start": 210.91,
+      "duration": 3.0
+    },
+    {
+      "text": "refer to the official Apache Beam documentation page.",
+      "start": 213.91,
+      "duration": 4.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

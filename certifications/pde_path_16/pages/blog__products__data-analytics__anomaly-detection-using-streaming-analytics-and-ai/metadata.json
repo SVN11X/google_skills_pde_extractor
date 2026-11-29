@@ -1,0 +1,367 @@
+{
+  "url": "https://cloud.google.com/blog/products/data-analytics/anomaly-detection-using-streaming-analytics-and-ai",
+  "title": "Anomaly detection using streaming analytics & AI",
+  "description": "How to build a secure, real-time anomaly detection solution using Dataflow, BigQuery ML and Cloud DLP",
+  "extracted_at": "2026-11-04T13:04:55+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/partitioned-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/clustered-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/data-analytics/command-and-control-now-easier-in-bigquery-with-scripting-and-stored-procedures",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/scheduling-queries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/data-analytics",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/gcp",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/data-analytics/expanded-semantic-model-support-in-knowledge-catalog",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/data-analytics/querying-databricks-iceberg-tables-with-google-clouds-lakehouse",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/data-analytics/bridge-gemini-enterprise-and-snowflake-with-google-adk",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/data-analytics/anomaly-detection-using-streaming-analytics-and-ai",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://x.com/intent/tweet?text=Anomaly%20detection%20using%20streaming%20analytics%20&%20AI%20@googlecloud&url=https://cloud.google.com/blog/products/data-analytics/anomaly-detection-using-streaming-analytics-and-ai",
+      "kind": "link",
+      "label": "",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.linkedin.com/shareArticle?mini=true&url=https://cloud.google.com/blog/products/data-analytics/anomaly-detection-using-streaming-analytics-and-ai&title=Anomaly%20detection%20using%20streaming%20analytics%20&%20AI",
+      "kind": "link",
+      "label": "",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.facebook.com/sharer/sharer.php?caption=Anomaly%20detection%20using%20streaming%20analytics%20&%20AI&u=https://cloud.google.com/blog/products/data-analytics/anomaly-detection-using-streaming-analytics-and-ai",
+      "kind": "link",
+      "label": "",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/products/ai/",
+      "kind": "link",
+      "label": "artificial intelligence and machine learning",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/solutions/stream-analytics",
+      "kind": "link",
+      "label": "streaming analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow",
+      "kind": "link",
+      "label": "real-time AI",
+      "tag": "a"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Intrusion_detection_system",
+      "kind": "link",
+      "label": "signature-based pattern",
+      "tag": "a"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Reference_Architecture_For_a_Real-Time_Ano.max-1200x1200.jpg",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Reference_Architecture_For_a_Real-Time_Ano.max-1200x1200.jpg",
+      "tag": "img"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/NetFlow",
+      "kind": "link",
+      "label": "NetFlow",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/df-ml-anomaly-detection",
+      "kind": "link",
+      "label": "github repo",
+      "tag": "a"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Pipeline_Publishing_Synthetic_NetFlow_Log_.max-1200x1200.jpg",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Pipeline_Publishing_Synthetic_NetFlow_Log_.max-1200x1200.jpg",
+      "tag": "img"
+    },
+    {
+      "url": "https://beam.apache.org/releases/javadoc/2.22.0/org/apache/beam/sdk/values/Row.html",
+      "kind": "link",
+      "label": "Row",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/documentation/programming-guide/",
+      "kind": "link",
+      "label": "state and timer API",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/documentation/transforms/java/overview/",
+      "kind": "link",
+      "label": "aggregation",
+      "tag": "a"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/International_mobile_subscriber_identity",
+      "kind": "link",
+      "label": "IMSI numbers",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dlp/docs/transformations-reference",
+      "kind": "link",
+      "label": "deterministic encryption",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/kms/docs/creating-keys",
+      "kind": "link",
+      "label": "CryptoKey",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dlp/limits",
+      "kind": "link",
+      "label": "DLP message size(0.5 MB)",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/df-ml-anomaly-detection/blob/3e489146d04c64b5d2d3c1ea94ad74d4f6bfd90f/src/main/java/com/google/solutions/df/log/aggregations/common/DLPTransform.java",
+      "kind": "link",
+      "label": "code",
+      "tag": "a"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Anomaly_detection_pipeline_in_Dataflow.max-800x800.jpg",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Anomaly_detection_pipeline_in_Dataflow.max-800x800.jpg",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/partitioned-tables",
+      "kind": "link",
+      "label": "ingestion-time partitioned tables",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/clustered-tables",
+      "kind": "link",
+      "label": "clustering",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery-ml/docs/kmeans-tutorial",
+      "kind": "link",
+      "label": "k-means clustering algorithm",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/data-analytics/command-and-control-now-easier-in-bigquery-with-scripting-and-stored-procedures",
+      "kind": "link",
+      "label": "stored procedures",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/scheduling-queries",
+      "kind": "link",
+      "label": "scheduled queries",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/df-ml-anomaly-detection/blob/3e489146d04c64b5d2d3c1ea94ad74d4f6bfd90f/src/main/java/com/google/solutions/df/log/aggregations/SecureLogAggregationPipeline.java",
+      "kind": "link",
+      "label": "side input",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/dlp-dataflow-deidentification",
+      "kind": "link",
+      "label": "data re-identification pipeline",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/df-ml-anomaly-detection/blob/master/diagram/sub_id-reid.png",
+      "kind": "link",
+      "label": "figure",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/looker",
+      "kind": "link",
+      "label": "Looker",
+      "tag": "a"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Looker_dashboard_to_monitor_outliers_and_tak.max-700x700.jpg",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Looker_dashboard_to_monitor_outliers_and_tak.max-700x700.jpg",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/data-analytics",
+      "kind": "link",
+      "label": "Data Analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/gcp",
+      "kind": "link",
+      "label": "Google Cloud",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud",
+      "kind": "link",
+      "label": "Data Analytics What’s new with Google Data Cloud By The Google Cloud Data Analytics, BI, and Database teams  • 19-minute read",
+      "tag": "a"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Whats_new_data_cloud.max-700x700.jpg",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Whats_new_data_cloud.max-700x700.jpg",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/data-analytics/expanded-semantic-model-support-in-knowledge-catalog",
+      "kind": "link",
+      "label": "Data Analytics Grounding agents in one context graph connecting semantic models you already trust By Maggy Hu • 5-minute read",
+      "tag": "a"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Data_Analytics_JooYPJr.max-700x700.jpg",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Data_Analytics_JooYPJr.max-700x700.jpg",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/data-analytics/querying-databricks-iceberg-tables-with-google-clouds-lakehouse",
+      "kind": "link",
+      "label": "Data Analytics Querying Databricks Apache Iceberg Tables with the borderless Lakehouse By Pramod Niralakeri • 5-minute read",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/data-analytics/bridge-gemini-enterprise-and-snowflake-with-google-adk",
+      "kind": "link",
+      "label": "Data Analytics Securely connecting Gemini Enterprise to Snowflake data By Pankaj Bajpai • 6-minute read",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/data-analytics/anomaly-detection-using-streaming-analytics-and-ai",
+      "kind": "structured-link",
+      "label": "",
+      "tag": "json"
+    },
+    {
+      "url": "https://www.gstatic.com/cgc/google-cloud-logo.svg",
+      "kind": "structured-link",
+      "label": "",
+      "tag": "json"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Reference_Architecture_For_a_Real-Time_Ano.max-1200x1200.jpg",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Reference_Architecture_For_a_Real-Time_Ano.max-1200x1200.jpg",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Pipeline_Publishing_Synthetic_NetFlow_Log_.max-1200x1200.jpg",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Pipeline_Publishing_Synthetic_NetFlow_Log_.max-1200x1200.jpg",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Anomaly_detection_pipeline_in_Dataflow.max-800x800.jpg",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Anomaly_detection_pipeline_in_Dataflow.max-800x800.jpg",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Looker_dashboard_to_monitor_outliers_and_tak.max-700x700.jpg",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Looker_dashboard_to_monitor_outliers_and_tak.max-700x700.jpg",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Whats_new_data_cloud.max-700x700.jpg",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Whats_new_data_cloud.max-700x700.jpg",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Data_Analytics_JooYPJr.max-700x700.jpg",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Data_Analytics_JooYPJr.max-700x700.jpg",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 9349
+}

@@ -1,0 +1,882 @@
+{
+  "language": "en",
+  "language_probability": 0.9994770884513855,
+  "segments": [
+    {
+      "text": "First, we look at the different managed storage services",
+      "start": 0.0,
+      "duration": 3.16,
+      "avg_logprob": -0.1668,
+      "no_speech_prob": 0.0034
+    },
+    {
+      "text": "that might be useful in your applications.",
+      "start": 3.16,
+      "duration": 2.6,
+      "avg_logprob": -0.1668,
+      "no_speech_prob": 0.0034
+    },
+    {
+      "text": "You have a full range of cost-effective storage services",
+      "start": 5.76,
+      "duration": 3.24,
+      "avg_logprob": -0.1668,
+      "no_speech_prob": 0.0034
+    },
+    {
+      "text": "to choose from when developing with Google Cloud.",
+      "start": 9.0,
+      "duration": 3.0,
+      "avg_logprob": -0.1668,
+      "no_speech_prob": 0.0034
+    },
+    {
+      "text": "No one size fits all,",
+      "start": 12.0,
+      "duration": 2.0,
+      "avg_logprob": -0.1668,
+      "no_speech_prob": 0.0034
+    },
+    {
+      "text": "and your choice of storage and database solutions",
+      "start": 14.0,
+      "duration": 2.5,
+      "avg_logprob": -0.1668,
+      "no_speech_prob": 0.0034
+    },
+    {
+      "text": "will depend on your application and workload.",
+      "start": 16.5,
+      "duration": 3.0,
+      "avg_logprob": -0.1668,
+      "no_speech_prob": 0.0034
+    },
+    {
+      "text": "Cloud Storage is a unified object storage",
+      "start": 19.5,
+      "duration": 3.0,
+      "avg_logprob": -0.1668,
+      "no_speech_prob": 0.0034
+    },
+    {
+      "text": "that lets you serve, analyze, and archive data",
+      "start": 22.5,
+      "duration": 3.5,
+      "avg_logprob": -0.1668,
+      "no_speech_prob": 0.0034
+    },
+    {
+      "text": "anywhere in the world.",
+      "start": 26.0,
+      "duration": 1.5,
+      "avg_logprob": -0.1668,
+      "no_speech_prob": 0.0034
+    },
+    {
+      "text": "Objects are accessed by using HTTP requests,",
+      "start": 27.5,
+      "duration": 3.2,
+      "avg_logprob": -0.1281,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "including ranged GETs to retrieve portions of the data.",
+      "start": 30.7,
+      "duration": 3.04,
+      "avg_logprob": -0.1281,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "The only key is the object name.",
+      "start": 34.78,
+      "duration": 1.84,
+      "avg_logprob": -0.1281,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "There is object metadata, but the object itself is treated as unstructured bytes.",
+      "start": 37.18,
+      "duration": 4.88,
+      "avg_logprob": -0.1281,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "The scale of the system allows for serving large static content",
+      "start": 42.06,
+      "duration": 3.68,
+      "avg_logprob": -0.1281,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "and accepting user-uploaded content including videos, photos, and files.",
+      "start": 45.74,
+      "duration": 4.48,
+      "avg_logprob": -0.1281,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "Objects can be up to 5 terabytes each.",
+      "start": 50.94,
+      "duration": 2.16,
+      "avg_logprob": -0.1281,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "Cloud Storage is built for availability, durability, scalability, and consistency.",
+      "start": 53.1,
+      "duration": 6.0,
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.0502
+    },
+    {
+      "text": "It's an ideal solution for hosting static websites and storing images, videos, objects, and blobs, and any unstructured data.",
+      "start": 59.1,
+      "duration": 9.0,
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.0502
+    },
+    {
+      "text": "Firestore is a fast, fully managed, serverless, NoSQL document database built for automatic scaling, high performance, and ease of application development.",
+      "start": 68.1,
+      "duration": 11.0,
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.0502
+    },
+    {
+      "text": "Firestore provides features such as a strongly consistent storage layer,",
+      "start": 79.1,
+      "duration": 6.0,
+      "avg_logprob": -0.0785,
+      "no_speech_prob": 0.0156
+    },
+    {
+      "text": "a hierarchical collection and document-based data model,",
+      "start": 85.1,
+      "duration": 5.0,
+      "avg_logprob": -0.0785,
+      "no_speech_prob": 0.0156
+    },
+    {
+      "text": "real-time updates and offline features,",
+      "start": 90.1,
+      "duration": 3.0,
+      "avg_logprob": -0.0785,
+      "no_speech_prob": 0.0156
+    },
+    {
+      "text": "and mobile and web client libraries.",
+      "start": 93.1,
+      "duration": 3.0,
+      "avg_logprob": -0.0785,
+      "no_speech_prob": 0.0156
+    },
+    {
+      "text": "Firestore is built to scale and takes advantage of Google Cloud's powerful infrastructure",
+      "start": 96.1,
+      "duration": 5.0,
+      "avg_logprob": -0.0785,
+      "no_speech_prob": 0.0156
+    },
+    {
+      "text": "with automatic scaling in response to your application's load.",
+      "start": 101.1,
+      "duration": 4.0,
+      "avg_logprob": -0.0785,
+      "no_speech_prob": 0.0156
+    },
+    {
+      "text": "Firestore is an excellent choice for mobile and web apps,",
+      "start": 105.1,
+      "duration": 3.0,
+      "avg_logprob": -0.0785,
+      "no_speech_prob": 0.0156
+    },
+    {
+      "text": "especially those that require flexible data storage or have external user accounts.",
+      "start": 108.1,
+      "duration": 5.0,
+      "avg_logprob": -0.1513,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "The data model for Firestore supports flexible, hierarchical data structures.",
+      "start": 113.1,
+      "duration": 5.0,
+      "avg_logprob": -0.1513,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "Store your data in documents, organized into collections.",
+      "start": 118.1,
+      "duration": 4.0,
+      "avg_logprob": -0.1513,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "Documents can contain complex nested objects in addition to sub-collections.",
+      "start": 122.1,
+      "duration": 6.0,
+      "avg_logprob": -0.1513,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "Bigtable is a high-performance NoSQL database service.",
+      "start": 128.1,
+      "duration": 4.0,
+      "avg_logprob": -0.1513,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "It's a sparsely populated table that can scale to billions of rows and thousands of columns.",
+      "start": 132.1,
+      "duration": 6.0,
+      "avg_logprob": -0.0984,
+      "no_speech_prob": 0.0145
+    },
+    {
+      "text": "Bigtable can store terabytes to petabytes of data.",
+      "start": 138.1,
+      "duration": 3.0,
+      "avg_logprob": -0.0984,
+      "no_speech_prob": 0.0145
+    },
+    {
+      "text": "Bigtable is built for fast key-value lookup and supports consistent sub-10 millisecond latency.",
+      "start": 141.1,
+      "duration": 7.0,
+      "avg_logprob": -0.0984,
+      "no_speech_prob": 0.0145
+    },
+    {
+      "text": "Due to the fast lookup and write speed of Bigtable, it's great for storing user behavior.",
+      "start": 148.1,
+      "duration": 5.0,
+      "avg_logprob": -0.0984,
+      "no_speech_prob": 0.0145
+    },
+    {
+      "text": "Bigtable is ideal for operational and analytical applications",
+      "start": 153.1,
+      "duration": 4.0,
+      "avg_logprob": -0.0984,
+      "no_speech_prob": 0.0145
+    },
+    {
+      "text": "and is ideal for storing large amounts of single-keyed data",
+      "start": 157.1,
+      "duration": 4.0,
+      "avg_logprob": -0.1169,
+      "no_speech_prob": 0.089
+    },
+    {
+      "text": "and performing MapReduce operations.",
+      "start": 161.1,
+      "duration": 2.0,
+      "avg_logprob": -0.1169,
+      "no_speech_prob": 0.089
+    },
+    {
+      "text": "Bigtable offers seamless scaling.",
+      "start": 163.1,
+      "duration": 3.0,
+      "avg_logprob": -0.1169,
+      "no_speech_prob": 0.089
+    },
+    {
+      "text": "Changes to the deployment configuration are immediate,",
+      "start": 166.1,
+      "duration": 3.0,
+      "avg_logprob": -0.1169,
+      "no_speech_prob": 0.089
+    },
+    {
+      "text": "so there's no downtime during reconfiguration.",
+      "start": 169.1,
+      "duration": 3.0,
+      "avg_logprob": -0.1169,
+      "no_speech_prob": 0.089
+    },
+    {
+      "text": "Bigtable supports the open-source industry standard HBase API.",
+      "start": 172.1,
+      "duration": 5.0,
+      "avg_logprob": -0.1169,
+      "no_speech_prob": 0.089
+    },
+    {
+      "text": "Cloud SQL is Google Cloud's managed relational database service.",
+      "start": 177.1,
+      "duration": 5.0,
+      "avg_logprob": -0.1169,
+      "no_speech_prob": 0.089
+    },
+    {
+      "text": "With Cloud SQL, Google manages replication, failover,",
+      "start": 182.1,
+      "duration": 4.0,
+      "avg_logprob": -0.1169,
+      "no_speech_prob": 0.089
+    },
+    {
+      "text": "and backups of your databases,",
+      "start": 186.1,
+      "duration": 2.0,
+      "avg_logprob": -0.1086,
+      "no_speech_prob": 0.1063
+    },
+    {
+      "text": "so you can focus on your MySQL, PostgreSQL,",
+      "start": 188.1,
+      "duration": 3.0,
+      "avg_logprob": -0.1086,
+      "no_speech_prob": 0.1063
+    },
+    {
+      "text": "or SQL Server compatible applications.",
+      "start": 191.1,
+      "duration": 4.0,
+      "avg_logprob": -0.1086,
+      "no_speech_prob": 0.1063
+    },
+    {
+      "text": "Cloud SQL lets you easily configure replication and backups",
+      "start": 195.1,
+      "duration": 3.0,
+      "avg_logprob": -0.1086,
+      "no_speech_prob": 0.1063
+    },
+    {
+      "text": "to protect your data.",
+      "start": 198.1,
+      "duration": 2.0,
+      "avg_logprob": -0.1086,
+      "no_speech_prob": 0.1063
+    },
+    {
+      "text": "You can replicate a primary instance",
+      "start": 200.1,
+      "duration": 2.0,
+      "avg_logprob": -0.1086,
+      "no_speech_prob": 0.1063
+    },
+    {
+      "text": "to one or more read replicas.",
+      "start": 202.1,
+      "duration": 3.0,
+      "avg_logprob": -0.1086,
+      "no_speech_prob": 0.1063
+    },
+    {
+      "text": "A read replica is a copy of the primary",
+      "start": 205.1,
+      "duration": 2.0,
+      "avg_logprob": -0.1086,
+      "no_speech_prob": 0.1063
+    },
+    {
+      "text": "that reflects changes to the primary instance",
+      "start": 207.1,
+      "duration": 2.0,
+      "avg_logprob": -0.1086,
+      "no_speech_prob": 0.1063
+    },
+    {
+      "text": "in almost real time.",
+      "start": 209.1,
+      "duration": 2.0,
+      "avg_logprob": -0.1086,
+      "no_speech_prob": 0.1063
+    },
+    {
+      "text": "You can enable automatic failover",
+      "start": 211.1,
+      "duration": 2.0,
+      "avg_logprob": -0.1086,
+      "no_speech_prob": 0.1063
+    },
+    {
+      "text": "failover to make your database highly available.",
+      "start": 213.1,
+      "duration": 4.44,
+      "avg_logprob": -0.1102,
+      "no_speech_prob": 0.018
+    },
+    {
+      "text": "The Cloud SQL Auth Proxy works by having a local client called the proxy running in the",
+      "start": 217.54,
+      "duration": 5.38,
+      "avg_logprob": -0.1102,
+      "no_speech_prob": 0.018
+    },
+    {
+      "text": "local environment.",
+      "start": 222.92,
+      "duration": 2.02,
+      "avg_logprob": -0.1102,
+      "no_speech_prob": 0.018
+    },
+    {
+      "text": "An application communicates with the proxy by using the standard database protocol for",
+      "start": 224.94,
+      "duration": 4.12,
+      "avg_logprob": -0.1102,
+      "no_speech_prob": 0.018
+    },
+    {
+      "text": "your database.",
+      "start": 229.06,
+      "duration": 1.34,
+      "avg_logprob": -0.1102,
+      "no_speech_prob": 0.018
+    },
+    {
+      "text": "The proxy uses a secure tunnel to communicate with its companion process running on the",
+      "start": 230.4,
+      "duration": 4.94,
+      "avg_logprob": -0.1102,
+      "no_speech_prob": 0.018
+    },
+    {
+      "text": "server.",
+      "start": 235.34,
+      "duration": 1.0,
+      "avg_logprob": -0.1102,
+      "no_speech_prob": 0.018
+    },
+    {
+      "text": "Cloud SQL Auth Proxy provides secure access to your Cloud SQL instances without you having",
+      "start": 236.34,
+      "duration": 5.7,
+      "avg_logprob": -0.1102,
+      "no_speech_prob": 0.018
+    },
+    {
+      "text": "to configure allowed IP addresses, or SSL.",
+      "start": 242.04,
+      "duration": 3.66,
+      "avg_logprob": -0.1642,
+      "no_speech_prob": 0.011
+    },
+    {
+      "text": "Cloud SQL is ideal for web frameworks,",
+      "start": 245.7,
+      "duration": 2.68,
+      "avg_logprob": -0.1642,
+      "no_speech_prob": 0.011
+    },
+    {
+      "text": "applications requiring structured data,",
+      "start": 248.38,
+      "duration": 2.42,
+      "avg_logprob": -0.1642,
+      "no_speech_prob": 0.011
+    },
+    {
+      "text": "and online transaction processing, or OLTP,",
+      "start": 250.8,
+      "duration": 3.36,
+      "avg_logprob": -0.1642,
+      "no_speech_prob": 0.011
+    },
+    {
+      "text": "workloads.",
+      "start": 254.16,
+      "duration": 1.98,
+      "avg_logprob": -0.1642,
+      "no_speech_prob": 0.011
+    },
+    {
+      "text": "It is ideal for applications using MySQL, PostgreSQL,",
+      "start": 256.14,
+      "duration": 4.4,
+      "avg_logprob": -0.1642,
+      "no_speech_prob": 0.011
+    },
+    {
+      "text": "or SQL Server, with minimal refactoring required",
+      "start": 260.54,
+      "duration": 3.0,
+      "avg_logprob": -0.1642,
+      "no_speech_prob": 0.011
+    },
+    {
+      "text": "for migration to Google Cloud.",
+      "start": 263.54,
+      "duration": 2.84,
+      "avg_logprob": -0.1642,
+      "no_speech_prob": 0.011
+    },
+    {
+      "text": "LOADB is a fully managed, high performance PostgreSQL database",
+      "start": 266.38,
+      "duration": 4.4,
+      "avg_logprob": -0.1642,
+      "no_speech_prob": 0.011
+    },
+    {
+      "text": "service from Google Cloud.",
+      "start": 270.78,
+      "duration": 2.2,
+      "avg_logprob": -0.1131,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "It combines the best of Google with PostgreSQL.",
+      "start": 272.98,
+      "duration": 4.28,
+      "avg_logprob": -0.1131,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "Historically, a PostgreSQL database",
+      "start": 277.26,
+      "duration": 2.34,
+      "avg_logprob": -0.1131,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "runs on a single VM with an attached disk.",
+      "start": 279.6,
+      "duration": 3.84,
+      "avg_logprob": -0.1131,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "Scaling this type of architecture is difficult.",
+      "start": 283.44,
+      "duration": 3.34,
+      "avg_logprob": -0.1131,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "With AlloyDB, Google separates the compute and storage",
+      "start": 286.78,
+      "duration": 3.4,
+      "avg_logprob": -0.1131,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "for the database.",
+      "start": 290.18,
+      "duration": 1.9,
+      "avg_logprob": -0.1131,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "Google databases like Bigtable and Spanner",
+      "start": 292.08,
+      "duration": 2.6,
+      "avg_logprob": -0.1131,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "have traditionally used the same approach,",
+      "start": 294.68,
+      "duration": 2.54,
+      "avg_logprob": -0.1131,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "allowing them to scale extremely well.",
+      "start": 297.22,
+      "duration": 2.84,
+      "avg_logprob": -0.1131,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "AlloyDB gains the same benefits,",
+      "start": 300.06,
+      "duration": 2.32,
+      "avg_logprob": -0.1281,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "allowing the database to scale",
+      "start": 302.38,
+      "duration": 1.76,
+      "avg_logprob": -0.1281,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "while maintaining high performance",
+      "start": 304.14,
+      "duration": 1.48,
+      "avg_logprob": -0.1281,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "for both reads and writes.",
+      "start": 305.62,
+      "duration": 1.4,
+      "avg_logprob": -0.1281,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "AlloyDB is four times faster than standard PostgreSQL",
+      "start": 308.78,
+      "duration": 3.56,
+      "avg_logprob": -0.1281,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "for transactional workloads.",
+      "start": 312.34,
+      "duration": 2.16,
+      "avg_logprob": -0.1281,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "The columnar engine of AlloyDB",
+      "start": 314.5,
+      "duration": 2.5,
+      "avg_logprob": -0.1281,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "results in a hundred times faster performance",
+      "start": 317.0,
+      "duration": 2.72,
+      "avg_logprob": -0.1281,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "than standard PostgreSQL for analytical queries",
+      "start": 319.72,
+      "duration": 3.4,
+      "avg_logprob": -0.1281,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "with zero impact on performance",
+      "start": 323.12,
+      "duration": 1.66,
+      "avg_logprob": -0.1281,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "when running business intelligence reporting",
+      "start": 324.78,
+      "duration": 2.9,
+      "avg_logprob": -0.1281,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "and hybrid transactional and analytical processing workloads.",
+      "start": 327.68,
+      "duration": 4.54,
+      "avg_logprob": -0.1373,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "AlloyDB has full PostgreSQL compatibility",
+      "start": 332.22,
+      "duration": 3.3,
+      "avg_logprob": -0.1373,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "and high availability with automatic scaling.",
+      "start": 335.52,
+      "duration": 3.56,
+      "avg_logprob": -0.1373,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "Google manages replication, failover,",
+      "start": 339.08,
+      "duration": 2.8,
+      "avg_logprob": -0.1373,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "and backups of your databases,",
+      "start": 341.88,
+      "duration": 1.8,
+      "avg_logprob": -0.1373,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "so you can focus on your applications.",
+      "start": 343.68,
+      "duration": 3.3,
+      "avg_logprob": -0.1373,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "The AlloyDB auth proxy,",
+      "start": 346.98,
+      "duration": 2.14,
+      "avg_logprob": -0.1373,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "which is similar to the Cloud SQL auth proxy,",
+      "start": 349.12,
+      "duration": 2.66,
+      "avg_logprob": -0.1373,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "provides secure access to the database",
+      "start": 351.78,
+      "duration": 2.4,
+      "avg_logprob": -0.1373,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "without having to configure allowed IP addresses",
+      "start": 354.18,
+      "duration": 2.7,
+      "avg_logprob": -0.1373,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "or SSL certificates.",
+      "start": 356.88,
+      "duration": 3.04,
+      "avg_logprob": -0.1565,
+      "no_speech_prob": 0.0181
+    },
+    {
+      "text": "LADB is ideal for applications requiring high performance",
+      "start": 359.92,
+      "duration": 3.6,
+      "avg_logprob": -0.1565,
+      "no_speech_prob": 0.0181
+    },
+    {
+      "text": "and PostgreSQL compatibility.",
+      "start": 363.52,
+      "duration": 2.64,
+      "avg_logprob": -0.1565,
+      "no_speech_prob": 0.0181
+    },
+    {
+      "text": "The predictable and high performance",
+      "start": 366.16,
+      "duration": 2.08,
+      "avg_logprob": -0.1565,
+      "no_speech_prob": 0.0181
+    },
+    {
+      "text": "is perfect for applications that want",
+      "start": 368.24,
+      "duration": 1.88,
+      "avg_logprob": -0.1565,
+      "no_speech_prob": 0.0181
+    },
+    {
+      "text": "to perform a mix of transactional and analytical",
+      "start": 370.12,
+      "duration": 3.24,
+      "avg_logprob": -0.1565,
+      "no_speech_prob": 0.0181
+    },
+    {
+      "text": "processing.",
+      "start": 373.36,
+      "duration": 2.28,
+      "avg_logprob": -0.1565,
+      "no_speech_prob": 0.0181
+    },
+    {
+      "text": "Spanner is Google Cloud's fully managed relational database",
+      "start": 375.64,
+      "duration": 3.28,
+      "avg_logprob": -0.1565,
+      "no_speech_prob": 0.0181
+    },
+    {
+      "text": "service that offers both strong consistency",
+      "start": 378.92,
+      "duration": 3.2,
+      "avg_logprob": -0.1565,
+      "no_speech_prob": 0.0181
+    },
+    {
+      "text": "and horizontal scalability.",
+      "start": 382.12,
+      "duration": 1.88,
+      "avg_logprob": -0.1565,
+      "no_speech_prob": 0.0181
+    },
+    {
+      "text": "It's designed for mission-critical online",
+      "start": 384.0,
+      "duration": 1.88,
+      "avg_logprob": -0.1565,
+      "no_speech_prob": 0.0181
+    },
+    {
+      "text": "Transactional Processing, or OLTP, applications.",
+      "start": 385.88,
+      "duration": 4.5,
+      "avg_logprob": -0.1429,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "Spanner provides automatic, synchronous replication",
+      "start": 390.38,
+      "duration": 2.76,
+      "avg_logprob": -0.1429,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "for high availability.",
+      "start": 393.14,
+      "duration": 1.8,
+      "avg_logprob": -0.1429,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "Spanner is built for multi-region replication",
+      "start": 394.94,
+      "duration": 2.86,
+      "avg_logprob": -0.1429,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "and offers one of the highest SLAs in the industry, 99.999%.",
+      "start": 397.8,
+      "duration": 5.9,
+      "avg_logprob": -0.1429,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "Spanner is ideal for applications",
+      "start": 403.7,
+      "duration": 1.68,
+      "avg_logprob": -0.1429,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "with relational, structured, and semi-structured data",
+      "start": 405.38,
+      "duration": 3.66,
+      "avg_logprob": -0.1429,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "that require high availability, strong consistency,",
+      "start": 409.04,
+      "duration": 3.6,
+      "avg_logprob": -0.1429,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "and transactional reads and writes.",
+      "start": 412.64,
+      "duration": 2.58,
+      "avg_logprob": -0.1429,
+      "no_speech_prob": 0.0033
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

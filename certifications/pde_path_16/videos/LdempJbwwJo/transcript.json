@@ -1,0 +1,288 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "In the last but not least part of this module, let's discover how we can also leverage another API used widely, DataFrames.",
+      "start": 0.0,
+      "duration": 8.0
+    },
+    {
+      "text": "The Apache Beam Python SDK provides a DataFrame API for working with pandas-like DataFrame objects.",
+      "start": 8.0,
+      "duration": 7.0
+    },
+    {
+      "text": "The feature lets you convert a peak collection to a DataFrame",
+      "start": 15.0,
+      "duration": 4.0
+    },
+    {
+      "text": "and then interact with the DataFrame using the standard methods available on the pandas-dataFrame API.",
+      "start": 19.0,
+      "duration": 6.0
+    },
+    {
+      "text": "Like the example in the slides adding up total prices grouped by a recipe.",
+      "start": 25.0,
+      "duration": 5.0
+    },
+    {
+      "text": "The DataFrame API is built on top of the pandas implementation",
+      "start": 30.0,
+      "duration": 4.0
+    },
+    {
+      "text": "and pandas-dataFrame methods are invoked on subsets of the datasets in parallel.",
+      "start": 34.0,
+      "duration": 6.0
+    },
+    {
+      "text": "The big difference between Beam DataFrames and pandas-dataFrames",
+      "start": 40.0,
+      "duration": 4.0
+    },
+    {
+      "text": "is that operations are deferred by the Beam API to support the Beam Parallel processing model.",
+      "start": 44.0,
+      "duration": 6.0
+    },
+    {
+      "text": "You can think of Beam DataFrames as a domain-specific language for Beam Pipelines, similar to Beam SQL.",
+      "start": 50.0,
+      "duration": 7.0
+    },
+    {
+      "text": "DataFrames is a DSL built into the Beam Python SDK.",
+      "start": 57.0,
+      "duration": 5.0
+    },
+    {
+      "text": "Using this DSL, you can create pipelines without referring standard Beam constructs like Purdue's and Combine Parquise.",
+      "start": 62.0,
+      "duration": 9.0
+    },
+    {
+      "text": "The Beam DataFrame API is intended to provide access to a familiar programming interface within a Beam pipeline.",
+      "start": 71.0,
+      "duration": 8.0
+    },
+    {
+      "text": "In some cases, the DataFrame API can also improve pipeline efficiency",
+      "start": 79.0,
+      "duration": 5.0
+    },
+    {
+      "text": "by deferring to the highly efficient vectorized pandas implementation.",
+      "start": 84.0,
+      "duration": 5.0
+    },
+    {
+      "text": "Let's introduce the first primitive group by.",
+      "start": 89.0,
+      "duration": 4.0
+    },
+    {
+      "text": "The more primitive group by key combined per key and tuple combined fn",
+      "start": 93.0,
+      "duration": 5.0
+    },
+    {
+      "text": "are significantly more verbose and less intuitive.",
+      "start": 98.0,
+      "duration": 4.0
+    },
+    {
+      "text": "You've already seen some examples of this when we covered schemas with the Java SDK.",
+      "start": 102.0,
+      "duration": 6.0
+    },
+    {
+      "text": "A group by operation involves some combination of a splitting the object,",
+      "start": 108.0,
+      "duration": 8.0
+    },
+    {
+      "text": "applying a function and combining the results.",
+      "start": 116.0,
+      "duration": 4.0
+    },
+    {
+      "text": "These can be used to group large amounts of data and compute operations on these groups",
+      "start": 120.0,
+      "duration": 6.0
+    },
+    {
+      "text": "using an arbitrary expression like the example above, producing the expected results.",
+      "start": 126.0,
+      "duration": 5.0
+    },
+    {
+      "text": "It's also possible to use the DataFrame API by passing a function to DataFrame Transform.",
+      "start": 131.0,
+      "duration": 7.0
+    },
+    {
+      "text": "DataFrame Transform is similar to SQL Transform from the Beam SQL DSL that we introduced before.",
+      "start": 138.0,
+      "duration": 7.0
+    },
+    {
+      "text": "Where SQL Transform translates a SQL query to a pTransform,",
+      "start": 145.0,
+      "duration": 4.0
+    },
+    {
+      "text": "a DataFrame Transform is a pTransform that applies a function that takes and returns dataframes.",
+      "start": 149.0,
+      "duration": 6.0
+    },
+    {
+      "text": "A DataFrame Transform can be particularly useful",
+      "start": 155.0,
+      "duration": 3.0
+    },
+    {
+      "text": "if you have a standalone function that can be called both on Beam and on ordinary pandas dataframes.",
+      "start": 158.0,
+      "duration": 7.0
+    },
+    {
+      "text": "DataFrame Transform can accept and return multiple pCollections by name and by keyword,",
+      "start": 165.0,
+      "duration": 8.0
+    },
+    {
+      "text": "as shown in the following examples.",
+      "start": 173.0,
+      "duration": 2.0
+    },
+    {
+      "text": "This last slide demonstrates how simple it is to convert pCollections to Beam DataFrames and vice versa.",
+      "start": 175.0,
+      "duration": 9.0
+    },
+    {
+      "text": "Beam DataFrames are deferred, like the rest of the Beam API.",
+      "start": 184.0,
+      "duration": 4.0
+    },
+    {
+      "text": "As a result, there are some limitations on what you can do with Beam DataFrames",
+      "start": 188.0,
+      "duration": 5.0
+    },
+    {
+      "text": "compared to the standard pandas implementation.",
+      "start": 193.0,
+      "duration": 3.0
+    },
+    {
+      "text": "Again, because all operations are deferred,",
+      "start": 196.0,
+      "duration": 3.0
+    },
+    {
+      "text": "the result of a given operation might not be available for control flow or interactive visualizations.",
+      "start": 199.0,
+      "duration": 6.0
+    },
+    {
+      "text": "For example, you can compute some, but you can't branch on the result.",
+      "start": 205.0,
+      "duration": 6.0
+    },
+    {
+      "text": "Result columns must be computable without access to data.",
+      "start": 211.0,
+      "duration": 5.0
+    },
+    {
+      "text": "For example, you can't use transpose.",
+      "start": 216.0,
+      "duration": 3.0
+    },
+    {
+      "text": "Also, pCollections in Beam are inherently unordered,",
+      "start": 219.0,
+      "duration": 4.0
+    },
+    {
+      "text": "so pandas operations that are sensitive to the ordering of rows are unsupported.",
+      "start": 223.0,
+      "duration": 5.0
+    },
+    {
+      "text": "For example, order-sensitive operations such as shift,",
+      "start": 228.0,
+      "duration": 5.0
+    },
+    {
+      "text": "comebacks, a cumin, head, and tail are not supported.",
+      "start": 233.0,
+      "duration": 5.0
+    },
+    {
+      "text": "With Beam DataFrames, computation doesn't take place until the pipeline runs.",
+      "start": 239.0,
+      "duration": 5.0
+    },
+    {
+      "text": "Before that, only the shape or schema of the result is known,",
+      "start": 244.0,
+      "duration": 4.0
+    },
+    {
+      "text": "meaning that you can work with the names and types of the columns,",
+      "start": 248.0,
+      "duration": 4.0
+    },
+    {
+      "text": "but not the result data itself.",
+      "start": 252.0,
+      "duration": 3.0
+    },
+    {
+      "text": "Here we can see the Hello World example in data processing counting words.",
+      "start": 255.0,
+      "duration": 5.0
+    },
+    {
+      "text": "We first need to map the source data to a schema",
+      "start": 260.0,
+      "duration": 4.0
+    },
+    {
+      "text": "to be able to see these more expressive APIs.",
+      "start": 264.0,
+      "duration": 4.0
+    },
+    {
+      "text": "We then need to convert to DataFrame before we can apply a group by function",
+      "start": 268.0,
+      "duration": 5.0
+    },
+    {
+      "text": "to aggregate the sum by word to obtain the word count.",
+      "start": 273.0,
+      "duration": 4.0
+    },
+    {
+      "text": "And lastly, like in pandas DataFrame,",
+      "start": 277.0,
+      "duration": 3.0
+    },
+    {
+      "text": "we can directly save the results with the 2CSB method.",
+      "start": 280.0,
+      "duration": 5.0
+    },
+    {
+      "text": "Finally, DataFrames can also be converted back to schema pCollections.",
+      "start": 285.0,
+      "duration": 6.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

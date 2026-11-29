@@ -1,0 +1,77 @@
+{
+  "language": "en",
+  "language_probability": 0.9986773133277893,
+  "segments": [
+    {
+      "text": "Let's move now to see how we can apply streaming concepts like windowing in SQL.",
+      "start": 0.32,
+      "duration": 5.28,
+      "avg_logprob": -0.0798,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "We're going to see how we can implement the different types of windows for our aggregations",
+      "start": 5.6,
+      "duration": 4.56,
+      "avg_logprob": -0.0798,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "as we stream data. The first one you will remember from previous sections is the tumbling or fixed",
+      "start": 10.16,
+      "duration": 6.24,
+      "avg_logprob": -0.0798,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "window. We can see in this query how the tumbled term is included to incorporate that type of",
+      "start": 16.4,
+      "duration": 5.68,
+      "avg_logprob": -0.0798,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "windowing. Then for hopping or sliding windows, the same approach can be done using the hop term.",
+      "start": 22.08,
+      "duration": 7.2,
+      "avg_logprob": -0.0798,
+      "no_speech_prob": 0.0026
+    },
+    {
+      "text": "in this case, including two different intervals, one defining the length of the window and the",
+      "start": 29.28,
+      "duration": 6.56,
+      "avg_logprob": -0.1039,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "other when the new window begins. Lastly, we can see how session windows will be implemented in",
+      "start": 35.84,
+      "duration": 7.04,
+      "avg_logprob": -0.1039,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "SQL. In this case, session will be used, including the interval of time that determines when a new",
+      "start": 42.88,
+      "duration": 7.84,
+      "avg_logprob": -0.1039,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "session window must be created.",
+      "start": 50.72,
+      "duration": 2.0,
+      "avg_logprob": -0.4807,
+      "no_speech_prob": 0.1054
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

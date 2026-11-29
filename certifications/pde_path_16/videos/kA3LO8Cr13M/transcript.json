@@ -1,0 +1,243 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Hi, my name is Vince Gonzalez, and I'm a data engineer with Google Cloud.",
+      "start": 0.0,
+      "duration": 4.0
+    },
+    {
+      "text": "This module will introduce frameworks and features available to streamline your CICD workflow for data flow pipelines.",
+      "start": 5.0,
+      "duration": 6.0
+    },
+    {
+      "text": "In this module, we'll cover an overview of testing in CICD.",
+      "start": 12.0,
+      "duration": 4.0
+    },
+    {
+      "text": "We'll discuss unit testing your beam pipelines, integration tests, artifact building, and considerations around deploying your pipelines.",
+      "start": 16.0,
+      "duration": 8.0
+    },
+    {
+      "text": "Let's get into the overview.",
+      "start": 25.0,
+      "duration": 1.0
+    },
+    {
+      "text": "Software engineers are no stranger to application lifecycle management.",
+      "start": 27.0,
+      "duration": 4.0
+    },
+    {
+      "text": "After all, that's how we keep applications fresh and up to date.",
+      "start": 31.0,
+      "duration": 4.0
+    },
+    {
+      "text": "Data flow pipelines are no different.",
+      "start": 35.0,
+      "duration": 2.0
+    },
+    {
+      "text": "Data flow pipelines are authored according to well understood best practices within software engineering.",
+      "start": 37.0,
+      "duration": 5.0
+    },
+    {
+      "text": "First, data flow pipelines need a comprehensive testing strategy.",
+      "start": 43.0,
+      "duration": 4.0
+    },
+    {
+      "text": "So we should be implementing unit tests, integration tests, and end-to-end tests to ensure that our pipeline behaves as we expect.",
+      "start": 47.0,
+      "duration": 7.0
+    },
+    {
+      "text": "The approach to development should also be well structured.",
+      "start": 55.0,
+      "duration": 3.0
+    },
+    {
+      "text": "A haphazard rollout can result in corrupted data being written to the sync or disruptions to your downstream applications.",
+      "start": 58.0,
+      "duration": 7.0
+    },
+    {
+      "text": "Finally, data engineers should strive to validate changes made to pipeline logic and have a rollback plan if there's a bad release.",
+      "start": 65.0,
+      "duration": 8.0
+    },
+    {
+      "text": "While all these considerations are similar to general application development, there are some key differences to point out.",
+      "start": 74.0,
+      "duration": 6.0
+    },
+    {
+      "text": "Data pipelines often aggregate data, and this makes them stateful in that they must accumulate the result of some aggregation over time.",
+      "start": 80.0,
+      "duration": 8.0
+    },
+    {
+      "text": "This means that if you need to update your pipeline, you need to consider any state that may exist in the pipeline you're updating.",
+      "start": 88.0,
+      "duration": 7.0
+    },
+    {
+      "text": "We'll discuss this in more detail later, but when you change your pipeline, you'll need to account for existing state as well as any changes to the pipeline logic and topology.",
+      "start": 96.0,
+      "duration": 9.0
+    },
+    {
+      "text": "Changes you make need to be compatible with the pipeline you're updating.",
+      "start": 106.0,
+      "duration": 3.0
+    },
+    {
+      "text": "If they're not, you might have to devise alternate migration strategies that might require reprocessing data.",
+      "start": 109.0,
+      "duration": 7.0
+    },
+    {
+      "text": "If you do roll out a bad configuration, you could be dealing with more than just an unpleasant experience for end-users.",
+      "start": 117.0,
+      "duration": 7.0
+    },
+    {
+      "text": "If your pipeline makes non-independent side effects to external systems, you'll have to account for those effects after a rollback.",
+      "start": 124.0,
+      "duration": 7.0
+    },
+    {
+      "text": "This raises the stakes for ensuring safe releases.",
+      "start": 132.0,
+      "duration": 3.0
+    },
+    {
+      "text": "Now that we understand some of the challenges that come with testing and deploying data processing applications, let's take a look at what testing and CI CD look like with Beam and Dataflow.",
+      "start": 136.0,
+      "duration": 9.0
+    },
+    {
+      "text": "Testing in Beam is well summed up by this diagram.",
+      "start": 145.0,
+      "duration": 4.280000000000001
+    },
+    {
+      "text": "You can read this from the center route starting with the Beam pipeline itself and some handcrafted test inputs,",
+      "start": 149.28,
+      "duration": 6.0
+    },
+    {
+      "text": "then moving to other p-transforms and do-fun subclasses before considering integration testing, which involve real data sources and sinks.",
+      "start": 155.28,
+      "duration": 9.0
+    },
+    {
+      "text": "So let's talk about unit tests.",
+      "start": 165.28,
+      "duration": 2.0
+    },
+    {
+      "text": "All pipelines revolve around transforms, and the lowest level we typically deal with in Beam is the do-fun.",
+      "start": 167.28,
+      "duration": 6.0
+    },
+    {
+      "text": "Since these are essentially functions, we validate their behavior with unit tests that operate on input data sets.",
+      "start": 174.28,
+      "duration": 6.0
+    },
+    {
+      "text": "They produce output data sets that we validate with assertions.",
+      "start": 180.28,
+      "duration": 4.0
+    },
+    {
+      "text": "Similarly, we can provide test inputs to the entire pipeline, which might include our do-funs as well as other p-transforms and do-fun subclasses.",
+      "start": 185.28,
+      "duration": 9.0
+    },
+    {
+      "text": "We also assert that the results of the entire pipeline are what we expect.",
+      "start": 194.28,
+      "duration": 4.0
+    },
+    {
+      "text": "For system integration tests, we incorporate a small amount of test data using the actual IOs.",
+      "start": 199.28,
+      "duration": 6.0
+    },
+    {
+      "text": "This should be a small amount of data since our goal is to ensure the interaction with the IOs produces the expected results.",
+      "start": 205.28,
+      "duration": 7.0
+    },
+    {
+      "text": "Finally, end-to-end tests use a full testing data set, which is more representative of the data our pipeline will see in production.",
+      "start": 213.28,
+      "duration": 7.0
+    },
+    {
+      "text": "Whatever tooling you're using in your CICD testing environment, you'll make use of the direct runner, which runs on your local machine and your production runners,",
+      "start": 221.28,
+      "duration": 8.0
+    },
+    {
+      "text": "which run on the cloud service of your choice, like Dataflow.",
+      "start": 229.28,
+      "duration": 3.0
+    },
+    {
+      "text": "The direct runner will be used for local development, unit tests, and small integration tests with your data sources.",
+      "start": 233.28,
+      "duration": 6.0
+    },
+    {
+      "text": "You'll use your production runner when it's time to do larger integration tests and when you want to test performance and when you want to test pipeline deployment and rollback.",
+      "start": 240.28,
+      "duration": 9.0
+    },
+    {
+      "text": "More broadly, the CICD lifecycle looks something like this.",
+      "start": 250.28,
+      "duration": 4.0
+    },
+    {
+      "text": "It's iterative and moves through a cycle of development, artifact building, and testing, followed by deployment.",
+      "start": 254.28,
+      "duration": 6.999999999999972
+    },
+    {
+      "text": "In the development part of the lifecycle, we write our code, executing unit tests locally using the direct runner, and executing integration tests using the Dataflow runner.",
+      "start": 262.28,
+      "duration": 9.0
+    },
+    {
+      "text": "As we develop and test, we're committing to source repositories along the way.",
+      "start": 272.28,
+      "duration": 4.0
+    },
+    {
+      "text": "These commits and pushes trigger the continuous integration system to compile and test our code in an automated manner, using cloud build or a similar CI system.",
+      "start": 277.28,
+      "duration": 9.0
+    },
+    {
+      "text": "Once the builds complete successfully, artifacts are deployed first to a pre-production environment where end-to-end tests are run.",
+      "start": 287.28,
+      "duration": 7.0
+    },
+    {
+      "text": "If these succeed, we deploy to our production environment.",
+      "start": 295.28,
+      "duration": 3.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

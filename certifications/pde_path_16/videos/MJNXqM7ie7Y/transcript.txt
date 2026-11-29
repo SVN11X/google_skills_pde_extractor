@@ -1,0 +1,13 @@
+[0.0s] Now, let's talk about flexible resource scheduling, or in short, FlexRS.
+[6.0s] FlexRS helps you reduce the cost of your batch processing pipelines because you can use advanced
+[11.2s] scheduling techniques and the Dataflow Shuffle service and leverage a mix of preemptible
+[16.2s] and normal virtual machines.
+[18.6s] When you submit a FlexRS job, the Dataflow service places the job into a queue and
+[23.5s] submits it for execution within six hours from job creation.
+[27.9s] This makes FlexRS suitable for workloads that are not time critical, such as daily or
+[32.8s] weekly jobs that can be completed within a certain time window.
+[37.3s] As soon as you submit your FlexRS job, Dataflow reports a job ID and performs an
+[42.9s] early validation run to verify execution parameters, configurations, quota, and
+[48.4s] permissions. In case of failure, the error is reported
+[52.6s] immediately and you don't have to wait for a delayed execution.
+[56.6s] To enable FlexRS, please refer to Dataflow official documentation.

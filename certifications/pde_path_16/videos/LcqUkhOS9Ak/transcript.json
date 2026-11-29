@@ -1,0 +1,511 @@
+{
+  "video_id": "LcqUkhOS9Ak",
+  "language": "en",
+  "segments": [
+    {
+      "text": "There are several\nkey products on",
+      "start": 2.566,
+      "duration": 1.534
+    },
+    {
+      "text": "Google Cloud that are\nused by data engineers.",
+      "start": 4.1,
+      "duration": 3.033
+    },
+    {
+      "text": "One main product\nis Cloud storage.",
+      "start": 7.133,
+      "duration": 2.6
+    },
+    {
+      "text": "Unstructured data is usually",
+      "start": 9.733,
+      "duration": 2.1
+    },
+    {
+      "text": "well suited to be stored\nin Cloud Storage.",
+      "start": 11.833,
+      "duration": 2.667
+    },
+    {
+      "text": "Within Cloud Storage, objects\nare accessed by using",
+      "start": 14.5,
+      "duration": 3.8
+    },
+    {
+      "text": "HTTP requests, including ranged",
+      "start": 18.3,
+      "duration": 2.9
+    },
+    {
+      "text": "GETS to retrieve\nportions of the data.",
+      "start": 21.2,
+      "duration": 2.233
+    },
+    {
+      "text": "The only key is the object name.",
+      "start": 23.433,
+      "duration": 2.7
+    },
+    {
+      "text": "There is object metadata,",
+      "start": 26.133,
+      "duration": 2.067
+    },
+    {
+      "text": "but the object itself is\ntreated as unstructured bytes.",
+      "start": 28.2,
+      "duration": 3.633
+    },
+    {
+      "text": "The scale of the system allows",
+      "start": 31.833,
+      "duration": 2.0
+    },
+    {
+      "text": "for serving large\nstatic content and",
+      "start": 33.833,
+      "duration": 2.133
+    },
+    {
+      "text": "accepting user-uploaded content",
+      "start": 35.966,
+      "duration": 2.067
+    },
+    {
+      "text": "including videos,\nphotos, and files.",
+      "start": 38.033,
+      "duration": 2.8
+    },
+    {
+      "text": "Objects can be up to\nfive terabytes each.",
+      "start": 40.833,
+      "duration": 2.933
+    },
+    {
+      "text": "Cloud Storage is built\nfor availability,",
+      "start": 43.766,
+      "duration": 2.434
+    },
+    {
+      "text": "durability, scalability,\nand consistency.",
+      "start": 46.2,
+      "duration": 3.6
+    },
+    {
+      "text": "It's an ideal\nsolution for hosting",
+      "start": 49.8,
+      "duration": 2.3
+    },
+    {
+      "text": "static websites and\nstoring images,",
+      "start": 52.1,
+      "duration": 2.6
+    },
+    {
+      "text": "videos, objects, and blobs,",
+      "start": 54.7,
+      "duration": 2.2
+    },
+    {
+      "text": "and any unstructured data.",
+      "start": 56.9,
+      "duration": 2.166
+    },
+    {
+      "text": "Cloud Storage has four\nprimary storage classes;",
+      "start": 59.066,
+      "duration": 3.5
+    },
+    {
+      "text": "standard storage,\nnearline storage,",
+      "start": 62.566,
+      "duration": 3.167
+    },
+    {
+      "text": "coldline storage,\nand archive storage.",
+      "start": 65.733,
+      "duration": 3.1
+    },
+    {
+      "text": "The classes are\ndifferentiated by",
+      "start": 68.833,
+      "duration": 2.3
+    },
+    {
+      "text": "the expected period\nof object access.",
+      "start": 71.133,
+      "duration": 3.167
+    },
+    {
+      "text": "You have a full range of",
+      "start": 74.9,
+      "duration": 2.1
+    },
+    {
+      "text": "cost effective\nstorage services for",
+      "start": 77.0,
+      "duration": 1.933
+    },
+    {
+      "text": "structured data to choose",
+      "start": 78.933,
+      "duration": 1.767
+    },
+    {
+      "text": "from when developing\nwith Google Cloud.",
+      "start": 80.7,
+      "duration": 2.233
+    },
+    {
+      "text": "No one size fits all,",
+      "start": 82.933,
+      "duration": 1.7
+    },
+    {
+      "text": "and your choice of storage\nand database solutions",
+      "start": 84.633,
+      "duration": 3.0
+    },
+    {
+      "text": "will depend on your\napplication and workload.",
+      "start": 87.633,
+      "duration": 2.667
+    },
+    {
+      "text": "Cloud SQL is",
+      "start": 90.3,
+      "duration": 1.433
+    },
+    {
+      "text": "Google Cloud's managed\nrelational database service.",
+      "start": 91.733,
+      "duration": 3.333
+    },
+    {
+      "text": "AlloyDB is",
+      "start": 95.066,
+      "duration": 1.667
+    },
+    {
+      "text": "a fully managed, high-",
+      "start": 96.733,
+      "duration": 1.3
+    },
+    {
+      "text": "performance PostgreSQL\ndatabase service",
+      "start": 98.033,
+      "duration": 2.567
+    },
+    {
+      "text": "from Google Cloud.",
+      "start": 100.6,
+      "duration": 1.5
+    },
+    {
+      "text": "Spanner is Google Cloud's",
+      "start": 102.1,
+      "duration": 2.033
+    },
+    {
+      "text": "fully managed relational\ndatabase service",
+      "start": 104.133,
+      "duration": 2.367
+    },
+    {
+      "text": "that offers both\nstrong consistency",
+      "start": 106.5,
+      "duration": 2.1
+    },
+    {
+      "text": "and horizontal scalability.",
+      "start": 108.6,
+      "duration": 2.0
+    },
+    {
+      "text": "Firestore is a fast, fully\nmanaged, serverless,",
+      "start": 110.6,
+      "duration": 4.0
+    },
+    {
+      "text": "NoSQL document database\nbuilt for automatic scaling,",
+      "start": 114.6,
+      "duration": 3.9
+    },
+    {
+      "text": "high performance, and ease\nof application development.",
+      "start": 118.5,
+      "duration": 3.5
+    },
+    {
+      "text": "BigQuery is a fully managed,",
+      "start": 122.0,
+      "duration": 2.3
+    },
+    {
+      "text": "serverless enterprise data\nwarehouse for analytics.",
+      "start": 124.3,
+      "duration": 3.3
+    },
+    {
+      "text": "Bigtable is a high-performance\nNoSQL database service.",
+      "start": 127.6,
+      "duration": 3.933
+    },
+    {
+      "text": "Bigtable is built for\nfast key-value lookup",
+      "start": 131.533,
+      "duration": 3.067
+    },
+    {
+      "text": "and supports consistent\nsub-10 millisecond latency.",
+      "start": 134.6,
+      "duration": 4.566
+    },
+    {
+      "text": "The two key concepts\nin data engineering",
+      "start": 139.2,
+      "duration": 3.333
+    },
+    {
+      "text": "are that of the data lake\nand the data warehouse.",
+      "start": 142.533,
+      "duration": 2.9
+    },
+    {
+      "text": "A data lake is a vast\nrepository for storing",
+      "start": 145.433,
+      "duration": 3.3
+    },
+    {
+      "text": "raw unprocessed data in",
+      "start": 148.733,
+      "duration": 1.833
+    },
+    {
+      "text": "various formats,\nincluding unstructured,",
+      "start": 150.566,
+      "duration": 2.734
+    },
+    {
+      "text": "semi-structured, and structured.",
+      "start": 153.3,
+      "duration": 2.066
+    },
+    {
+      "text": "It serves as a centralized\nstorage solution",
+      "start": 155.366,
+      "duration": 2.734
+    },
+    {
+      "text": "for diverse data types,",
+      "start": 158.1,
+      "duration": 1.7
+    },
+    {
+      "text": "enabling flexible use\ncases like data science,",
+      "start": 159.8,
+      "duration": 3.133
+    },
+    {
+      "text": "applications, and\nbusiness decision making.",
+      "start": 162.933,
+      "duration": 2.833
+    },
+    {
+      "text": "A data warehouse is a structured\nrepository designed for",
+      "start": 165.766,
+      "duration": 3.934
+    },
+    {
+      "text": "storing pre-processed\nand aggregated",
+      "start": 169.7,
+      "duration": 2.433
+    },
+    {
+      "text": "data from multiple sources.",
+      "start": 172.133,
+      "duration": 1.8
+    },
+    {
+      "text": "Primarily used for long\nterm business analysis,",
+      "start": 173.933,
+      "duration": 3.233
+    },
+    {
+      "text": "it enables efficient querying",
+      "start": 177.166,
+      "duration": 1.934
+    },
+    {
+      "text": "and reporting for\ninformed decision making.",
+      "start": 179.1,
+      "duration": 2.633
+    },
+    {
+      "text": "Data warehouses often operate as",
+      "start": 181.733,
+      "duration": 2.6
+    },
+    {
+      "text": "standalone systems,\nindependent of",
+      "start": 184.333,
+      "duration": 2.467
+    },
+    {
+      "text": "other data storage solutions.",
+      "start": 186.8,
+      "duration": 2.633
+    },
+    {
+      "text": "BigQuery is a fully managed,",
+      "start": 189.933,
+      "duration": 3.2
+    },
+    {
+      "text": "serverless enterprise data\nwarehouse for analytics.",
+      "start": 193.133,
+      "duration": 3.433
+    },
+    {
+      "text": "BigQuery has built-in features\nlike machine learning,",
+      "start": 196.566,
+      "duration": 3.4
+    },
+    {
+      "text": "geospatial analysis, and\nbusiness intelligence.",
+      "start": 199.966,
+      "duration": 3.534
+    },
+    {
+      "text": "BigQuery can scan terabytes",
+      "start": 203.5,
+      "duration": 2.166
+    },
+    {
+      "text": "in seconds and\npetabytes in minutes.",
+      "start": 205.666,
+      "duration": 2.667
+    },
+    {
+      "text": "BigQuery is a great solution for",
+      "start": 208.333,
+      "duration": 2.167
+    },
+    {
+      "text": "online analytical processing,\nor OLAP, workloads",
+      "start": 210.5,
+      "duration": 3.6
+    },
+    {
+      "text": "for big data exploration\nand processing.",
+      "start": 214.1,
+      "duration": 2.733
+    },
+    {
+      "text": "BigQuery is also well-suited",
+      "start": 216.833,
+      "duration": 2.567
+    },
+    {
+      "text": "for reporting with business\nintelligence tools.",
+      "start": 219.4,
+      "duration": 3.3
+    },
+    {
+      "text": "BigQuery has several easy",
+      "start": 223.2,
+      "duration": 2.766
+    },
+    {
+      "text": "to use options for\naccessing data.",
+      "start": 225.966,
+      "duration": 2.634
+    },
+    {
+      "text": "The first is via the Google\nCloud console's SQL editor.",
+      "start": 228.6,
+      "duration": 4.2
+    },
+    {
+      "text": "The second is via the\nbq command line tool",
+      "start": 232.8,
+      "duration": 3.133
+    },
+    {
+      "text": "which is part of the \nGoogle Cloud SDK.",
+      "start": 235.933,
+      "duration": 2.567
+    },
+    {
+      "text": "The last is via",
+      "start": 238.866,
+      "duration": 1.1
+    },
+    {
+      "text": "a robust REST API which",
+      "start": 239.966,
+      "duration": 2.3
+    },
+    {
+      "text": "supports calls in seven\nprogramming languages.",
+      "start": 242.266,
+      "duration": 3.734
+    },
+    {
+      "text": "BigQuery organizes data tables",
+      "start": 246.0,
+      "duration": 3.166
+    },
+    {
+      "text": "into units called datasets.",
+      "start": 249.166,
+      "duration": 1.9
+    },
+    {
+      "text": "These datasets are scoped to\nyour Google Cloud project.",
+      "start": 251.066,
+      "duration": 3.6
+    },
+    {
+      "text": "When you reference a table from",
+      "start": 254.666,
+      "duration": 1.8
+    },
+    {
+      "text": "the command line in\nSQL queries or code,",
+      "start": 256.466,
+      "duration": 3.034
+    },
+    {
+      "text": "you refer to it by using",
+      "start": 259.5,
+      "duration": 1.766
+    },
+    {
+      "text": "the construct, \nproject.dataset.table.",
+      "start": 261.266,
+      "duration": 3.667
+    },
+    {
+      "text": "Access control is\nthrough IAM and is",
+      "start": 264.933,
+      "duration": 3.567
+    },
+    {
+      "text": "at the dataset, table,\nview, or column level.",
+      "start": 268.5,
+      "duration": 3.4
+    },
+    {
+      "text": "In order to query data\nin a table or view,",
+      "start": 271.9,
+      "duration": 2.9
+    },
+    {
+      "text": "you need at least read permissions\non the table or view.",
+      "start": 274.8,
+      "duration": 4.2
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "In this section, we will explore some of the utility classes that the BMSDK provides for generating",
+      "start": 0.0,
+      "duration": 7.52
+    },
+    {
+      "text": "Pojo's which stands for Plain Old Java Object. Overall Apache Beam Schemas are the best way",
+      "start": 7.52,
+      "duration": 9.2
+    },
+    {
+      "text": "to represent objects in a pipeline because of the intuitive way they allow you to work with",
+      "start": 16.72,
+      "duration": 6.640000000000001
+    },
+    {
+      "text": "structured data. However, there are still places where a Pojo is needed while developing pipelines",
+      "start": 23.36,
+      "duration": 7.039999999999999
+    },
+    {
+      "text": "in Java, for example when dealing with key value objects or handling the object state.",
+      "start": 30.4,
+      "duration": 6.160000000000004
+    },
+    {
+      "text": "Handbuilding Pojo's require you to code appropriate overrides for the equal and hash",
+      "start": 37.52,
+      "duration": 5.839999999999996
+    },
+    {
+      "text": "code methods which can be time-consuming and error-prone. You can end up with inconsistent",
+      "start": 43.36,
+      "duration": 7.68
+    },
+    {
+      "text": "applications easily. To avoid this, use the AutoValue class builder to generate Pojo's.",
+      "start": 51.04,
+      "duration": 7.200000000000003
+    },
+    {
+      "text": "This ensures that the necessary overrides are covered and lets you avoid the potential errors",
+      "start": 59.2,
+      "duration": 7.039999999999992
+    },
+    {
+      "text": "introduced by hand coding. AutoValue is heavily used within the Apache Beam codebase,",
+      "start": 66.24,
+      "duration": 7.040000000000006
+    },
+    {
+      "text": "so familiarity with it is useful if you want to develop Apache Beam pipelines",
+      "start": 73.28,
+      "duration": 4.959999999999994
+    },
+    {
+      "text": "on Dataflow using Java SDK. AutoValue can also be used in concert with Apache Beam schemas if you",
+      "start": 78.8,
+      "duration": 8.480000000000004
+    },
+    {
+      "text": "add on default schemas annotation. For more information, see creating schemas in reference",
+      "start": 87.28,
+      "duration": 8.400000000000006
+    },
+    {
+      "text": "action in the end. For more information on AutoValue, see AutoValue docs in the reference",
+      "start": 95.68,
+      "duration": 7.759999999999991
+    },
+    {
+      "text": "action. Remember, this is only applicable to Java-based pipelines.",
+      "start": 103.44,
+      "duration": 6.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

@@ -1,0 +1,688 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/dataplex-shared-introduction",
+  "title": "Scan for data quality issues Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "This page describes how to use BigQuery and Knowledge Catalog to create data quality scans, which allow you to identify and fix data quality issues in your BigQuery tables.",
+  "extracted_at": "2026-11-04T12:49:56+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/data-profile-scan",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/docs/authentication/set-up-adc-local-dev-environment",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/running-queries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/data-governance",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/knowledge-catalog/docs/auto-data-quality-overview",
+      "kind": "link",
+      "label": "AIP-160 filter string",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/granting-changing-revoking-access",
+      "kind": "link",
+      "label": "Manage access to projects, folders, and organizations",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/apis/enableflow?apiid=dataplex.googleapis.com",
+      "kind": "link",
+      "label": "Enable the API",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/data-profile-scan",
+      "kind": "link",
+      "label": "create and run the data profile scan",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/bigquery",
+      "kind": "link",
+      "label": "BigQuery Data  Editor",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/dataplex",
+      "kind": "link",
+      "label": "Dataplex Viewer",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/creating-custom-roles",
+      "kind": "link",
+      "label": "custom roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-overview",
+      "kind": "link",
+      "label": "predefined roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/knowledge-catalog/docs/cmek",
+      "kind": "link",
+      "label": "DataScans CMEK permissions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/biglake",
+      "kind": "link",
+      "label": "BigLake Viewer",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/storage",
+      "kind": "link",
+      "label": "Storage Object Viewer",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery/governance/metadata-curation/data-profiling-and-quality",
+      "kind": "link",
+      "label": "Go to Data profiling & quality",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/compute/docs/naming-resources",
+      "kind": "link",
+      "label": "resource naming conventions",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax",
+      "kind": "link",
+      "label": "WHERE clause in GoogleSQL syntax",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/knowledge-catalog/docs/use-auto-data-quality",
+      "kind": "link",
+      "label": "YAML",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/knowledge-catalog/docs/reuse-data-quality-rules",
+      "kind": "link",
+      "label": "create a data quality scan using rules",
+      "tag": "a"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cron",
+      "kind": "link",
+      "label": "cron",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/products/",
+      "kind": "link",
+      "label": "preview",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/dataplex/datascans/create/data-quality",
+      "kind": "link",
+      "label": "gcloud dataplex datascans create data-quality command",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/knowledge-catalog/docs/reference/rest/v1/DataQualitySpec",
+      "kind": "link",
+      "label": "JSON",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/docs/authentication/set-up-adc-local-dev-environment",
+      "kind": "link",
+      "label": "Set up authentication for a local development environment",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Api.Gax/latest/Google.Api.Gax.ResourceNames.html",
+      "kind": "link",
+      "label": "Google.Api.Gax.ResourceNames",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.Dataplex.V1/latest/Google.Cloud.Dataplex.V1.html",
+      "kind": "link",
+      "label": "Google.Cloud.Dataplex.V1",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.LongRunning/latest/Google.LongRunning.html",
+      "kind": "link",
+      "label": "Google.LongRunning",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.Dataplex.V1/latest/Google.Cloud.Dataplex.V1.DataScanServiceClient.html",
+      "kind": "link",
+      "label": "PollOnceDeleteDataScan",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.Dataplex.V1/latest/Google.Cloud.Dataplex.V1.CreateDataScanRequest.html",
+      "kind": "link",
+      "label": "CreateDataScanRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Api.Gax/latest/Google.Api.Gax.ResourceNames.LocationName.html",
+      "kind": "link",
+      "label": "FromProjectLocation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.Dataplex.V1/latest/Google.Cloud.Dataplex.V1.DataScan.html",
+      "kind": "link",
+      "label": "DataScan",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/go/docs/reference/cloud.google.com/go/dataplex/latest/apiv1.html",
+      "kind": "link",
+      "label": "NewDataScanClient",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-dataplex/latest/com.google.cloud.dataplex.v1.CreateDataScanRequest.html",
+      "kind": "link",
+      "label": "CreateDataScanRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-dataplex/latest/com.google.cloud.dataplex.v1.DataScan.html",
+      "kind": "link",
+      "label": "DataScan",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-dataplex/latest/com.google.cloud.dataplex.v1.DataScanServiceClient.html",
+      "kind": "link",
+      "label": "deleteDataScanAsync",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-dataplex/latest/com.google.cloud.dataplex.v1.LocationName.html",
+      "kind": "link",
+      "label": "LocationName",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-dataplex/latest/com.google.cloud.dataplex.v1.CreateDataScanRequest.Builder.html",
+      "kind": "link",
+      "label": "setDataScanId",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/nodejs/docs/reference/dataplex/latest/overview.html",
+      "kind": "link",
+      "label": "DataScanServiceClient",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/dataplex/latest",
+      "kind": "link",
+      "label": "dataplex_v1",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/dataplex/latest/google.cloud.dataplex_v1.services.data_scan_service.DataScanServiceClient.html",
+      "kind": "link",
+      "label": "delete_data_scan",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/dataplex/latest/google.cloud.dataplex_v1.types.DataQualitySpec.html",
+      "kind": "link",
+      "label": "DataQualitySpec",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/dataplex/latest/google.cloud.dataplex_v1.types.DataQualityRule.html",
+      "kind": "link",
+      "label": "DataQualityRule",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/dataplex/latest/google.cloud.dataplex_v1.types.DataQualityRule.SqlAssertion.html",
+      "kind": "link",
+      "label": "SqlAssertion",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/dataplex/latest/google.cloud.dataplex_v1.types.DataScan.html",
+      "kind": "link",
+      "label": "DataScan",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/dataplex/latest/google.cloud.dataplex_v1.types.DataSource.html",
+      "kind": "link",
+      "label": "DataSource",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/dataplex/latest/google.cloud.dataplex_v1.types.CreateDataScanRequest.html",
+      "kind": "link",
+      "label": "CreateDataScanRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/knowledge-catalog/docs/reference/rest/v1/projects.locations.dataScans/create",
+      "kind": "link",
+      "label": "dataScans.create method",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/knowledge-catalog/docs/reference/rest/v1/projects.locations.dataScans.jobs/generateDataQualityRules",
+      "kind": "link",
+      "label": "dataScans.jobs.generateDataQualityRules method",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/dataplex/datascans/run",
+      "kind": "link",
+      "label": "gcloud dataplex datascans run command",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.Dataplex.V1/latest/Google.Cloud.Dataplex.V1.RunDataScanRequest.html",
+      "kind": "link",
+      "label": "RunDataScanRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.Dataplex.V1/latest/Google.Cloud.Dataplex.V1.DataScanName.html",
+      "kind": "link",
+      "label": "FromProjectLocationDataScan",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.Dataplex.V1/latest/Google.Cloud.Dataplex.V1.RunDataScanResponse.html",
+      "kind": "link",
+      "label": "RunDataScanResponse",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-dataplex/latest/com.google.cloud.dataplex.v1.DataScanName.html",
+      "kind": "link",
+      "label": "DataScanName",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-dataplex/latest/com.google.cloud.dataplex.v1.RunDataScanRequest.html",
+      "kind": "link",
+      "label": "RunDataScanRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-dataplex/latest/com.google.cloud.dataplex.v1.RunDataScanResponse.html",
+      "kind": "link",
+      "label": "RunDataScanResponse",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/dataplex/latest/google.cloud.dataplex_v1.types.RunDataScanRequest.html",
+      "kind": "link",
+      "label": "RunDataScanRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/knowledge-catalog/docs/reference/rest/v1/projects.locations.dataScans/run",
+      "kind": "link",
+      "label": "dataScans.run method",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/composer/docs",
+      "kind": "link",
+      "label": "Managed Service for Apache Airflow (Cloud Composer)",
+      "tag": "a"
+    },
+    {
+      "url": "https://airflow.apache.org/docs/apache-airflow-providers-google/stable/_api/airflow/providers/google/cloud/operators/dataplex/index.html",
+      "kind": "link",
+      "label": "DataplexRunDataQualityScanOperator",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/dataplex/datascans/jobs/describe",
+      "kind": "link",
+      "label": "gcloud dataplex datascans jobs describe command",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.Dataplex.V1/latest/Google.Cloud.Dataplex.V1.GetDataScanRequest.html",
+      "kind": "link",
+      "label": "GetDataScanRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.Dataplex.V1/latest/Google.Cloud.Dataplex.V1.GetDataScanRequest.Types.html",
+      "kind": "link",
+      "label": "Types",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.Dataplex.V1/latest/Google.Cloud.Dataplex.V1.GetDataScanRequest.Types.DataScanView.html",
+      "kind": "link",
+      "label": "Unspecified",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-dataplex/latest/com.google.cloud.dataplex.v1.GetDataScanRequest.html",
+      "kind": "link",
+      "label": "GetDataScanRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/dataplex/latest/google.cloud.dataplex_v1.types.GetDataScanRequest.html",
+      "kind": "link",
+      "label": "GetDataScanRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/knowledge-catalog/docs/reference/rest/v1/projects.locations.dataScans/get",
+      "kind": "link",
+      "label": "dataScans.get method",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery",
+      "kind": "link",
+      "label": "Go to BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/explorer-tab.png",
+      "kind": "image",
+      "label": "Highlighted button for the Explorer pane.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/dataplex/datascans/jobs/list",
+      "kind": "link",
+      "label": "gcloud dataplex datascans jobs list command",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Api.Gax/latest/Google.Api.Gax.html",
+      "kind": "link",
+      "label": "Google.Api.Gax",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.Dataplex.V1/latest/Google.Cloud.Dataplex.V1.ListDataScanJobsRequest.html",
+      "kind": "link",
+      "label": "ListDataScanJobsRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.Dataplex.V1/latest/Google.Cloud.Dataplex.V1.DataScanJob.html",
+      "kind": "link",
+      "label": "DataScanJob",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.Dataplex.V1/latest/Google.Cloud.Dataplex.V1.ListDataScanJobsResponse.html",
+      "kind": "link",
+      "label": "ListDataScanJobsResponse",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-dataplex/latest/com.google.cloud.dataplex.v1.DataScanJob.html",
+      "kind": "link",
+      "label": "DataScanJob",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-dataplex/latest/com.google.cloud.dataplex.v1.ListDataScanJobsRequest.html",
+      "kind": "link",
+      "label": "ListDataScanJobsRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/dataplex/latest/google.cloud.dataplex_v1.types.ListDataScanJobsRequest.html",
+      "kind": "link",
+      "label": "ListDataScanJobsRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/knowledge-catalog/docs/reference/rest/v1/projects.locations.dataScans.jobs/list",
+      "kind": "link",
+      "label": "dataScans.jobs.list method",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/running-queries",
+      "kind": "link",
+      "label": "Run the query in BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/knowledge-catalog/docs/reference/rest/v1/DataQualityResult",
+      "kind": "link",
+      "label": "dataScans.get method",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/products",
+      "kind": "link",
+      "label": "Preview",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/dataplex/datascans/update/data-quality",
+      "kind": "link",
+      "label": "gcloud dataplex datascans update data-quality command",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Protobuf/latest/Google.Protobuf.WellKnownTypes.html",
+      "kind": "link",
+      "label": "Google.Protobuf.WellKnownTypes",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.Dataplex.V1/latest/Google.Cloud.Dataplex.V1.UpdateDataScanRequest.html",
+      "kind": "link",
+      "label": "UpdateDataScanRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Protobuf/latest/Google.Protobuf.WellKnownTypes.FieldMask.html",
+      "kind": "link",
+      "label": "FieldMask",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-dataplex/latest/com.google.cloud.dataplex.v1.UpdateDataScanRequest.html",
+      "kind": "link",
+      "label": "UpdateDataScanRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/protobuf/latest/com.google.protobuf.FieldMask.html",
+      "kind": "link",
+      "label": "FieldMask",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/dataplex/latest/google.cloud.dataplex_v1.types.UpdateDataScanRequest.html",
+      "kind": "link",
+      "label": "UpdateDataScanRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/knowledge-catalog/docs/reference/rest/v1/projects.locations.dataScans/patch",
+      "kind": "link",
+      "label": "dataScans.patch method",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/dataplex/datascans/delete",
+      "kind": "link",
+      "label": "gcloud dataplex datascans delete command",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Cloud.Dataplex.V1/latest/Google.Cloud.Dataplex.V1.DeleteDataScanRequest.html",
+      "kind": "link",
+      "label": "DeleteDataScanRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dotnet/docs/reference/Google.Protobuf/latest/Google.Protobuf.WellKnownTypes.Empty.html",
+      "kind": "link",
+      "label": "Empty",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-dataplex/latest/com.google.cloud.dataplex.v1.DeleteDataScanRequest.html",
+      "kind": "link",
+      "label": "DeleteDataScanRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/protobuf/latest/com.google.protobuf.Empty.html",
+      "kind": "link",
+      "label": "Empty",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/java/docs/reference/google-cloud-dataplex/latest/com.google.cloud.dataplex.v1.DeleteDataScanRequest.Builder.html",
+      "kind": "link",
+      "label": "setForce",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/python/docs/reference/dataplex/latest/google.cloud.dataplex_v1.types.DeleteDataScanRequest.html",
+      "kind": "link",
+      "label": "DeleteDataScanRequest",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/knowledge-catalog/docs/reference/rest/v1/projects.locations.dataScans/delete",
+      "kind": "link",
+      "label": "dataScans.delete method",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/data-governance",
+      "kind": "link",
+      "label": "data governance in BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cloud.google.com/static/bigquery/images/explorer-tab.png",
+      "kind": "image",
+      "label": "Highlighted button for the Explorer pane.",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 81027
+}

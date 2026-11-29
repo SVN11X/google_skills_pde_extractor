@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "language_probability": 0.9995750784873962,
+  "segments": [
+    {
+      "text": "You can use the gcloudstorage command to transfer small- to medium-sized datasets to cloud storage.",
+      "start": 1.81,
+      "duration": 6.0,
+      "avg_logprob": -0.1363,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "The data can originate from various on-premises sources like file systems, object stores, or HDFS.",
+      "start": 7.81,
+      "duration": 7.0,
+      "avg_logprob": -0.1363,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "The cp command, shown in the code snippet, facilitates these ad-hoc transfers directly to cloud storage.",
+      "start": 14.81,
+      "duration": 7.0,
+      "avg_logprob": -0.1363,
+      "no_speech_prob": 0.0014
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

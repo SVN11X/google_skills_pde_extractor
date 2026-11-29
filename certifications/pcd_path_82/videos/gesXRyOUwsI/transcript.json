@@ -1,0 +1,251 @@
+{
+  "video_id": "gesXRyOUwsI",
+  "language": "en",
+  "segments": [
+    {
+      "text": "Next, we look at the Google Cloud CLI.",
+      "start": 0.0,
+      "duration": 3.003
+    },
+    {
+      "text": "The Google Cloud",
+      "start": 4.537,
+      "duration": 0.801
+    },
+    {
+      "text": "Command Line Interface, or gcloud CLI,",
+      "start": 5.338,
+      "duration": 3.003
+    },
+    {
+      "text": "provides tools to manage Google\nCloud services from the command line",
+      "start": 8.541,
+      "duration": 4.071
+    },
+    {
+      "text": "or in automated scripts.\nThese tools provide the functionality of the Cloud",
+      "start": 12.612,
+      "duration": 4.204
+    },
+    {
+      "text": "APIs in an easy-to-use\ncommand-line interface.",
+      "start": 16.816,
+      "duration": 3.537
+    },
+    {
+      "text": "They automate the process\nof sending credentials in the Cloud API",
+      "start": 20.954,
+      "duration": 2.936
+    },
+    {
+      "text": "calls and combine multiple Cloud API calls\nwhen required to",
+      "start": 23.89,
+      "duration": 3.67
+    },
+    {
+      "text": "complete a single common task.",
+      "start": 27.594,
+      "duration": 1.902
+    },
+    {
+      "text": "You can use the gcloud CLI to perform\nmost tasks allowed by the Cloud APIs.",
+      "start": 29.496,
+      "duration": 4.671
+    },
+    {
+      "text": "For example, you can manage\nvirtual machines or deploy applications",
+      "start": 34.734,
+      "duration": 3.904
+    },
+    {
+      "text": "to run on Google Cloud.\nThe gcloud CLI includes many command-line tools.",
+      "start": 38.638,
+      "duration": 4.605
+    },
+    {
+      "text": "For example, gcloud interacts\nwith Google Cloud services,",
+      "start": 43.543,
+      "duration": 4.071
+    },
+    {
+      "text": "and bq runs queries and manages\ndata in BigQuery.",
+      "start": 48.148,
+      "duration": 3.67
+    },
+    {
+      "text": "Other command-line tools can be used\nto manage Kubernetes, emulate Google Cloud",
+      "start": 52.218,
+      "duration": 3.838
+    },
+    {
+      "text": "services like Firestore or Pub/Sub, or\ncreate infrastructure by using Terraform.",
+      "start": 56.056,
+      "duration": 5.038
+    },
+    {
+      "text": "The gcloud",
+      "start": 62.362,
+      "duration": 0.701
+    },
+    {
+      "text": "CLI tool lets you perform\nmost common tasks on Google Cloud,",
+      "start": 63.063,
+      "duration": 3.636
+    },
+    {
+      "text": "including creating and managing resources\nfor many services.",
+      "start": 66.933,
+      "duration": 3.203
+    },
+    {
+      "text": "This example command, gcloud\ncompute instances",
+      "start": 71.137,
+      "duration": 3.27
+    },
+    {
+      "text": "list, shows the Compute Engine virtual\nmachine instances for your project.",
+      "start": 74.407,
+      "duration": 4.471
+    },
+    {
+      "text": "The gcloud CLI tool also lets",
+      "start": 80.38,
+      "duration": 2.302
+    },
+    {
+      "text": "you manage the Google Cloud CLI tools.\nThe command “gcloud components",
+      "start": 82.682,
+      "duration": 4.238
+    },
+    {
+      "text": "list” describes\neach of the CLI components.",
+      "start": 86.92,
+      "duration": 3.003
+    },
+    {
+      "text": "Each component is listed\nas not installed, update available,",
+      "start": 90.256,
+      "duration": 4.071
+    },
+    {
+      "text": "or installed at the latest version.\nTo install a component at the current CLI",
+      "start": 94.594,
+      "duration": 4.304
+    },
+    {
+      "text": "version, use the “gcloud components\ninstall” command.",
+      "start": 98.932,
+      "duration": 3.603
+    },
+    {
+      "text": "For example, to install the Kubernetes\ncluster manager kubectl,",
+      "start": 102.635,
+      "duration": 4.305
+    },
+    {
+      "text": "you'd run the command “gcloud components\ninstall kubectl.”",
+      "start": 106.973,
+      "duration": 3.77
+    },
+    {
+      "text": "You can update your version\nof the Google Cloud CLI with the command",
+      "start": 111.144,
+      "duration": 3.37
+    },
+    {
+      "text": "“gcloud components update.” Next,",
+      "start": 114.647,
+      "duration": 3.003
+    },
+    {
+      "text": "we discuss the gcloud, and bq CLI tools.",
+      "start": 117.717,
+      "duration": 3.37
+    },
+    {
+      "text": "Cloud Storage provides",
+      "start": 122.555,
+      "duration": 1.435
+    },
+    {
+      "text": "reliable, secure, and highly performant\nobject storage.",
+      "start": 123.99,
+      "duration": 3.637
+    },
+    {
+      "text": "gcloud storage can be used to create\nand manage",
+      "start": 128.328,
+      "duration": 3.069
+    },
+    {
+      "text": "buckets and objects.",
+      "start": 131.397,
+      "duration": 3.003
+    },
+    {
+      "text": "gcloud storage buckets creates,",
+      "start": 134.567,
+      "duration": 2.503
+    },
+    {
+      "text": "lists, deletes, and manages\naccess control lists for buckets.",
+      "start": 137.07,
+      "duration": 4.371
+    },
+    {
+      "text": "gcloud storage objects manages objects\nand their access control lists.",
+      "start": 142.108,
+      "duration": 4.705
+    },
+    {
+      "text": "Other gcloud storage\ncommands can be used to copy,",
+      "start": 147.38,
+      "duration": 2.97
+    },
+    {
+      "text": "move, list, and delete objects.",
+      "start": 150.55,
+      "duration": 3.003
+    },
+    {
+      "text": "This gcloud storage cp command\nexample copies a file",
+      "start": 153.887,
+      "duration": 3.57
+    },
+    {
+      "text": "from your local machine\ninto a Cloud Storage bucket.",
+      "start": 157.457,
+      "duration": 3.003
+    },
+    {
+      "text": "bq is a command-line tool for BigQuery,\nGoogle Cloud’s",
+      "start": 161.728,
+      "duration": 3.97
+    },
+    {
+      "text": "serverless, highly scalable,\nand cost-effective data warehouse.",
+      "start": 165.698,
+      "duration": 3.671
+    },
+    {
+      "text": "bq can be used to manage datasets, tables,\nand other BigQuery entities,",
+      "start": 169.869,
+      "duration": 5.039
+    },
+    {
+      "text": "but its primary purpose is running queries.\nThis example query",
+      "start": 175.008,
+      "duration": 3.603
+    },
+    {
+      "text": "searches for all occurrences of a word\nin a sample public dataset",
+      "start": 178.645,
+      "duration": 3.703
+    },
+    {
+      "text": "that contains the complete word\nindex of Shakespeare's works.",
+      "start": 182.582,
+      "duration": 3.37
+    }
+  ]
+}

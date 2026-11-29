@@ -1,0 +1,228 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-xgboost",
+  "title": "The CREATE MODEL statement for importing XGBoost models Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Use the CREATE MODEL statement for importing XGBoost models into BigQuery.",
+  "extracted_at": "2026-11-04T13:13:44+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/quotas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/create-machine-learning-model-console",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/e2e-journey-import",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-types?_gl=1*8e0821*_ga*MjA2ODgzNzQ1NS4xNjc2NDg3ODM1",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/loading-data-cloud-storage",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/locations",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-predict",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-importance",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-types",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/quotas",
+      "kind": "link",
+      "label": "Reference",
+      "tag": "a"
+    },
+    {
+      "url": "https://xgboost.readthedocs.io/en/stable/",
+      "kind": "link",
+      "label": "XGBoost",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/create-machine-learning-model-console",
+      "kind": "link",
+      "label": "create a model by using a UI",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/products",
+      "kind": "link",
+      "label": "Preview",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/e2e-journey-import",
+      "kind": "link",
+      "label": "End-to-end user journeys for imported models",
+      "tag": "a"
+    },
+    {
+      "url": "https://xgboost.readthedocs.io/en/stable/tutorials/saving_model.html",
+      "kind": "link",
+      "label": "JSON Schema",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-types?_gl=1*8e0821*_ga*MjA2ODgzNzQ1NS4xNjc2NDg3ODM1",
+      "kind": "link",
+      "label": "FLOAT64",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/loading-data-cloud-storage",
+      "kind": "link",
+      "label": "Cloud Storage URI",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/kms/docs/cmek",
+      "kind": "link",
+      "label": "customer-managed encryption key (CMEK)",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/locations",
+      "kind": "link",
+      "label": "Locations for non-remote models",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-predict",
+      "kind": "link",
+      "label": "ML.PREDICT",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-importance",
+      "kind": "link",
+      "label": "ML.FEATURE_IMPORTANCE",
+      "tag": "a"
+    },
+    {
+      "url": "https://xgboost.readthedocs.io/en/release_3.1.0/index.html",
+      "kind": "link",
+      "label": "XGBoost 3.1.0",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/data-types",
+      "kind": "link",
+      "label": "FLOAT64",
+      "tag": "a"
+    },
+    {
+      "url": "https://xgboost.readthedocs.io/en/stable/tutorials/categorical.html",
+      "kind": "link",
+      "label": "categorical data",
+      "tag": "a"
+    },
+    {
+      "url": "https://xgboost.readthedocs.io/en/stable/tutorials/multioutput.html",
+      "kind": "link",
+      "label": "Multiple outputs",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "text_length": 7212
+}

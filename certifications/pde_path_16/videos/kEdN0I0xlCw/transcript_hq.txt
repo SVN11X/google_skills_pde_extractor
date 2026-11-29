@@ -1,0 +1,57 @@
+[0.8s] Now, we will discuss how a good monitoring strategy can improve the reliability of your
+[6.0s] dataflow workloads.
+[7.3s] First, we start with a reminder that for batch jobs, tasks with failing items are retried
+[12.8s] up to four times.
+[14.6s] After four failures, the job will fail.
+[17.4s] As mentioned before, a batch job can be rerun with little fear of data loss or interruption
+[22.1s] of existing services, as long as it is rerun within a user-desired service-level objective,
+[27.1s] or SLO.
+[28.2s] For streaming pipelines, failing work items will be retried indefinitely.
+[31.7s] In the rest of this module, we will discuss techniques to prevent your streaming workloads
+[36.1s] from being stuck forever.
+[38.2s] Erroneous records may cause your pipeline to get stuck or fail outright.
+[42.6s] As described in previous modules, we highly recommend implementing a dead-letter queue
+[47.5s] and error logging to prevent these failure modes.
+[50.9s] This can help catch problems in user code or in data shapes.
+[55.0s] This code snippet shows an example of a pattern written in Java.
+[59.2s] There are a few things to note here.
+[60.8s] We wrap user code inside a process element function with a try-catch block.
+[66.0s] Inside of the catch block, we do not log every error or exception, as it may overwhelm the
+[70.9s] whole pipeline.
+[71.9s] Instead, we send the erroneous record to an alternative dead-letter sink.
+[77.5s] We use tuple tags so that we can write to multiple outputs in the resulting P collection.
+[83.5s] This helps us ride to downstream P-collections as well as send raw data to a persistent storage
+[88.1s] medium like BigQuery or Cloud Storage so that we can inspect them offline.
+[93.8s] To maximize the reliability of your workloads, it is essential to implement a robust monitoring
+[98.9s] and alerting strategy.
+[101.6s] Monitoring and alerting policies can help you catch issues with your data processing
+[105.3s] before they bring down production systems.
+[108.3s] It lets you combine different types of metrics and observe important service level indicators
+[112.8s] or SLIs of pipeline performance.
+[115.9s] If you are comparing those SLIs against acceptable threshold,
+[120.0s] monitoring can give you critical insights
+[122.0s] for early detection of potential issues.
+[125.7s] Dataflow provides a web-based monitoring interface
+[128.7s] that can be used to view and manage jobs.
+[131.7s] You can create metrics-based alerts with a couple of clicks.
+[135.5s] We've covered this in our monitoring module.
+[138.8s] In addition, Dataflow's integration
+[140.9s] cloud monitoring provides extensive flexibility for pipeline monitoring. You can collect custom
+[146.6s] metrics that point to health conditions that are relevant for your use case, like the number of
+[151.3s] erroneous records that have been detected. The possibilities are endless with data flows
+[156.4s] monitoring integration. For batch workloads, you might be interested in the overall runtime of your
+[163.0s] job. If the job runs on a recurring schedule, you might want to ensure that the job completes
+[168.5s] successfully within a given period of time some variance in pipeline execution time is expected
+[175.1s] across runs due to a variety of factors but if they are violating your service level objectives
+[180.5s] or slos you need to be notified right away with cloud monitoring you can track the elapsed time
+[186.7s] for a job and create an alert that goes off if the elapsed time exceeds a threshold that
+[191.4s] is equivalent to your slo this can be entirely done using its integration with dataflow
+[198.5s] For streaming pipelines, you want steady and sustained data processing.
+[203.3s] Datablo provides standard metrics like data freshness and system latency that make it
+[208.8s] easy to track whether your pipeline is falling behind.
+[212.8s] You can create an alert with a couple of clicks from the Dataflow monitoring UI that will
+[216.9s] be triggered if these selected metrics fall behind a specified threshold.
+[221.6s] This is an example of a simple alerting policy.
+[224.5s] You can combine it with custom metrics or with other statistics to determine the failure
+[228.8s] condition that matters to your workload.
+[231.8s] These alerts are essential for improving the reliability posture of your dataflow pipelines.

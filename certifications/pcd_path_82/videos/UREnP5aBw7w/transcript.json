@@ -1,0 +1,364 @@
+{
+  "language": "en",
+  "language_probability": 0.9996222257614136,
+  "segments": [
+    {
+      "text": "A continuous integration and continuous delivery pipeline provides a stable, repeatable process",
+      "start": 0.24,
+      "duration": 6.2,
+      "avg_logprob": -0.1187,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "for building and deploying your applications.",
+      "start": 6.44,
+      "duration": 4.04,
+      "avg_logprob": -0.1187,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "Continuous integration occurs when developers commit their changes into a feature branch",
+      "start": 10.48,
+      "duration": 4.24,
+      "avg_logprob": -0.1187,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "in a code repository, and a build service like Cloud Build is automatically triggered.",
+      "start": 14.72,
+      "duration": 5.92,
+      "avg_logprob": -0.1187,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "Rules that you have established guide the generation of your application containers",
+      "start": 20.64,
+      "duration": 3.6,
+      "avg_logprob": -0.1187,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "and executables.",
+      "start": 24.24,
+      "duration": 1.88,
+      "avg_logprob": -0.1187,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "The application's artifacts are then stored in a repository, like Artifact Registry.",
+      "start": 26.12,
+      "duration": 5.24,
+      "avg_logprob": -0.0891,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "Continuous delivery is triggered when changes are pushed to the main branch in the repository.",
+      "start": 31.36,
+      "duration": 5.88,
+      "avg_logprob": -0.0891,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "The build system builds the code and creates application images.",
+      "start": 37.24,
+      "duration": 4.56,
+      "avg_logprob": -0.0891,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "The deployment system, like Cloud Deploy, then deploys application images to Cloud Run",
+      "start": 41.8,
+      "duration": 5.5,
+      "avg_logprob": -0.0891,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "or GKE in the staging environment to automatically run integration and performance tests.",
+      "start": 47.3,
+      "duration": 5.58,
+      "avg_logprob": -0.0891,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "If all tests pass, the build is tagged as a release candidate build.",
+      "start": 52.88,
+      "duration": 4.6,
+      "avg_logprob": -0.0774,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "You can manually approve a release candidate build.",
+      "start": 57.48,
+      "duration": 2.84,
+      "avg_logprob": -0.0774,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "This approval can trigger deployment to production environments as a canary or blue-green release.",
+      "start": 60.32,
+      "duration": 5.44,
+      "avg_logprob": -0.0774,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "You can monitor the performance of your application in the production environment by using cloud",
+      "start": 65.76,
+      "duration": 4.8,
+      "avg_logprob": -0.0774,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "monitoring.",
+      "start": 70.56,
+      "duration": 1.46,
+      "avg_logprob": -0.0774,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "If the new deployment functions optimally, you can switch over all of your traffic to",
+      "start": 72.02,
+      "duration": 4.26,
+      "avg_logprob": -0.0774,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "this new release.",
+      "start": 76.28,
+      "duration": 1.76,
+      "avg_logprob": -0.0774,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "But if you discover problems, you can also quickly roll back to the last stable release.",
+      "start": 78.04,
+      "duration": 5.62,
+      "avg_logprob": -0.0939,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "The continuous deployment workflow varies slightly in that there is no manual approval",
+      "start": 83.66,
+      "duration": 4.22,
+      "avg_logprob": -0.0939,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "process.",
+      "start": 87.88,
+      "duration": 1.2,
+      "avg_logprob": -0.0939,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "The deployment system automatically deploys release candidates to the production environment.",
+      "start": 89.08,
+      "duration": 5.64,
+      "avg_logprob": -0.0939,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "When you first get started, this diagram shows a simple CI-CD pipeline that you might build.",
+      "start": 94.72,
+      "duration": 5.78,
+      "avg_logprob": -0.0939,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "This type of pipeline provides an efficient and consistent build and deploy process.",
+      "start": 100.5,
+      "duration": 4.98,
+      "avg_logprob": -0.0939,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "However, it's very important to consider security throughout the continuous integration and delivery process.",
+      "start": 105.48,
+      "duration": 6.0,
+      "avg_logprob": -0.1126,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "Google Cloud provides several services that will help secure your builds and deployments.",
+      "start": 112.48,
+      "duration": 5.0,
+      "avg_logprob": -0.1126,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "Google Cloud provides a comprehensive and modular set of capabilities and tools that you can use to improve the security for your software supply chain.",
+      "start": 118.48,
+      "duration": 8.0,
+      "avg_logprob": -0.1126,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "The Assured Open Source Software Service lets you incorporate open Java and Python source packages that have been verified and tested by Google.",
+      "start": 126.48,
+      "duration": 9.0,
+      "avg_logprob": -0.1158,
+      "no_speech_prob": 0.0329
+    },
+    {
+      "text": "These packages are built using Google's secure pipelines, and the packages are regularly scanned, analyzed, and tested for vulnerabilities.",
+      "start": 135.48,
+      "duration": 9.0,
+      "avg_logprob": -0.1158,
+      "no_speech_prob": 0.0329
+    },
+    {
+      "text": "Google actively finds and fixes vulnerabilities in these packages.",
+      "start": 144.48,
+      "duration": 4.0,
+      "avg_logprob": -0.1158,
+      "no_speech_prob": 0.0329
+    },
+    {
+      "text": "Cloud Build can import your source code and verified open source packages and execute your build on Google Cloud Infrastructure.",
+      "start": 148.48,
+      "duration": 7.0,
+      "avg_logprob": -0.1123,
+      "no_speech_prob": 0.0178
+    },
+    {
+      "text": "Cloud Build maintains verifiable metadata about the build, helping you to verify that a built artifact was created from trusted sources by a trusted build system.",
+      "start": 155.48,
+      "duration": 11.0,
+      "avg_logprob": -0.1123,
+      "no_speech_prob": 0.0178
+    },
+    {
+      "text": "Artifact Registry lets you store, secure, and manage your build artifacts.",
+      "start": 166.48,
+      "duration": 6.0,
+      "avg_logprob": -0.1123,
+      "no_speech_prob": 0.0178
+    },
+    {
+      "text": "And Artifact Analysis proactively detects vulnerabilities for artifacts in Artifact Registry.",
+      "start": 172.48,
+      "duration": 7.0,
+      "avg_logprob": -0.1243,
+      "no_speech_prob": 0.005
+    },
+    {
+      "text": "Artifact Analysis provides integrated on-demand and automated scanning for base container images and Maven and Go packages and containers.",
+      "start": 179.48,
+      "duration": 9.0,
+      "avg_logprob": -0.1243,
+      "no_speech_prob": 0.005
+    },
+    {
+      "text": "When you push a Java project to Artifact Registry, Artifact Analysis scans for vulnerabilities within the open source dependencies used by your Maven artifacts.",
+      "start": 188.48,
+      "duration": 10.0,
+      "avg_logprob": -0.1243,
+      "no_speech_prob": 0.005
+    },
+    {
+      "text": "After the initial scan, Artifact Analysis continually monitors the metadata for scanned images in Artifact Registry for new vulnerabilities.",
+      "start": 198.48,
+      "duration": 9.0,
+      "avg_logprob": -0.1291,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "Cloud Deploy automates delivery of your applications to a series of target environments in a defined sequence.",
+      "start": 209.5,
+      "duration": 5.92,
+      "avg_logprob": -0.1291,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "It supports continuous delivery directly to Cloud Run and GKE with one-click approvals and rollbacks.",
+      "start": 216.32,
+      "duration": 5.32,
+      "avg_logprob": -0.1291,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "It also displays security insights for deployed applications.",
+      "start": 222.32,
+      "duration": 3.2,
+      "avg_logprob": -0.1291,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "Binary Authorization helps establish, maintain, and verify a chain of trust along your software supply chain.",
+      "start": 225.52,
+      "duration": 8.0,
+      "avg_logprob": -0.1228,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "Binary Authorization collects attestations, which are digital documents that certify that an image was built by successfully executing a specific, required process.",
+      "start": 233.52,
+      "duration": 11.0,
+      "avg_logprob": -0.1228,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "Binary Authorization ensures that an image is deployed only when the attestations meet your organization's policy,",
+      "start": 244.52,
+      "duration": 7.0,
+      "avg_logprob": -0.1228,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "policy and it alerts you when policy violations are found. GKE and Cloud Run",
+      "start": 251.52,
+      "duration": 6.96,
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.0185
+    },
+    {
+      "text": "also contribute to your pipeline security. GKE can assess your container",
+      "start": 258.48,
+      "duration": 4.56,
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.0185
+    },
+    {
+      "text": "security and give active guidance around cluster settings, workload configuration,",
+      "start": 263.04,
+      "duration": 4.66,
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.0185
+    },
+    {
+      "text": "and vulnerabilities. It can evaluate your GKE clusters and workloads and provide",
+      "start": 267.7,
+      "duration": 5.84,
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.0185
+    },
+    {
+      "text": "you with actionable recommendations to improve security. Cloud Run also contains",
+      "start": 273.54,
+      "duration": 5.7,
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.0185
+    },
+    {
+      "text": "security panel that displays security insights about your builds and vulnerabilities in running",
+      "start": 279.24,
+      "duration": 5.76,
+      "avg_logprob": -0.1703,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "services. Software supply chain security helps you fully secure your CI CD pipeline.",
+      "start": 285.0,
+      "duration": 6.56,
+      "avg_logprob": -0.1703,
+      "no_speech_prob": 0.0016
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": false,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

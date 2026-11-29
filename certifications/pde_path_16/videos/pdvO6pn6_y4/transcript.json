@@ -1,0 +1,173 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Hi there, my name is David Sabate-Tinter and I work as Outbound Product Manager for Data Analytics at Google Cloud.",
+      "start": 0.02,
+      "duration": 7.0
+    },
+    {
+      "text": "In this module, I'm going to introduce BIM Schemas and also provide some code examples.",
+      "start": 7.02,
+      "duration": 5.0
+    },
+    {
+      "text": "This module about Schemas is part of the Dataflow Developing Pipelines course.",
+      "start": 12.02,
+      "duration": 6.0
+    },
+    {
+      "text": "Let's start introducing Schemas before we look at some examples.",
+      "start": 18.02,
+      "duration": 4.0
+    },
+    {
+      "text": "A peak collection must consist of elements of the same type.",
+      "start": 22.02,
+      "duration": 4.0
+    },
+    {
+      "text": "For example, it could consist of many JSON objects or of other available object types like byte string,",
+      "start": 26.02,
+      "duration": 8.000000000000004
+    },
+    {
+      "text": "also known as plaintext, afro, or protocol buffer.",
+      "start": 34.02,
+      "duration": 5.0
+    },
+    {
+      "text": "To BIM, these collections of types are blobs that are passed between transforms.",
+      "start": 39.02,
+      "duration": 6.0
+    },
+    {
+      "text": "However, to support distributed processing, BIM needs to be able to encode each individual element,",
+      "start": 45.02,
+      "duration": 6.0
+    },
+    {
+      "text": "for example, as a byte string, so elements can be read and passed around to distributed workers.",
+      "start": 51.02,
+      "duration": 7.0
+    },
+    {
+      "text": "Common BIM sources can produce JSON, afro, protobuf, or database raw objects.",
+      "start": 58.02,
+      "duration": 7.999999999999993
+    },
+    {
+      "text": "All of these types have well-defined structures, structures that can often be determined by examining the type.",
+      "start": 66.02,
+      "duration": 7.0
+    },
+    {
+      "text": "Even within an SDK pipeline, simple Java pojos or equivalent structures in other languages",
+      "start": 73.02,
+      "duration": 8.0
+    },
+    {
+      "text": "are often used as intermediate types.",
+      "start": 81.02,
+      "duration": 4.0
+    },
+    {
+      "text": "These also have a clear structure that you can infer by applying a custom coder and inspecting the class.",
+      "start": 85.02,
+      "duration": 8.0
+    },
+    {
+      "text": "As we have seen in our previous slide, the types of records being processed typically have an op-use structure.",
+      "start": 93.02,
+      "duration": 7.0
+    },
+    {
+      "text": "By understanding the structure of a pipeline's records, we can provide much more concise APIs for data processing.",
+      "start": 100.02,
+      "duration": 9.0
+    },
+    {
+      "text": "And, actually, database folks have known this since the 70s using schemas.",
+      "start": 109.02,
+      "duration": 7.0
+    },
+    {
+      "text": "Schemas to the rescue.",
+      "start": 116.02,
+      "duration": 2.0
+    },
+    {
+      "text": "Most structure records share some common characteristics which can be represented as schemas.",
+      "start": 118.02,
+      "duration": 7.0
+    },
+    {
+      "text": "They can be subdivided into separate name fields and values.",
+      "start": 126.02,
+      "duration": 5.000000000000014
+    },
+    {
+      "text": "Fields usually have string names, but sometimes, as in the case of indexed tuples, have numerical indices instead.",
+      "start": 131.02,
+      "duration": 10.0
+    },
+    {
+      "text": "There is a finite list of primitive types that a field can have.",
+      "start": 141.02,
+      "duration": 5.0
+    },
+    {
+      "text": "These often match primitive types in most programming languages, int, long, string, and so on.",
+      "start": 146.02,
+      "duration": 8.0
+    },
+    {
+      "text": "Often, a field type can be marked as optional, sometimes referred to as nullable or required.",
+      "start": 154.02,
+      "duration": 8.0
+    },
+    {
+      "text": "Often records have a nested structure.",
+      "start": 162.02,
+      "duration": 3.0
+    },
+    {
+      "text": "A nested structure occurs when a field itself has fields, so the type of the field itself has a schema.",
+      "start": 165.02,
+      "duration": 8.0
+    },
+    {
+      "text": "These structure records have some commonly featured array or map type fields.",
+      "start": 173.02,
+      "duration": 6.0
+    },
+    {
+      "text": "Now, in order to take advantage of a schemas, your P-collection must have a schema attached to it.",
+      "start": 179.02,
+      "duration": 7.0
+    },
+    {
+      "text": "Often, the source itself will attach a schema to the P-collection.",
+      "start": 186.02,
+      "duration": 4.0
+    },
+    {
+      "text": "For example, when using Avro.io to read Avro files, the source can automatically infer a beam schema from the Avro schema and attach that to the Beam P-collection.",
+      "start": 190.02,
+      "duration": 12.0
+    },
+    {
+      "text": "However, not all sources produce schemas.",
+      "start": 202.02,
+      "duration": 4.0
+    },
+    {
+      "text": "In addition, beam pipelines often have intermediate stages and types, and those also can benefit from the expressiveness of schemas.",
+      "start": 206.02,
+      "duration": 10.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

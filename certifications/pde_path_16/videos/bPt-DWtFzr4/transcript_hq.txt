@@ -1,0 +1,55 @@
+[0.2s] In this final section, we will look at different high availability configurations for your data flow pipelines.
+[6.2s] This section only applies to streaming pipelines.
+[9.2s] High availability is a hard requirement for some use cases.
+[13.2s] If you are processing financial transactions or identifying cybersecurity threats in an event stream,
+[19.2s] there are very real external risks if your pipeline goes down.
+[23.2s] Your specific needs should be assessed when considering how to implement a highly available architecture of your own.
+[29.2s] when considering high availability you need to take three factors into considerations first
+[35.4s] downtime how much downtime can your application tolerate without breaking business continuity
+[41.5s] many organizations define recovery time objectives or rtos to articulate these upper levels
+[47.4s] second data loss how much of your data can your application afford to lose in the event of an
+[53.0s] outage et managers will often use the term recovery point objectives or rpos to describe
+[58.7s] this requirement third cost running in a highly available configuration doesn't come for free
+[65.6s] and it is important to consider how much your business is willing to pay to ensure that their
+[70.6s] data pipelines reach sufficient reliability standards now that we've discussed the
+[75.1s] consideration let's look at a couple of possible configurations on dataflow you can choose to make
+[81.7s] redundant sources that are available in multiple regions in this example architecture you can
+[87.2s] maintain two independent subscriptions in two different regions that are reading from the same
+[91.8s] topic. If a regional outage occurs, you can start a replacement pipeline in the second region and
+[97.9s] have the pipeline consume data from the backup subscription. If a region goes offline, you can
+[103.8s] start a new pipeline in a different region immediately to continue processing. Your
+[108.9s] application might drop data in the process as the intermediate data in the original pipeline will be
+[113.7s] dropped. However, you can replay the backup subscription to an appropriate time to keep
+[118.7s] data loss at a minimum if you are coordinating PubSub snapshots between the two subscriptions.
+[124.7s] Using a multi-regional sync can also ensure that your new pipeline will be able to write
+[129.0s] to the sync without degraded latency. Downframe applications must know how to switch to the
+[134.5s] running pipeline's output. Since only the source data is duplicated, it is more cost-efficient
+[140.1s] than other alternative high-availability configurations.
+[144.0s] If your application cannot tolerate data loss,
+[147.1s] run duplicate pipelines in parallel in two different regions.
+[150.9s] Your pipelines will consume the same data from two different subscriptions,
+[154.7s] process data using workers in different regions,
+[157.5s] and write to multi-regional sinks in each location.
+[161.1s] This architecture provides geographical redundancy and fault tolerance.
+[165.7s] We have already discussed how PubSub's global architecture
+[168.9s] makes setting up redundant subscriptions in different regions really easy.
+[173.8s] Dataflow workers can only work in one zone per job.
+[177.3s] By running parallel pipelines in separate Google Cloud regions,
+[180.2s] you can isolate your jobs from failures that affect a single region.
+[184.6s] Using multi-regional storage locations for your data sinks is not a requirement,
+[188.9s] but provides you one extra degree of fault tolerance.
+[192.7s] Applications that read from the processed datasets
+[195.2s] must have a way to switch to the running pipeline's output.
+[198.9s] In the example above, we are running pipelines in two different continents, America and Europe.
+[204.9s] However, this would be the approach if you were running on the same continent but in different regions.
+[210.4s] For example, running redundant pipelines in US Central 1 and US East 1.
+[215.4s] This architecture basically offers you zero downtime, given you will have multiple instances of your pipeline running.
+[222.7s] Similarly, as your data is being processed in multiple regions, data loss is extremely unlikely.
+[228.9s] However, since you are duplicating resources
+[231.4s] across the entire stack,
+[233.0s] this approach is the most expensive
+[234.8s] high availability configuration.
+[238.0s] This is the end of this module.
+[240.3s] You should now be able to take snapshots
+[242.1s] of your data flow pipeline
+[243.2s] for disaster recovery requirements.

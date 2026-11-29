@@ -1,0 +1,158 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Now, let's explore some dataflow specific performance optimization options.",
+      "start": 0.34,
+      "duration": 6.640000000000001
+    },
+    {
+      "text": "Dataflow Shuffle is the base operation behind dataflow transforms such as group by key, co-group",
+      "start": 6.98,
+      "duration": 5.6
+    },
+    {
+      "text": "by key and combine.",
+      "start": 12.58,
+      "duration": 2.16
+    },
+    {
+      "text": "The dataflow shuffle operation partitions and groups data by key in a scalable, efficient",
+      "start": 14.74,
+      "duration": 5.880000000000001
+    },
+    {
+      "text": "and fault tolerant manner.",
+      "start": 20.62,
+      "duration": 2.0
+    },
+    {
+      "text": "Currently, dataflow uses a shuffle implementation that runs entirely on worker virtual machines",
+      "start": 22.62,
+      "duration": 6.239999999999998
+    },
+    {
+      "text": "and consumes worker CPU, memory and persistent disk storage.",
+      "start": 28.86,
+      "duration": 6.119999999999997
+    },
+    {
+      "text": "The service-based dataflow shuffle feature available for batch pipelines only moves the",
+      "start": 34.98,
+      "duration": 5.080000000000005
+    },
+    {
+      "text": "shuffle operation out of the worker into the dataflow service backend.",
+      "start": 40.06,
+      "duration": 5.079999999999998
+    },
+    {
+      "text": "The service-based dataflow shuffle has the following benefits.",
+      "start": 45.14,
+      "duration": 4.32
+    },
+    {
+      "text": "It's faster execution time of batch pipelines for majority of job types.",
+      "start": 49.46,
+      "duration": 5.759999999999998
+    },
+    {
+      "text": "A reduction in consumed CPU, memory and persistent disk storage resources on the worker VMs.",
+      "start": 55.22,
+      "duration": 8.32
+    },
+    {
+      "text": "It also results in better auto-scaling, since VMs no longer hold any shuffle data and can",
+      "start": 63.54,
+      "duration": 5.279999999999994
+    },
+    {
+      "text": "therefore be scaled down earlier.",
+      "start": 68.82,
+      "duration": 2.680000000000007
+    },
+    {
+      "text": "It also gives better fault tolerance.",
+      "start": 71.5,
+      "duration": 3.280000000000001
+    },
+    {
+      "text": "An unhealthy VM holding dataflow shuffle data will not cause the entire job to fail",
+      "start": 74.78,
+      "duration": 5.519999999999996
+    },
+    {
+      "text": "as would happen if not using the feature.",
+      "start": 80.3,
+      "duration": 4.159999999999997
+    },
+    {
+      "text": "Dataflow shuffle and the streaming engine feature offloads the Windows state storage operation",
+      "start": 84.46,
+      "duration": 4.480000000000004
+    },
+    {
+      "text": "from persistent disks attached to workers to a backend service.",
+      "start": 88.94,
+      "duration": 4.1200000000000045
+    },
+    {
+      "text": "It also implements an efficient shuffle for streaming cases.",
+      "start": 93.06,
+      "duration": 4.159999999999997
+    },
+    {
+      "text": "The dataflow shuffle service is applicable to batch pipelines while the streaming engine",
+      "start": 97.22,
+      "duration": 4.760000000000005
+    },
+    {
+      "text": "service is built for streaming pipelines.",
+      "start": 101.98,
+      "duration": 3.5600000000000023
+    },
+    {
+      "text": "No code changes are required to get the benefit of these features.",
+      "start": 105.54,
+      "duration": 4.719999999999999
+    },
+    {
+      "text": "User nodes continue running your user code that implement data transforms and transparently",
+      "start": 110.26,
+      "duration": 6.199999999999989
+    },
+    {
+      "text": "communicate with the streaming or shuffle engine to store the pipeline state.",
+      "start": 116.46,
+      "duration": 5.359999999999999
+    },
+    {
+      "text": "Many scalability and auto-scaling issues can be resolved by enabling shuffle and streaming",
+      "start": 121.82,
+      "duration": 5.200000000000003
+    },
+    {
+      "text": "engine for your batch and streaming pipelines respectively.",
+      "start": 127.02,
+      "duration": 5.320000000000007
+    },
+    {
+      "text": "This is the end of this nerd module.",
+      "start": 132.34,
+      "duration": 2.719999999999999
+    },
+    {
+      "text": "You should now be able to understand performance considerations for pipelines and consider",
+      "start": 135.06,
+      "duration": 6.159999999999997
+    },
+    {
+      "text": "how the shape of your data can affect pipeline performance.",
+      "start": 141.22,
+      "duration": 3.759999999999991
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

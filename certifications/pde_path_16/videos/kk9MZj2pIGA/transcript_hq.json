@@ -1,0 +1,98 @@
+{
+  "language": "en",
+  "language_probability": 0.9996988773345947,
+  "segments": [
+    {
+      "text": "Extract, load, and transform centers around data being loaded into BigQuery first.",
+      "start": 1.87,
+      "duration": 5.68,
+      "avg_logprob": -0.1238,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "Once data is loaded, there are multiple ways to transform it.",
+      "start": 7.55,
+      "duration": 3.42,
+      "avg_logprob": -0.1238,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "Procedural languages like SQL can be used to transform data.",
+      "start": 10.97,
+      "duration": 3.72,
+      "avg_logprob": -0.1238,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "Scheduled queries can be used to transform data on a regular basis.",
+      "start": 14.69,
+      "duration": 4.0,
+      "avg_logprob": -0.1238,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "Scripting and programming languages like Python can be used to transform data.",
+      "start": 18.69,
+      "duration": 4.84,
+      "avg_logprob": -0.1238,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "And a tool like Dataform simplifies transformation beyond basic programming options.",
+      "start": 23.53,
+      "duration": 5.32,
+      "avg_logprob": -0.1238,
+      "no_speech_prob": 0.0023
+    },
+    {
+      "text": "In an extract, load, and transform pattern pipeline, structured data is first loaded",
+      "start": 28.85,
+      "duration": 4.9,
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "into BigQuery staging tables.",
+      "start": 33.75,
+      "duration": 3.22,
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "Transformations are then applied within BigQuery itself using SQL scripts or tools like Dataform",
+      "start": 36.97,
+      "duration": 4.7,
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "with SQL workflows.",
+      "start": 41.67,
+      "duration": 2.12,
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "The transformed data is finally moved to production tables in BigQuery, ready for use.",
+      "start": 43.79,
+      "duration": 5.46,
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "This approach leverages BigQuery's processing power for efficient data transformation.",
+      "start": 49.25,
+      "duration": 4.2,
+      "avg_logprob": -0.1518,
+      "no_speech_prob": 0.0007
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

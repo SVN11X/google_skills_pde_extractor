@@ -1,0 +1,68 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Bigtable is a scalable NoSQL database serviced by Google.",
+      "start": 0.0,
+      "duration": 5.04
+    },
+    {
+      "text": "Both Bigtable and Dataflow are designed for high throughput and scalability.",
+      "start": 5.04,
+      "duration": 5.760000000000001
+    },
+    {
+      "text": "Bigtable.io serves as the module that will communicate between Bigtable and Dataflow.",
+      "start": 10.8,
+      "duration": 5.84
+    },
+    {
+      "text": "You are able to include a row filter when reading from Bigtable.",
+      "start": 16.64,
+      "duration": 4.48
+    },
+    {
+      "text": "This allows you to filter out rows based on criteria.",
+      "start": 21.12,
+      "duration": 3.919999999999998
+    },
+    {
+      "text": "You can invoke this with the row filter clause and pass in the filter criteria.",
+      "start": 25.12,
+      "duration": 4.640000000000001
+    },
+    {
+      "text": "Another important aspect of NoSQL databases is the ability to use the index.",
+      "start": 30.72,
+      "duration": 4.640000000000001
+    },
+    {
+      "text": "With keyrange will allow you to enable a prefix scan on the index to quickly arrive at the desired prefix.",
+      "start": 36.56,
+      "duration": 6.640000000000001
+    },
+    {
+      "text": "There are times where you will want to continue on a pipeline after a sync write has completed.",
+      "start": 44.32,
+      "duration": 4.719999999999999
+    },
+    {
+      "text": "Bigtable.io has this ability by triggering the wait on function in beam",
+      "start": 49.6,
+      "duration": 4.719999999999999
+    },
+    {
+      "text": "by sending a signal to the wait function.",
+      "start": 54.32,
+      "duration": 2.0
+    },
+    {
+      "text": "This enables you to continue with an additional transformation after a write has completed.",
+      "start": 58.16,
+      "duration": 5.600000000000001
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

@@ -1,0 +1,343 @@
+{
+  "language": "en",
+  "language_probability": 0.9996556043624878,
+  "segments": [
+    {
+      "text": "TextIO and FileIO are useful sources and syncs when you need to work with text or files",
+      "start": 0.32,
+      "duration": 6.0,
+      "avg_logprob": -0.1278,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "respectively. Let's dive into an example in Java for TextIO. This is a simple read using TextIO.",
+      "start": 6.32,
+      "duration": 8.0,
+      "avg_logprob": -0.1278,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "There are various different read methods available for TextIO.",
+      "start": 15.28,
+      "duration": 3.52,
+      "avg_logprob": -0.1278,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "Now let's take a look at a couple of Python examples.",
+      "start": 20.64,
+      "duration": 2.88,
+      "avg_logprob": -0.1278,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "In the first example, you provide a file name as the first step, and pass that into the second step, which uses the file name to read from a file.",
+      "start": 23.52,
+      "duration": 11.0,
+      "avg_logprob": -0.1112,
+      "no_speech_prob": 0.0202
+    },
+    {
+      "text": "This is an example where the second step is also a source, and not necessarily the first step.",
+      "start": 34.52,
+      "duration": 6.0,
+      "avg_logprob": -0.1112,
+      "no_speech_prob": 0.0202
+    },
+    {
+      "text": "For the second example, you're reading from a file by passing in the file name.",
+      "start": 40.52,
+      "duration": 6.0,
+      "avg_logprob": -0.1112,
+      "no_speech_prob": 0.0202
+    },
+    {
+      "text": "Use the method that best suits your needs.",
+      "start": 46.52,
+      "duration": 3.0,
+      "avg_logprob": -0.1112,
+      "no_speech_prob": 0.0202
+    },
+    {
+      "text": "Here is an example of file I.O. in Java using a file match pattern.",
+      "start": 49.52,
+      "duration": 9.25,
+      "avg_logprob": -0.1311,
+      "no_speech_prob": 0.1125
+    },
+    {
+      "text": "The match keyword and the argument file pattern will allow you to search for a pattern as",
+      "start": 58.77,
+      "duration": 5.06,
+      "avg_logprob": -0.1311,
+      "no_speech_prob": 0.1125
+    },
+    {
+      "text": "seen here.",
+      "start": 63.83,
+      "duration": 1.0,
+      "avg_logprob": -0.1311,
+      "no_speech_prob": 0.1125
+    },
+    {
+      "text": "You are able to use the file name and other metadata as part of the read.",
+      "start": 64.83,
+      "duration": 7.47,
+      "avg_logprob": -0.1311,
+      "no_speech_prob": 0.1125
+    },
+    {
+      "text": "In the Python example shown here, you are mapping the file to the variable x, and using",
+      "start": 72.3,
+      "duration": 5.64,
+      "avg_logprob": -0.1311,
+      "no_speech_prob": 0.1125
+    },
+    {
+      "text": "the object to access the contents and the metadata.",
+      "start": 77.94,
+      "duration": 4.46,
+      "avg_logprob": -0.1311,
+      "no_speech_prob": 0.1125
+    },
+    {
+      "text": "All pattern matching is useful when you need to grab a range of files.",
+      "start": 82.4,
+      "duration": 6.01,
+      "avg_logprob": -0.1166,
+      "no_speech_prob": 0.0225
+    },
+    {
+      "text": "Beam File I.O. is also able to continuously monitor a location for a particular pattern.",
+      "start": 88.41,
+      "duration": 6.74,
+      "avg_logprob": -0.1166,
+      "no_speech_prob": 0.0225
+    },
+    {
+      "text": "This Java example will monitor the location every 30 seconds for an hour to see if new",
+      "start": 95.15,
+      "duration": 5.36,
+      "avg_logprob": -0.1166,
+      "no_speech_prob": 0.0225
+    },
+    {
+      "text": "files match the pattern provided.",
+      "start": 100.51,
+      "duration": 3.3,
+      "avg_logprob": -0.1166,
+      "no_speech_prob": 0.0225
+    },
+    {
+      "text": "This pattern is useful for times when you have files flowing in but have a sliding in",
+      "start": 103.81,
+      "duration": 4.66,
+      "avg_logprob": -0.1166,
+      "no_speech_prob": 0.0225
+    },
+    {
+      "text": "the window in which they will arrive.",
+      "start": 108.47,
+      "duration": 3.98,
+      "avg_logprob": -0.1166,
+      "no_speech_prob": 0.0225
+    },
+    {
+      "text": "Here's another example.",
+      "start": 112.45,
+      "duration": 1.84,
+      "avg_logprob": -0.1231,
+      "no_speech_prob": 0.0223
+    },
+    {
+      "text": "But rather than providing the file names,",
+      "start": 114.29,
+      "duration": 2.28,
+      "avg_logprob": -0.1231,
+      "no_speech_prob": 0.0223
+    },
+    {
+      "text": "you read off a message queue, such as PubSub,",
+      "start": 116.57,
+      "duration": 2.5,
+      "avg_logprob": -0.1231,
+      "no_speech_prob": 0.0223
+    },
+    {
+      "text": "using PubSub I.O.",
+      "start": 119.07,
+      "duration": 1.9,
+      "avg_logprob": -0.1231,
+      "no_speech_prob": 0.0223
+    },
+    {
+      "text": "Certain systems, like Google Cloud Storage,",
+      "start": 120.97,
+      "duration": 2.54,
+      "avg_logprob": -0.1231,
+      "no_speech_prob": 0.0223
+    },
+    {
+      "text": "have the native ability to trigger a message to PubSub",
+      "start": 123.51,
+      "duration": 3.26,
+      "avg_logprob": -0.1231,
+      "no_speech_prob": 0.0223
+    },
+    {
+      "text": "on metadata changes.",
+      "start": 126.77,
+      "duration": 2.6,
+      "avg_logprob": -0.1231,
+      "no_speech_prob": 0.0223
+    },
+    {
+      "text": "The message is then parsed to return",
+      "start": 129.37,
+      "duration": 2.26,
+      "avg_logprob": -0.1231,
+      "no_speech_prob": 0.0223
+    },
+    {
+      "text": "the file name for the subsequent step that can now",
+      "start": 131.63,
+      "duration": 2.72,
+      "avg_logprob": -0.1231,
+      "no_speech_prob": 0.0223
+    },
+    {
+      "text": "target a file for a read.",
+      "start": 134.35,
+      "duration": 3.48,
+      "avg_logprob": -0.1231,
+      "no_speech_prob": 0.0223
+    },
+    {
+      "text": "This method lets you read a stream of files.",
+      "start": 137.83,
+      "duration": 4.66,
+      "avg_logprob": -0.1231,
+      "no_speech_prob": 0.0223
+    },
+    {
+      "text": "Contextual I.O. provides many mechanisms to enhance the behavior of text reading.",
+      "start": 142.49,
+      "duration": 4.76,
+      "avg_logprob": -0.1241,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "Historically, when more complicated text I.O.'s reads are required, you are relegated to using File I.O.",
+      "start": 148.09,
+      "duration": 6.28,
+      "avg_logprob": -0.1241,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "Contextual I.O. lets you use Text I.O. for those use cases.",
+      "start": 155.53,
+      "duration": 3.54,
+      "avg_logprob": -0.1241,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "For example, you are able to return things such as ordinal position or read multi-line CSV records.",
+      "start": 159.83,
+      "duration": 7.06,
+      "avg_logprob": -0.1241,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "this is an example of a sync written in java using text.io to write your output to a file",
+      "start": 169.9,
+      "duration": 5.36,
+      "avg_logprob": -0.0692,
+      "no_speech_prob": 0.0499
+    },
+    {
+      "text": "you can write to many different file systems and object stores",
+      "start": 176.46,
+      "duration": 3.12,
+      "avg_logprob": -0.0692,
+      "no_speech_prob": 0.0499
+    },
+    {
+      "text": "here is another example of a simple write using text.io this time in python dynamic destinations",
+      "start": 181.34,
+      "duration": 9.12,
+      "avg_logprob": -0.0692,
+      "no_speech_prob": 0.0499
+    },
+    {
+      "text": "allow you to determine the sync destination at runtime you can invoke this with the write",
+      "start": 190.46,
+      "duration": 6.16,
+      "avg_logprob": -0.0692,
+      "no_speech_prob": 0.0499
+    },
+    {
+      "text": "dynamic function in java this example allows you to use the transaction type to determine the file",
+      "start": 196.62,
+      "duration": 6.16,
+      "avg_logprob": -0.0271,
+      "no_speech_prob": 0.0838
+    },
+    {
+      "text": "name in this python example you take the dynamic destinations a step further by writing to",
+      "start": 202.78,
+      "duration": 7.6,
+      "avg_logprob": -0.0271,
+      "no_speech_prob": 0.0838
+    },
+    {
+      "text": "different sinks depending on the characteristics of the data in this example the record type",
+      "start": 210.38,
+      "duration": 6.32,
+      "avg_logprob": -0.0271,
+      "no_speech_prob": 0.0838
+    },
+    {
+      "text": "determines the destination file type dynamic destinations are useful when you are unsure",
+      "start": 216.7,
+      "duration": 6.48,
+      "avg_logprob": -0.0271,
+      "no_speech_prob": 0.0838
+    },
+    {
+      "text": "of the specific destination at runtime.",
+      "start": 223.18,
+      "duration": 2.08,
+      "avg_logprob": -0.255,
+      "no_speech_prob": 0.013
+    },
+    {
+      "text": "In these examples,",
+      "start": 225.9,
+      "duration": 1.52,
+      "avg_logprob": -0.255,
+      "no_speech_prob": 0.013
+    },
+    {
+      "text": "you can expand the range of your destinations",
+      "start": 227.42,
+      "duration": 2.48,
+      "avg_logprob": -0.255,
+      "no_speech_prob": 0.013
+    },
+    {
+      "text": "without altering the code.",
+      "start": 229.9,
+      "duration": 1.76,
+      "avg_logprob": -0.255,
+      "no_speech_prob": 0.013
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

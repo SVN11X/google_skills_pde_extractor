@@ -1,0 +1,42 @@
+{
+  "language": "en",
+  "language_probability": 0.9990496039390564,
+  "segments": [
+    {
+      "text": "In this lab, you use Lakehouse to connect to various external data sources.",
+      "start": 0.0,
+      "duration": 5.0,
+      "avg_logprob": -0.0923,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "You configure a connection resource and set up access to a cloud storage data lake.",
+      "start": 5.0,
+      "duration": 5.0,
+      "avg_logprob": -0.0923,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "You create and query a Lakehouse table and set up access control policies.",
+      "start": 10.0,
+      "duration": 5.0,
+      "avg_logprob": -0.0923,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "Finally, you upgrade an existing external table to be a Lakehouse table.",
+      "start": 15.0,
+      "duration": 5.0,
+      "avg_logprob": -0.0923,
+      "no_speech_prob": 0.0066
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

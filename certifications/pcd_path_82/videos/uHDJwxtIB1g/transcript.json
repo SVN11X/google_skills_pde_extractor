@@ -1,0 +1,441 @@
+{
+  "video_id": "uHDJwxtIB1g",
+  "language": "en",
+  "segments": [
+    {
+      "text": "Finally, we look at Cloud Shell and Cloud\nCode.",
+      "start": 0.0,
+      "duration": 3.003
+    },
+    {
+      "text": "Cloud Shell is a free admin machine\nwith browser-based",
+      "start": 4.07,
+      "duration": 3.237
+    },
+    {
+      "text": "command-line access that is used\nfrom the Google Cloud console.",
+      "start": 7.307,
+      "duration": 3.203
+    },
+    {
+      "text": "It provides you\nwith a temporary virtual machine instance",
+      "start": 10.51,
+      "duration": 3.47
+    },
+    {
+      "text": "that has 5 GB of persistent disk storage.",
+      "start": 14.047,
+      "duration": 3.003
+    },
+    {
+      "text": "When you start Cloud Shell, it provisions\na Compute Engine virtual machine",
+      "start": 17.183,
+      "duration": 3.838
+    },
+    {
+      "text": "that runs a Debian-based\nLinux operating system.",
+      "start": 21.021,
+      "duration": 3.069
+    },
+    {
+      "text": "Cloud Shell instances are provisioned\non a per-user, per-session basis.",
+      "start": 24.524,
+      "duration": 4.304
+    },
+    {
+      "text": "The instances persist\nonly while your Cloud Shell session",
+      "start": 29.162,
+      "duration": 3.403
+    },
+    {
+      "text": "is active and terminate\nafter an hour of inactivity.",
+      "start": 32.565,
+      "duration": 3.437
+    },
+    {
+      "text": "When a new instance\nneeds to be provisioned, it",
+      "start": 36.403,
+      "duration": 2.802
+    },
+    {
+      "text": "retains the persistent disk that was used\nwith the previous instance.",
+      "start": 39.205,
+      "duration": 3.404
+    },
+    {
+      "text": "The Google Cloud SDK comes\npre-installed in Cloud Shell",
+      "start": 43.243,
+      "duration": 3.003
+    },
+    {
+      "text": "with built-in authorization to your Google\nCloud projects and resources.",
+      "start": 46.446,
+      "duration": 4.037
+    },
+    {
+      "text": "Cloud Shell comes with a built-in code\neditor, based on Theia,",
+      "start": 50.85,
+      "duration": 3.037
+    },
+    {
+      "text": "that you can use to browse directories\nand view and edit files within your VM.",
+      "start": 53.92,
+      "duration": 4.505
+    },
+    {
+      "text": "You can use",
+      "start": 59.692,
+      "duration": 0.501
+    },
+    {
+      "text": "Cloud Code to help you develop\nyour cloud applications",
+      "start": 60.193,
+      "duration": 3.003
+    },
+    {
+      "text": "in your favorite integrated\ndevelopment environment, or IDE.",
+      "start": 63.263,
+      "duration": 3.336
+    },
+    {
+      "text": "Cloud Code is a set of IDE plugins\nthat make it easier to create, deploy,",
+      "start": 67.2,
+      "duration": 5.038
+    },
+    {
+      "text": "and debug cloud applications\nfor Google Cloud.",
+      "start": 72.472,
+      "duration": 3.537
+    },
+    {
+      "text": "Cloud Code is available for the Cloud\nShell Editor, Visual Studio Code,",
+      "start": 76.342,
+      "duration": 4.271
+    },
+    {
+      "text": "and the JetBrains IDEs,\nwhich include IntelliJ for Java",
+      "start": 80.814,
+      "duration": 3.637
+    },
+    {
+      "text": "and PyCharm for Python development.\nCloud Code streamlines common workflows",
+      "start": 84.651,
+      "duration": 4.471
+    },
+    {
+      "text": "within the IDE by merging non-trivial\ntasks into a simple user interface",
+      "start": 89.122,
+      "duration": 4.404
+    },
+    {
+      "text": "inside your IDE.",
+      "start": 93.526,
+      "duration": 0.868
+    },
+    {
+      "text": "Cloud Code integrates\nwith Secret Manager,",
+      "start": 94.394,
+      "duration": 3.103
+    },
+    {
+      "text": "which is Google Cloud’s service\nfor securely storing passwords,",
+      "start": 97.764,
+      "duration": 3.437
+    },
+    {
+      "text": "keys, certificates,\nand other sensitive data.",
+      "start": 101.334,
+      "duration": 3.27
+    },
+    {
+      "text": "This integration lets you manage\nyour sensitive data within the IDE.",
+      "start": 104.871,
+      "duration": 3.804
+    },
+    {
+      "text": "You can also manage\nCloud APIs from the IDE.",
+      "start": 109.242,
+      "duration": 2.836
+    },
+    {
+      "text": "You can browse the available Cloud APIs\nand see",
+      "start": 112.078,
+      "duration": 2.736
+    },
+    {
+      "text": "Cloud Client Library documentation\nspecific to your programming language.",
+      "start": 114.814,
+      "duration": 3.904
+    },
+    {
+      "text": "You can also find and copy\ncode samples that use the Cloud APIs.",
+      "start": 118.852,
+      "duration": 3.87
+    },
+    {
+      "text": "Cloud Code for",
+      "start": 124.09,
+      "duration": 0.834
+    },
+    {
+      "text": "Kubernetes lets you develop\nyour Kubernetes applications in your IDE.",
+      "start": 124.924,
+      "duration": 3.771
+    },
+    {
+      "text": "You can run and debug\nyour applications in a local cluster",
+      "start": 128.695,
+      "duration": 3.703
+    },
+    {
+      "text": "or on Google Kubernetes Engine (GKE).\nCloud Code’s Kubernetes Explorer",
+      "start": 132.632,
+      "duration": 5.172
+    },
+    {
+      "text": "provides you with an easy way to visualize\nand manage",
+      "start": 138.037,
+      "duration": 2.903
+    },
+    {
+      "text": "your Kubernetes resources within the IDE.",
+      "start": 140.94,
+      "duration": 2.937
+    },
+    {
+      "text": "You don't need to remember\nthe associated CLI commands.",
+      "start": 143.877,
+      "duration": 3.003
+    },
+    {
+      "text": "For example,\nyou can right-click on a pod and stream",
+      "start": 147.18,
+      "duration": 3.303
+    },
+    {
+      "text": "its logs or open an interactive terminal.",
+      "start": 150.483,
+      "duration": 3.003
+    },
+    {
+      "text": "If you have developed or deployed\nKubernetes applications,",
+      "start": 153.486,
+      "duration": 3.003
+    },
+    {
+      "text": "you know that YAML configuration files\nfor Kubernetes",
+      "start": 156.756,
+      "duration": 2.836
+    },
+    {
+      "text": "can be complex\nand require detailed schemas.",
+      "start": 159.592,
+      "duration": 3.07
+    },
+    {
+      "text": "Cloud Code’s YAML\nauthoring assistance simplifies",
+      "start": 163.096,
+      "duration": 3.103
+    },
+    {
+      "text": "the process of creating and editing\nthese configuration files",
+      "start": 166.199,
+      "duration": 3.37
+    },
+    {
+      "text": "by providing autocomplete\nand inline documentation.",
+      "start": 169.802,
+      "duration": 3.571
+    },
+    {
+      "text": "Cloud Code also works with Cloud Run,\nGoogle Cloud's fully managed",
+      "start": 174.274,
+      "duration": 4.004
+    },
+    {
+      "text": "serverless product\nwith autoscaling that scales down to zero.",
+      "start": 178.278,
+      "duration": 3.703
+    },
+    {
+      "text": "You can use Cloud Code\nto develop your Cloud Run service",
+      "start": 182.348,
+      "duration": 3.337
+    },
+    {
+      "text": "and then use the Cloud Run Emulator\nto run and debug it locally.",
+      "start": 185.919,
+      "duration": 3.837
+    },
+    {
+      "text": "When you're ready to deploy your service,\nyou can deploy it from the IDE.",
+      "start": 190.523,
+      "duration": 3.47
+    },
+    {
+      "text": "You can also use Cloud Run Explorer\nto manage your Cloud Run services",
+      "start": 193.993,
+      "duration": 4.038
+    },
+    {
+      "text": "from the IDE.",
+      "start": 198.031,
+      "duration": 0.8
+    },
+    {
+      "text": "The gcloud CLI includes local emulators",
+      "start": 200.066,
+      "duration": 2.436
+    },
+    {
+      "text": "for several of the Google Cloud services\nthat you can use in your applications.",
+      "start": 202.502,
+      "duration": 3.136
+    },
+    {
+      "text": "You can use the “gcloud\nbeta emulators” commands",
+      "start": 205.638,
+      "duration": 3.47
+    },
+    {
+      "text": "to install and manage emulators.",
+      "start": 209.375,
+      "duration": 2.603
+    },
+    {
+      "text": "You do not need to change your application\ncode when you switch between",
+      "start": 211.978,
+      "duration": 3.036
+    },
+    {
+      "text": "using a local emulator\nand the Google Cloud service.",
+      "start": 215.014,
+      "duration": 3.037
+    },
+    {
+      "text": "When you set specified environment\nvariables, Cloud Client Libraries used by",
+      "start": 218.418,
+      "duration": 4.404
+    },
+    {
+      "text": "your application\nwill automatically connect",
+      "start": 222.822,
+      "duration": 1.969
+    },
+    {
+      "text": "to the local emulator\ninstead of the Google Cloud service.",
+      "start": 224.791,
+      "duration": 3.003
+    },
+    {
+      "text": "The local emulators\nlet you develop your code",
+      "start": 227.894,
+      "duration": 2.502
+    },
+    {
+      "text": "without requiring a connection\nto the corresponding services,",
+      "start": 230.396,
+      "duration": 3.037
+    },
+    {
+      "text": "and you will not consume\nproject resources.",
+      "start": 233.7,
+      "duration": 2.702
+    },
+    {
+      "text": "Local emulators are currently available for Bigtable,\nFirestore, Firestore in Datastore mode, ",
+      "start": 236.402,
+      "duration": 6.54
+    },
+    {
+      "text": "Pub/Sub, and Spanner.",
+      "start": 242.942,
+      "duration": 2.903
+    },
+    {
+      "text": "Cloud Workstations provides fully managed",
+      "start": 246.179,
+      "duration": 2.369
+    },
+    {
+      "text": "and secure cloud-based\ndevelopment environments for Google Cloud.",
+      "start": 248.548,
+      "duration": 3.737
+    },
+    {
+      "text": "Instead of requiring your developers\nto install software and run setup scripts,",
+      "start": 252.752,
+      "duration": 3.971
+    },
+    {
+      "text": "you can create a workstation configuration\nthat specifies your environment",
+      "start": 257.023,
+      "duration": 3.904
+    },
+    {
+      "text": "in a reproducible way. Developers\ncan access fast and consistent development",
+      "start": 260.927,
+      "duration": 4.538
+    },
+    {
+      "text": "environments anytime and anywhere, using",
+      "start": 265.465,
+      "duration": 3.069
+    },
+    {
+      "text": "a browser, SSH, or a local IDE.",
+      "start": 268.534,
+      "duration": 3.003
+    },
+    {
+      "text": "Cloud Workstations supports any code",
+      "start": 272.705,
+      "duration": 2.236
+    },
+    {
+      "text": "editors and applications\nthat can be run in a container.",
+      "start": 274.941,
+      "duration": 3.303
+    },
+    {
+      "text": "IT admins can easily\nprovision, scale, manage,",
+      "start": 278.978,
+      "duration": 3.404
+    },
+    {
+      "text": "and secure cloud development environments\nfor all developers on the team.",
+      "start": 282.415,
+      "duration": 4.204
+    },
+    {
+      "text": "Environments are consistent\nno matter where the developers are located",
+      "start": 286.986,
+      "duration": 3.704
+    },
+    {
+      "text": "or what type of computer and network they use.\nCloud Workstations",
+      "start": 290.823,
+      "duration": 4.104
+    },
+    {
+      "text": "runs on ephemeral Compute Engine VMs,\nand can be started or stopped on demand",
+      "start": 294.927,
+      "duration": 5.306
+    },
+    {
+      "text": "or when the IDE is idle to improve cost\nsavings.",
+      "start": 300.233,
+      "duration": 3.67
+    },
+    {
+      "text": "The IDE runs on customer owned VMs\nand persistent disks inside the customer",
+      "start": 304.27,
+      "duration": 4.838
+    },
+    {
+      "text": "VPC, ensuring that the developer\nmachines and code are secure.",
+      "start": 309.108,
+      "duration": 4.572
+    }
+  ]
+}

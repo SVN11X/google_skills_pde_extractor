@@ -1,0 +1,526 @@
+{
+  "url": "https://partner.skills.google/paths/82/course_templates/465/labs/652674",
+  "title": "Overview",
+  "description": "In this lab, you build an event-driven orchestration of microservices that processes images. You will use four services that support application integration on Google Cloud: Workflows, Eventarc, Cloud Tasks, and Cloud Scheduler.",
+  "extracted_at": "2026-11-28T13:49:45+00:00",
+  "activities": [
+    {
+      "title": "Building Event-Driven Orchestration on Google Cloud",
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910498/labs/652674",
+      "description": "In this lab, you build an event-driven orchestration of microservices that processes images. You will use four services that support application integration on Google Cloud: Workflows, Eventarc, Cloud Tasks, and Cloud Scheduler.",
+      "is_locked": false,
+      "id": "652674"
+    },
+    {
+      "title": "",
+      "url": "https://partner.skills.google/paths/82/course_templates/465",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api2/anchor?ar=1&k=6LeOI8IUAAAAAPkHlMAE9NReCD_1WD81iYlBlCnV&co=aHR0cHM6Ly9wYXJ0bmVyLnNraWxscy5nb29nbGU6NDQz&hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=normal&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=52ka4vvpxc49",
+      "kind": "media",
+      "label": "",
+      "tag": "iframe"
+    },
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api/fallback?k=6LeOI8IUAAAAAPkHlMAE9NReCD_1WD81iYlBlCnV",
+      "kind": "media",
+      "label": "",
+      "tag": "iframe"
+    },
+    {
+      "url": "https://partner.skills.google/focuses/923265217/resume_on_desktop_email?parent=course_session",
+      "kind": "link",
+      "label": "",
+      "tag": "ql-button"
+    },
+    {
+      "url": "https://cloud.google.com/serverless",
+      "kind": "link",
+      "label": "Serverless computing",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/service-integration",
+      "kind": "link",
+      "label": "Service integration",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/eventarc",
+      "kind": "link",
+      "label": "Eventarc",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/workflows",
+      "kind": "link",
+      "label": "Workflows",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/scheduler",
+      "kind": "link",
+      "label": "Cloud Scheduler",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/tasks",
+      "kind": "link",
+      "label": "Cloud Tasks",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage",
+      "kind": "link",
+      "label": "Cloud Storage",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vision",
+      "kind": "link",
+      "label": "Cloud Vision",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/functions",
+      "kind": "link",
+      "label": "Cloud Run function",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/firestore",
+      "kind": "link",
+      "label": "Firestore",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/build",
+      "kind": "link",
+      "label": "Cloud Build",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/run",
+      "kind": "link",
+      "label": "Cloud Run",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud",
+      "kind": "link",
+      "label": "gcloud CLI overview guide",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/workflows/docs/reference/rest",
+      "kind": "link",
+      "label": "Workflows API",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/workflows/docs/reference/executions/rest",
+      "kind": "link",
+      "label": "Workflows Executions API",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/eventarc/docs/reference/rest",
+      "kind": "link",
+      "label": "Eventarc API",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/tasks/docs/reference/rest",
+      "kind": "link",
+      "label": "Cloud Tasks API",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/scheduler/docs/reference/rest",
+      "kind": "link",
+      "label": "Cloud Scheduler API",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/json_api",
+      "kind": "link",
+      "label": "Cloud Storage API",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vision/docs/reference/rest",
+      "kind": "link",
+      "label": "Cloud Vision API",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/run/docs/reference/rest",
+      "kind": "link",
+      "label": "Cloud Run API",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/functions/docs/reference/rest",
+      "kind": "link",
+      "label": "Cloud Functions API",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/firestore/docs/reference/rest",
+      "kind": "link",
+      "label": "Firestore API",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/appengine/docs/admin-api/reference/rest",
+      "kind": "link",
+      "label": "App Engine API",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/build/docs/api/reference/rest",
+      "kind": "link",
+      "label": "Cloud Build API",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/artifact-registry/docs/reference/rest",
+      "kind": "link",
+      "label": "Artifact Registry API",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/firestore/docs/concepts/index-overview?&_ga=2.264316239.-1547465231.1659479797",
+      "kind": "link",
+      "label": "Firestore composite index",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/artifact-registry",
+      "kind": "link",
+      "label": "Artifact Registry",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.docker.com/",
+      "kind": "link",
+      "label": "Docker",
+      "tag": "a"
+    },
+    {
+      "url": "https://nodejs.org/",
+      "kind": "link",
+      "label": "Node.js",
+      "tag": "a"
+    },
+    {
+      "url": "https://imagemagick.org/",
+      "kind": "link",
+      "label": "Imagemagick",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/buildpacks",
+      "kind": "link",
+      "label": "Google Cloud Buildpacks",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/eventarc/docs/cloudevents",
+      "kind": "link",
+      "label": "CloudEvent",
+      "tag": "a"
+    },
+    {
+      "url": "https://yaml.org/",
+      "kind": "link",
+      "label": "YAML",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/workflows/docs/reference/googleapis/run/v2/projects.locations.services/get",
+      "kind": "link",
+      "label": "Cloud Run connector",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/workflows/docs/reference/googleapis/cloudtasks/v2/projects.locations.queues.tasks/create",
+      "kind": "link",
+      "label": "Cloud Tasks connector",
+      "tag": "a"
+    },
+    {
+      "url": "https://skills.google/course_templates/371",
+      "kind": "link",
+      "label": "Application Development with Cloud Run",
+      "tag": "a"
+    },
+    {
+      "url": "http://goo.gle/ServerlessExpeditions",
+      "kind": "link",
+      "label": "Serverless Expeditions",
+      "tag": "a"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910498/video/652673",
+      "kind": "link",
+      "label": "Previous",
+      "tag": "ql-button"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910498/quizzes/652675",
+      "kind": "link",
+      "label": "Next",
+      "tag": "ql-button"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_templates/465",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910498/video/652654",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910498/video/652655",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910498/video/652656",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910498/video/652657",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910498/video/652658",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910498/quizzes/652659",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910498/video/652660",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910498/video/652661",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910498/video/652662",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910498/video/652663",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910498/quizzes/652664",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910498/video/652665",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910498/video/652666",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910498/video/652667",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910498/video/652668",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910498/video/652669",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910498/video/652670",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910498/video/652671",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910498/video/652672",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910498/labs/652674",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910498/video/652676",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_sessions/47910498/documents/652677",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api.js?render=6LeVI8IUAAAAAJNdox5eTkYrw9SbvhZ1TFyv3iHr",
+      "kind": "media",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api2/anchor?ar=1&k=6LeVI8IUAAAAAJNdox5eTkYrw9SbvhZ1TFyv3iHr&co=aHR0cHM6Ly9wYXJ0bmVyLnNraWxscy5nb29nbGU6NDQz&hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=normal&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=sz2td2w8o603",
+      "kind": "media",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/lab-activity-shape-chip_dark_4f4a42a84f5e81d1ee6e34e7c996cf3ffa0624532f40d32957cda37a3ccf0fe7.svg",
+      "kind": "image",
+      "label": "lab icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api.js",
+      "kind": "media",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/assets/labs/send_link_image-5f833bd146929134c423c83e4bb520429ce72180.png",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/J0yircDD%2BMZPIjYEXTwUvCqxmXJvUdmQjZf%2FI4CYX%2Bs%3D",
+      "kind": "image",
+      "label": "image app architecture",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/9Fk8NYFp3quE9mF%2FilWF6%2FlXY9OUBi3UWtb2Ne4uXNU%3D",
+      "kind": "image",
+      "label": "Navigation menu icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/WGBFVIap4CrFWut%2BGdNFzNxeelWYHF1IqYSMFH6Ouq4%3D",
+      "kind": "image",
+      "label": "Highlighted Cloud Shell icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hmMK0W41Txk%2B20bQyuDP9g60vCdBajIS%2B52iI2f4bYk%3D",
+      "kind": "image",
+      "label": "Project ID highlighted in the Cloud Shell Terminal",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/tkgw1TDgj4Q%2BYKQUW4jUFd0O5OEKlUMBRYbhlCrF0WY%3D",
+      "kind": "image",
+      "label": "Navigation menu",
+      "tag": "shadow-dom"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/lab-activity-shape-chip_dark_4f4a42a84f5e81d1ee6e34e7c996cf3ffa0624532f40d32957cda37a3ccf0fe7.svg",
+      "kind": "image",
+      "label": "lab icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/assets/labs/send_link_image-5f833bd146929134c423c83e4bb520429ce72180.png",
+      "kind": "image",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/J0yircDD%2BMZPIjYEXTwUvCqxmXJvUdmQjZf%2FI4CYX%2Bs%3D",
+      "kind": "image",
+      "label": "image app architecture",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/9Fk8NYFp3quE9mF%2FilWF6%2FlXY9OUBi3UWtb2Ne4uXNU%3D",
+      "kind": "image",
+      "label": "Navigation menu icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/WGBFVIap4CrFWut%2BGdNFzNxeelWYHF1IqYSMFH6Ouq4%3D",
+      "kind": "image",
+      "label": "Highlighted Cloud Shell icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hmMK0W41Txk%2B20bQyuDP9g60vCdBajIS%2B52iI2f4bYk%3D",
+      "kind": "image",
+      "label": "Project ID highlighted in the Cloud Shell Terminal",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/tkgw1TDgj4Q%2BYKQUW4jUFd0O5OEKlUMBRYbhlCrF0WY%3D",
+      "kind": "image",
+      "label": "Navigation menu",
+      "tag": "shadow-dom"
+    }
+  ],
+  "videos": [],
+  "text_length": 41457
+}

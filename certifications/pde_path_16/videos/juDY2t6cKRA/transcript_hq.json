@@ -1,0 +1,357 @@
+{
+  "language": "en",
+  "language_probability": 0.9555407166481018,
+  "segments": [
+    {
+      "text": "One of the main features of Apache Bean is the richness of possibilities that you can implement",
+      "start": 0.0,
+      "duration": 5.44,
+      "avg_logprob": -0.1314,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "in a Pardue and a Do function. Pardue seems like a simple map or filter, but it is actually a very",
+      "start": 5.44,
+      "duration": 7.92,
+      "avg_logprob": -0.1314,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "powerful and versatile transform. We will not always need all this power and versatility.",
+      "start": 13.36,
+      "duration": 6.4,
+      "avg_logprob": -0.1314,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "Bean offers some convenient versions of Pardue transforms for these situations. If you need to",
+      "start": 19.76,
+      "duration": 6.64,
+      "avg_logprob": -0.1314,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "To filter or just map or flat map the elements of a pCollection or add keys or extract keys",
+      "start": 26.4,
+      "duration": 5.82,
+      "avg_logprob": -0.1481,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "or values, you can use this higher level, more convenient transforms.",
+      "start": 32.22,
+      "duration": 5.52,
+      "avg_logprob": -0.1481,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "Just don't forget that do functions offer you very powerful possibilities.",
+      "start": 37.74,
+      "duration": 6.16,
+      "avg_logprob": -0.1481,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "Let's see those more in detail.",
+      "start": 43.9,
+      "duration": 3.12,
+      "avg_logprob": -0.1481,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "Elements in a pCollection are processing bundles.",
+      "start": 47.02,
+      "duration": 3.26,
+      "avg_logprob": -0.1481,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "The division of the collection into bundles is arbitrary and selected by the runner.",
+      "start": 50.28,
+      "duration": 5.46,
+      "avg_logprob": -0.1481,
+      "no_speech_prob": 0.0029
+    },
+    {
+      "text": "This allows the runner to choose an appropriate middle ground between persisting results after",
+      "start": 55.74,
+      "duration": 5.92,
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.0148
+    },
+    {
+      "text": "every element and having to retry everything if there is a failure.",
+      "start": 61.66,
+      "duration": 5.6,
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.0148
+    },
+    {
+      "text": "For example, a streaming runner may prefer to process and commit small bundles, and a",
+      "start": 67.26,
+      "duration": 5.9,
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.0148
+    },
+    {
+      "text": "batch runner may prefer to process larger bundles.",
+      "start": 73.16,
+      "duration": 4.06,
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.0148
+    },
+    {
+      "text": "When processing key and values, a single bundle may contain several different keys.",
+      "start": 77.22,
+      "duration": 5.92,
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.0148
+    },
+    {
+      "text": "A do function has several methods that can be overridden to control how your code interacts",
+      "start": 83.14,
+      "duration": 6.72,
+      "avg_logprob": -0.0656,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "with each data bundle. The main method is process, where each one of the elements is transformed.",
+      "start": 89.86,
+      "duration": 6.96,
+      "avg_logprob": -0.0656,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "But there are other methods that are called at different moments during the life cycle",
+      "start": 97.7,
+      "duration": 4.08,
+      "avg_logprob": -0.0656,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "of your do function. These methods enable you to control how the data bundles are processed",
+      "start": 101.78,
+      "duration": 7.52,
+      "avg_logprob": -0.0656,
+      "no_speech_prob": 0.0007
+    },
+    {
+      "text": "in your do function. In combination with side inputs and side outputs,",
+      "start": 109.3,
+      "duration": 4.88,
+      "avg_logprob": -0.0857,
+      "no_speech_prob": 0.0034
+    },
+    {
+      "text": "this opens a myriad of possibilities for writing your do functions.",
+      "start": 114.18,
+      "duration": 3.92,
+      "avg_logprob": -0.0857,
+      "no_speech_prob": 0.0034
+    },
+    {
+      "text": "Let's see how these methods work.",
+      "start": 118.82,
+      "duration": 1.84,
+      "avg_logprob": -0.0857,
+      "no_speech_prob": 0.0034
+    },
+    {
+      "text": "When a worker starts, it creates an instance of your do function.",
+      "start": 121.86,
+      "duration": 3.6,
+      "avg_logprob": -0.0857,
+      "no_speech_prob": 0.0034
+    },
+    {
+      "text": "Right after creating that instance, it calls the setup method.",
+      "start": 126.02,
+      "duration": 5.44,
+      "avg_logprob": -0.0857,
+      "no_speech_prob": 0.0034
+    },
+    {
+      "text": "This method is only called once per worker.",
+      "start": 132.18,
+      "duration": 3.04,
+      "avg_logprob": -0.0857,
+      "no_speech_prob": 0.0034
+    },
+    {
+      "text": "This is a good place to start objects such as database connections, network connections,",
+      "start": 135.22,
+      "duration": 5.44,
+      "avg_logprob": -0.0884,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "or any other kind of helper process that will be used with all the data bundles.",
+      "start": 140.66,
+      "duration": 4.48,
+      "avg_logprob": -0.0884,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "Every time your do function receives a new data bundle, the runner",
+      "start": 146.42,
+      "duration": 3.6,
+      "avg_logprob": -0.0884,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "calls the startBundle method of your do function.",
+      "start": 150.02,
+      "duration": 3.28,
+      "avg_logprob": -0.0884,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "This is a good place to start tracking your data bundle if you need to,",
+      "start": 153.86,
+      "duration": 4.16,
+      "avg_logprob": -0.0884,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "for instance for instance variables or metrics purposes.",
+      "start": 158.02,
+      "duration": 3.52,
+      "avg_logprob": -0.0884,
+      "no_speech_prob": 0.0008
+    },
+    {
+      "text": "After startBundle, for every element, the runner will call the process method of your do function.",
+      "start": 162.5,
+      "duration": 5.92,
+      "avg_logprob": -0.1053,
+      "no_speech_prob": 0.0109
+    },
+    {
+      "text": "This is where the transform takes place. For that transform, your process method may read",
+      "start": 168.42,
+      "duration": 5.12,
+      "avg_logprob": -0.1053,
+      "no_speech_prob": 0.0109
+    },
+    {
+      "text": "state objects or receive side inputs. From the process method, you can also update the state,",
+      "start": 173.54,
+      "duration": 5.52,
+      "avg_logprob": -0.1053,
+      "no_speech_prob": 0.0109
+    },
+    {
+      "text": "and this will be shown in the state and timer sections later in this course.",
+      "start": 179.78,
+      "duration": 3.52,
+      "avg_logprob": -0.1053,
+      "no_speech_prob": 0.0109
+    },
+    {
+      "text": "If you define timers, these may be called more than once per bundle,",
+      "start": 184.18,
+      "duration": 5.2,
+      "avg_logprob": -0.1053,
+      "no_speech_prob": 0.0109
+    },
+    {
+      "text": "depending on the value of the timer. The state and timer sections cover this in more detail too.",
+      "start": 189.38,
+      "duration": 5.04,
+      "avg_logprob": -0.1128,
+      "no_speech_prob": 0.0072
+    },
+    {
+      "text": "Once the do function transforms the last element of the bundle, the runner calls the method",
+      "start": 195.7,
+      "duration": 6.32,
+      "avg_logprob": -0.1128,
+      "no_speech_prob": 0.0072
+    },
+    {
+      "text": "finishBundle. This method is a good place to do batch calls, for instance if you are updating",
+      "start": 202.02,
+      "duration": 6.88,
+      "avg_logprob": -0.1128,
+      "no_speech_prob": 0.0072
+    },
+    {
+      "text": "an external system if your do function is async. Finally, when all the data bundles are processed",
+      "start": 208.9,
+      "duration": 6.88,
+      "avg_logprob": -0.1128,
+      "no_speech_prob": 0.0072
+    },
+    {
+      "text": "and the worker is not needed anymore, the runner calls the teardown method.",
+      "start": 215.78,
+      "duration": 4.72,
+      "avg_logprob": -0.0765,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "If you started any connection in your setup method,",
+      "start": 221.22,
+      "duration": 3.04,
+      "avg_logprob": -0.0765,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "this is the method where you should close those connections.",
+      "start": 224.26,
+      "duration": 2.96,
+      "avg_logprob": -0.0765,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "Beware when mutating state in your do function. As a generic rule,",
+      "start": 228.26,
+      "duration": 4.16,
+      "avg_logprob": -0.0765,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "always mutate state using state variables rather than class members.",
+      "start": 232.98,
+      "duration": 4.48,
+      "avg_logprob": -0.0765,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "The runner may recycle your do function or process the same bundle in different workers for",
+      "start": 238.02,
+      "duration": 4.8,
+      "avg_logprob": -0.0765,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "redundancy. Do not mutate external states from your process method and ensure that any state",
+      "start": 242.82,
+      "duration": 6.16,
+      "avg_logprob": -0.1686,
+      "no_speech_prob": 0.034
+    },
+    {
+      "text": "variable is clear in the stored bundle method, otherwise they could contain states from a previous",
+      "start": 248.98,
+      "duration": 5.84,
+      "avg_logprob": -0.1686,
+      "no_speech_prob": 0.034
+    },
+    {
+      "text": "bundle. And remember, a bundle may contain several keys, so store state in maps based on that key.",
+      "start": 254.82,
+      "duration": 7.6,
+      "avg_logprob": -0.1686,
+      "no_speech_prob": 0.034
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

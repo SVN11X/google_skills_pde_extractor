@@ -1,0 +1,56 @@
+{
+  "language": "en",
+  "language_probability": 0.9999144077301025,
+  "segments": [
+    {
+      "text": "In this module, we discuss automation techniques.",
+      "start": 0.0,
+      "duration": 5.47,
+      "avg_logprob": -0.1232,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "First, you review the automation patterns and options available for pipelines.",
+      "start": 5.47,
+      "duration": 5.0,
+      "avg_logprob": -0.1232,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "Second, you explore Cloud Scheduler and workflows.",
+      "start": 10.47,
+      "duration": 4.0,
+      "avg_logprob": -0.1232,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "Then, you review the functionality and use cases for Managed Service for Apache Airflow, commonly referred to as Managed Airflow.",
+      "start": 14.47,
+      "duration": 8.0,
+      "avg_logprob": -0.1232,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "Next, you review the capabilities of Cloud Run functions.",
+      "start": 22.47,
+      "duration": 4.0,
+      "avg_logprob": -0.1232,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "Finally, you look at the functionality and automation use cases for EventArc.",
+      "start": 26.47,
+      "duration": 4.94,
+      "avg_logprob": -0.2819,
+      "no_speech_prob": 0.0211
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

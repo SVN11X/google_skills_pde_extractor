@@ -1,0 +1,84 @@
+{
+  "language": "en",
+  "language_probability": 0.9996719360351562,
+  "segments": [
+    {
+      "text": "Let's review what was discussed in this module.",
+      "start": 0.37,
+      "duration": 3.78,
+      "avg_logprob": -0.1013,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "In this module, we discussed triggers and how they are used to trigger Cloud Run functions.",
+      "start": 4.15,
+      "duration": 5.32,
+      "avg_logprob": -0.1013,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "We also discussed how to connect functions with workflows and how to connect functions",
+      "start": 9.47,
+      "duration": 4.42,
+      "avg_logprob": -0.1013,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "to resources in a VPC network.",
+      "start": 13.89,
+      "duration": 3.26,
+      "avg_logprob": -0.1013,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "You learned about HTTP and event triggers that are used to invoke Cloud Run functions.",
+      "start": 17.15,
+      "duration": 5.5,
+      "avg_logprob": -0.1013,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "You learned how to connect Cloud Run functions with workflows, Google Cloud's serverless",
+      "start": 22.65,
+      "duration": 5.08,
+      "avg_logprob": -0.1013,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "orchestration platform that executes cloud services as a series of steps in a workflow.",
+      "start": 27.73,
+      "duration": 5.44,
+      "avg_logprob": -0.1682,
+      "no_speech_prob": 0.0054
+    },
+    {
+      "text": "We discussed how you can connect Cloud Run functions to internal resources in a VPC network,",
+      "start": 34.13,
+      "duration": 5.28,
+      "avg_logprob": -0.1682,
+      "no_speech_prob": 0.0054
+    },
+    {
+      "text": "and reviewed an optional lab to connect Cloud Run functions to memory store",
+      "start": 40.37,
+      "duration": 4.32,
+      "avg_logprob": -0.1682,
+      "no_speech_prob": 0.0054
+    },
+    {
+      "text": "and a VM resource in a network.",
+      "start": 44.69,
+      "duration": 2.4,
+      "avg_logprob": -0.1682,
+      "no_speech_prob": 0.0054
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": false,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

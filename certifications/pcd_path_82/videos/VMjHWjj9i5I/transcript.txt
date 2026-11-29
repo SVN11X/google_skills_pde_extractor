@@ -1,0 +1,77 @@
+[0.8s] In this module, we'll discuss how you can call Cloud Run functions with function triggers.
+[6.9s] You will learn about the different types of function triggers and how to use them when
+[11.1s] deploying your functions.
+[13.0s] We will also discuss how to connect Cloud Run functions to virtual private cloud VPC
+[17.8s] networks within your cloud infrastructure.
+[20.5s] Finally, we will review connecting Cloud Run functions with workflows.
+[25.4s] We'll first discuss cloud-run functions triggers, then how to connect cloud-run functions
+[32.7s] with workflows, and how to connect cloud-run functions to resources in a VPC network.
+[39.3s] You can then put this in practice by completing an optional lab to connect cloud-run functions
+[44.6s] to resources in a VPC network.
+[47.2s] Finally, we'll review the topics that were discussed in this module.
+[52.2s] Let's get started with Cloud Run Functions triggers.
+[56.5s] You set up Cloud Run Functions to execute in response to various scenarios by specifying
+[61.7s] a trigger for your function.
+[63.9s] Triggers can be HTTPS requests or one of several supported cloud events.
+[70.0s] There are two categories of triggers.
+[72.4s] HTTP triggers, which react to HTTP requests and correspond to HTTP functions.
+[80.0s] And event triggers, which react to events within your Google Cloud project and correspond
+[86.7s] to event-driven functions.
+[89.5s] You specify triggers as part of function deployment.
+[93.8s] You can have the same event cause multiple functions to execute by deploying multiple
+[99.8s] functions with the same trigger source settings.
+[103.4s] But you cannot bind the same function to more than one trigger at a time.
+[109.2s] With event-driven Cloud Run functions, you can create EventARQ event triggers using filters.
+[116.0s] Event filters can include the service name, method name, event type, and other information.
+[122.8s] You can create triggers with the correct event filters in the Google Cloud Console or with
+[128.2s] the G-Cloud CLI.
+[130.8s] All event-driven Cloud Run functions use EventARQ for event delivery.
+[135.9s] EventARQ supports more than 90 Google Cloud sources, including events from cloud audit
+[141.4s] logs, external SaaS event sources, and custom sources by publishing to PubSub.
+[147.7s] You can integrate Cloud Run functions with any other Google service that supports PubSub
+[152.8s] as an event bus, for example, Cloud Logging and Cloud Scheduler.
+[158.0s] This is possible because Cloud Run functions can be triggered by messages on a PubSub topic.
+[163.9s] You can also use HTTP Cloud Run functions as task handlers with Cloud Tasks.
+[169.6s] Using the Gmail Push Notification API, you can send Gmail events to a PubSub topic and
+[175.4s] consume them with Cloud Run functions.
+[178.5s] HTTP triggers enable a function to run in response to HTTPS requests.
+[185.4s] When you specify an HTTP trigger for a function, the function is assigned a URL at which it
+[190.7s] can receive requests.
+[193.4s] Run functions are assigned an HTTPS endpoint at which they can be invoked.
+[198.2s] HTTP triggers support the get, post, put, delete, and options request methods.
+[205.9s] PubSub triggers enable functions to be called in response to PubSub messages.
+[210.1s] When you specify a PubSub trigger for a function, you also specify a PubSub topic.
+[216.1s] Your function will be called whenever a message is published to the specified
+[220.6s] topic. For a function to use a PubSub trigger, it must be implemented as an event-driven function.
+[227.9s] If a Cloud event function is used, the PubSub event data is passed to the function in the
+[233.0s] Cloud events format. If a background function is used, the PubSub event data is passed to the
+[239.1s] function in the PubSub message format. In Cloud run functions, PubSub triggers are implemented
+[245.8s] as a type of event arc trigger.
+[248.8s] Cloud storage triggers enable functions to be called
+[251.8s] in response to changes in cloud storage.
+[254.8s] When you specify a cloud storage trigger for a function,
+[257.8s] you choose an event type and provide a specific cloud storage bucket.
+[262.8s] The function will be called whenever a change occurs
+[265.8s] on an object or file within the specified bucket.
+[270.8s] For a function to use a cloud storage trigger,
+[272.8s] it must be implemented as an event-driven function. If a cloud event
+[277.9s] function is used, the cloud storage event data is passed to the function in the
+[282.8s] cloud events format. If a background function is used, the cloud storage event
+[287.4s] data is passed to the function in the storage object data format. In Cloud Run
+[292.6s] functions, cloud storage triggers are implemented as a type of event arc
+[296.8s] trigger. Firestore triggers enable functions to handle events in Firestore
+[302.4s] that is in the same Google Cloud project as the function.
+[306.0s] When you specify a Firestore trigger for a function,
+[308.8s] you choose an event type and a document path.
+[312.6s] When an event of the specified type occurs on a document, the function is invoked.
+[318.8s] Firestore supports create, update, delete, and write events.
+[324.7s] The function receives a data object with a snapshot of the affected document.
+[329.4s] Firestore triggers only apply at the document level. It is not possible to
+[335.1s] create a trigger for a specific document field or collection. Firestore must be in
+[340.5s] the same Google Cloud project as the function. The function can be a cloud
+[345.0s] event or background function based on the language runtime. Cloud Run functions
+[351.0s] supports triggers for various Firebase services. Google Analytics for Firebase,
+[356.2s] Firebase Cloud Run Functions First Generation Only, Firebase Realtime Database, Firebase
+[363.0s] Authentication for Cloud Run Functions First Generation Only, and Firebase Remote Config.
+[369.8s] You can handle events in the Firebase service that is in the same Google Cloud project as
+[374.1s] the function.

@@ -1,0 +1,98 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "In this video, we look at container environments.",
+      "start": 0.0,
+      "duration": 3.44
+    },
+    {
+      "text": "The Beam SDK runtime environment can be contained in RISE with Docker,",
+      "start": 3.44,
+      "duration": 3.8400000000000003
+    },
+    {
+      "text": "to isolate it from other runtime systems.",
+      "start": 7.28,
+      "duration": 3.2800000000000002
+    },
+    {
+      "text": "Each user operation has an associated environment in which to execute.",
+      "start": 10.56,
+      "duration": 4.879999999999999
+    },
+    {
+      "text": "Typically, supported SDKs provide a default environment that you can further customize.",
+      "start": 15.44,
+      "duration": 5.92
+    },
+    {
+      "text": "Because of containerization, you can benefit from ahead-of-time installation,",
+      "start": 21.36,
+      "duration": 4.400000000000002
+    },
+    {
+      "text": "you can include arbitrary dependencies and even further customization as possible.",
+      "start": 25.76,
+      "duration": 4.319999999999997
+    },
+    {
+      "text": "Now, let's see how you can run your pipeline with custom containers.",
+      "start": 30.96,
+      "duration": 4.0
+    },
+    {
+      "text": "To use this feature, you need to have the Apache Beam SDK version 2.25.0 or later installed.",
+      "start": 35.68,
+      "duration": 6.32
+    },
+    {
+      "text": "If you want to test your pipeline locally, you also need to have Docker installed.",
+      "start": 42.88,
+      "duration": 3.9199999999999946
+    },
+    {
+      "text": "To create a custom container image, create a Dockerfile in which you specify the Apache",
+      "start": 47.36,
+      "duration": 5.119999999999997
+    },
+    {
+      "text": "Beam image as the parent image. Then, add your own customizations.",
+      "start": 52.8,
+      "duration": 4.400000000000006
+    },
+    {
+      "text": "After creating your custom Dockerfile, you need to build the image and push it to a container registry.",
+      "start": 58.16,
+      "duration": 5.3600000000000065
+    },
+    {
+      "text": "To do so, you need to specify your project, the name of the image repository,",
+      "start": 64.4,
+      "duration": 5.199999999999989
+    },
+    {
+      "text": "the tag that you want to associate with your image, and the image registry hostname.",
+      "start": 69.6,
+      "duration": 4.320000000000007
+    },
+    {
+      "text": "Then, you can use either CloudBuild or Docker to build the image and push it to a container",
+      "start": 75.04,
+      "duration": 5.839999999999989
+    },
+    {
+      "text": "registry like gcr.io. Finally, you can launch your Dataflow job by referencing the regular",
+      "start": 80.88,
+      "duration": 6.0
+    },
+    {
+      "text": "parameters and the location of the custom container image.",
+      "start": 86.88,
+      "duration": 4.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

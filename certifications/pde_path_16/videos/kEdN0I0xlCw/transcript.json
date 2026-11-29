@@ -1,0 +1,278 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Now we will discuss how a good monitoring strategy can improve the reliability of your Dataflow workloads.",
+      "start": 0.75,
+      "duration": 6.44
+    },
+    {
+      "text": "First, we start with a reminder that for batch jobs, tasks with failing items are retried up to four times.",
+      "start": 7.19,
+      "duration": 6.88
+    },
+    {
+      "text": "After four failures, the job will fail.",
+      "start": 14.07,
+      "duration": 2.919999999999998
+    },
+    {
+      "text": "As mentioned before, a batch job can be run with little fear or data loss or interruption of existing services,",
+      "start": 16.99,
+      "duration": 6.400000000000002
+    },
+    {
+      "text": "as long as this is for run within a user-desired service level objective or SLO.",
+      "start": 23.39,
+      "duration": 4.559999999999999
+    },
+    {
+      "text": "For streaming pipelines, failing work items will be retried indefinitely.",
+      "start": 27.95,
+      "duration": 4.16
+    },
+    {
+      "text": "In the rest of this module, we will discuss techniques to prevent your streaming workloads from being stuck forever.",
+      "start": 32.11,
+      "duration": 5.840000000000003
+    },
+    {
+      "text": "Euronius records may cause your pipeline to get stuck or fail outright.",
+      "start": 37.95,
+      "duration": 4.399999999999999
+    },
+    {
+      "text": "As described in previous modules, we highly recommend implementing a dead-letter queue",
+      "start": 42.35,
+      "duration": 4.960000000000001
+    },
+    {
+      "text": "and error logging to prevent these failure modes.",
+      "start": 47.31,
+      "duration": 3.039999999999999
+    },
+    {
+      "text": "This can help cache problems in user code or in data shapes.",
+      "start": 50.35,
+      "duration": 4.32
+    },
+    {
+      "text": "This code snippet shows an example of a pattern written in Java.",
+      "start": 54.75,
+      "duration": 4.159999999999997
+    },
+    {
+      "text": "There are a few things to note here.",
+      "start": 58.91,
+      "duration": 2.0
+    },
+    {
+      "text": "We wrap user code inside a process element function with a try-catch block.",
+      "start": 60.91,
+      "duration": 4.640000000000001
+    },
+    {
+      "text": "Inside of the catch block, we do not log every error or exception,",
+      "start": 65.55,
+      "duration": 4.159999999999997
+    },
+    {
+      "text": "as it may overwhelm the whole pipeline.",
+      "start": 69.71,
+      "duration": 2.4000000000000057
+    },
+    {
+      "text": "Instead, we send the Euronius record to an alternative, dead-letter sync.",
+      "start": 72.11,
+      "duration": 5.1200000000000045
+    },
+    {
+      "text": "We use triple tags so that we can write to multiple outputs in the resulting peak collection.",
+      "start": 77.23,
+      "duration": 5.920000000000002
+    },
+    {
+      "text": "This helps us write to downstream peak collections as well as send raw data",
+      "start": 83.15,
+      "duration": 3.759999999999991
+    },
+    {
+      "text": "to a persistent storage medium like BigQuery or cloud storage",
+      "start": 86.91,
+      "duration": 3.680000000000007
+    },
+    {
+      "text": "so that we can inspect them offline.",
+      "start": 90.59,
+      "duration": 2.0
+    },
+    {
+      "text": "To maximize the reliability of your workloads,",
+      "start": 93.47,
+      "duration": 2.480000000000004
+    },
+    {
+      "text": "it is essential to implement a robust monitoring and alerting strategy.",
+      "start": 95.95,
+      "duration": 4.239999999999995
+    },
+    {
+      "text": "Monitoring and alerting policies can help you catch issues with your data processing",
+      "start": 100.99,
+      "duration": 4.320000000000007
+    },
+    {
+      "text": "before they bring down production systems.",
+      "start": 105.31,
+      "duration": 2.1599999999999966
+    },
+    {
+      "text": "It lets you combine different types of metrics",
+      "start": 108.03,
+      "duration": 2.319999999999993
+    },
+    {
+      "text": "and observe important service-level indicators or SLIs of pipeline performance.",
+      "start": 110.35,
+      "duration": 4.480000000000004
+    },
+    {
+      "text": "If you are comparing those SLIs against acceptable threshold,",
+      "start": 115.71,
+      "duration": 3.3599999999999994
+    },
+    {
+      "text": "monitoring can give you critical insights for early detection of potential issues.",
+      "start": 119.87,
+      "duration": 4.239999999999995
+    },
+    {
+      "text": "Dataflow provides a web-based monitoring interface that can be used to view MMS jobs.",
+      "start": 125.55,
+      "duration": 5.920000000000002
+    },
+    {
+      "text": "You can create metrics-based alerts with a couple of clicks.",
+      "start": 131.47,
+      "duration": 2.8799999999999955
+    },
+    {
+      "text": "We've covered this in our monitoring module.",
+      "start": 135.31,
+      "duration": 2.1599999999999966
+    },
+    {
+      "text": "In addition, dataflow's integration with cloud monitoring provides extensive flexibility for pipeline monitoring.",
+      "start": 138.43,
+      "duration": 6.239999999999981
+    },
+    {
+      "text": "You can collect custom metrics that point to health conditions that are relevant for your use case,",
+      "start": 145.23,
+      "duration": 4.880000000000024
+    },
+    {
+      "text": "like the number of erroneous records that have been detected.",
+      "start": 150.11,
+      "duration": 2.799999999999983
+    },
+    {
+      "text": "The possibilities are endless with dataflow's monitoring integration.",
+      "start": 153.71,
+      "duration": 3.759999999999991
+    },
+    {
+      "text": "For much workloads, you might be interested in the overall runtime of your job.",
+      "start": 158.67,
+      "duration": 4.400000000000006
+    },
+    {
+      "text": "If the job runs around a recurring schedule,",
+      "start": 164.03,
+      "duration": 2.240000000000009
+    },
+    {
+      "text": "you might want to ensure that the job completes successfully within a given period of time.",
+      "start": 166.27,
+      "duration": 4.47999999999999
+    },
+    {
+      "text": "Some variance in pipeline execution time is expected across runs due to a variety of factors,",
+      "start": 171.95,
+      "duration": 5.600000000000023
+    },
+    {
+      "text": "but if they are violating your service-level objectives or SLOs,",
+      "start": 177.55,
+      "duration": 4.0
+    },
+    {
+      "text": "you need to be notified right away.",
+      "start": 181.55,
+      "duration": 1.6799999999999784
+    },
+    {
+      "text": "With cloud monitoring, you can track the elapsed time for a job and create an alert that",
+      "start": 184.03,
+      "duration": 4.560000000000002
+    },
+    {
+      "text": "goes off if the elapsed time exceeds a threshold that is equivalent to your SLO.",
+      "start": 188.59,
+      "duration": 4.240000000000009
+    },
+    {
+      "text": "This can be entirely done using its integration with dataflow.",
+      "start": 193.79,
+      "duration": 3.7600000000000193
+    },
+    {
+      "text": "For streaming pipelines, you want steady and sustained data processing.",
+      "start": 199.15,
+      "duration": 3.759999999999991
+    },
+    {
+      "text": "Dataflow provides standard metrics like data freshness and system latency that make it easy",
+      "start": 203.55,
+      "duration": 5.519999999999982
+    },
+    {
+      "text": "to track whether your pipeline is falling behind.",
+      "start": 209.07,
+      "duration": 2.319999999999993
+    },
+    {
+      "text": "You can create an alert with a couple of clicks from the dataflow monitoring UI",
+      "start": 212.51,
+      "duration": 3.920000000000016
+    },
+    {
+      "text": "that will be triggered if this selected metrics fall behind a specified threshold.",
+      "start": 216.43,
+      "duration": 4.159999999999997
+    },
+    {
+      "text": "This is an example of a simple alerting policy.",
+      "start": 221.23,
+      "duration": 3.0400000000000205
+    },
+    {
+      "text": "You can combine it with custom metrics or with other statistics",
+      "start": 224.27,
+      "duration": 3.359999999999985
+    },
+    {
+      "text": "to determine the failure condition that matters to your workload.",
+      "start": 227.63,
+      "duration": 3.200000000000017
+    },
+    {
+      "text": "These alerts are essential for improving the reliability posture of your dataflow pipelines.",
+      "start": 231.63,
+      "duration": 5.200000000000017
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

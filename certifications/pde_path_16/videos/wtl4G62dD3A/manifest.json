@@ -1,0 +1,17 @@
+{
+  "id": "wtl4G62dD3A",
+  "url": "https://www.youtube.com/watch?v=wtl4G62dD3A",
+  "sources": [
+    "https://www.skills.google/paths/16/course_templates/229/video/607653"
+  ],
+  "transcript": "ok",
+  "frames": 17,
+  "notes": [
+    "API transcripción: IpBlocked: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=wtl4G62dD3A! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You ",
+    "yt-dlp subtítulos: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
+    "Whisper: Whisper CPU (código 1): Whisper CPU no pudo transcribir: ModuleNotFoundError: No module named 'av'\n",
+    "frames: scene:  @ 000002789c4eed80] [enc:mjpeg @ 000002789c4188c0] Could not open encoder before EOF\n[vost#0:0/mjpeg @ 000002789c4eed80] Task finished with error code: -22 (Invalid argument)\n[vost#0:0/mjpeg @ 000002789c4eed80] Terminating thread with return code -22 (Invalid argument)\n[out#0/image2 @ 000002789c4ebbc0] Nothing was written into output file, because at least one of its streams received no packets.\n"
+  ],
+  "checked_at": "2026-11-05T00:39:28+00:00",
+  "transcription_recovered_locally": true
+}

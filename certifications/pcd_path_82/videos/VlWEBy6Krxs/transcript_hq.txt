@@ -1,0 +1,37 @@
+[0.0s] Pre-trained learning models can help you add powerful features to your applications.
+[5.9s] Google Cloud offers several pre-trained machine learning models that you can use
+[10.5s] to add intelligence to your application. Vision AI lets you perform complex image detection.
+[17.7s] Speech-to-text and text-to-speech enable developers to convert audio to text and text to audio.
+[24.2s] Translation AI lets you translate an arbitrary string into any supported language.
+[31.2s] The Cloud Translation API is highly responsive.
+[35.2s] Websites and applications can use the Cloud Translation API for fast, dynamic translation of text from a source language to a target language.
+[45.2s] Natural Language AI lets you extract information about entities that are mentioned in text documents, news articles, or blog posts.
+[53.2s] You can use the Cloud Natural Language API to understand sentiment about your product on social media, or parse intent from customer conversations.
+[63.2s] Video AI lets you search video files to extract and label entities at the shot, frame, or video level.
+[71.2s] The Video Intelligence API annotates videos stored in cloud storage and helps you identify key entities in your video and when they occur within the video.
+[82.2s] Document AI takes unstructured data from documents and transforms it into structured data, making it easier to understand, analyze, and consume.
+[93.2s] AutoML in Gemini Platform enables users with limited ML expertise to train high-quality models specific to their business needs.
+[104.2s] AutoML lets you train models on images, tabular data, or videos without writing any code.
+[113.2s] You can also use your own data to build and train your own custom ML models by using frameworks like TensorFlow and PyTorch.
+[123.2s] It's really easy to invoke the REST APIs to implement machine learning in your application.
+[128.2s] No ML knowledge is required.
+[131.2s] In this example, we are using the Vision API to process an image that's stored in cloud storage.
+[138.0s] We invoke the REST API and send it a JSON request,
+[141.9s] and we receive a JSON response with the attributes that describe the image.
+[146.1s] Let's take a look at a few examples now.
+[148.9s] The Vision API can categorize objects under labels and perform optical character recognition, or OCR.
+[155.5s] The Vision API can detect landmarks, logos, faces, and explicit content.
+[161.5s] For example, the Vision API can analyze faces and return information about emotions and headwear.
+[168.5s] In the wedding picture, the API accurately returns the emotional expressions on the faces in the picture.
+[174.5s] In the picture of the Sphinx, Vision API correctly detects that the image is from the Sphinx in Las Vegas and not the Sphinx in Egypt.
+[182.5s] The Speech-to-Text API enables developers to convert audio to text.
+[188.9s] It handles 110 languages and variants to support your global user base.
+[192.9s] You can transcribe the text of users dictating to an application's microphone,
+[196.9s] enable command and control through voice, transcribe audio files, and more.
+[202.9s] Here's an example of how Google uses machine learning.
+[205.9s] Google's conference room systems perform occupancy detection
+[209.9s] by using motion detection with a VC camera.
+[212.9s] Every 30 seconds, the system sends a PubSub notification indicating whether motion was detected or not.
+[219.9s] It also sends a PubSub notification when a call starts or ends.
+[223.9s] If motion is detected between 6 and 8 minutes after the meeting start time, the room counts as occupied.
+[229.9s] Otherwise, it's empty and is available for someone else to reserve.

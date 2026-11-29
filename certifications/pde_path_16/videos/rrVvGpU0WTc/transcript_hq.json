@@ -1,0 +1,49 @@
+{
+  "language": "en",
+  "language_probability": 0.9963309168815613,
+  "segments": [
+    {
+      "text": "In this lab, you create a streaming data pipeline for a real-time dashboard with Dataflow.",
+      "start": 1.18,
+      "duration": 6.04,
+      "avg_logprob": -0.1581,
+      "no_speech_prob": 0.0279
+    },
+    {
+      "text": "You create a Dataflow job from a template.",
+      "start": 7.22,
+      "duration": 2.82,
+      "avg_logprob": -0.1581,
+      "no_speech_prob": 0.0279
+    },
+    {
+      "text": "You then monitor a pipeline loading data into BigQuery.",
+      "start": 10.04,
+      "duration": 3.54,
+      "avg_logprob": -0.1581,
+      "no_speech_prob": 0.0279
+    },
+    {
+      "text": "After that, you examine the data loaded using SQL.",
+      "start": 13.58,
+      "duration": 3.44,
+      "avg_logprob": -0.1581,
+      "no_speech_prob": 0.0279
+    },
+    {
+      "text": "Finally, you visualize key metrics using Data Studio.",
+      "start": 17.02,
+      "duration": 3.56,
+      "avg_logprob": -0.1581,
+      "no_speech_prob": 0.0279
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

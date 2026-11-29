@@ -1,0 +1,139 @@
+[0.0s] You have seen how the watermark is useful to have an idea of data completeness,
+[5.0s] and how to use metrics to see how the watermark is evolving.
+[9.0s] The default behavior is to trigger results when the watermark is passed,
+[14.0s] but that can be often a very long time.
+[17.0s] Do you have to wait that long before you can see results coming out of your windows?
+[21.0s] No, you don't.
+[23.0s] Triggers are useful to define in precise detail
+[26.0s] when we want to see the results of our window.
+[29.0s] Let's see how triggers work.
+[31.0s] By using triggers, you can control the latency to produce a result,
+[35.0s] or you can ensure the data completeness before you emit a result,
+[40.0s] or a combination of both.
+[43.0s] Triggers can be based on event time, for instance emit results after 30 seconds
+[47.0s] as measured by the message instant stamps,
+[49.0s] or on processing time, for instance emit results every 30 seconds
+[54.0s] as measured by the worker's clock, regardless of the message instant stamps.
+[58.0s] And they can also be based on data.
+[61.0s] For instance, emit some results after seeing 25 messages,
+[66.0s] or you can use any combination of the above triggers.
+[69.0s] With a composite trigger, we can implement a very complex logic
+[73.0s] for deciding when and how many times to trigger the results of our windows.
+[79.0s] The default behavior is to trigger at the watermark.
+[82.0s] So if you don't specify a trigger, you are actually using the trigger after watermark.
+[87.0s] After watermark is an event time trigger.
+[90.0s] We could also apply any other trigger using event time.
+[94.0s] The messages time stamps are used to measure time with these triggers.
+[98.0s] But we could also add custom triggers.
+[101.0s] If the trigger is based on processing time,
+[103.0s] the actual clock real time is used to decide when to emit the results.
+[107.0s] For instance, you could decide to emit exactly every 30 seconds,
+[110.0s] regardless of the time stamps of the messages that have arrived the window.
+[114.0s] After count is an example of a data driven trigger.
+[118.0s] Rather than emitting results based on time,
+[121.0s] here we trigger based on the amount of data that has arrived within the window.
+[126.0s] The combination of several types of triggers opens awards of possibilities
+[130.0s] with streaming pipelines.
+[132.0s] We may emit some results early, using after processing time,
+[135.0s] and then again at the watermark when data is complete,
+[138.0s] and then for the next five messages that arrive late after the watermark.
+[144.0s] In summary, you can use triggers to make sure that you emit results early,
+[148.0s] which is to say with minimal latency,
+[150.0s] or you can use them to make sure that you process late data
+[153.0s] and that your results include all the relevant messages,
+[156.0s] even if those messages are delayed.
+[158.0s] Or you can combine the two conditions.
+[160.0s] For instance, make sure that you emit results early
+[163.0s] and late to repeat the calculation and emit new results when data is complete.
+[168.0s] But when you emit results several times,
+[171.0s] how does Apache Bin repeat the calculation?
+[174.0s] You can actually control that.
+[176.0s] Let's talk about accumulation modes.
+[179.0s] When you trigger the window several times,
+[183.0s] you have to decide on the desired accumulation mode.
+[187.0s] There are two accumulation modes in Apache Bin,
+[189.0s] accumulate and discard.
+[191.0s] With accumulate, every time you trigger again in the same window,
+[195.0s] the calculation is just repeated,
+[197.0s] with all the messages that have been included in the window so far.
+[201.0s] With discard, once some messages have been used for a calculation,
+[206.0s] those messages are discarded.
+[208.0s] If new messages arrive later and there is a new trigger,
+[212.0s] the result will only include the new messages.
+[215.0s] And those messages will be discarded again
+[218.0s] should there be any additional trigger later.
+[221.0s] Let's see how these modes work with an example.
+[225.0s] This example is in fixed windows of 10 minutes,
+[228.0s] but you don't want to wait so long until you see results,
+[231.0s] so the trigger is set to event time every couple of minutes.
+[235.0s] In the first trigger, the window has only seen two messages,
+[239.0s] and we emit the list containing just two messages.
+[243.0s] By the time the next trigger fires up,
+[247.0s] the window has received four more messages.
+[251.0s] Now the trigger emits the list again containing the previous messages
+[255.0s] and the new messages.
+[257.0s] The third trigger again includes all the previous messages
+[261.0s] and the new messages.
+[263.0s] If your window is very wide,
+[265.0s] using accumulate as the accumulation mode may consume considerable resources,
+[270.0s] as the accumulated output has to be stored while the window is still open.
+[275.0s] The windows and the messages here are the same as in the previous slide,
+[279.0s] but now we have set the accumulation mode to discard.
+[283.0s] Every new trigger will only use the new messages that the window has received so far,
+[288.0s] and once the result is emitted, it will discard those messages.
+[293.0s] If the calculation you need to make with your windows is associative and commutative,
+[298.0s] you can safely update that calculation using discard mode
+[303.0s] without any loss of accuracy.
+[305.0s] In the output storage where you store the partial results,
+[308.0s] you should be able to aggregate the partial results to get the actual calculation value.
+[313.0s] The main advantage of using the discard mode
+[317.0s] is that the performance will not suffer even if you use a very wide window,
+[323.0s] because no state, no accumulation is stored for very long,
+[328.0s] only until the next trigger is released.
+[331.0s] Let's see how to specify triggers in Apache Bin.
+[334.0s] These examples here are in Python.
+[337.0s] In the example at the top, the pipeline triggers more than once per window.
+[342.0s] That will be a trigger 30 seconds after opening the window,
+[346.0s] and then again once the watermark is reached.
+[349.0s] After that, for every late message within the first two days,
+[354.0s] that will be an additional trigger.
+[356.0s] So every window will produce more than one output,
+[360.0s] bear that in mind when designing your trigger.
+[364.0s] In the example at the bottom, the window is not triggered at the watermark,
+[368.0s] but whenever the window sees a hundred messages,
+[371.0s] or 60 seconds have passed, whichever happens first.
+[375.0s] The trigger only computes the deltas.
+[378.0s] Once a trigger is calculated, the previous messages are discarded,
+[382.0s] because the window allows for two days to wait for late data,
+[386.0s] the trigger will produce output if we have late messages within two days
+[391.0s] after the watermark.
+[393.0s] So even if we are not triggering at the watermark,
+[396.0s] the watermark is still important.
+[399.0s] You may have heard, by the way, that the Python SDK of Apache Bin
+[403.0s] doesn't support setting a value for allowed lateness.
+[406.0s] That was the case some time ago,
+[408.0s] but now allowed lateness is fully supported in Python,
+[411.0s] in Dataflow, and other runners.
+[415.4s] These are the same examples, but in Java.
+[419.4s] Here you need to specify the type of the peak collection.
+[422.4s] We are assuming it's a string, but it could be actually any other type,
+[425.4s] even a custom class.
+[427.4s] The API is different than in the case of Python,
+[430.4s] more adapted to the customs of Java,
+[433.4s] but the concepts are exactly the same as those shown in the previous slide.
+[437.4s] You have learned how to process data in streaming with Apache Bin.
+[441.4s] Streaming is not only about the continuity of data.
+[444.4s] It has other important features as well.
+[447.4s] The most prominent, lack of order when receiving data.
+[450.4s] Windows can help with that.
+[452.4s] Windows, by event time, lets you recover the natural order of the data.
+[456.4s] But you can also use processing time, which is more like micro-batching.
+[460.4s] To emit results in a window,
+[462.4s] watermarks are important to know if our data is complete
+[466.4s] or whether we should still wait for more data.
+[469.4s] If data arrives after the watermark, that data will be considered late.
+[474.4s] That's not a big deal.
+[476.4s] With triggers, we can decide how to deal with late data.
+[480.4s] Remember that custom triggers let you decide when to emit results,
+[484.4s] early when the data is complete and so on.
+[486.4s] And a window may have several triggers.

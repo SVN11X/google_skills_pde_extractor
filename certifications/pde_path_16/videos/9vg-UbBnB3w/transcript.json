@@ -1,0 +1,433 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "In this video, we will look at disaster recovery methods with data flow.",
+      "start": 0.24,
+      "duration": 4.72
+    },
+    {
+      "text": "These methods only apply to streaming pipelines.",
+      "start": 4.96,
+      "duration": 3.3199999999999994
+    },
+    {
+      "text": "Data is your most prized asset, which is why it is essential to have a disaster recovery",
+      "start": 8.28,
+      "duration": 4.720000000000001
+    },
+    {
+      "text": "strategy in place for your production systems.",
+      "start": 13.0,
+      "duration": 3.5199999999999996
+    },
+    {
+      "text": "One way is to take snapshots of your data source.",
+      "start": 16.52,
+      "duration": 2.900000000000002
+    },
+    {
+      "text": "This capability is supported in many popular relations on the other bases in data warehouses,",
+      "start": 19.42,
+      "duration": 4.659999999999997
+    },
+    {
+      "text": "but what if you are using a messaging application?",
+      "start": 24.08,
+      "duration": 2.6000000000000014
+    },
+    {
+      "text": "PAPSAP offers this capability.",
+      "start": 26.68,
+      "duration": 3.0
+    },
+    {
+      "text": "You can implement a disaster recovery strategies with two features.",
+      "start": 29.68,
+      "duration": 3.799999999999997
+    },
+    {
+      "text": "PAPSAP snapshots, which allows you to capture the message acknowledgement state of a subscription,",
+      "start": 33.48,
+      "duration": 5.400000000000006
+    },
+    {
+      "text": "and PAPSAPsick, which allows you to alter the acknowledgement state of messages in bulk.",
+      "start": 38.88,
+      "duration": 5.919999999999995
+    },
+    {
+      "text": "If you are using this strategy, you will have to reprocess messages in the event of a pipeline failure.",
+      "start": 44.8,
+      "duration": 5.920000000000002
+    },
+    {
+      "text": "This means you will have to consider how to reconcile this in your data sync",
+      "start": 50.72,
+      "duration": 4.200000000000003
+    },
+    {
+      "text": "and duplicate some records that have been written twice.",
+      "start": 54.92,
+      "duration": 3.9200000000000017
+    },
+    {
+      "text": "Let's go over what we need to do to use PAPSAP snapshots to support our disaster recovery requirements.",
+      "start": 58.84,
+      "duration": 6.3999999999999915
+    },
+    {
+      "text": "First, you should take snapshots of the PAPSAP subscription.",
+      "start": 65.24,
+      "duration": 3.680000000000007
+    },
+    {
+      "text": "To do this, you can use the common line interface CLI in short, or the cloud console.",
+      "start": 68.92,
+      "duration": 5.920000000000002
+    },
+    {
+      "text": "After your PAPSAP snapshot has been created, you can stop and drain your dataflow pipeline.",
+      "start": 74.84,
+      "duration": 5.920000000000002
+    },
+    {
+      "text": "You can do this using the common line interface or in the job details page of the dataflow you are.",
+      "start": 80.76,
+      "duration": 5.959999999999994
+    },
+    {
+      "text": "Once your pipeline has stopped processing messages,",
+      "start": 86.76,
+      "duration": 2.4399999999999977
+    },
+    {
+      "text": "you can use PAPSAPsick functionality to revert the acknowledgement of messages in your subscription.",
+      "start": 89.2,
+      "duration": 6.11999999999999
+    },
+    {
+      "text": "Again, you can achieve this using the common line tool.",
+      "start": 95.32,
+      "duration": 3.480000000000004
+    },
+    {
+      "text": "Finally, you are ready to resubmit your pipeline.",
+      "start": 98.8,
+      "duration": 3.0799999999999983
+    },
+    {
+      "text": "You can launch your pipeline using any of the ways that you use to deploy your dataflow job,",
+      "start": 101.88,
+      "duration": 5.200000000000003
+    },
+    {
+      "text": "either directly from the development environment or by using the common line tool to launch a template.",
+      "start": 107.08,
+      "duration": 5.719999999999999
+    },
+    {
+      "text": "The example on the slide shows a simple command for a template that job that has been launched with the common line interface.",
+      "start": 112.8,
+      "duration": 6.920000000000002
+    },
+    {
+      "text": "An important caveat to consider is that PAPSAP messages have a maximum data retention of 7 days.",
+      "start": 119.72,
+      "duration": 6.560000000000002
+    },
+    {
+      "text": "This means that after 7 days, a PAPSAP snapshot no longer has any use for your string processing.",
+      "start": 126.28,
+      "duration": 5.960000000000008
+    },
+    {
+      "text": "If you choose to use PAPSAP snapshots for your disaster recovery,",
+      "start": 132.24,
+      "duration": 3.5600000000000023
+    },
+    {
+      "text": "we recommend that you take snapshots weekly, at a minimum,",
+      "start": 135.8,
+      "duration": 3.280000000000001
+    },
+    {
+      "text": "to ensure that you do not lose any data in the event of a pipeline failure.",
+      "start": 139.08,
+      "duration": 5.159999999999997
+    },
+    {
+      "text": "Using PAPSAP snapshots in conjunction with SICK is a good starting point.",
+      "start": 144.24,
+      "duration": 4.679999999999978
+    },
+    {
+      "text": "But when you are using PAPSAP and dataflow for your streaming analytics, there are important things to consider.",
+      "start": 148.92,
+      "duration": 6.760000000000019
+    },
+    {
+      "text": "When you use PAPSAP SICK to restart your data pipeline from a PAPSAP snapshot,",
+      "start": 155.68,
+      "duration": 4.8799999999999955
+    },
+    {
+      "text": "messages will be reprocessed.",
+      "start": 160.56,
+      "duration": 2.5200000000000102
+    },
+    {
+      "text": "This creates a few challenges.",
+      "start": 163.08,
+      "duration": 2.079999999999984
+    },
+    {
+      "text": "First, you might observe duplicate records in your sync.",
+      "start": 165.16,
+      "duration": 3.4799999999999898
+    },
+    {
+      "text": "The amount of duplication depends on how many messages were processed between the time of when the snapshots was taken",
+      "start": 168.64,
+      "duration": 6.0400000000000205
+    },
+    {
+      "text": "and the time the project line was terminated.",
+      "start": 174.68,
+      "duration": 3.280000000000001
+    },
+    {
+      "text": "In addition to that, data that has been read by your pipeline but yet to be processed and written to sync",
+      "start": 177.96,
+      "duration": 5.560000000000002
+    },
+    {
+      "text": "will need to be processed over again.",
+      "start": 183.52,
+      "duration": 2.5999999999999943
+    },
+    {
+      "text": "Remember that dataflow acknowledges a message from PAPSAP when it has read the message,",
+      "start": 186.12,
+      "duration": 5.159999999999997
+    },
+    {
+      "text": "not when the record has been written to the sync.",
+      "start": 191.28,
+      "duration": 3.1599999999999966
+    },
+    {
+      "text": "This presents a challenge for pipelines with complex transformation logic.",
+      "start": 194.44,
+      "duration": 4.599999999999994
+    },
+    {
+      "text": "For example, if your pipeline is processing millions of messages per second and goes through multiple processing steps,",
+      "start": 199.04,
+      "duration": 7.240000000000009
+    },
+    {
+      "text": "having to reprocess the data represents a significant amount of loss compute.",
+      "start": 206.28,
+      "duration": 5.8799999999999955
+    },
+    {
+      "text": "Lastly, if your pipeline has implemented exactly one's processing,",
+      "start": 212.16,
+      "duration": 4.200000000000017
+    },
+    {
+      "text": "windowing logic will be interrupted when you drain and restart your pipeline.",
+      "start": 216.36,
+      "duration": 4.47999999999999
+    },
+    {
+      "text": "Since you have to lose the buffered state when you drain your pipeline,",
+      "start": 220.88,
+      "duration": 3.319999999999993
+    },
+    {
+      "text": "you must conduct a tedious reconciliation exercise if exactly one's processing is a requirement for your reduced case.",
+      "start": 224.2,
+      "duration": 7.719999999999999
+    },
+    {
+      "text": "Luckily, dataflow also has snapshot capabilities.",
+      "start": 231.92,
+      "duration": 3.719999999999999
+    },
+    {
+      "text": "If you recall, we introduced dataflow snapshots as a useful tool for testing and rolling back updates to streaming pipelines in our testing NCICD module.",
+      "start": 235.64,
+      "duration": 8.640000000000015
+    },
+    {
+      "text": "Dataflow snapshots can also be used over disaster recovery scenarios.",
+      "start": 244.28,
+      "duration": 4.319999999999993
+    },
+    {
+      "text": "Since dataflow snapshots save streaming pipeline state, we can restart the pipeline without reprocessing in-flight data.",
+      "start": 248.6,
+      "duration": 6.280000000000001
+    },
+    {
+      "text": "This saves you money whenever you have to restart your pipeline.",
+      "start": 254.88,
+      "duration": 3.840000000000032
+    },
+    {
+      "text": "Moreover, you can restore your pipeline much faster than using the PAPSAP snapshots in NCICD strategy.",
+      "start": 258.72,
+      "duration": 6.319999999999993
+    },
+    {
+      "text": "This ensures that you have minimal downtime.",
+      "start": 265.04,
+      "duration": 3.6399999999999864
+    },
+    {
+      "text": "Dataflow snapshots can be created with a corresponding PAPSAP source snapshot.",
+      "start": 268.68,
+      "duration": 4.639999999999986
+    },
+    {
+      "text": "This helps you coordinate the snapshot of your pipeline with your source.",
+      "start": 273.32,
+      "duration": 4.360000000000014
+    },
+    {
+      "text": "In other words, you can pick up your processing where you left off when you restart the pipeline.",
+      "start": 277.68,
+      "duration": 5.199999999999989
+    },
+    {
+      "text": "This saves you the hassle of having to manage PAPSAP snapshots.",
+      "start": 282.88,
+      "duration": 4.360000000000014
+    },
+    {
+      "text": "Let's take a look at how we can use dataflow snapshots for disaster recovery scenarios.",
+      "start": 287.24,
+      "duration": 4.71999999999997
+    },
+    {
+      "text": "Our first step involves creating the snapshot of the dataflow pipeline.",
+      "start": 291.96,
+      "duration": 4.0
+    },
+    {
+      "text": "We can do this directly in the UI with the create snapshot button in the menu bar.",
+      "start": 295.96,
+      "duration": 4.680000000000007
+    },
+    {
+      "text": "You will be prompted to create a snapshot with or without sources.",
+      "start": 300.64,
+      "duration": 4.0
+    },
+    {
+      "text": "If your pipeline is using PAPSAP, we recommend that you select the with sources option.",
+      "start": 304.64,
+      "duration": 4.680000000000007
+    },
+    {
+      "text": "You can also create a snapshot using the command line interface.",
+      "start": 309.32,
+      "duration": 4.480000000000018
+    },
+    {
+      "text": "Next, we need to stop and drain your dataflow pipeline.",
+      "start": 313.8,
+      "duration": 3.240000000000009
+    },
+    {
+      "text": "This is also possible in both the UI and using the command line interface.",
+      "start": 317.04,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "Lastly, we create a new job from the snapshot.",
+      "start": 322.08,
+      "duration": 3.319999999999993
+    },
+    {
+      "text": "This is accomplished by passing in the snapshot ID into a parameter when you deploy your job from your deployment environment.",
+      "start": 325.4,
+      "duration": 8.160000000000025
+    },
+    {
+      "text": "Since dataflow snapshots, like its PAPSAP counterpart as a maximum retention of seven days,",
+      "start": 333.56,
+      "duration": 5.439999999999998
+    },
+    {
+      "text": "we recommend scheduling a coordinated dataflow and PAPSAP snapshot at least once a week.",
+      "start": 339.0,
+      "duration": 6.1200000000000045
+    },
+    {
+      "text": "This means that if your pipeline goes down, you have a point in time in the past seven days",
+      "start": 345.12,
+      "duration": 5.079999999999984
+    },
+    {
+      "text": "from which you can restart processing, ensuring you can almost always avoid any data loss scenario.",
+      "start": 350.2,
+      "duration": 6.600000000000023
+    },
+    {
+      "text": "You can use Cloud Composer or Cloud Scheduler to schedule this weekly snapshot.",
+      "start": 356.8,
+      "duration": 4.9599999999999795
+    },
+    {
+      "text": "Snapshots are located in the region of their origin job.",
+      "start": 361.8,
+      "duration": 3.5600000000000023
+    },
+    {
+      "text": "When you create a job from a snapshot, you must launch the job in the same region.",
+      "start": 365.36,
+      "duration": 4.360000000000014
+    },
+    {
+      "text": "This is useful for zonal outages.",
+      "start": 369.72,
+      "duration": 2.319999999999993
+    },
+    {
+      "text": "If a zone goes down, you can relaunch the job from a snapshot in a different zone in the same region.",
+      "start": 372.04,
+      "duration": 5.479999999999961
+    },
+    {
+      "text": "This protects your workloads against zonal outages.",
+      "start": 377.52,
+      "duration": 3.759999999999991
+    },
+    {
+      "text": "However, dataflow snapshots cannot help you migrate in a different region in the event of a regional outage.",
+      "start": 381.28,
+      "duration": 7.160000000000025
+    },
+    {
+      "text": "The best action to take in that event is to wait for the region to come back online",
+      "start": 388.44,
+      "duration": 4.240000000000009
+    },
+    {
+      "text": "or to relaunch the job in a new region without a snapshot.",
+      "start": 392.68,
+      "duration": 3.599999999999966
+    },
+    {
+      "text": "If you've taken a snapshot, though, you can ensure that your data is not lost.",
+      "start": 396.28,
+      "duration": 3.840000000000032
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

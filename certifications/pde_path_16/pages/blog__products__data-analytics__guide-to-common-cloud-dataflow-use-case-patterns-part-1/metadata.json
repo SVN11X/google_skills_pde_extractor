@@ -1,0 +1,301 @@
+{
+  "url": "https://cloud.google.com/blog/products/data-analytics/guide-to-common-cloud-dataflow-use-case-patterns-part-1",
+  "title": "Guide to common Cloud Dataflow use-case patterns, Part 1",
+  "description": "In this series, we'll describe the most common Dataflow use-case patterns, including description, example, solution and pseudocode.",
+  "extracted_at": "2026-11-04T13:04:08+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/data-analytics/guide-to-common-cloud-dataflow-use-case-patterns-part-2",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/templates/overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/templates/executing-templates",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/gcp",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/data-analytics",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/what-google-cloud-announced-in-ai-this-month",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/topics/customers/how-midsize-latam-companies-build-with-ai",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/what-google-cloud-announced-in-ai-this-month-2025",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/blog/products/data-analytics/guide-to-common-cloud-dataflow-use-case-patterns-part-1",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://x.com/intent/tweet?text=Guide%20to%20common%20Cloud%20Dataflow%20use-case%20patterns,%20Part%201%20@googlecloud&url=https://cloud.google.com/blog/products/data-analytics/guide-to-common-cloud-dataflow-use-case-patterns-part-1",
+      "kind": "link",
+      "label": "",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.linkedin.com/shareArticle?mini=true&url=https://cloud.google.com/blog/products/data-analytics/guide-to-common-cloud-dataflow-use-case-patterns-part-1&title=Guide%20to%20common%20Cloud%20Dataflow%20use-case%20patterns,%20Part%201",
+      "kind": "link",
+      "label": "",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.facebook.com/sharer/sharer.php?caption=Guide%20to%20common%20Cloud%20Dataflow%20use-case%20patterns,%20Part%201&u=https://cloud.google.com/blog/products/data-analytics/guide-to-common-cloud-dataflow-use-case-patterns-part-1",
+      "kind": "link",
+      "label": "",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/data-analytics/guide-to-common-cloud-dataflow-use-case-patterns-part-2",
+      "kind": "link",
+      "label": "Google Cloud Guide to common Cloud Dataflow use-case patterns, Part 2 Part 2 in our series that documents the most common patterns we've seen across production Cloud Dataflow deployments. By Reza Rokn",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/",
+      "kind": "link",
+      "label": "Google Cloud Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/dataflow-patterns-2sknp.max-1400x1400.PNG",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/dataflow-patterns-2sknp.max-1400x1400.PNG",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/dataflow-patterns-5ml7r.max-700x700.PNG",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/dataflow-patterns-5ml7r.max-700x700.PNG",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/dataflow-patterns-1rc2h.max-1000x1000.PNG",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/dataflow-patterns-1rc2h.max-1000x1000.PNG",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/dataflow-patterns-6ssey.max-1400x1400.PNG",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/dataflow-patterns-6ssey.max-1400x1400.PNG",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/templates/overview",
+      "kind": "link",
+      "label": "create a Cloud Dataflow template",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/templates/executing-templates",
+      "kind": "link",
+      "label": "trigger the pipeline from a REST endpoint",
+      "tag": "a"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/dataflow-patterns-31acu.max-1600x1600.PNG",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/dataflow-patterns-31acu.max-1600x1600.PNG",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/15_-_Google_Cloud_2fKuG6b.max-900x900.jpg",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/15_-_Google_Cloud_2fKuG6b.max-900x900.jpg",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/gcp",
+      "kind": "link",
+      "label": "Google Cloud",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/data-analytics",
+      "kind": "link",
+      "label": "Data Analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/what-google-cloud-announced-in-ai-this-month",
+      "kind": "link",
+      "label": "AI & Machine Learning What Google Cloud announced in AI this month By Andrea Morange • 33-minute read",
+      "tag": "a"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Whats_new_AI.max-700x700.jpg",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Whats_new_AI.max-700x700.jpg",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud",
+      "kind": "link",
+      "label": "Inside Google Cloud What’s new with Google Cloud By Google Cloud Content & Editorial  • 46-minute read",
+      "tag": "a"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/whats_new_with_google_cloud.max-700x700.jpg",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/whats_new_with_google_cloud.max-700x700.jpg",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/blog/topics/customers/how-midsize-latam-companies-build-with-ai",
+      "kind": "link",
+      "label": "Customers How growing Latin American midsize businesses are building in the AI era By Andre Alves • 8-minute read",
+      "tag": "a"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/latam-midsize-biz-hero.max-700x700.png",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/latam-midsize-biz-hero.max-700x700.png",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/what-google-cloud-announced-in-ai-this-month-2025",
+      "kind": "link",
+      "label": "AI & Machine Learning What Google Cloud announced in AI this month - 2025 By Andrea Morange • 43-minute read",
+      "tag": "a"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/monthly_ai_news.max-700x700.png",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/monthly_ai_news.max-700x700.png",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/data-analytics/guide-to-common-cloud-dataflow-use-case-patterns-part-1",
+      "kind": "structured-link",
+      "label": "",
+      "tag": "json"
+    },
+    {
+      "url": "https://www.gstatic.com/cgc/google-cloud-logo.svg",
+      "kind": "structured-link",
+      "label": "",
+      "tag": "json"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/dataflow-patterns-2sknp.max-1400x1400.PNG",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/dataflow-patterns-2sknp.max-1400x1400.PNG",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/dataflow-patterns-5ml7r.max-700x700.PNG",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/dataflow-patterns-5ml7r.max-700x700.PNG",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/dataflow-patterns-1rc2h.max-1000x1000.PNG",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/dataflow-patterns-1rc2h.max-1000x1000.PNG",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/dataflow-patterns-6ssey.max-1400x1400.PNG",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/dataflow-patterns-6ssey.max-1400x1400.PNG",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/dataflow-patterns-31acu.max-1600x1600.PNG",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/dataflow-patterns-31acu.max-1600x1600.PNG",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/15_-_Google_Cloud_2fKuG6b.max-900x900.jpg",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/15_-_Google_Cloud_2fKuG6b.max-900x900.jpg",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Whats_new_AI.max-700x700.jpg",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Whats_new_AI.max-700x700.jpg",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/whats_new_with_google_cloud.max-700x700.jpg",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/whats_new_with_google_cloud.max-700x700.jpg",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/latam-midsize-biz-hero.max-700x700.png",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/latam-midsize-biz-hero.max-700x700.png",
+      "tag": "img"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/monthly_ai_news.max-700x700.png",
+      "kind": "image",
+      "label": "https://storage.googleapis.com/gweb-cloudblog-publish/images/monthly_ai_news.max-700x700.png",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 11690
+}

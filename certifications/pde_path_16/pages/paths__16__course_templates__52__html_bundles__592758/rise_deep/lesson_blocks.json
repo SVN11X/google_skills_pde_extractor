@@ -1,0 +1,469 @@
+{
+  "source_url": "https://www.skills.google/paths/16/course_templates/52/html_bundles/592758",
+  "rise_lesson_id": "Mhq1Nsi8sHDntRmeGOWbjSG5F3LXVqUb",
+  "rise_lesson_route": "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/index.html#/lessons/Mhq1Nsi8sHDntRmeGOWbjSG5F3LXVqUb",
+  "lesson_title": "Bigtable: The solution for operational data",
+  "block_count_initial": 34,
+  "blocks_visited": 34,
+  "controls_detected": 37,
+  "controls_safe": 6,
+  "controls_activated": 12,
+  "new_text_states": 9,
+  "screenshots_saved": 9,
+  "visible_image_references": 14,
+  "images_saved": 6,
+  "images_failed": 8,
+  "images_limit_reached": false,
+  "blocks": [
+    {
+      "block_id": "cmerqmplj002x07ba29wgetqr",
+      "visible_initial_text_characters": 897,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfobuw9g013f07l63xwj3r9c",
+      "visible_initial_text_characters": 127,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/T-STREAM-I_M3_Pipeline%20architectures%20v3.0.1.svg"
+      ]
+    },
+    {
+      "block_id": "cmfekn6qa01kv07nchhd39yog",
+      "visible_initial_text_characters": 587,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfekn6qa01kw07nchg4cfj6n",
+      "visible_initial_text_characters": 126,
+      "quiz_like_block": false,
+      "controls_detected": 5,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/Bigtable_%20Two%20destinations%20for%20data%20(1).jpg"
+      ]
+    },
+    {
+      "block_id": "cmfeklc2i003u07drducud9jj",
+      "visible_initial_text_characters": 173,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf8zdrvd00iy07hkfx3v9qn7",
+      "visible_initial_text_characters": 2389,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfecdrqu001l07eo5frecbjw",
+      "visible_initial_text_characters": 25,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf9zdjyh008g07btfezf5zrr",
+      "visible_initial_text_characters": 734,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/T-STREAM-I_M3_Pipeline%20architectures%20v3.0.1%20(1)-1.svg"
+      ]
+    },
+    {
+      "block_id": "cmfd2xwzh007s07ah0gzv1cl3",
+      "visible_initial_text_characters": 414,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfex419000c507a5h7o841z5",
+      "visible_initial_text_characters": 103,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmeuermke02mj07g2f4kvf5s1",
+      "visible_initial_text_characters": 109,
+      "quiz_like_block": false,
+      "controls_detected": 5,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/T-STREAM-I_M3_Video%2014_Bigtable_%20Schema%20design%20v1.0.3.png"
+      ]
+    },
+    {
+      "block_id": "cmfewxcvu00c107a54use9htt",
+      "visible_initial_text_characters": 425,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfewsptn036407ncfr7tctr9",
+      "visible_initial_text_characters": 553,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/T-STREAM-I_M3_Bigtable_%20stand%20alone%20rise%20images.svg"
+      ]
+    },
+    {
+      "block_id": "cmfvgzkwm003p08i459d5cgud",
+      "visible_initial_text_characters": 126,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfexp00d00cb07abewdf4iw6",
+      "visible_initial_text_characters": 41,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfexqc1400an07mz5eo2afy2",
+      "visible_initial_text_characters": 502,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfexqc1500ao07mzfu5q9eg2",
+      "visible_initial_text_characters": 75,
+      "quiz_like_block": false,
+      "controls_detected": 5,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/Bigtable_%20demo%20moving%20data%20btwn%20BQ%20and%20BT%20(1).jpg"
+      ]
+    },
+    {
+      "block_id": "cmfaazp96000o07dbcbdqho0o",
+      "visible_initial_text_characters": 173,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfa1nryn01zv07hkdt1f9zar",
+      "visible_initial_text_characters": 49,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfa1nryn01zw07hk2whhdrdm",
+      "visible_initial_text_characters": 442,
+      "quiz_like_block": false,
+      "controls_detected": 4,
+      "controls_safe": 4,
+      "controls_activated": 10,
+      "unique_states": 8,
+      "states": [
+        {
+          "control": "IOT AND TIME-SERIES DATA",
+          "visible_text_characters": 634,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592758/rise_deep/screenshots/cmfa1nryn01zw07hk2whhdrdm_002.png"
+        },
+        {
+          "control": "REAL-TIME APPLICATION SERVING",
+          "visible_text_characters": 442,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592758/rise_deep/screenshots/cmfa1nryn01zw07hk2whhdrdm_003.png"
+        },
+        {
+          "control": "MACHINE LEARNING",
+          "visible_text_characters": 617,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592758/rise_deep/screenshots/cmfa1nryn01zw07hk2whhdrdm_004.png"
+        },
+        {
+          "control": "REAL-TIME APPLICATION SERVING",
+          "visible_text_characters": 442,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592758/rise_deep/screenshots/cmfa1nryn01zw07hk2whhdrdm_005.png"
+        },
+        {
+          "control": "ADTECH AND RETAIL",
+          "visible_text_characters": 562,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592758/rise_deep/screenshots/cmfa1nryn01zw07hk2whhdrdm_006.png"
+        },
+        {
+          "control": "IOT AND TIME-SERIES DATA",
+          "visible_text_characters": 634,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592758/rise_deep/screenshots/cmfa1nryn01zw07hk2whhdrdm_007.png"
+        },
+        {
+          "control": "MACHINE LEARNING",
+          "visible_text_characters": 617,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592758/rise_deep/screenshots/cmfa1nryn01zw07hk2whhdrdm_008.png"
+        }
+      ],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/T-STREAM-I_M3_Pipeline%20architectures%20v3.0.1%20(2)-1.svg",
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/Time%20series%20&%20IoT.svg",
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/Machine%20learning%20infrastructure.svg",
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/AdTech_and_MarTech.svg"
+      ]
+    },
+    {
+      "block_id": "cmfadn7he00cl07a73uze8lnt",
+      "visible_initial_text_characters": 619,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfd2n1i603of07ipgr4t9dcq",
+      "visible_initial_text_characters": 285,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfd2n1i603og07ip0uu9amg6",
+      "visible_initial_text_characters": 214,
+      "quiz_like_block": false,
+      "controls_detected": 5,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/T-STREAM-I_M3_Video%2016_Bigtable_%20Dataflow%20templates%20v3.0.1.png"
+      ]
+    },
+    {
+      "block_id": "cmfr1h1h8000707cwhly71lh8",
+      "visible_initial_text_characters": 288,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfr0wjdl00da347hh94w1ujz",
+      "visible_initial_text_characters": 106,
+      "quiz_like_block": false,
+      "controls_detected": 5,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/T-STREAM-I_M3_Video%2017_Bigtable%20cloud%20monitoring%20and%20performance%20v3.0.1.png"
+      ]
+    },
+    {
+      "block_id": "cmfq4t03o004207f6biwo3xg8",
+      "visible_initial_text_characters": 254,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfq55oxd000906db2x9obuck",
+      "visible_initial_text_characters": 399,
+      "quiz_like_block": false,
+      "controls_detected": 8,
+      "controls_safe": 2,
+      "controls_activated": 2,
+      "unique_states": 3,
+      "states": [
+        {
+          "control": "control 0",
+          "visible_text_characters": 399,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592758/rise_deep/screenshots/cmfq55oxd000906db2x9obuck_002.png"
+        },
+        {
+          "control": "control 1",
+          "visible_text_characters": 399,
+          "screenshot": "pages/paths__16__course_templates__52__html_bundles__592758/rise_deep/screenshots/cmfq55oxd000906db2x9obuck_003.png"
+        }
+      ],
+      "images": []
+    },
+    {
+      "block_id": "cmfq5z01c004807fm3w865vwm",
+      "visible_initial_text_characters": 338,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfr386lu001g07ekb7bc3g6r",
+      "visible_initial_text_characters": 567,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/T-STREAM-I_M3_Bigtable%20Data%20Boost.svg"
+      ]
+    },
+    {
+      "block_id": "cmfvgkpln002t06ing34258jq",
+      "visible_initial_text_characters": 13,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfvgpzg903xk347h99sbem9r",
+      "visible_initial_text_characters": 1257,
+      "quiz_like_block": true,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [],
+      "note": "No se pulsa ningún control de evaluación."
+    },
+    {
+      "block_id": "cmfx0p2vi001m07bf5a5v7nk2",
+      "visible_initial_text_characters": 393,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmf35gfjn003907eph5dp2zx3",
+      "visible_initial_text_characters": 373,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": []
+    },
+    {
+      "block_id": "cmfvmy3e4006807h226u08b32",
+      "visible_initial_text_characters": 0,
+      "quiz_like_block": false,
+      "controls_detected": 0,
+      "controls_safe": 0,
+      "controls_activated": 0,
+      "unique_states": 1,
+      "states": [],
+      "images": [
+        "https://storage.googleapis.com/cloud-training/cls-html5-courses/T-STREAM-I/3.0/T-STREAM-I/content/assets/Divider_3d_shapes.png"
+      ]
+    }
+  ],
+  "limitations": [],
+  "verified_full_coverage": false,
+  "note": "Verificación de ruta Rise y observaciones visibles, no garantía de cobertura exhaustiva."
+}

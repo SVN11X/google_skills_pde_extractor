@@ -1,0 +1,378 @@
+{
+  "language": "en",
+  "language_probability": 0.9998019337654114,
+  "segments": [
+    {
+      "text": "Next, we look at the Google Cloud CLI.",
+      "start": 0.0,
+      "duration": 4.6,
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "The Google Cloud Command Line Interface, or GCloud CLI,",
+      "start": 4.6,
+      "duration": 4.0,
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "provides tools to manage Google Cloud services",
+      "start": 8.6,
+      "duration": 3.0,
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "from the command line or in automated scripts.",
+      "start": 11.6,
+      "duration": 3.0,
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "These tools provide the functionality of the cloud APIs",
+      "start": 14.6,
+      "duration": 3.0,
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "in an easy-to-use command line interface.",
+      "start": 17.6,
+      "duration": 3.0,
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "They automate the process of sending credentials in the cloud API calls",
+      "start": 20.6,
+      "duration": 4.0,
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "and combine multiple cloud API calls when required",
+      "start": 24.6,
+      "duration": 3.0,
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "to complete a single common task.",
+      "start": 27.6,
+      "duration": 2.0,
+      "avg_logprob": -0.091,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "You can use the G Cloud CLI to perform most tasks allowed by the cloud APIs.",
+      "start": 29.6,
+      "duration": 4.6,
+      "avg_logprob": -0.1681,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "For example, you can manage virtual machines",
+      "start": 34.9,
+      "duration": 2.64,
+      "avg_logprob": -0.1681,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "or deploy applications to run on Google Cloud.",
+      "start": 37.54,
+      "duration": 2.46,
+      "avg_logprob": -0.1681,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "The G Cloud CLI includes many command line tools.",
+      "start": 40.56,
+      "duration": 2.64,
+      "avg_logprob": -0.1681,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "For example, G Cloud interacts with Google Cloud services",
+      "start": 43.7,
+      "duration": 3.86,
+      "avg_logprob": -0.1681,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "and BQ runs queries and manages data in BigQuery.",
+      "start": 48.34,
+      "duration": 3.42,
+      "avg_logprob": -0.1681,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "Other command line tools can be used to manage Kubernetes,",
+      "start": 52.3,
+      "duration": 2.64,
+      "avg_logprob": -0.1681,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "emulate Google Cloud services like Firestore or PubSub,",
+      "start": 55.14,
+      "duration": 2.86,
+      "avg_logprob": -0.1681,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "cloud, or create infrastructure by using Terraform.",
+      "start": 58.0,
+      "duration": 4.64,
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "The Gcloud CLI tool lets you perform most common tasks on Google Cloud, including creating",
+      "start": 62.64,
+      "duration": 5.32,
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "and managing resources for many services.",
+      "start": 67.96,
+      "duration": 3.48,
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "This example command, gcloud compute instances list, shows the Compute Engine virtual machine",
+      "start": 71.44,
+      "duration": 5.8,
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "instances for your project.",
+      "start": 77.24,
+      "duration": 3.44,
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "The Gcloud CLI tool also lets you manage the Google Cloud CLI tools.",
+      "start": 80.68,
+      "duration": 4.78,
+      "avg_logprob": -0.136,
+      "no_speech_prob": 0.0044
+    },
+    {
+      "text": "The command gcloud components list describes each of the CLI components.",
+      "start": 85.46,
+      "duration": 5.12,
+      "avg_logprob": -0.1117,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "Each component is listed as not installed, update available, or installed at the latest",
+      "start": 90.58,
+      "duration": 5.7,
+      "avg_logprob": -0.1117,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "version.",
+      "start": 96.28,
+      "duration": 1.0,
+      "avg_logprob": -0.1117,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "To install a component at the current CLI version, use the gcloud components install",
+      "start": 97.28,
+      "duration": 5.18,
+      "avg_logprob": -0.1117,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "command.",
+      "start": 102.46,
+      "duration": 1.0,
+      "avg_logprob": -0.1117,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "For example, to install the Kubernetes Cluster Manager kubectl, you'd run the command gcloud",
+      "start": 103.46,
+      "duration": 6.0,
+      "avg_logprob": -0.1117,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "components install kubectl.",
+      "start": 109.46,
+      "duration": 1.96,
+      "avg_logprob": -0.1117,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "You can update your version of the Google Cloud CLI",
+      "start": 111.42,
+      "duration": 2.4,
+      "avg_logprob": -0.1412,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "with the command gcloud components update.",
+      "start": 113.82,
+      "duration": 3.48,
+      "avg_logprob": -0.1412,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "Next, we discuss the G Cloud and BQ CLI tools.",
+      "start": 117.3,
+      "duration": 5.56,
+      "avg_logprob": -0.1412,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "Cloud Storage provides reliable, secure, and highly",
+      "start": 122.86,
+      "duration": 3.42,
+      "avg_logprob": -0.1412,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "performant object storage.",
+      "start": 126.28,
+      "duration": 2.3,
+      "avg_logprob": -0.1412,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "G Cloud Storage can be used to create and manage buckets",
+      "start": 128.58,
+      "duration": 3.6,
+      "avg_logprob": -0.1412,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "and objects.",
+      "start": 132.18,
+      "duration": 2.64,
+      "avg_logprob": -0.1412,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "G Cloud Storage buckets creates, lists, deletes,",
+      "start": 134.82,
+      "duration": 4.26,
+      "avg_logprob": -0.1412,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "and manages access control lists for buckets.",
+      "start": 139.08,
+      "duration": 3.24,
+      "avg_logprob": -0.1228,
+      "no_speech_prob": 0.0079
+    },
+    {
+      "text": "gcloud-storage-objects manages objects and their access",
+      "start": 142.32,
+      "duration": 3.76,
+      "avg_logprob": -0.1228,
+      "no_speech_prob": 0.0079
+    },
+    {
+      "text": "control lists.",
+      "start": 146.08,
+      "duration": 1.52,
+      "avg_logprob": -0.1228,
+      "no_speech_prob": 0.0079
+    },
+    {
+      "text": "Other gcloud-storage commands can",
+      "start": 147.6,
+      "duration": 1.92,
+      "avg_logprob": -0.1228,
+      "no_speech_prob": 0.0079
+    },
+    {
+      "text": "be used to copy, move, list, and delete objects.",
+      "start": 149.52,
+      "duration": 4.56,
+      "avg_logprob": -0.1228,
+      "no_speech_prob": 0.0079
+    },
+    {
+      "text": "This gcloud-storage-cp command example",
+      "start": 154.08,
+      "duration": 2.58,
+      "avg_logprob": -0.1228,
+      "no_speech_prob": 0.0079
+    },
+    {
+      "text": "copies a file from your local machine",
+      "start": 156.66,
+      "duration": 2.38,
+      "avg_logprob": -0.1228,
+      "no_speech_prob": 0.0079
+    },
+    {
+      "text": "into a cloud storage bucket.",
+      "start": 159.04,
+      "duration": 2.92,
+      "avg_logprob": -0.1228,
+      "no_speech_prob": 0.0079
+    },
+    {
+      "text": "BQ is a command line tool for BigQuery.",
+      "start": 161.96,
+      "duration": 3.12,
+      "avg_logprob": -0.1228,
+      "no_speech_prob": 0.0079
+    },
+    {
+      "text": "Google Cloud serverless, highly scalable,",
+      "start": 165.08,
+      "duration": 2.68,
+      "avg_logprob": -0.1228,
+      "no_speech_prob": 0.0079
+    },
+    {
+      "text": "cost-effective data warehouse. BQ can be used to manage datasets, tables, and other BigQuery",
+      "start": 167.76,
+      "duration": 6.48,
+      "avg_logprob": -0.1185,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "entities, but its primary purpose is running queries. This example query searches for all",
+      "start": 174.24,
+      "duration": 5.2,
+      "avg_logprob": -0.1185,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "occurrences of a word in a sample public dataset that contains the complete word index of",
+      "start": 179.44,
+      "duration": 5.36,
+      "avg_logprob": -0.1185,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "of Shakespeare's works.",
+      "start": 184.8,
+      "duration": 1.24,
+      "avg_logprob": -0.3115,
+      "no_speech_prob": 0.0279
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

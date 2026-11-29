@@ -1,0 +1,553 @@
+{
+  "language": "en",
+  "language_probability": 0.9997274279594421,
+  "segments": [
+    {
+      "text": "In this module, we'll discuss how you can call Cloud Run functions with function triggers.",
+      "start": 0.77,
+      "duration": 6.16,
+      "avg_logprob": -0.1893,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "You will learn about the different types of function triggers and how to use them when",
+      "start": 6.93,
+      "duration": 4.16,
+      "avg_logprob": -0.1893,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "deploying your functions.",
+      "start": 11.09,
+      "duration": 1.92,
+      "avg_logprob": -0.1893,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "We will also discuss how to connect Cloud Run functions to virtual private cloud VPC",
+      "start": 13.01,
+      "duration": 4.76,
+      "avg_logprob": -0.1893,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "networks within your cloud infrastructure.",
+      "start": 17.77,
+      "duration": 2.72,
+      "avg_logprob": -0.1893,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "Finally, we will review connecting Cloud Run functions with workflows.",
+      "start": 20.49,
+      "duration": 4.88,
+      "avg_logprob": -0.1893,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "We'll first discuss cloud-run functions triggers, then how to connect cloud-run functions",
+      "start": 25.37,
+      "duration": 7.34,
+      "avg_logprob": -0.1827,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "with workflows, and how to connect cloud-run functions to resources in a VPC network.",
+      "start": 32.71,
+      "duration": 6.6,
+      "avg_logprob": -0.1827,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "You can then put this in practice by completing an optional lab to connect cloud-run functions",
+      "start": 39.31,
+      "duration": 5.34,
+      "avg_logprob": -0.1827,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "to resources in a VPC network.",
+      "start": 44.65,
+      "duration": 2.6,
+      "avg_logprob": -0.1827,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "Finally, we'll review the topics that were discussed in this module.",
+      "start": 47.25,
+      "duration": 5.0,
+      "avg_logprob": -0.1827,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "Let's get started with Cloud Run Functions triggers.",
+      "start": 52.25,
+      "duration": 4.2,
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.0049
+    },
+    {
+      "text": "You set up Cloud Run Functions to execute in response to various scenarios by specifying",
+      "start": 56.45,
+      "duration": 5.22,
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.0049
+    },
+    {
+      "text": "a trigger for your function.",
+      "start": 61.67,
+      "duration": 2.24,
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.0049
+    },
+    {
+      "text": "Triggers can be HTTPS requests or one of several supported cloud events.",
+      "start": 63.91,
+      "duration": 6.06,
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.0049
+    },
+    {
+      "text": "There are two categories of triggers.",
+      "start": 69.97,
+      "duration": 2.46,
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.0049
+    },
+    {
+      "text": "HTTP triggers, which react to HTTP requests and correspond to HTTP functions.",
+      "start": 72.43,
+      "duration": 7.6,
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.0049
+    },
+    {
+      "text": "And event triggers, which react to events within your Google Cloud project and correspond",
+      "start": 80.03,
+      "duration": 6.68,
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.0232
+    },
+    {
+      "text": "to event-driven functions.",
+      "start": 86.71,
+      "duration": 2.78,
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.0232
+    },
+    {
+      "text": "You specify triggers as part of function deployment.",
+      "start": 89.49,
+      "duration": 4.36,
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.0232
+    },
+    {
+      "text": "You can have the same event cause multiple functions to execute by deploying multiple",
+      "start": 93.85,
+      "duration": 5.94,
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.0232
+    },
+    {
+      "text": "functions with the same trigger source settings.",
+      "start": 99.79,
+      "duration": 3.62,
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.0232
+    },
+    {
+      "text": "But you cannot bind the same function to more than one trigger at a time.",
+      "start": 103.41,
+      "duration": 5.76,
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.0232
+    },
+    {
+      "text": "With event-driven Cloud Run functions, you can create EventARQ event triggers using filters.",
+      "start": 109.17,
+      "duration": 6.78,
+      "avg_logprob": -0.1358,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "Event filters can include the service name, method name, event type, and other information.",
+      "start": 115.95,
+      "duration": 6.86,
+      "avg_logprob": -0.1358,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "You can create triggers with the correct event filters in the Google Cloud Console or with",
+      "start": 122.81,
+      "duration": 5.38,
+      "avg_logprob": -0.1358,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "the G-Cloud CLI.",
+      "start": 128.19,
+      "duration": 2.62,
+      "avg_logprob": -0.1358,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "All event-driven Cloud Run functions use EventARQ for event delivery.",
+      "start": 130.81,
+      "duration": 5.12,
+      "avg_logprob": -0.1358,
+      "no_speech_prob": 0.0036
+    },
+    {
+      "text": "EventARQ supports more than 90 Google Cloud sources, including events from cloud audit",
+      "start": 135.93,
+      "duration": 5.46,
+      "avg_logprob": -0.1433,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "logs, external SaaS event sources, and custom sources by publishing to PubSub.",
+      "start": 141.39,
+      "duration": 6.26,
+      "avg_logprob": -0.1433,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "You can integrate Cloud Run functions with any other Google service that supports PubSub",
+      "start": 147.65,
+      "duration": 5.16,
+      "avg_logprob": -0.1433,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "as an event bus, for example, Cloud Logging and Cloud Scheduler.",
+      "start": 152.81,
+      "duration": 5.22,
+      "avg_logprob": -0.1433,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "This is possible because Cloud Run functions can be triggered by messages on a PubSub topic.",
+      "start": 158.03,
+      "duration": 5.84,
+      "avg_logprob": -0.1433,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "You can also use HTTP Cloud Run functions as task handlers with Cloud Tasks.",
+      "start": 163.87,
+      "duration": 5.72,
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "Using the Gmail Push Notification API, you can send Gmail events to a PubSub topic and",
+      "start": 169.59,
+      "duration": 5.82,
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "consume them with Cloud Run functions.",
+      "start": 175.41,
+      "duration": 3.06,
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "HTTP triggers enable a function to run in response to HTTPS requests.",
+      "start": 178.47,
+      "duration": 6.94,
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "When you specify an HTTP trigger for a function, the function is assigned a URL at which it",
+      "start": 185.41,
+      "duration": 5.26,
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "can receive requests.",
+      "start": 190.67,
+      "duration": 2.7,
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "Run functions are assigned an HTTPS endpoint at which they can be invoked.",
+      "start": 193.37,
+      "duration": 4.8,
+      "avg_logprob": -0.1488,
+      "no_speech_prob": 0.005
+    },
+    {
+      "text": "HTTP triggers support the get, post, put, delete, and options request methods.",
+      "start": 198.17,
+      "duration": 7.7,
+      "avg_logprob": -0.1488,
+      "no_speech_prob": 0.005
+    },
+    {
+      "text": "PubSub triggers enable functions to be called in response to PubSub messages.",
+      "start": 205.87,
+      "duration": 4.24,
+      "avg_logprob": -0.1488,
+      "no_speech_prob": 0.005
+    },
+    {
+      "text": "When you specify a PubSub trigger for a function, you also specify a PubSub topic.",
+      "start": 210.11,
+      "duration": 6.02,
+      "avg_logprob": -0.1488,
+      "no_speech_prob": 0.005
+    },
+    {
+      "text": "Your function will be called whenever a message is published to the specified",
+      "start": 216.13,
+      "duration": 4.48,
+      "avg_logprob": -0.1488,
+      "no_speech_prob": 0.005
+    },
+    {
+      "text": "topic. For a function to use a PubSub trigger, it must be implemented as an event-driven function.",
+      "start": 220.61,
+      "duration": 6.24,
+      "avg_logprob": -0.0796,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "If a Cloud event function is used, the PubSub event data is passed to the function in the",
+      "start": 227.89,
+      "duration": 5.12,
+      "avg_logprob": -0.0796,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "Cloud events format. If a background function is used, the PubSub event data is passed to the",
+      "start": 233.01,
+      "duration": 6.08,
+      "avg_logprob": -0.0796,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "function in the PubSub message format. In Cloud run functions, PubSub triggers are implemented",
+      "start": 239.09,
+      "duration": 6.72,
+      "avg_logprob": -0.0796,
+      "no_speech_prob": 0.0069
+    },
+    {
+      "text": "as a type of event arc trigger.",
+      "start": 245.81,
+      "duration": 2.0,
+      "avg_logprob": -0.1308,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "Cloud storage triggers enable functions to be called",
+      "start": 248.81,
+      "duration": 3.0,
+      "avg_logprob": -0.1308,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "in response to changes in cloud storage.",
+      "start": 251.81,
+      "duration": 2.0,
+      "avg_logprob": -0.1308,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "When you specify a cloud storage trigger for a function,",
+      "start": 254.81,
+      "duration": 3.0,
+      "avg_logprob": -0.1308,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "you choose an event type and provide a specific cloud storage bucket.",
+      "start": 257.81,
+      "duration": 4.0,
+      "avg_logprob": -0.1308,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "The function will be called whenever a change occurs",
+      "start": 262.81,
+      "duration": 3.0,
+      "avg_logprob": -0.1308,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "on an object or file within the specified bucket.",
+      "start": 265.81,
+      "duration": 4.0,
+      "avg_logprob": -0.1308,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "For a function to use a cloud storage trigger,",
+      "start": 270.81,
+      "duration": 2.0,
+      "avg_logprob": -0.1308,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "it must be implemented as an event-driven function. If a cloud event",
+      "start": 272.81,
+      "duration": 5.04,
+      "avg_logprob": -0.0997,
+      "no_speech_prob": 0.0304
+    },
+    {
+      "text": "function is used, the cloud storage event data is passed to the function in the",
+      "start": 277.85,
+      "duration": 4.92,
+      "avg_logprob": -0.0997,
+      "no_speech_prob": 0.0304
+    },
+    {
+      "text": "cloud events format. If a background function is used, the cloud storage event",
+      "start": 282.77,
+      "duration": 4.68,
+      "avg_logprob": -0.0997,
+      "no_speech_prob": 0.0304
+    },
+    {
+      "text": "data is passed to the function in the storage object data format. In Cloud Run",
+      "start": 287.45,
+      "duration": 5.16,
+      "avg_logprob": -0.0997,
+      "no_speech_prob": 0.0304
+    },
+    {
+      "text": "functions, cloud storage triggers are implemented as a type of event arc",
+      "start": 292.61,
+      "duration": 4.14,
+      "avg_logprob": -0.0997,
+      "no_speech_prob": 0.0304
+    },
+    {
+      "text": "trigger. Firestore triggers enable functions to handle events in Firestore",
+      "start": 296.75,
+      "duration": 5.64,
+      "avg_logprob": -0.0997,
+      "no_speech_prob": 0.0304
+    },
+    {
+      "text": "that is in the same Google Cloud project as the function.",
+      "start": 302.39,
+      "duration": 2.88,
+      "avg_logprob": -0.0845,
+      "no_speech_prob": 0.0092
+    },
+    {
+      "text": "When you specify a Firestore trigger for a function,",
+      "start": 305.99,
+      "duration": 2.8,
+      "avg_logprob": -0.0845,
+      "no_speech_prob": 0.0092
+    },
+    {
+      "text": "you choose an event type and a document path.",
+      "start": 308.79,
+      "duration": 2.72,
+      "avg_logprob": -0.0845,
+      "no_speech_prob": 0.0092
+    },
+    {
+      "text": "When an event of the specified type occurs on a document, the function is invoked.",
+      "start": 312.63,
+      "duration": 4.96,
+      "avg_logprob": -0.0845,
+      "no_speech_prob": 0.0092
+    },
+    {
+      "text": "Firestore supports create, update, delete, and write events.",
+      "start": 318.79,
+      "duration": 4.32,
+      "avg_logprob": -0.0845,
+      "no_speech_prob": 0.0092
+    },
+    {
+      "text": "The function receives a data object with a snapshot of the affected document.",
+      "start": 324.71,
+      "duration": 4.72,
+      "avg_logprob": -0.0845,
+      "no_speech_prob": 0.0092
+    },
+    {
+      "text": "Firestore triggers only apply at the document level. It is not possible to",
+      "start": 329.43,
+      "duration": 5.7,
+      "avg_logprob": -0.1065,
+      "no_speech_prob": 0.0073
+    },
+    {
+      "text": "create a trigger for a specific document field or collection. Firestore must be in",
+      "start": 335.13,
+      "duration": 5.34,
+      "avg_logprob": -0.1065,
+      "no_speech_prob": 0.0073
+    },
+    {
+      "text": "the same Google Cloud project as the function. The function can be a cloud",
+      "start": 340.47,
+      "duration": 4.56,
+      "avg_logprob": -0.1065,
+      "no_speech_prob": 0.0073
+    },
+    {
+      "text": "event or background function based on the language runtime. Cloud Run functions",
+      "start": 345.03,
+      "duration": 6.0,
+      "avg_logprob": -0.1065,
+      "no_speech_prob": 0.0073
+    },
+    {
+      "text": "supports triggers for various Firebase services. Google Analytics for Firebase,",
+      "start": 351.03,
+      "duration": 5.22,
+      "avg_logprob": -0.1065,
+      "no_speech_prob": 0.0073
+    },
+    {
+      "text": "Firebase Cloud Run Functions First Generation Only, Firebase Realtime Database, Firebase",
+      "start": 356.25,
+      "duration": 6.76,
+      "avg_logprob": -0.18,
+      "no_speech_prob": 0.0132
+    },
+    {
+      "text": "Authentication for Cloud Run Functions First Generation Only, and Firebase Remote Config.",
+      "start": 363.01,
+      "duration": 6.74,
+      "avg_logprob": -0.18,
+      "no_speech_prob": 0.0132
+    },
+    {
+      "text": "You can handle events in the Firebase service that is in the same Google Cloud project as",
+      "start": 369.75,
+      "duration": 4.38,
+      "avg_logprob": -0.18,
+      "no_speech_prob": 0.0132
+    },
+    {
+      "text": "the function.",
+      "start": 374.13,
+      "duration": 0.56,
+      "avg_logprob": -0.6522,
+      "no_speech_prob": 0.1391
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": false,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

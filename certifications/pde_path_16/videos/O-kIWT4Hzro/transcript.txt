@@ -1,0 +1,12 @@
+[0.0s] Bigtable is a scalable NoSQL database serviced by Google.
+[5.0s] Both Bigtable and Dataflow are designed for high throughput and scalability.
+[10.8s] Bigtable.io serves as the module that will communicate between Bigtable and Dataflow.
+[16.6s] You are able to include a row filter when reading from Bigtable.
+[21.1s] This allows you to filter out rows based on criteria.
+[25.1s] You can invoke this with the row filter clause and pass in the filter criteria.
+[30.7s] Another important aspect of NoSQL databases is the ability to use the index.
+[36.6s] With keyrange will allow you to enable a prefix scan on the index to quickly arrive at the desired prefix.
+[44.3s] There are times where you will want to continue on a pipeline after a sync write has completed.
+[49.6s] Bigtable.io has this ability by triggering the wait on function in beam
+[54.3s] by sending a signal to the wait function.
+[58.2s] This enables you to continue with an additional transformation after a write has completed.

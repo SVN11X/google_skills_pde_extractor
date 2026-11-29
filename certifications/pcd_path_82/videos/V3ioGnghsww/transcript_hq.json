@@ -1,0 +1,308 @@
+{
+  "language": "en",
+  "language_probability": 0.9997461438179016,
+  "segments": [
+    {
+      "text": "Another managed service that can be used in your orchestration and choreography designs is Cloud Scheduler.",
+      "start": 0.24,
+      "duration": 5.2,
+      "avg_logprob": -0.1091,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "Cloud Scheduler is a fully managed, enterprise-grade cron job scheduler which can be managed from a single dashboard.",
+      "start": 6.26,
+      "duration": 6.46,
+      "avg_logprob": -0.1091,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "Cloud Scheduler is used to schedule jobs that should be executed on a defined schedule or at regular intervals.",
+      "start": 13.44,
+      "duration": 5.86,
+      "avg_logprob": -0.1091,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "Jobs are specified using the familiar Unix cron job format,",
+      "start": 20.16,
+      "duration": 3.44,
+      "avg_logprob": -0.1091,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "allowing a job to be run multiple times a day or on specific days and months.",
+      "start": 24.06,
+      "duration": 4.88,
+      "avg_logprob": -0.1091,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "Jobs can be sent to PubSub topics, App Engine applications, or publicly accessible HTTP endpoints.",
+      "start": 28.94,
+      "duration": 8.0,
+      "avg_logprob": -0.0998,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "Like Cloud Tasks, Cloud Scheduler can attach tokens associated with a specified service account to HTTP requests.",
+      "start": 36.94,
+      "duration": 8.0,
+      "avg_logprob": -0.0998,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "Jobs also have guaranteed execution, and failed job executions can be retried.",
+      "start": 44.94,
+      "duration": 6.0,
+      "avg_logprob": -0.0998,
+      "no_speech_prob": 0.0028
+    },
+    {
+      "text": "The Unix cron string format is a set of five space-separated fields on a single line that indicates when a job should be executed.",
+      "start": 50.94,
+      "duration": 8.0,
+      "avg_logprob": -0.0974,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "The first field is the minute. A 15 in this field means that the job would execute 15 minutes past the hour.",
+      "start": 58.94,
+      "duration": 7.0,
+      "avg_logprob": -0.0974,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "The second field is the hour. A zero in this field indicates that the job executes within the hour following midnight.",
+      "start": 65.94,
+      "duration": 7.0,
+      "avg_logprob": -0.0974,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "The third and fourth fields are the day of the month and the month respectively.",
+      "start": 72.94,
+      "duration": 5.0,
+      "avg_logprob": -0.0974,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "These fields limit execution to the specified days of the month and months.",
+      "start": 77.94,
+      "duration": 5.0,
+      "avg_logprob": -0.0881,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "The last field is the day of the week, ranging between 0 for Sunday and 6 for Saturday.",
+      "start": 82.94,
+      "duration": 6.0,
+      "avg_logprob": -0.0881,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "A field can contain a single number, a range of numbers, or a list of numbers and ranges.",
+      "start": 88.94,
+      "duration": 6.0,
+      "avg_logprob": -0.0881,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "Ranges are two numbers separated by a hyphen, and the range is inclusive.",
+      "start": 94.94,
+      "duration": 5.0,
+      "avg_logprob": -0.0881,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "An asterisk indicates the entire allowed range.",
+      "start": 99.94,
+      "duration": 4.0,
+      "avg_logprob": -0.0881,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "Following a range with a slash and a number will skip that number of values throughout the range.",
+      "start": 103.94,
+      "duration": 6.0,
+      "avg_logprob": -0.0817,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "An hour setting of asterisk slash two would indicate that the execution should occur every two hours.",
+      "start": 109.94,
+      "duration": 7.0,
+      "avg_logprob": -0.0817,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "A list of numbers or ranges can be specified by separating the values with commas.",
+      "start": 116.94,
+      "duration": 5.0,
+      "avg_logprob": -0.0817,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "Your job schedule can be specified for a specific time zone.",
+      "start": 121.94,
+      "duration": 4.0,
+      "avg_logprob": -0.0817,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "The default time zone is UTC.",
+      "start": 125.94,
+      "duration": 3.0,
+      "avg_logprob": -0.0817,
+      "no_speech_prob": 0.0037
+    },
+    {
+      "text": "Time zones with daylight savings time can cause jobs to be skipped",
+      "start": 128.94,
+      "duration": 4.0,
+      "avg_logprob": -0.1176,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "when the clocks are set forward,",
+      "start": 132.94,
+      "duration": 2.0,
+      "avg_logprob": -0.1176,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "or run twice when the clocks are set backward.",
+      "start": 134.94,
+      "duration": 3.0,
+      "avg_logprob": -0.1176,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "Using the UTC time zone is recommended to avoid this issue.",
+      "start": 137.94,
+      "duration": 4.0,
+      "avg_logprob": -0.1176,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "Cloud Scheduler is Google Cloud's solution",
+      "start": 141.94,
+      "duration": 3.0,
+      "avg_logprob": -0.1176,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "for scheduling recurring jobs.",
+      "start": 144.94,
+      "duration": 2.0,
+      "avg_logprob": -0.1176,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "Scheduled jobs are managed from a single dashboard.",
+      "start": 146.94,
+      "duration": 4.0,
+      "avg_logprob": -0.1176,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "Jobs are created using the industry standard Unix cron format",
+      "start": 150.94,
+      "duration": 4.0,
+      "avg_logprob": -0.1176,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "and can trigger PubSub messages",
+      "start": 154.94,
+      "duration": 2.0,
+      "avg_logprob": -0.1176,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "and securely call Cloud Run functions,",
+      "start": 156.94,
+      "duration": 2.5,
+      "avg_logprob": -0.1473,
+      "no_speech_prob": 0.0059
+    },
+    {
+      "text": "Cloud Run services, or HTTP endpoints.",
+      "start": 159.44,
+      "duration": 3.5,
+      "avg_logprob": -0.1473,
+      "no_speech_prob": 0.0059
+    },
+    {
+      "text": "Many of the previous examples come from this sketchnote,",
+      "start": 162.94,
+      "duration": 4.0,
+      "avg_logprob": -0.1473,
+      "no_speech_prob": 0.0059
+    },
+    {
+      "text": "Service Orchestration in Google Cloud.",
+      "start": 166.94,
+      "duration": 2.5,
+      "avg_logprob": -0.1473,
+      "no_speech_prob": 0.0059
+    },
+    {
+      "text": "This sketchnote introduces the tools",
+      "start": 169.44,
+      "duration": 2.0,
+      "avg_logprob": -0.1473,
+      "no_speech_prob": 0.0059
+    },
+    {
+      "text": "that make up the application integration toolbox.",
+      "start": 171.44,
+      "duration": 3.0,
+      "avg_logprob": -0.1473,
+      "no_speech_prob": 0.0059
+    },
+    {
+      "text": "A full-featured application",
+      "start": 174.44,
+      "duration": 2.0,
+      "avg_logprob": -0.1473,
+      "no_speech_prob": 0.0059
+    },
+    {
+      "text": "developed using a microservices architecture",
+      "start": 176.44,
+      "duration": 2.5,
+      "avg_logprob": -0.1473,
+      "no_speech_prob": 0.0059
+    },
+    {
+      "text": "may benefit from any or all of these services.",
+      "start": 178.94,
+      "duration": 3.0,
+      "avg_logprob": -0.1473,
+      "no_speech_prob": 0.0059
+    },
+    {
+      "text": "Now you understand when to use choreography and orchestration",
+      "start": 181.94,
+      "duration": 3.5,
+      "avg_logprob": -0.1473,
+      "no_speech_prob": 0.0059
+    },
+    {
+      "text": "and how these application integration products can help you create compelling and maintainable applications.",
+      "start": 185.44,
+      "duration": 6.0,
+      "avg_logprob": -0.2308,
+      "no_speech_prob": 0.0049
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

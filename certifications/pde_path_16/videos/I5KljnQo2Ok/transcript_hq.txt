@@ -1,0 +1,100 @@
+[0.8s] Congratulations! You've made it to the end of the operations course and the
+[5.4s] final installment of the Dataflow series. You're ready to build a modern data
+[9.6s] platform now. Before we do that, let's summarize the main concepts we covered
+[15.8s] in each of the modules in the operations course. We started this course with the
+[20.6s] walkthrough of the Dataflow monitoring experience. We learned how to use the
+[25.0s] jobs list page to filter for jobs that we wanted to monitor or investigate. We
+[30.0s] We looked at how the Job Graph, Job Info, and Job Metrics tabs
+[34.3s] collectively provide a comprehensive summary
+[36.6s] of your Dataflow job.
+[38.9s] Lastly, we learned how we can use Dataflow's integration
+[42.0s] with Metrics Explorer for creating alerting policies
+[44.8s] for Dataflow metrics.
+[47.2s] We explored two important integrations
+[49.2s] in the Dataflow operational toolkit,
+[51.4s] logging and error reporting.
+[53.5s] The Logging panel helps you sift through job and worker
+[55.9s] logs and provides a Diagnostics tab that surfaces errors.
+[60.5s] You can click through to the error reporting interface
+[62.8s] to investigate the frequency of these errors
+[65.2s] and examine the full stack traces of these errors.
+[69.1s] We use the monitoring, logging, and error reporting
+[71.5s] capabilities and incorporated them
+[73.1s] into our recommended troubleshooting workflow,
+[75.9s] which leverages Dataflow's integrated error reporting
+[78.5s] and jobs metrics tab.
+[80.5s] We then reviewed four common modes of failure for Dataflow,
+[83.8s] failure to build the pipeline, failure
+[85.9s] to start the pipeline on Dataflow,
+[88.0s] failure during pipeline execution,
+[90.0s] and performance issues.
+[92.0s] Performance is a key consideration
+[93.6s] for any data engineer operating a data processing system.
+[97.4s] In this module, we review how pipeline design
+[99.9s] can impact your performance.
+[101.9s] The topology, coders, windows, and logging that you implement
+[106.5s] can have adverse impacts on your pipeline performance
+[109.6s] if not taken into careful consideration.
+[112.2s] The shape of your data, specifically
+[114.2s] if your key space is skewed, can cause worker imbalances
+[117.8s] and cause underutilization for your pipeline.
+[120.9s] Your Dataflow pipeline will interact with sources, sinks,
+[123.8s] and external systems.
+[125.3s] A well-tuned pipeline will take the limitations
+[127.5s] and constraints of these pieces into account.
+[129.9s] Lastly, Shuffle and Streaming Engine
+[131.7s] can help offload data storage from worker-attached disks
+[135.2s] onto a highly scalable backend that
+[136.9s] will deliver performance benefits to your pipeline.
+[140.1s] As your data requirements evolve,
+[141.8s] so do your Dataflow pipelines.
+[144.1s] A robust Dataflow architecture implements testing
+[146.5s] at various abstraction layers, starting with the do functions
+[150.1s] at the lowest level, then P transforms, then pipelines,
+[153.8s] and finally, for entire end-to-end systems.
+[157.0s] Dataflow's continuous integration,
+[158.6s] continuous deployment model requires
+[160.7s] using the direct runner to validate your pipeline
+[163.2s] in a local environment, followed by testing it
+[165.8s] on a production runner before it is pushed to production.
+[168.9s] Beam provides helpful functions like P assert, test pipeline,
+[172.6s] and test stream to help implement this testing
+[175.4s] architecture.
+[177.0s] Dataflow offers features such as update, drain, snapshots,
+[180.8s] and cancel so that you can adjust
+[182.8s] the deployment of your streaming pipelines as needed.
+[186.6s] Next, we discussed how to implement reliability
+[189.1s] best practices for your Dataflow pipelines.
+[191.9s] Monitoring dashboards and alerts can help notify you
+[195.2s] when your system is encountering a bottleneck.
+[197.7s] And using dead letter queues and error logging
+[199.8s] can prevent pipelines from going down when corrupted data enters
+[203.4s] the pipeline.
+[205.2s] Protecting your pipelines from zonal and regional outages
+[208.4s] require thoughtfulness about how you specify
+[210.6s] the location of your sources, sinks, and Dataflow job.
+[214.6s] But data loss can be mitigated with PubSub and Dataflow
+[217.2s] snapshots.
+[218.6s] High availability can be implemented
+[220.1s] by running redundant pipelines in different zones or regions.
+[224.3s] Our last module covers flex templates,
+[227.0s] which makes it easy to share and standardize Dataflow pipelines
+[230.2s] for your organization.
+[232.1s] Templates allow you to call Dataflow pipelines
+[234.3s] by making an API call without the fuss
+[236.9s] of installing runtime dependencies
+[238.6s] in your development environment.
+[240.8s] Google offers a variety of templates
+[242.3s] directly in Cloud Console, which allows
+[244.5s] you to launch Dataflow jobs without writing
+[246.3s] a single line of code.
+[248.2s] Flex Templates offers advantages over classic Dataflow templates
+[251.5s] and are encouraged for all templating needs.
+[255.4s] To conclude, Dataflow offers a whole suite of features
+[258.6s] that makes it easy to manage your data processing system.
+[262.5s] This operational toolkit will help
+[264.1s] you focus your efforts on insights, not infrastructure,
+[267.4s] and ensure that you can spend your time creating
+[269.4s] value for your customers, not keeping the lights on.
+[273.1s] We're excited to see what your organization builds
+[275.4s] on Dataflow.

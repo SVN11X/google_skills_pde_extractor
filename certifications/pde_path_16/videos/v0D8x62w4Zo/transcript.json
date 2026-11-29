@@ -1,0 +1,108 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Now, let's discuss how to separate compute and storage with Dataflow.",
+      "start": 0.0,
+      "duration": 4.0
+    },
+    {
+      "text": "This module contains four sections. In this video, we talk about Dataflow.",
+      "start": 4.72,
+      "duration": 5.12
+    },
+    {
+      "text": "Dataflow allows you to execute your beam pipelines on Google Cloud.",
+      "start": 9.84,
+      "duration": 3.3599999999999994
+    },
+    {
+      "text": "There are several reasons why our customers love Dataflow so much.",
+      "start": 13.76,
+      "duration": 3.360000000000001
+    },
+    {
+      "text": "First, it's because it is fully managed and auto configured.",
+      "start": 18.08,
+      "duration": 3.360000000000003
+    },
+    {
+      "text": "Second, Dataflow optimizes the graph execution by fusing operations efficiently",
+      "start": 22.24,
+      "duration": 5.120000000000001
+    },
+    {
+      "text": "and by not waiting for previous steps to finish before starting a new one,",
+      "start": 27.36,
+      "duration": 3.9200000000000017
+    },
+    {
+      "text": "unless there is a dependency involved.",
+      "start": 31.28,
+      "duration": 1.759999999999998
+    },
+    {
+      "text": "Third, autoscaling happens step by step in the middle of a pipeline job.",
+      "start": 34.08,
+      "duration": 4.800000000000004
+    },
+    {
+      "text": "As a job needs more resources, it receives them automatically.",
+      "start": 38.88,
+      "duration": 3.5999999999999943
+    },
+    {
+      "text": "You don't have to manually scale resources to match job needs",
+      "start": 42.48,
+      "duration": 3.440000000000005
+    },
+    {
+      "text": "and you don't pay for VM resources that aren't being used.",
+      "start": 45.92,
+      "duration": 3.1199999999999974
+    },
+    {
+      "text": "Dataflow will turn down the workers as the job demand decreases.",
+      "start": 49.6,
+      "duration": 3.519999999999996
+    },
+    {
+      "text": "All of this happens while maintaining strong streaming semantics.",
+      "start": 53.28,
+      "duration": 4.640000000000001
+    },
+    {
+      "text": "Aggregations like sums and counts are correct even if the input source send duplicate records.",
+      "start": 58.72,
+      "duration": 5.760000000000005
+    },
+    {
+      "text": "As we mentioned in a previous course, Dataflow can also handle",
+      "start": 64.48,
+      "duration": 3.9200000000000017
+    },
+    {
+      "text": "later arriving records with intelligent watermarking.",
+      "start": 68.4,
+      "duration": 2.719999999999999
+    },
+    {
+      "text": "Now, let's talk about how to separate compute and storage and save money",
+      "start": 71.76,
+      "duration": 4.640000000000001
+    },
+    {
+      "text": "and time with Dataflow Shuffle Service, Dataflow Streaming Engine",
+      "start": 76.4,
+      "duration": 4.559999999999988
+    },
+    {
+      "text": "and Flexible Resource Scheduling.",
+      "start": 80.96,
+      "duration": 3.0400000000000063
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

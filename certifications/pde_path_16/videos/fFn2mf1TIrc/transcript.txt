@@ -1,0 +1,37 @@
+[0.0s] Hey there! My name is Omar Ismail, a solutions developer at Google Cloud.
+[6.0s] In this module, we talk about the different ways you can enhance security while running Dataflow.
+[12.0s] We discuss four security features in this module.
+[16.0s] Let us get started with data locality.
+[19.0s] Data locality ensures that all data and metadata stay in one region.
+[24.0s] When you launch a Dataflow job, a backend exists in a Google Managed project that deploys and controls your pipeline.
+[32.0s] As we discussed in the IAM module, the Dataflow service account communicates between your project and the Dataflow backend.
+[40.0s] The Dataflow backend exists in a few regions across the globe and can be different from the region in which your workers run.
+[48.0s] What metadata is transferred between your project and the regional endpoint?
+[52.0s] There are regular health checks from the workers, workers requesting a work item, and the regional endpoint responding with a work item,
+[61.0s] the worker item status, and auto-scaling events.
+[66.0s] Unexpected events are also transferred to the regional endpoint.
+[70.0s] For example, unhandled exceptions in user code, jobs that fail to launch because of permissions, worker item failures,
+[79.0s] and errors from another related system such as Compute Engine.
+[84.0s] These items are stored at the regional endpoint and are visible to you on the Dataflow UI along with any other info you see in the UI,
+[93.0s] such as pipeline parameter values, job name, job ID, and start time.
+[99.0s] There are a couple of reasons for specifying a regional endpoint.
+[104.0s] The first is to support your project's security and compliance needs.
+[108.0s] For example, if you work for a bank in certain countries, regulatory rules mandate that data does not leave the country of operation.
+[117.0s] These rules can be met by specifying the regional endpoint.
+[121.0s] You can also specify a regional endpoint to minimize network latency and network transport costs.
+[128.0s] If your pipeline sources, sinks, and staging locations are all in the same region,
+[133.0s] you will not be charged for network egress because all the info remains in the same region.
+[138.0s] If you have a pipeline with workers in North America, Northeast, and its regional endpoint is set to US Central One,
+[146.0s] your network egress charge will increase because of the metadata that is transferred between your project and the regional endpoint.
+[153.0s] In the next couple of slides, we will show you how to specify the regional endpoint you want the Dataflow service to run in.
+[161.0s] If you want to use a supported regional endpoint and have no zone preference within the region, specify the regional flag only.
+[170.0s] In this case, the regional endpoint automatically selects the best zone based on available capacity.
+[177.0s] In Apache Beam 2.15 and greater, specifying this flag is mandatory.
+[183.0s] If you need worker processing to occur in a specific zone of a region that has a regional endpoint, specify both region and worker zone flags.
+[193.0s] Use the region flag to specify the regional endpoint, and use the worker zone flag to specify the specific zone within that region.
+[203.0s] If you need worker processing to occur in a specific region that does not have a regional endpoint, specify both region and worker region flags.
+[214.0s] Use the region flag to specify the supported regional endpoint that is closest to the region where the worker processing must occur.
+[223.0s] Use worker region flag to specify a region where worker processing must occur.
+[229.0s] Compared to the scenarios on the two previous slides, specifying a different region for the regional endpoint and the worker has the potential to create greater latency.
+[239.0s] It is important to note that even if no regional endpoint exists in a region you want your data to be kept in, only metadata is transferred.
+[249.0s] Your application data states in that region.

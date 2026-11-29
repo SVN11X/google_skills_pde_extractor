@@ -1,0 +1,88 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "In this video, we look at the Dataflow Shuffle service.",
+      "start": 0.0,
+      "duration": 3.76
+    },
+    {
+      "text": "A Shuffle is a Dataflow-based operation behind transforms such as Group IKey,",
+      "start": 3.76,
+      "duration": 4.48
+    },
+    {
+      "text": "Co-Group IKey, and Combine. The Dataflow Shuffle operation partitions in groups",
+      "start": 8.24,
+      "duration": 5.359999999999999
+    },
+    {
+      "text": "Data by Key in a scalable, efficient, full-tolerant manner.",
+      "start": 13.6,
+      "duration": 3.360000000000001
+    },
+    {
+      "text": "Currently, Dataflow uses a Shuffle implementation that runs entirely on",
+      "start": 17.6,
+      "duration": 3.919999999999998
+    },
+    {
+      "text": "worker virtual machines and consumes worker CPU, memory and persistent disk storage.",
+      "start": 21.52,
+      "duration": 5.359999999999999
+    },
+    {
+      "text": "The service-based Dataflow Shuffle feature, available for batch pipelines only,",
+      "start": 27.52,
+      "duration": 4.400000000000002
+    },
+    {
+      "text": "moves the Shuffle operations out of the worker VMs and into the Dataflow service backend.",
+      "start": 31.92,
+      "duration": 4.640000000000001
+    },
+    {
+      "text": "With the Dataflow Shuffle service, you will have faster execution time of batch pipelines for the",
+      "start": 37.12,
+      "duration": 5.200000000000003
+    },
+    {
+      "text": "majority of the job types. The worker nodes will benefit from a reduction in consumed CPU,",
+      "start": 42.32,
+      "duration": 6.079999999999998
+    },
+    {
+      "text": "memory and persistent disk storage resources. And your pipelines will have better auto-scaling,",
+      "start": 48.4,
+      "duration": 5.68
+    },
+    {
+      "text": "because the worker nodes VMs no longer hold any Shuffle data and can therefore be scaled down earlier.",
+      "start": 54.08,
+      "duration": 5.760000000000005
+    },
+    {
+      "text": "Also, because of the service, you will get better full-tolerance.",
+      "start": 60.56,
+      "duration": 3.8400000000000034
+    },
+    {
+      "text": "An unhealthy VM holding Dataflow Shuffle data will not cause the entire job to fail,",
+      "start": 64.4,
+      "duration": 5.039999999999992
+    },
+    {
+      "text": "which would happen without the feature. See the Dataflow official documentation to",
+      "start": 69.44,
+      "duration": 5.1200000000000045
+    },
+    {
+      "text": "learn how to enable the Dataflow Shuffle service for your batch pipelines.",
+      "start": 74.56,
+      "duration": 4.319999999999993
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

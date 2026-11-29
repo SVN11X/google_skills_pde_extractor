@@ -1,0 +1,384 @@
+{
+  "url": "https://cloud.google.com/dataflow/docs/quickstarts/create-streaming-pipeline-template",
+  "title": "Create a streaming pipeline using a Dataflow template Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Learn how to create a streaming pipeline from Pub/Sub to BigQuery by using a Dataflow template.",
+  "extracted_at": "2026-11-04T13:04:23+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/dataset-locations",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/provided/pubsub-to-bigquery",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/specifying-networks",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/stopping-a-pipeline",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/templates/overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/templates/creating-templates",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/templates/running-templates",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/templates/provided-templates",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "kind": "link",
+      "label": "Cloud Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/overview",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/home/dashboard?tutorial=dataflow--quickstart-templates",
+      "kind": "link",
+      "label": "Guide me",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/freetrial",
+      "kind": "link",
+      "label": "create an account",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/granting-changing-revoking-access",
+      "kind": "link",
+      "label": "Manage access to projects, folders, and organizations",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/projectselector2/home/dashboard",
+      "kind": "link",
+      "label": "Go to project selector",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/billing/docs/how-to/verify-billing-enabled",
+      "kind": "link",
+      "label": "Verify that billing is enabled for your Google Cloud project",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/apis/enableflow?apiid=dataflow,compute_component,logging,storage_component,storage_api,bigquery,pubsub,cloudresourcemanager.googleapis.com",
+      "kind": "link",
+      "label": "Enable the APIs",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/bigquery",
+      "kind": "link",
+      "label": "BigQuery Data Editor",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/dataflow",
+      "kind": "link",
+      "label": "Dataflow Worker",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/iam",
+      "kind": "link",
+      "label": "Service Account User",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/storage",
+      "kind": "link",
+      "label": "Storage Object Admin",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/creating-custom-roles",
+      "kind": "link",
+      "label": "custom\n        roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-overview",
+      "kind": "link",
+      "label": "predefined\n        roles",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/iam/docs/roles-permissions/pubsub",
+      "kind": "link",
+      "label": "Pub/Sub Editor",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/storage/browser",
+      "kind": "link",
+      "label": "Go to Buckets",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/locations",
+      "kind": "link",
+      "label": "dual-region",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/availability-durability",
+      "kind": "link",
+      "label": "cross-bucket replication",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/hns-overview",
+      "kind": "link",
+      "label": "hierarchical namespace",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/public-access-prevention",
+      "kind": "link",
+      "label": "public access prevention",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/access-control",
+      "kind": "link",
+      "label": "access control method",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/org-policy-constraints",
+      "kind": "link",
+      "label": "organization policy",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/soft-delete",
+      "kind": "link",
+      "label": "soft delete",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/object-versioning",
+      "kind": "link",
+      "label": "Object Versioning",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/object-lock",
+      "kind": "link",
+      "label": "Object Retention Lock",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/bucket-lock",
+      "kind": "link",
+      "label": "Bucket Lock",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/storage/docs/encryption",
+      "kind": "link",
+      "label": "Data encryption method",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/resource-manager/docs/creating-managing-projects",
+      "kind": "link",
+      "label": "Identifying projects",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/vpc/docs/vpc",
+      "kind": "link",
+      "label": "an organization policy constraint",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/compute/docs/access/iam",
+      "kind": "link",
+      "label": "Compute\nNetwork User role",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery",
+      "kind": "link",
+      "label": "Go to\n        BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/products",
+      "kind": "link",
+      "label": "Preview",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/dataset-locations",
+      "kind": "link",
+      "label": "location",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/templates/provided/pubsub-to-bigquery",
+      "kind": "link",
+      "label": "Pub/Sub to BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/dataflow/jobs",
+      "kind": "link",
+      "label": "Go to Jobs",
+      "tag": "a"
+    },
+    {
+      "url": "https://data.cityofnewyork.us/",
+      "kind": "link",
+      "label": "NYC Taxi &\n        Limousine Commission's open dataset",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/specifying-networks",
+      "kind": "link",
+      "label": "Specify a network and subnetwork",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/iam-admin/projects",
+      "kind": "link",
+      "label": "Go to Manage resources",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/stopping-a-pipeline",
+      "kind": "link",
+      "label": "drain",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/templates/overview",
+      "kind": "link",
+      "label": "Dataflow templates overview",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/templates/creating-templates",
+      "kind": "link",
+      "label": "Creating classic templates",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/templates/running-templates",
+      "kind": "link",
+      "label": "Running classic templates",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/templates/provided-templates",
+      "kind": "link",
+      "label": "Google-provided templates",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "text_length": 17342
+}

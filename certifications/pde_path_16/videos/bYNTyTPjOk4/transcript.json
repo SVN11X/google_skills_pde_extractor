@@ -1,0 +1,728 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "text": "Con Windows, decidirás donde poner el mensaje, pero ahora necesitas hacer otra decisión adicional.",
+      "start": 0.08,
+      "duration": 6.4
+    },
+    {
+      "text": "¿Cuándo va a emitir los resultados?",
+      "start": 6.48,
+      "duration": 3.0
+    },
+    {
+      "text": "En el primer momento, decidirás solo para emitir los resultados cuando la escena cerrará.",
+      "start": 9.48,
+      "duration": 4.699999999999999
+    },
+    {
+      "text": "Esto es muy intuitivo si tienes una escena fixada, pero en otras situaciones, como la escena de sesiones, no puede ser tan obvio.",
+      "start": 14.18,
+      "duration": 8.100000000000001
+    },
+    {
+      "text": "En adición a esto, también recibirás data latina, así que debes decidir cómo traer output en el caso de data latina.",
+      "start": 22.28,
+      "duration": 7.5
+    },
+    {
+      "text": "Pero ¿cómo es la escena de data latina?",
+      "start": 30.28,
+      "duration": 2.5
+    },
+    {
+      "text": "Si tu escena se va a emitir por tiempo de evento, tus mensajes estarán con la bandera de la escena.",
+      "start": 32.78,
+      "duration": 5.5
+    },
+    {
+      "text": "¿Cómo decidirás si una escena es latina?",
+      "start": 38.28,
+      "duration": 2.5
+    },
+    {
+      "text": "O que tienes ganado lo suficiente para la escena latina.",
+      "start": 40.78,
+      "duration": 4.0
+    },
+    {
+      "text": "Esto es donde el concepto de un marco de agua se ha convertido en útil.",
+      "start": 44.78,
+      "duration": 4.299999999999997
+    },
+    {
+      "text": "Let's focus on how windows work, when there is no latency and no late data.",
+      "start": 49.08,
+      "duration": 5.300000000000004
+    },
+    {
+      "text": "Display in a word, if there was no latency and everything was instantaneous, then this fixed-time windows would just flash at the close of the window.",
+      "start": 54.88,
+      "duration": 7.799999999999997
+    },
+    {
+      "text": "At the very microsecond that the time h2 begins, a one minute window terminates and flashes all the data.",
+      "start": 62.68,
+      "duration": 9.000000000000007
+    },
+    {
+      "text": "But this is only if there is no latency.",
+      "start": 71.68,
+      "duration": 3.0
+    },
+    {
+      "text": "Pero, en el mundo real, en las piezas de streaming, el orden de nuestra data será alterado.",
+      "start": 74.68,
+      "duration": 7.0
+    },
+    {
+      "text": "Incluso si recibes data en perfecto orden, cuando se procesa en la pieza en un sistema de distribución,",
+      "start": 81.68,
+      "duration": 6.0
+    },
+    {
+      "text": "diferentes mensajes van a llevar diferentes procesos en tiempos, y esa orden será perdida.",
+      "start": 87.68,
+      "duration": 5.0
+    },
+    {
+      "text": "¿Cómo decidirás que la puerta pueda cerrar si la data está fuera de orden?",
+      "start": 92.68,
+      "duration": 6.0
+    },
+    {
+      "text": "¿Cómo sabrás que no hay más mensajes de orden que recibirá?",
+      "start": 98.68,
+      "duration": 5.0
+    },
+    {
+      "text": "En piezas de streaming, hay dos dimensiones de tiempo.",
+      "start": 103.68,
+      "duration": 3.0
+    },
+    {
+      "text": "La relación entre las dos defines lo que se llama el marco de agua.",
+      "start": 106.68,
+      "duration": 5.0
+    },
+    {
+      "text": "El marco de agua es la relación entre el proceso en tiempos y el evento en tiempos.",
+      "start": 111.68,
+      "duration": 6.0
+    },
+    {
+      "text": "El proceso en tiempos es el momento en que la mensaje llega al pieza.",
+      "start": 117.68,
+      "duration": 4.0
+    },
+    {
+      "text": "Idealmente, los dos deben estar diseñados con no delays.",
+      "start": 121.68,
+      "duration": 5.0
+    },
+    {
+      "text": "Sin embargo, esto rarely happens.",
+      "start": 126.68,
+      "duration": 3.0
+    },
+    {
+      "text": "Hay siempre delays, latencies, etc.",
+      "start": 129.68,
+      "duration": 3.0
+    },
+    {
+      "text": "Any message that arrives before the watermark is said to be early.",
+      "start": 132.68,
+      "duration": 4.0
+    },
+    {
+      "text": "This happens too.",
+      "start": 136.68,
+      "duration": 2.0
+    },
+    {
+      "text": "If it arrives right after at the watermark, it's said to be on time.",
+      "start": 138.68,
+      "duration": 4.0
+    },
+    {
+      "text": "And if it arrives later, then it is late data.",
+      "start": 142.68,
+      "duration": 4.0
+    },
+    {
+      "text": "So the watermark is what defines whether a message is early or late.",
+      "start": 146.68,
+      "duration": 5.0
+    },
+    {
+      "text": "The watermark cannot be calculated because it depends on messages we have not yet seen.",
+      "start": 151.68,
+      "duration": 4.0
+    },
+    {
+      "text": "So Dataflow estimates the watermark as the oldest timestamp waiting to be processed.",
+      "start": 155.68,
+      "duration": 6.0
+    },
+    {
+      "text": "This estimation is continuously updated with every new message that is received.",
+      "start": 161.68,
+      "duration": 6.0
+    },
+    {
+      "text": "Now, why do you need to keep two dimensions of time and a watermark definition?",
+      "start": 167.68,
+      "duration": 6.0
+    },
+    {
+      "text": "Let's see how watermarks help decide when a window is complete and you can proceed with your calculations.",
+      "start": 173.68,
+      "duration": 7.0
+    },
+    {
+      "text": "En una seta real, data will always arrive with some lag time.",
+      "start": 181.68,
+      "duration": 4.0
+    },
+    {
+      "text": "This lag time is the difference between when the data was expected",
+      "start": 185.68,
+      "duration": 4.0
+    },
+    {
+      "text": "and when the data is actually arriving.",
+      "start": 189.68,
+      "duration": 3.0
+    },
+    {
+      "text": "This deviation from the ideal expectation is what we call the watermark.",
+      "start": 192.68,
+      "duration": 4.0
+    },
+    {
+      "text": "Dataflow will keep track of the lack of every message",
+      "start": 196.68,
+      "duration": 4.0
+    },
+    {
+      "text": "and will try to predict the value of the watermark, let's say, the lack in the future.",
+      "start": 200.68,
+      "duration": 5.0
+    },
+    {
+      "text": "When the timestamp of the last message is after or at the value of the watermark,",
+      "start": 205.68,
+      "duration": 5.0
+    },
+    {
+      "text": "then it means that the window can be considered complete.",
+      "start": 210.68,
+      "duration": 4.0
+    },
+    {
+      "text": "Any message received after this moment will be considered late.",
+      "start": 214.68,
+      "duration": 5.0
+    },
+    {
+      "text": "In this example, data1 is late because it is arriving much later than when it was expected.",
+      "start": 219.68,
+      "duration": 7.0
+    },
+    {
+      "text": "That is, it's arriving much later than the watermark.",
+      "start": 226.68,
+      "duration": 3.0
+    },
+    {
+      "text": "So data is only late when it's compared to the watermark.",
+      "start": 229.68,
+      "duration": 4.0
+    },
+    {
+      "text": "It doesn't make sense to talk about late data unless we have a watermark.",
+      "start": 233.68,
+      "duration": 4.0
+    },
+    {
+      "text": "Dataflow will wait until the watermark is trespassed to close the window.",
+      "start": 237.68,
+      "duration": 4.0
+    },
+    {
+      "text": "Well, it actually waits for some additional time as a form of buffer.",
+      "start": 241.68,
+      "duration": 4.0
+    },
+    {
+      "text": "But after that, the windows flash and the result is emitted.",
+      "start": 245.68,
+      "duration": 4.0
+    },
+    {
+      "text": "Any message coming after this moment will be considered late.",
+      "start": 249.68,
+      "duration": 4.0
+    },
+    {
+      "text": "You will need to make a decision about what to do with late data.",
+      "start": 253.68,
+      "duration": 4.0
+    },
+    {
+      "text": "The default behavior is to drop late data.",
+      "start": 257.68,
+      "duration": 4.0
+    },
+    {
+      "text": "But as you will see in the trigger section, you can choose to wait for late data",
+      "start": 261.68,
+      "duration": 4.0
+    },
+    {
+      "text": "and emit results again if there are any late messages.",
+      "start": 265.68,
+      "duration": 4.0
+    },
+    {
+      "text": "When you run a streaming pipeline in Dataflow,",
+      "start": 269.68,
+      "duration": 3.0
+    },
+    {
+      "text": "the job metrics page in Dataflow contains some details about the watermark values.",
+      "start": 272.68,
+      "duration": 5.0
+    },
+    {
+      "text": "The data freshness metric is actually related to the watermark of your input data.",
+      "start": 277.68,
+      "duration": 5.0
+    },
+    {
+      "text": "When you are processing fresh data, the data freshness metric value decreases",
+      "start": 282.68,
+      "duration": 4.0
+    },
+    {
+      "text": "when the window is closed.",
+      "start": 286.68,
+      "duration": 2.0
+    },
+    {
+      "text": "And those messages are considered now fully processed.",
+      "start": 288.68,
+      "duration": 4.0
+    },
+    {
+      "text": "Data has not waited until it starts being processed by Dataflow.",
+      "start": 292.68,
+      "duration": 5.0
+    },
+    {
+      "text": "In these situations, the watermark will be close to real time.",
+      "start": 297.68,
+      "duration": 5.0
+    },
+    {
+      "text": "Data freshness is the difference between real time",
+      "start": 302.68,
+      "duration": 3.0
+    },
+    {
+      "text": "and the time stamp of the oldest message waiting to be processed.",
+      "start": 305.68,
+      "duration": 3.0
+    },
+    {
+      "text": "The watermark is actually the time stamp of the oldest message",
+      "start": 308.68,
+      "duration": 3.0
+    },
+    {
+      "text": "that has not been processed yet.",
+      "start": 311.68,
+      "duration": 2.0
+    },
+    {
+      "text": "Data freshness is a measurement of how far the oldest messages",
+      "start": 313.68,
+      "duration": 4.0
+    },
+    {
+      "text": "is far from the current moment.",
+      "start": 317.68,
+      "duration": 2.0
+    },
+    {
+      "text": "When you see a monotonically increasing value,",
+      "start": 319.68,
+      "duration": 3.0
+    },
+    {
+      "text": "it means that data has to wait at the input for more time",
+      "start": 322.68,
+      "duration": 3.0
+    },
+    {
+      "text": "waiting to start to be in process.",
+      "start": 325.68,
+      "duration": 3.0
+    },
+    {
+      "text": "There could be two reasons for the additional wait.",
+      "start": 328.68,
+      "duration": 3.0
+    },
+    {
+      "text": "It could be because your pipeline is busy processing messages",
+      "start": 331.68,
+      "duration": 3.0
+    },
+    {
+      "text": "or it could be because the input has increased very quickly",
+      "start": 334.68,
+      "duration": 4.0
+    },
+    {
+      "text": "and data is accumulating at the input or it could be because of both.",
+      "start": 338.68,
+      "duration": 4.0
+    },
+    {
+      "text": "How can we distinguish between both situations?",
+      "start": 342.68,
+      "duration": 3.0
+    },
+    {
+      "text": "For that, system latency is a useful metric.",
+      "start": 345.68,
+      "duration": 3.0
+    },
+    {
+      "text": "System latency measures the time it takes to fully process a message.",
+      "start": 348.68,
+      "duration": 5.0
+    },
+    {
+      "text": "This includes any waiting time in the input source.",
+      "start": 353.68,
+      "duration": 3.0
+    },
+    {
+      "text": "If, for some reason, the pipeline needs more time to process a message,",
+      "start": 356.68,
+      "duration": 4.0
+    },
+    {
+      "text": "then system latency will increase.",
+      "start": 360.68,
+      "duration": 3.0
+    },
+    {
+      "text": "For instance, because the pipeline is busy processing a complex message.",
+      "start": 363.68,
+      "duration": 4.0
+    },
+    {
+      "text": "When system latency keeps increasing",
+      "start": 367.68,
+      "duration": 3.0
+    },
+    {
+      "text": "and data freshness keeps increasing too,",
+      "start": 370.68,
+      "duration": 3.0
+    },
+    {
+      "text": "it means that the pipeline cannot process more messages",
+      "start": 373.68,
+      "duration": 3.0
+    },
+    {
+      "text": "until it does not finish processing the current messages.",
+      "start": 376.68,
+      "duration": 3.0
+    },
+    {
+      "text": "You are not necessarily receiving a lot of more messages.",
+      "start": 379.68,
+      "duration": 3.0
+    },
+    {
+      "text": "The pipeline is just taking longer to process the current messages.",
+      "start": 382.68,
+      "duration": 4.0
+    },
+    {
+      "text": "But if system latency remains constant or reduces",
+      "start": 386.68,
+      "duration": 5.0
+    },
+    {
+      "text": "and does not monotonically increase",
+      "start": 391.68,
+      "duration": 3.0
+    },
+    {
+      "text": "and data freshness value is monotonically increasing,",
+      "start": 394.68,
+      "duration": 4.0
+    },
+    {
+      "text": "that could be because there are many more messages at the input.",
+      "start": 398.68,
+      "duration": 4.0
+    },
+    {
+      "text": "For instance, we have received like a peak at the input.",
+      "start": 402.68,
+      "duration": 3.0
+    },
+    {
+      "text": "The pipeline keeps processing data at the same pace,",
+      "start": 405.68,
+      "duration": 3.0
+    },
+    {
+      "text": "so latency doesn't increase, system latency,",
+      "start": 408.68,
+      "duration": 3.0
+    },
+    {
+      "text": "but unless data flow adds more workers to the pipeline,",
+      "start": 411.68,
+      "duration": 3.0
+    },
+    {
+      "text": "it will not be able to catch up with the input peak",
+      "start": 414.68,
+      "duration": 3.0
+    },
+    {
+      "text": "and data freshness increases.",
+      "start": 417.68,
+      "duration": 2.0
+    },
+    {
+      "text": "If you are running without scaling, in this situation,",
+      "start": 419.68,
+      "duration": 3.0
+    },
+    {
+      "text": "data flow will spin up more workers",
+      "start": 422.68,
+      "duration": 2.0
+    },
+    {
+      "text": "to process these additional data received at the input.",
+      "start": 424.68,
+      "duration": 3.0
+    },
+    {
+      "text": "So, although we don't get actual watermark values",
+      "start": 428.68,
+      "duration": 3.0
+    },
+    {
+      "text": "from data flow, with the freshness and latency metrics,",
+      "start": 431.68,
+      "duration": 3.0
+    },
+    {
+      "text": "we can reason about the situation of our pipeline",
+      "start": 434.68,
+      "duration": 3.0
+    },
+    {
+      "text": "and diagnose if we are getting more input",
+      "start": 437.68,
+      "duration": 3.0
+    },
+    {
+      "text": "or if the pipeline is busy doing more calculations.",
+      "start": 440.68,
+      "duration": 3.0
+    },
+    {
+      "text": "Data flow itself uses these metrics",
+      "start": 443.68,
+      "duration": 2.0
+    },
+    {
+      "text": "to decide when to upscale or downscale",
+      "start": 445.68,
+      "duration": 3.0
+    },
+    {
+      "text": "to adapt the amount of resources",
+      "start": 448.68,
+      "duration": 2.0
+    },
+    {
+      "text": "to the actual demand of data processing.",
+      "start": 450.68,
+      "duration": 3.0
+    },
+    {
+      "text": "The ideal situation for a streaming pipeline",
+      "start": 453.68,
+      "duration": 2.0
+    },
+    {
+      "text": "is to have both a stable data freshness",
+      "start": 455.68,
+      "duration": 2.0
+    },
+    {
+      "text": "and system latency values.",
+      "start": 457.68,
+      "duration": 2.0
+    },
+    {
+      "text": "If data freshness more or tonically increases",
+      "start": 459.68,
+      "duration": 2.0
+    },
+    {
+      "text": "and latency doesn't increase,",
+      "start": 461.68,
+      "duration": 2.0
+    },
+    {
+      "text": "that's an evidence that you are receiving more input data.",
+      "start": 463.68,
+      "duration": 3.0
+    },
+    {
+      "text": "Data flow will spin up new workers",
+      "start": 466.68,
+      "duration": 3.0
+    },
+    {
+      "text": "because of the size of the backlog",
+      "start": 469.68,
+      "duration": 2.0
+    },
+    {
+      "text": "to be processed is increasing.",
+      "start": 471.68,
+      "duration": 2.0
+    },
+    {
+      "text": "If latency increases and data freshness is stable,",
+      "start": 473.68,
+      "duration": 3.0
+    },
+    {
+      "text": "then messages are taking more time",
+      "start": 476.68,
+      "duration": 3.0
+    },
+    {
+      "text": "in the pipeline to be processed.",
+      "start": 479.68,
+      "duration": 2.0
+    },
+    {
+      "text": "CPU usage will probably increase,",
+      "start": 481.68,
+      "duration": 2.0
+    },
+    {
+      "text": "so data flow will spin up new workers.",
+      "start": 483.68,
+      "duration": 2.0
+    },
+    {
+      "text": "But you may also see other situations",
+      "start": 485.68,
+      "duration": 2.0
+    },
+    {
+      "text": "that increase latency but no CPU usage.",
+      "start": 487.68,
+      "duration": 4.0
+    },
+    {
+      "text": "For instance, if you are accessing an external service",
+      "start": 491.68,
+      "duration": 3.0
+    },
+    {
+      "text": "or API and the service may be overloaded",
+      "start": 494.68,
+      "duration": 3.0
+    },
+    {
+      "text": "and taking a long time to respond,",
+      "start": 497.68,
+      "duration": 2.0
+    },
+    {
+      "text": "CPU usage will not be high,",
+      "start": 499.68,
+      "duration": 2.0
+    },
+    {
+      "text": "but the latency will increase.",
+      "start": 501.68,
+      "duration": 2.0
+    },
+    {
+      "text": "In that situation, auto scaling",
+      "start": 503.68,
+      "duration": 2.0
+    },
+    {
+      "text": "would not create more workers.",
+      "start": 505.68,
+      "duration": 2.0
+    },
+    {
+      "text": "They would be useless anyways",
+      "start": 507.68,
+      "duration": 2.0
+    },
+    {
+      "text": "to accelerate the pipeline in that situation.",
+      "start": 509.68,
+      "duration": 2.0
+    },
+    {
+      "text": "And if both metrics monotonically increase,",
+      "start": 511.68,
+      "duration": 3.999999999999943
+    },
+    {
+      "text": "then your backlog is increasing",
+      "start": 515.68,
+      "duration": 2.0
+    },
+    {
+      "text": "and your pipeline is also taking more time",
+      "start": 517.68,
+      "duration": 3.0
+    },
+    {
+      "text": "to process existing messages.",
+      "start": 520.68,
+      "duration": 3.0
+    },
+    {
+      "text": "Auto scaling should create more workers",
+      "start": 523.68,
+      "duration": 2.0
+    },
+    {
+      "text": "to adapt to the increasing demand.",
+      "start": 525.68,
+      "duration": 2.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

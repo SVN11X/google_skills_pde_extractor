@@ -1,0 +1,728 @@
+{
+  "language": "en",
+  "language_probability": 0.999663233757019,
+  "segments": [
+    {
+      "text": "PRIYANKA VERGADIA- Hi there, Heather again.",
+      "start": 8.62,
+      "duration": 2.0,
+      "avg_logprob": -0.1345,
+      "no_speech_prob": 0.0272
+    },
+    {
+      "text": "Hi, I'm Priyanka.",
+      "start": 10.62,
+      "duration": 1.3,
+      "avg_logprob": -0.1345,
+      "no_speech_prob": 0.0272
+    },
+    {
+      "text": "You've probably seen me on GCP Live YouTube series.",
+      "start": 11.92,
+      "duration": 3.06,
+      "avg_logprob": -0.1345,
+      "no_speech_prob": 0.0272
+    },
+    {
+      "text": "I'm also a customer engineer here at Google.",
+      "start": 14.98,
+      "duration": 2.38,
+      "avg_logprob": -0.1345,
+      "no_speech_prob": 0.0272
+    },
+    {
+      "text": "As a CE, I help companies understand their big data.",
+      "start": 17.36,
+      "duration": 3.38,
+      "avg_logprob": -0.1345,
+      "no_speech_prob": 0.0272
+    },
+    {
+      "text": "Having access to big data adds no value",
+      "start": 20.74,
+      "duration": 2.7,
+      "avg_logprob": -0.1345,
+      "no_speech_prob": 0.0272
+    },
+    {
+      "text": "unless there's a way to use it.",
+      "start": 23.44,
+      "duration": 1.7,
+      "avg_logprob": -0.1345,
+      "no_speech_prob": 0.0272
+    },
+    {
+      "text": "PRIYANKA VERGADIA- That's right.",
+      "start": 25.14,
+      "duration": 1.5,
+      "avg_logprob": -0.1345,
+      "no_speech_prob": 0.0272
+    },
+    {
+      "text": "Big data requires a way to perform big queries,",
+      "start": 26.64,
+      "duration": 2.38,
+      "avg_logprob": -0.1345,
+      "no_speech_prob": 0.0272
+    },
+    {
+      "text": "which brings us to the topic of today's episode, Google",
+      "start": 29.02,
+      "duration": 2.4,
+      "avg_logprob": -0.1345,
+      "no_speech_prob": 0.0272
+    },
+    {
+      "text": "BigQuery.",
+      "start": 31.42,
+      "duration": 6.2,
+      "avg_logprob": -0.1345,
+      "no_speech_prob": 0.0272
+    },
+    {
+      "text": "Today's data is complex, and handling it",
+      "start": 37.62,
+      "duration": 2.58,
+      "avg_logprob": -0.1345,
+      "no_speech_prob": 0.0272
+    },
+    {
+      "text": "requires a massive investment in system architecture",
+      "start": 40.2,
+      "duration": 3.12,
+      "avg_logprob": -0.1841,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "and hardware.",
+      "start": 43.32,
+      "duration": 1.08,
+      "avg_logprob": -0.1841,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "It doesn't end there, though.",
+      "start": 44.4,
+      "duration": 1.62,
+      "avg_logprob": -0.1841,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "You need strategies for scalability.",
+      "start": 46.02,
+      "duration": 2.74,
+      "avg_logprob": -0.1841,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "Then, it needs to be managed and maintained.",
+      "start": 48.76,
+      "duration": 3.02,
+      "avg_logprob": -0.1841,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "The result?",
+      "start": 51.78,
+      "duration": 0.88,
+      "avg_logprob": -0.1841,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "A system where queries can still take minutes to hours to run.",
+      "start": 52.66,
+      "duration": 3.86,
+      "avg_logprob": -0.1841,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "PRIYANKA VERGADIA- But what's more important,",
+      "start": 56.52,
+      "duration": 1.62,
+      "avg_logprob": -0.1841,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "developing the infrastructure or finding insights",
+      "start": 58.14,
+      "duration": 2.4,
+      "avg_logprob": -0.1841,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "from your data?",
+      "start": 60.54,
+      "duration": 1.38,
+      "avg_logprob": -0.1841,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "PRIYANKA VERGADIA- Well, this",
+      "start": 61.92,
+      "duration": 0.48,
+      "avg_logprob": -0.1841,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "is where Google BigQuery comes in.",
+      "start": 62.4,
+      "duration": 1.98,
+      "avg_logprob": -0.1841,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "It's a fully managed, massive scale, low cost, enterprise data",
+      "start": 64.38,
+      "duration": 4.44,
+      "avg_logprob": -0.1841,
+      "no_speech_prob": 0.0055
+    },
+    {
+      "text": "warehouse running on top of Google's proven compute,",
+      "start": 68.82,
+      "duration": 3.36,
+      "avg_logprob": -0.1251,
+      "no_speech_prob": 0.0794
+    },
+    {
+      "text": "storage, and networking infrastructure.",
+      "start": 72.18,
+      "duration": 2.86,
+      "avg_logprob": -0.1251,
+      "no_speech_prob": 0.0794
+    },
+    {
+      "text": "So by replacing the typical hardware setup",
+      "start": 75.04,
+      "duration": 2.18,
+      "avg_logprob": -0.1251,
+      "no_speech_prob": 0.0794
+    },
+    {
+      "text": "for a traditional data warehouse with the BigQuery service,",
+      "start": 77.22,
+      "duration": 3.3,
+      "avg_logprob": -0.1251,
+      "no_speech_prob": 0.0794
+    },
+    {
+      "text": "there's no infrastructure to manage,",
+      "start": 80.52,
+      "duration": 1.74,
+      "avg_logprob": -0.1251,
+      "no_speech_prob": 0.0794
+    },
+    {
+      "text": "no database administrator, and you",
+      "start": 82.26,
+      "duration": 2.34,
+      "avg_logprob": -0.1251,
+      "no_speech_prob": 0.0794
+    },
+    {
+      "text": "can focus on analyzing data to find meaningful insights using",
+      "start": 84.6,
+      "duration": 3.22,
+      "avg_logprob": -0.1251,
+      "no_speech_prob": 0.0794
+    },
+    {
+      "text": "familiar SQL.",
+      "start": 87.82,
+      "duration": 6.56,
+      "avg_logprob": -0.1251,
+      "no_speech_prob": 0.0794
+    },
+    {
+      "text": "BigQuery can serve as a collective home",
+      "start": 94.38,
+      "duration": 2.12,
+      "avg_logprob": -0.1251,
+      "no_speech_prob": 0.0794
+    },
+    {
+      "text": "for all analytical data in your organization.",
+      "start": 96.5,
+      "duration": 3.46,
+      "avg_logprob": -0.1251,
+      "no_speech_prob": 0.0794
+    },
+    {
+      "text": "BigQuery is fantastic for running ad hoc queries",
+      "start": 99.96,
+      "duration": 3.2,
+      "avg_logprob": -0.1251,
+      "no_speech_prob": 0.0794
+    },
+    {
+      "text": "and aggregating queries across extremely large data sets.",
+      "start": 103.16,
+      "duration": 3.78,
+      "avg_logprob": -0.1004,
+      "no_speech_prob": 0.008
+    },
+    {
+      "text": "And it's really fast.",
+      "start": 106.94,
+      "duration": 1.14,
+      "avg_logprob": -0.1004,
+      "no_speech_prob": 0.008
+    },
+    {
+      "text": "It can scan terabytes in seconds and petabytes in minutes.",
+      "start": 108.08,
+      "duration": 3.84,
+      "avg_logprob": -0.1004,
+      "no_speech_prob": 0.008
+    },
+    {
+      "text": "This makes interactive, self-service exploration",
+      "start": 111.92,
+      "duration": 2.62,
+      "avg_logprob": -0.1004,
+      "no_speech_prob": 0.008
+    },
+    {
+      "text": "of massive data sets viable, which",
+      "start": 114.54,
+      "duration": 2.4,
+      "avg_logprob": -0.1004,
+      "no_speech_prob": 0.008
+    },
+    {
+      "text": "means better analysis, more creativity,",
+      "start": 116.94,
+      "duration": 2.64,
+      "avg_logprob": -0.1004,
+      "no_speech_prob": 0.008
+    },
+    {
+      "text": "and you can drive more interesting insights",
+      "start": 119.58,
+      "duration": 1.84,
+      "avg_logprob": -0.1004,
+      "no_speech_prob": 0.008
+    },
+    {
+      "text": "from your data.",
+      "start": 121.42,
+      "duration": 1.24,
+      "avg_logprob": -0.1004,
+      "no_speech_prob": 0.008
+    },
+    {
+      "text": "BigQuery does not replace every enterprise data store, though.",
+      "start": 122.66,
+      "duration": 3.84,
+      "avg_logprob": -0.1004,
+      "no_speech_prob": 0.008
+    },
+    {
+      "text": "For instance, it's not an online transaction processing system.",
+      "start": 126.5,
+      "duration": 3.96,
+      "avg_logprob": -0.1004,
+      "no_speech_prob": 0.008
+    },
+    {
+      "text": "And it's not geared towards applying changes",
+      "start": 130.46,
+      "duration": 2.52,
+      "avg_logprob": -0.1004,
+      "no_speech_prob": 0.008
+    },
+    {
+      "text": "as they happen.",
+      "start": 132.98,
+      "duration": 1.56,
+      "avg_logprob": -0.1354,
+      "no_speech_prob": 0.1068
+    },
+    {
+      "text": "Since BigQuery is a self-contained,",
+      "start": 134.54,
+      "duration": 2.1,
+      "avg_logprob": -0.1354,
+      "no_speech_prob": 0.1068
+    },
+    {
+      "text": "cloud-based solution, it's also not an on-premise solution.",
+      "start": 136.64,
+      "duration": 8.53,
+      "avg_logprob": -0.1354,
+      "no_speech_prob": 0.1068
+    },
+    {
+      "text": "BigQuery and storage resources",
+      "start": 145.17,
+      "duration": 1.54,
+      "avg_logprob": -0.1354,
+      "no_speech_prob": 0.1068
+    },
+    {
+      "text": "are allocated dynamically based on your usage patterns.",
+      "start": 146.71,
+      "duration": 3.28,
+      "avg_logprob": -0.1354,
+      "no_speech_prob": 0.1068
+    },
+    {
+      "text": "Got a really BigQuery?",
+      "start": 149.99,
+      "duration": 1.34,
+      "avg_logprob": -0.1354,
+      "no_speech_prob": 0.1068
+    },
+    {
+      "text": "BigQuery scales for you using the processing power",
+      "start": 151.33,
+      "duration": 2.72,
+      "avg_logprob": -0.1354,
+      "no_speech_prob": 0.1068
+    },
+    {
+      "text": "of Google's infrastructure.",
+      "start": 154.05,
+      "duration": 2.2,
+      "avg_logprob": -0.1354,
+      "no_speech_prob": 0.1068
+    },
+    {
+      "text": "Sharing and collaboration are easy.",
+      "start": 156.25,
+      "duration": 2.5,
+      "avg_logprob": -0.1354,
+      "no_speech_prob": 0.1068
+    },
+    {
+      "text": "You can control access to both the project and your data",
+      "start": 158.75,
+      "duration": 3.54,
+      "avg_logprob": -0.1354,
+      "no_speech_prob": 0.1068
+    },
+    {
+      "text": "based on your business needs, such as giving others",
+      "start": 162.29,
+      "duration": 3.16,
+      "avg_logprob": -0.1354,
+      "no_speech_prob": 0.1068
+    },
+    {
+      "text": "the ability to view or query your data.",
+      "start": 165.45,
+      "duration": 2.96,
+      "avg_logprob": -0.1577,
+      "no_speech_prob": 0.0206
+    },
+    {
+      "text": "And because you can use standard SQL queries,",
+      "start": 168.41,
+      "duration": 2.8,
+      "avg_logprob": -0.1577,
+      "no_speech_prob": 0.0206
+    },
+    {
+      "text": "anyone can get involved.",
+      "start": 171.21,
+      "duration": 1.96,
+      "avg_logprob": -0.1577,
+      "no_speech_prob": 0.0206
+    },
+    {
+      "text": "SPEAKER 2- Replicating data across multiple geographies",
+      "start": 173.17,
+      "duration": 2.54,
+      "avg_logprob": -0.1577,
+      "no_speech_prob": 0.0206
+    },
+    {
+      "text": "ensures a 99.9% SLA.",
+      "start": 175.71,
+      "duration": 2.94,
+      "avg_logprob": -0.1577,
+      "no_speech_prob": 0.0206
+    },
+    {
+      "text": "You're always going to be able to access your data,",
+      "start": 178.65,
+      "duration": 2.22,
+      "avg_logprob": -0.1577,
+      "no_speech_prob": 0.0206
+    },
+    {
+      "text": "and you won't lose your data.",
+      "start": 180.87,
+      "duration": 1.76,
+      "avg_logprob": -0.1577,
+      "no_speech_prob": 0.0206
+    },
+    {
+      "text": "BigQuery also encrypts all data at rest and in transit",
+      "start": 182.63,
+      "duration": 3.68,
+      "avg_logprob": -0.1577,
+      "no_speech_prob": 0.0206
+    },
+    {
+      "text": "by default.",
+      "start": 186.31,
+      "duration": 1.3,
+      "avg_logprob": -0.1577,
+      "no_speech_prob": 0.0206
+    },
+    {
+      "text": "SPEAKER 1- In terms of pricing, BigQuery",
+      "start": 187.61,
+      "duration": 1.72,
+      "avg_logprob": -0.1577,
+      "no_speech_prob": 0.0206
+    },
+    {
+      "text": "separates the concepts of storage and compute.",
+      "start": 189.33,
+      "duration": 3.24,
+      "avg_logprob": -0.1577,
+      "no_speech_prob": 0.0206
+    },
+    {
+      "text": "This allows you to scale and pay for each independently.",
+      "start": 192.57,
+      "duration": 3.94,
+      "avg_logprob": -0.1274,
+      "no_speech_prob": 0.0152
+    },
+    {
+      "text": "You can either choose a pay-as-you-go model",
+      "start": 196.51,
+      "duration": 2.76,
+      "avg_logprob": -0.1274,
+      "no_speech_prob": 0.0152
+    },
+    {
+      "text": "or a flat rate monthly price.",
+      "start": 199.27,
+      "duration": 7.53,
+      "avg_logprob": -0.1274,
+      "no_speech_prob": 0.0152
+    },
+    {
+      "text": "Now the fun part, Qwiklabs.",
+      "start": 206.8,
+      "duration": 2.06,
+      "avg_logprob": -0.1274,
+      "no_speech_prob": 0.0152
+    },
+    {
+      "text": "You can check out the links to start the Qwiklabs yourself",
+      "start": 208.86,
+      "duration": 2.76,
+      "avg_logprob": -0.1274,
+      "no_speech_prob": 0.0152
+    },
+    {
+      "text": "here.",
+      "start": 211.62,
+      "duration": 0.82,
+      "avg_logprob": -0.1274,
+      "no_speech_prob": 0.0152
+    },
+    {
+      "text": "These labs provide an introductory walkthrough",
+      "start": 212.44,
+      "duration": 2.36,
+      "avg_logprob": -0.1274,
+      "no_speech_prob": 0.0152
+    },
+    {
+      "text": "of how to load and query data using both BigQuery web",
+      "start": 214.8,
+      "duration": 3.64,
+      "avg_logprob": -0.1274,
+      "no_speech_prob": 0.0152
+    },
+    {
+      "text": "UI and the command line tool.",
+      "start": 218.44,
+      "duration": 2.36,
+      "avg_logprob": -0.1274,
+      "no_speech_prob": 0.0152
+    },
+    {
+      "text": "Keep in mind that these labs will take about 30 minutes each",
+      "start": 220.8,
+      "duration": 3.52,
+      "avg_logprob": -0.1274,
+      "no_speech_prob": 0.0152
+    },
+    {
+      "text": "to complete.",
+      "start": 224.32,
+      "duration": 1.52,
+      "avg_logprob": -0.1274,
+      "no_speech_prob": 0.0152
+    },
+    {
+      "text": "At this point in the lab, we've loaded a custom data",
+      "start": 225.84,
+      "duration": 2.4,
+      "avg_logprob": -0.0985,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "set into the new table.",
+      "start": 228.24,
+      "duration": 1.6,
+      "avg_logprob": -0.0985,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "We're going to preview the table and query the custom data set.",
+      "start": 229.84,
+      "duration": 3.86,
+      "avg_logprob": -0.0985,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "Locate the table in BigQuery.",
+      "start": 233.7,
+      "duration": 2.46,
+      "avg_logprob": -0.0985,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "Open the table and click Preview to view the data.",
+      "start": 236.16,
+      "duration": 3.64,
+      "avg_logprob": -0.0985,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "Click Compose Query.",
+      "start": 239.8,
+      "duration": 2.0,
+      "avg_logprob": -0.0985,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "Query the baby name's data set.",
+      "start": 241.8,
+      "duration": 2.72,
+      "avg_logprob": -0.0985,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "In this demo, the query displays the top five boy names for 2014.",
+      "start": 244.52,
+      "duration": 5.66,
+      "avg_logprob": -0.0985,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "Well, that's all the time we have for today.",
+      "start": 250.18,
+      "duration": 2.24,
+      "avg_logprob": -0.0985,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "We hope you enjoyed this episode on BigQuery.",
+      "start": 252.42,
+      "duration": 2.3,
+      "avg_logprob": -0.0985,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "That's right, don't forget to keep",
+      "start": 254.72,
+      "duration": 1.68,
+      "avg_logprob": -0.2114,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "visiting our on-air webinar series,",
+      "start": 256.4,
+      "duration": 2.16,
+      "avg_logprob": -0.2114,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "Qwiklabs, and our blogs.",
+      "start": 258.56,
+      "duration": 2.04,
+      "avg_logprob": -0.2114,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "All the links are below.",
+      "start": 260.6,
+      "duration": 1.74,
+      "avg_logprob": -0.2114,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "You can learn more about BigQuery",
+      "start": 262.34,
+      "duration": 1.56,
+      "avg_logprob": -0.2114,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "through our Google Cloud on-demand courses on Coursera.",
+      "start": 263.9,
+      "duration": 3.04,
+      "avg_logprob": -0.2114,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "Thanks for watching, and we'll see you soon.",
+      "start": 266.94,
+      "duration": 2.48,
+      "avg_logprob": -0.2114,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "In case you missed it, be sure to check out",
+      "start": 269.42,
+      "duration": 1.84,
+      "avg_logprob": -0.2114,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "last week's episode, where we discussed Google Cloud Storage.",
+      "start": 271.26,
+      "duration": 2.88,
+      "avg_logprob": -0.2114,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "You get to walk through a Qwiklab on creating and managing",
+      "start": 274.14,
+      "duration": 2.5,
+      "avg_logprob": -0.2114,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "storage buckets.",
+      "start": 276.64,
+      "duration": 0.88,
+      "avg_logprob": -0.2114,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "Give it a shot.",
+      "start": 277.52,
+      "duration": 1.66,
+      "avg_logprob": -0.2114,
+      "no_speech_prob": 0.0038
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

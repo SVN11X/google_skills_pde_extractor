@@ -1,0 +1,749 @@
+{
+  "language": "en",
+  "language_probability": 0.9996801614761353,
+  "segments": [
+    {
+      "text": "Cloud Logging is one of the tools that can be most valuable for app developers.",
+      "start": 0.0,
+      "duration": 4.0,
+      "avg_logprob": -0.0846,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "Logs and metrics will help you understand how your application is working.",
+      "start": 4.0,
+      "duration": 4.0,
+      "avg_logprob": -0.0846,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "A robust system of logging is crucial for developer productivity",
+      "start": 8.0,
+      "duration": 4.0,
+      "avg_logprob": -0.0846,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "and to help you understand the state of your application.",
+      "start": 12.0,
+      "duration": 4.0,
+      "avg_logprob": -0.0846,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "Cloud Logging is a real-time log management system with",
+      "start": 16.0,
+      "duration": 4.0,
+      "avg_logprob": -0.0846,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "storage, search, analysis, and monitoring support.",
+      "start": 20.0,
+      "duration": 4.0,
+      "avg_logprob": -0.0846,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "Cloud Logging automatically collects logs from Google Cloud resources.",
+      "start": 24.0,
+      "duration": 4.0,
+      "avg_logprob": -0.0846,
+      "no_speech_prob": 0.0021
+    },
+    {
+      "text": "you can also collect logs from your applications logging is an important tool for developers",
+      "start": 28.0,
+      "duration": 5.04,
+      "avg_logprob": -0.0419,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "logs can help you troubleshoot your application using the logs explorer you can view individual",
+      "start": 34.32,
+      "duration": 5.6,
+      "avg_logprob": -0.0419,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "log entries and find related log entries logging details about the flow of calls within your",
+      "start": 39.92,
+      "duration": 5.6,
+      "avg_logprob": -0.0419,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "application helps you understand how your application is working or why it's not working",
+      "start": 45.52,
+      "duration": 4.8,
+      "avg_logprob": -0.0419,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "as intended logs can also be used to analyze application performance for example you can",
+      "start": 50.32,
+      "duration": 6.72,
+      "avg_logprob": -0.0419,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "use the log analytics interface to perform aggregate operations on your logs. With this",
+      "start": 57.04,
+      "duration": 5.6,
+      "avg_logprob": -0.0824,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "interface you use SQL to query your log data and help you understand performance. You can configure",
+      "start": 62.64,
+      "duration": 6.32,
+      "avg_logprob": -0.0824,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "cloud logging to notify you when certain kinds of events occur in your logs. You can create a log",
+      "start": 68.96,
+      "duration": 5.28,
+      "avg_logprob": -0.0824,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "based alert to send a notification when a particular pattern appears in a log entry.",
+      "start": 74.24,
+      "duration": 4.72,
+      "avg_logprob": -0.0824,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "Alternatively you might want to monitor trends or the occurrence of events over time.",
+      "start": 79.52,
+      "duration": 4.56,
+      "avg_logprob": -0.0824,
+      "no_speech_prob": 0.0033
+    },
+    {
+      "text": "time. For these situations, you can create a log-based metric.",
+      "start": 84.08,
+      "duration": 5.62,
+      "avg_logprob": -0.0844,
+      "no_speech_prob": 0.005
+    },
+    {
+      "text": "Log-based metrics are suitable whenever you want to count the occurrences of a message",
+      "start": 89.7,
+      "duration": 3.76,
+      "avg_logprob": -0.0844,
+      "no_speech_prob": 0.005
+    },
+    {
+      "text": "and be notified when the number of occurrences crosses a threshold.",
+      "start": 93.46,
+      "duration": 4.94,
+      "avg_logprob": -0.0844,
+      "no_speech_prob": 0.005
+    },
+    {
+      "text": "Metrics can also be used to observe trends in your data and receive a notification if",
+      "start": 98.4,
+      "duration": 4.38,
+      "avg_logprob": -0.0844,
+      "no_speech_prob": 0.005
+    },
+    {
+      "text": "the values change in an unacceptable way.",
+      "start": 102.78,
+      "duration": 3.66,
+      "avg_logprob": -0.0844,
+      "no_speech_prob": 0.005
+    },
+    {
+      "text": "You can install the Ops Agent on Compute Engine instances to stream logs and metrics from",
+      "start": 106.44,
+      "duration": 4.8,
+      "avg_logprob": -0.0844,
+      "no_speech_prob": 0.005
+    },
+    {
+      "text": "third-party applications into cloud logging. The OpsAgent uses FluentBit for high-throughput logging",
+      "start": 111.24,
+      "duration": 5.82,
+      "avg_logprob": -0.0957,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "and the OpenTelemetry Collector for metrics. OpsAgent automatically collects logs from",
+      "start": 117.06,
+      "duration": 5.96,
+      "avg_logprob": -0.0957,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "standard system log locations, like //var, //log, //syslog. File-based logs can also be configured",
+      "start": 123.02,
+      "duration": 6.88,
+      "avg_logprob": -0.0957,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "with customizable paths and refresh interval. OpsAgent also supports flexible processing of",
+      "start": 129.9,
+      "duration": 6.28,
+      "avg_logprob": -0.0957,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "log data. You can configure OpsAgent to parse text logs into structured logs, modify log entries by",
+      "start": 136.18,
+      "duration": 7.02,
+      "avg_logprob": -0.0892,
+      "no_speech_prob": 0.007
+    },
+    {
+      "text": "removing, renaming, or setting fields, or exclude logs based on labels and regular expressions.",
+      "start": 143.2,
+      "duration": 5.5,
+      "avg_logprob": -0.0892,
+      "no_speech_prob": 0.007
+    },
+    {
+      "text": "OpsAgent also supports collection of standard system metrics without any configuration.",
+      "start": 149.98,
+      "duration": 4.44,
+      "avg_logprob": -0.0892,
+      "no_speech_prob": 0.007
+    },
+    {
+      "text": "Collected system metrics include CPU, disk, memory, network, and processes. Curated third-party",
+      "start": 155.52,
+      "duration": 7.84,
+      "avg_logprob": -0.0892,
+      "no_speech_prob": 0.007
+    },
+    {
+      "text": "application metrics can also be collected. Apache Tomcat, Apache Web Server, and Nginx",
+      "start": 163.36,
+      "duration": 5.76,
+      "avg_logprob": -0.0855,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "are examples of third-party applications that are supported by OpsAgent.",
+      "start": 169.12,
+      "duration": 3.28,
+      "avg_logprob": -0.0855,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "Cloud logging is pre-configured in other compute environments.",
+      "start": 174.32,
+      "duration": 3.04,
+      "avg_logprob": -0.0855,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "Cloud Run services and functions have built-in support for logging.",
+      "start": 178.64,
+      "duration": 3.36,
+      "avg_logprob": -0.0855,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "Logs written by applications are automatically sent to cloud logging.",
+      "start": 182.8,
+      "duration": 3.52,
+      "avg_logprob": -0.0855,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "You can also enable logging on Google Kubernetes Engine by enabling the observability for GKE",
+      "start": 187.68,
+      "duration": 5.6,
+      "avg_logprob": -0.0855,
+      "no_speech_prob": 0.0045
+    },
+    {
+      "text": "integration for your cluster. Kubernetes logs are not stored permanently within GKE.",
+      "start": 193.28,
+      "duration": 5.28,
+      "avg_logprob": -0.0634,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "For example, GKE container logs are removed when their host pod is removed.",
+      "start": 199.28,
+      "duration": 4.64,
+      "avg_logprob": -0.0634,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "System logs are periodically removed to free up space for new logs, and cluster events are",
+      "start": 205.04,
+      "duration": 5.44,
+      "avg_logprob": -0.0634,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "removed after one hour. Sending logs to cloud logging ensures that log entries are kept as",
+      "start": 210.48,
+      "duration": 5.76,
+      "avg_logprob": -0.0634,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "long as you deem necessary. For Cloud Run services and functions, you can simply write to standard",
+      "start": 216.24,
+      "duration": 6.9,
+      "avg_logprob": -0.0634,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "out in standard error, and the logs will be automatically delivered to cloud logging.",
+      "start": 223.14,
+      "duration": 5.9,
+      "avg_logprob": -0.1242,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "Text strings are put into the text payload field of the log entry.",
+      "start": 229.04,
+      "duration": 4.66,
+      "avg_logprob": -0.1242,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "Other fields like the time the log was received, the resource that produced the log entry,",
+      "start": 233.7,
+      "duration": 4.98,
+      "avg_logprob": -0.1242,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "and the log name will also be logged with the text message.",
+      "start": 238.68,
+      "duration": 4.34,
+      "avg_logprob": -0.1242,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "It's recommended to use structured logs instead of text logs.",
+      "start": 243.02,
+      "duration": 4.46,
+      "avg_logprob": -0.1242,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "Text logs do not have a log level, so it can be hard to find the really important content",
+      "start": 247.48,
+      "duration": 4.7,
+      "avg_logprob": -0.1242,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "inside the text logs.",
+      "start": 252.18,
+      "duration": 2.54,
+      "avg_logprob": -0.0878,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "Fields within a structured log data can be searched using queries, which makes log analysis",
+      "start": 254.72,
+      "duration": 4.96,
+      "avg_logprob": -0.0878,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "much easier.",
+      "start": 259.68,
+      "duration": 2.26,
+      "avg_logprob": -0.0878,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "For a structured log entry, you log a single line of serialized JSON, which is placed in",
+      "start": 261.94,
+      "duration": 4.86,
+      "avg_logprob": -0.0878,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "the JSON payload field of the log entry.",
+      "start": 266.8,
+      "duration": 3.7,
+      "avg_logprob": -0.0878,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "When you use structured JSON data, some special fields are stripped from the JSON payload",
+      "start": 270.5,
+      "duration": 4.62,
+      "avg_logprob": -0.0878,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "and written to the corresponding field in the generator log entry.",
+      "start": 275.12,
+      "duration": 4.66,
+      "avg_logprob": -0.0878,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "For example, you can set the log level by specifying a severity field.",
+      "start": 279.78,
+      "duration": 5.3,
+      "avg_logprob": -0.0737,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "The message property will be used as the main display text of the log when it's provided.",
+      "start": 285.08,
+      "duration": 5.68,
+      "avg_logprob": -0.0737,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "In this example, the first line would create a text log entry.",
+      "start": 290.76,
+      "duration": 4.24,
+      "avg_logprob": -0.0737,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "The rest of the code shows an example of how to create a structured log entry.",
+      "start": 295.0,
+      "duration": 4.84,
+      "avg_logprob": -0.0737,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "The structured entry uses special fields to create labels, the log severity, and a component",
+      "start": 299.84,
+      "duration": 5.48,
+      "avg_logprob": -0.0737,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "field within the log entry.",
+      "start": 305.32,
+      "duration": 3.46,
+      "avg_logprob": -0.0737,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "Another tool you might want to consider for logging and alerting is Prometheus.",
+      "start": 308.78,
+      "duration": 4.66,
+      "avg_logprob": -0.1056,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "Prometheus is an open-source systems monitoring and alerting toolkit.",
+      "start": 313.44,
+      "duration": 4.74,
+      "avg_logprob": -0.1056,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "It can monitor services running on VMs and Kubernetes.",
+      "start": 318.18,
+      "duration": 3.66,
+      "avg_logprob": -0.1056,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "It's a very popular solution for monitoring Kubernetes workloads and clusters,",
+      "start": 321.84,
+      "duration": 3.88,
+      "avg_logprob": -0.1056,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "and alerting when the workloads and clusters are not healthy.",
+      "start": 325.72,
+      "duration": 3.22,
+      "avg_logprob": -0.1056,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "Prometheus collects and stores metrics as time series data.",
+      "start": 328.94,
+      "duration": 4.0,
+      "avg_logprob": -0.1056,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "This time series data can help you see trends in your application metrics.",
+      "start": 332.94,
+      "duration": 4.58,
+      "avg_logprob": -0.1056,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "Prometheus also provides a powerful query language,",
+      "start": 337.52,
+      "duration": 2.82,
+      "avg_logprob": -0.0923,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "PromQL, which can be used to create dashboards and alerts",
+      "start": 340.34,
+      "duration": 3.66,
+      "avg_logprob": -0.0923,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "from your metrics.",
+      "start": 344.0,
+      "duration": 1.64,
+      "avg_logprob": -0.0923,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "Prometheus provides many benefits,",
+      "start": 345.64,
+      "duration": 2.08,
+      "avg_logprob": -0.0923,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "but it can be difficult to manage and scale",
+      "start": 347.72,
+      "duration": 1.96,
+      "avg_logprob": -0.0923,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "Prometheus infrastructure.",
+      "start": 349.68,
+      "duration": 2.0,
+      "avg_logprob": -0.0923,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "One solution to this problem is to use Google Cloud Managed",
+      "start": 351.68,
+      "duration": 3.0,
+      "avg_logprob": -0.0923,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "Service for Prometheus.",
+      "start": 354.68,
+      "duration": 2.1,
+      "avg_logprob": -0.0923,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "Google Cloud Managed Service for Prometheus",
+      "start": 356.78,
+      "duration": 2.16,
+      "avg_logprob": -0.0923,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "is a fully managed Prometheus solution",
+      "start": 358.94,
+      "duration": 2.28,
+      "avg_logprob": -0.0923,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "that removes the burden of manually managing",
+      "start": 361.22,
+      "duration": 2.06,
+      "avg_logprob": -0.0923,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "and operating Prometheus at scale.",
+      "start": 363.28,
+      "duration": 2.8,
+      "avg_logprob": -0.0923,
+      "no_speech_prob": 0.0001
+    },
+    {
+      "text": "The solution is also multi-cloud and cross-project.",
+      "start": 366.08,
+      "duration": 3.5,
+      "avg_logprob": -0.0919,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "All of your applications,",
+      "start": 369.58,
+      "duration": 1.36,
+      "avg_logprob": -0.0919,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "whether running in Google Cloud, other clouds,",
+      "start": 370.94,
+      "duration": 2.86,
+      "avg_logprob": -0.0919,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "or on-premises, can be managed in a single pane of glass",
+      "start": 373.8,
+      "duration": 3.78,
+      "avg_logprob": -0.0919,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "using cloud monitoring.",
+      "start": 377.58,
+      "duration": 2.06,
+      "avg_logprob": -0.0919,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "There are many data collectors available.",
+      "start": 379.64,
+      "duration": 2.44,
+      "avg_logprob": -0.0919,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "Managed collectors are recommended",
+      "start": 382.08,
+      "duration": 1.46,
+      "avg_logprob": -0.0919,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "for all Kubernetes environments, including GKE.",
+      "start": 383.54,
+      "duration": 3.78,
+      "avg_logprob": -0.0919,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "For managed collectors,",
+      "start": 387.32,
+      "duration": 1.42,
+      "avg_logprob": -0.0919,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "operation of Prometheus is fully handled",
+      "start": 388.74,
+      "duration": 2.02,
+      "avg_logprob": -0.0919,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "by the Kubernetes operator.",
+      "start": 390.76,
+      "duration": 1.5,
+      "avg_logprob": -0.0919,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "Self-deployed collectors are drop-in replacements",
+      "start": 393.18,
+      "duration": 2.34,
+      "avg_logprob": -0.0919,
+      "no_speech_prob": 0.0005
+    },
+    {
+      "text": "for the normal Prometheus binary.",
+      "start": 395.52,
+      "duration": 1.84,
+      "avg_logprob": -0.1271,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "OpenTelemetry collectors and OpsAgent",
+      "start": 398.22,
+      "duration": 2.72,
+      "avg_logprob": -0.1271,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "can also both collect metrics",
+      "start": 400.94,
+      "duration": 1.58,
+      "avg_logprob": -0.1271,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "that can be used with Prometheus.",
+      "start": 402.52,
+      "duration": 1.8,
+      "avg_logprob": -0.1271,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "Managed Service for Prometheus supports any query UI",
+      "start": 405.66,
+      "duration": 3.3,
+      "avg_logprob": -0.1271,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "that can call the PromQL query API,",
+      "start": 408.96,
+      "duration": 2.72,
+      "avg_logprob": -0.1271,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "including Cloud Monitoring and Grafana.",
+      "start": 411.68,
+      "duration": 3.26,
+      "avg_logprob": -0.1271,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "Over 1500 free metrics available in Cloud Monitoring",
+      "start": 414.94,
+      "duration": 2.98,
+      "avg_logprob": -0.1271,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "can also be queried,",
+      "start": 417.92,
+      "duration": 1.56,
+      "avg_logprob": -0.1271,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "even without sending data to Managed Service for Prometheus.",
+      "start": 419.48,
+      "duration": 3.92,
+      "avg_logprob": -0.1271,
+      "no_speech_prob": 0.0022
+    },
+    {
+      "text": "Managed Service for Prometheus also provides",
+      "start": 423.4,
+      "duration": 2.18,
+      "avg_logprob": -0.0861,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "a fully cloud-based alerting pipeline",
+      "start": 425.58,
+      "duration": 2.32,
+      "avg_logprob": -0.0861,
+      "no_speech_prob": 0.0006
+    },
+    {
+      "text": "for your cloud monitoring and Prometheus metrics.",
+      "start": 427.9,
+      "duration": 2.7,
+      "avg_logprob": -0.0861,
+      "no_speech_prob": 0.0006
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": false,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

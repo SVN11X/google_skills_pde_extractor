@@ -1,0 +1,375 @@
+{
+  "url": "https://cloud.google.com/bigquery/docs/display-video-transfer",
+  "title": "Load Display & Video 360 data into BigQuery Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Schedule recurring data transfers from Display & Video 360 into BigQuery by using the BigQuery Data Transfer Service.",
+  "extracted_at": "2026-11-04T12:37:35+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/quotas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/dts-introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/display-video-transformation",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/working-with-transfers",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/enable-transfer-service",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/datasets",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/transfer-run-notifications",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/datatransfer/rest/v1/projects.locations.transferConfigs/create",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/reference/datatransfer/rest/v1/projects.locations.transferConfigs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/partitioned-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/docs/querying-partitioned-tables",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/quotas",
+      "kind": "link",
+      "label": "Reference",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/dts-introduction",
+      "kind": "link",
+      "label": "BigQuery Data Transfer Service",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/bid-manager/dtv2/reference/file-format",
+      "kind": "link",
+      "label": "Data Transfer v2 (Display & Video DTv2) files",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/display-video-transformation",
+      "kind": "link",
+      "label": "Display & Video 360 report transformation",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/working-with-transfers",
+      "kind": "link",
+      "label": "backfill run",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/bid-manager/dtv2/overview",
+      "kind": "link",
+      "label": "Data Transfer v2.0",
+      "tag": "a"
+    },
+    {
+      "url": "https://support.google.com/displayvideo/answer/6110224",
+      "kind": "link",
+      "label": "Report data freshness and availability",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/display-video/api/reference/rest/v4",
+      "kind": "link",
+      "label": "Display & Video 360 API v4",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/display-video/api/reference/rest/v4/partners",
+      "kind": "link",
+      "label": "Partner",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/display-video/api/reference/rest/v4/advertisers",
+      "kind": "link",
+      "label": "Advertiser",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/display-video/api/reference/rest/v4/advertisers.lineItems",
+      "kind": "link",
+      "label": "LineItem",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/display-video/api/reference/rest/v4/advertisers.lineItems/bulkListAssignedTargetingOptions",
+      "kind": "link",
+      "label": "LineItemTargeting",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/display-video/api/reference/rest/v4/advertisers.campaigns",
+      "kind": "link",
+      "label": "Campaign",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/display-video/api/reference/rest/v4/advertisers.insertionOrders",
+      "kind": "link",
+      "label": "InsertionOrder",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/display-video/api/reference/rest/v4/advertisers.adGroups",
+      "kind": "link",
+      "label": "AdGroup",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/display-video/api/reference/rest/v4/advertisers.adGroups/bulkListAssignedTargetingOptions",
+      "kind": "link",
+      "label": "AdGroupTargeting",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/display-video/api/reference/rest/v4/advertisers.adGroupAds",
+      "kind": "link",
+      "label": "AdGroupAd",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/display-video/api/reference/rest/v4/advertisers.creatives",
+      "kind": "link",
+      "label": "Creative",
+      "tag": "a"
+    },
+    {
+      "url": "https://support.google.com/displayvideo/answer/7622449",
+      "kind": "link",
+      "label": "Partner ID",
+      "tag": "a"
+    },
+    {
+      "url": "https://support.google.com/displayvideo/answer/3424070",
+      "kind": "link",
+      "label": "Create an advertiser",
+      "tag": "a"
+    },
+    {
+      "url": "https://support.google.com/displayvideo/answer/2891312",
+      "kind": "link",
+      "label": "Create a line item",
+      "tag": "a"
+    },
+    {
+      "url": "https://support.google.com/displayvideo/answer/7205081",
+      "kind": "link",
+      "label": "Create a campaign",
+      "tag": "a"
+    },
+    {
+      "url": "https://support.google.com/displayvideo/answer/2696705",
+      "kind": "link",
+      "label": "Create an insertion order",
+      "tag": "a"
+    },
+    {
+      "url": "https://support.google.com/displayvideo/answer/6274216",
+      "kind": "link",
+      "label": "About YouTube & partners line items",
+      "tag": "a"
+    },
+    {
+      "url": "https://support.google.com/displayvideo/answer/7530472",
+      "kind": "link",
+      "label": "Manage creatives",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/enable-transfer-service",
+      "kind": "link",
+      "label": "enable the BigQuery Data Transfer Service",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/datasets",
+      "kind": "link",
+      "label": "Create a BigQuery dataset",
+      "tag": "a"
+    },
+    {
+      "url": "https://support.google.com/displayvideo/answer/11415707",
+      "kind": "link",
+      "label": "Advertiser ID",
+      "tag": "a"
+    },
+    {
+      "url": "https://support.google.com/displayvideo/answer/2723011",
+      "kind": "link",
+      "label": "read permissions",
+      "tag": "a"
+    },
+    {
+      "url": "https://support.google.com/displayvideo/answer/9026876",
+      "kind": "link",
+      "label": "support",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/transfer-run-notifications",
+      "kind": "link",
+      "label": "notifications",
+      "tag": "a"
+    },
+    {
+      "url": "https://console.cloud.google.com/bigquery/transfers",
+      "kind": "link",
+      "label": "Go to Data transfers",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/overview",
+      "kind": "link",
+      "label": "topic",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/datatransfer/rest/v1/projects.locations.transferConfigs/create",
+      "kind": "link",
+      "label": "projects.locations.transferConfigs.create",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/reference/datatransfer/rest/v1/projects.locations.transferConfigs",
+      "kind": "link",
+      "label": "TransferConfig",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/partitioned-tables",
+      "kind": "link",
+      "label": "Introduction to partitioned tables",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/docs/querying-partitioned-tables",
+      "kind": "link",
+      "label": "Querying partitioned tables",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "text_length": 12630
+}

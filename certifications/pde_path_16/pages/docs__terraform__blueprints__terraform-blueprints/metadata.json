@@ -1,0 +1,592 @@
+{
+  "url": "https://cloud.google.com/docs/terraform/blueprints/terraform-blueprints",
+  "title": "Terraform blueprints and modules for Google Cloud Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "",
+  "extracted_at": "2026-11-04T12:58:09+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/costs-usage",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/terraform",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/terraform/terraform-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/costs-usage",
+      "kind": "link",
+      "label": "Developer tools",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/terraform",
+      "kind": "link",
+      "label": "Terraform on Google Cloud",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/terraform/terraform-overview",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/notebooks-blueprint-security",
+      "kind": "link",
+      "label": "ai-notebook",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-crmint",
+      "kind": "link",
+      "label": "crmint",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-enterprise-application",
+      "kind": "link",
+      "label": "enterprise-application",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-example-foundation",
+      "kind": "link",
+      "label": "example-foundation",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/cloud-foundation-fabric",
+      "kind": "link",
+      "label": "fabric",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-secure-cicd",
+      "kind": "link",
+      "label": "secure-cicd",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-secured-data-warehouse",
+      "kind": "link",
+      "label": "secured-data-warehouse",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-secured-data-warehouse-onprem-ingest",
+      "kind": "link",
+      "label": "secured-data-warehouse-onprem-ingest",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/github.com/GoogleCloudPlatform/cloud-foundation-fabric/tree/master/blueprints/data-solutions/vertex-mlops",
+      "kind": "link",
+      "label": "vertex-mlops",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-address",
+      "kind": "link",
+      "label": "address",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-alloy-db",
+      "kind": "link",
+      "label": "alloy-db",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-analytics-lakehouse",
+      "kind": "link",
+      "label": "analytics-lakehouse",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-anthos-vm",
+      "kind": "link",
+      "label": "anthos-vm",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-apphub",
+      "kind": "link",
+      "label": "apphub",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-artifact-registry",
+      "kind": "link",
+      "label": "artifact-registry",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-bastion-host",
+      "kind": "link",
+      "label": "bastion-host",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-backup-dr",
+      "kind": "link",
+      "label": "backup-dr",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-bigquery",
+      "kind": "link",
+      "label": "bigquery",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-bigtable",
+      "kind": "link",
+      "label": "bigtable",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-bootstrap",
+      "kind": "link",
+      "label": "bootstrap",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-cloud-armor",
+      "kind": "link",
+      "label": "cloud-armor",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-cloud-datastore",
+      "kind": "link",
+      "label": "cloud-datastore",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-cloud-deploy",
+      "kind": "link",
+      "label": "cloud-deploy",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-cloud-dns",
+      "kind": "link",
+      "label": "cloud-dns",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-cloud-functions",
+      "kind": "link",
+      "label": "cloud-functions",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-cloud-ids",
+      "kind": "link",
+      "label": "cloud-ids",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-cloud-nat",
+      "kind": "link",
+      "label": "cloud-nat",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-cloud-operations",
+      "kind": "link",
+      "label": "cloud-operations",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-cloud-router",
+      "kind": "link",
+      "label": "cloud-router",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-cloud-run",
+      "kind": "link",
+      "label": "cloud-run",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-cloud-spanner",
+      "kind": "link",
+      "label": "cloud-spanner",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-cloud-storage",
+      "kind": "link",
+      "label": "cloud-storage",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-cloud-workflows",
+      "kind": "link",
+      "label": "cloud-workflows",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-composer",
+      "kind": "link",
+      "label": "composer",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-container-vm",
+      "kind": "link",
+      "label": "container-vm",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-data-fusion",
+      "kind": "link",
+      "label": "data-fusion",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-dataflow",
+      "kind": "link",
+      "label": "dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-datalab",
+      "kind": "link",
+      "label": "datalab",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-dataplex-auto-data-quality",
+      "kind": "link",
+      "label": "dataplex-auto-data-quality",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-event-function",
+      "kind": "link",
+      "label": "event-function",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-folders",
+      "kind": "link",
+      "label": "folders",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-gcloud",
+      "kind": "link",
+      "label": "gcloud",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-github-actions-runners",
+      "kind": "link",
+      "label": "github-actions-runners",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-gke-gitlab",
+      "kind": "link",
+      "label": "gke-gitlab",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-group",
+      "kind": "link",
+      "label": "group",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-gsuite-export",
+      "kind": "link",
+      "label": "gsuite-export",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-healthcare",
+      "kind": "link",
+      "label": "healthcare",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-iam",
+      "kind": "link",
+      "label": "iam",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-jenkins",
+      "kind": "link",
+      "label": "jenkins",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-kms",
+      "kind": "link",
+      "label": "kms",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-kubernetes-engine",
+      "kind": "link",
+      "label": "kubernetes-engine",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-lb",
+      "kind": "link",
+      "label": "lb",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-lb-http",
+      "kind": "link",
+      "label": "lb-http",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-lb-internal",
+      "kind": "link",
+      "label": "lb-internal",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-load-balanced-vms",
+      "kind": "link",
+      "label": "load-balanced-vms",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-log-analysis",
+      "kind": "link",
+      "label": "log-analysis",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-log-export",
+      "kind": "link",
+      "label": "log-export",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-media-cdn-vod",
+      "kind": "link",
+      "label": "media-cdn-vod",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-memorystore",
+      "kind": "link",
+      "label": "memorystore",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-netapp-volumes",
+      "kind": "link",
+      "label": "netapp-volumes",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-network",
+      "kind": "link",
+      "label": "network",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-network-forensics",
+      "kind": "link",
+      "label": "network-forensics",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-org-policy",
+      "kind": "link",
+      "label": "org-policy",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-out-of-band-security",
+      "kind": "link",
+      "label": "out-of-band-security-3P",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-pam",
+      "kind": "link",
+      "label": "pam",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-project-factory",
+      "kind": "link",
+      "label": "project-factory",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-pubsub",
+      "kind": "link",
+      "label": "Pub/Sub",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-sap",
+      "kind": "link",
+      "label": "sap",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-scheduled-function",
+      "kind": "link",
+      "label": "scheduled-function",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-secret-manager",
+      "kind": "link",
+      "label": "secret-manager",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-secure-web-proxy",
+      "kind": "link",
+      "label": "secure-web-proxy",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-service-accounts",
+      "kind": "link",
+      "label": "service-accounts",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-slo",
+      "kind": "link",
+      "label": "slo",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-sql-db",
+      "kind": "link",
+      "label": "sql-db",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-startup-scripts",
+      "kind": "link",
+      "label": "startup-scripts",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-tags",
+      "kind": "link",
+      "label": "tags",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-tf-cloud-agents",
+      "kind": "link",
+      "label": "tf-cloud-agents",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-three-tier-web-app",
+      "kind": "link",
+      "label": "three-tier-web-app",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-utils",
+      "kind": "link",
+      "label": "utils",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-vault",
+      "kind": "link",
+      "label": "vault",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-vertex-ai",
+      "kind": "link",
+      "label": "vertex-ai",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-vm",
+      "kind": "link",
+      "label": "vm",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-vpc-service-controls",
+      "kind": "link",
+      "label": "vpc-service-controls",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/terraform-google-modules/terraform-google-vpn",
+      "kind": "link",
+      "label": "vpn",
+      "tag": "a"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-waap",
+      "kind": "link",
+      "label": "waap",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "text_length": 8934
+}

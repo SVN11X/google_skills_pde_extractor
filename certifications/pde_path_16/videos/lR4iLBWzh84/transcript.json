@@ -1,0 +1,748 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Hi, my name is Reza Okni and I'm a Google Cloud Developer",
+      "start": 0.24,
+      "duration": 3.84
+    },
+    {
+      "text": "Advocate for Google Cloud Dataflow.",
+      "start": 4.08,
+      "duration": 2.76
+    },
+    {
+      "text": "And today, as you can see on the agenda,",
+      "start": 6.84,
+      "duration": 1.6799999999999997
+    },
+    {
+      "text": "we're going to be looking at Beam notebooks",
+      "start": 8.52,
+      "duration": 3.16
+    },
+    {
+      "text": "and running them on the Dataflow service.",
+      "start": 11.68,
+      "duration": 3.200000000000001
+    },
+    {
+      "text": "If we think about the way that we would normally develop a",
+      "start": 14.88,
+      "duration": 2.9999999999999982
+    },
+    {
+      "text": "Apache Beam pipeline, the SDK allows us to declaratively",
+      "start": 17.88,
+      "duration": 3.6000000000000014
+    },
+    {
+      "text": "describe the pipeline that we would like the service to run.",
+      "start": 21.48,
+      "duration": 4.559999999999999
+    },
+    {
+      "text": "As we can see in this example here,",
+      "start": 26.04,
+      "duration": 1.8399999999999999
+    },
+    {
+      "text": "with the store sales and the online sales,",
+      "start": 27.88,
+      "duration": 3.0
+    },
+    {
+      "text": "which comes and describes a directly slightly graph",
+      "start": 30.88,
+      "duration": 3.7600000000000016
+    },
+    {
+      "text": "of computation, a DAG.",
+      "start": 34.64,
+      "duration": 1.8399999999999963
+    },
+    {
+      "text": "Once we've done this, we actually submit it to the service",
+      "start": 36.48,
+      "duration": 3.0800000000000054
+    },
+    {
+      "text": "and the service goes ahead and runs that pipeline for us.",
+      "start": 39.56,
+      "duration": 3.559999999999995
+    },
+    {
+      "text": "The, this is fantastic for production use cases",
+      "start": 43.12,
+      "duration": 4.280000000000001
+    },
+    {
+      "text": "because it allows the runner to be able to do fancy",
+      "start": 47.4,
+      "duration": 4.68
+    },
+    {
+      "text": "optimizations like Dataflow Fusion,",
+      "start": 52.08,
+      "duration": 2.280000000000001
+    },
+    {
+      "text": "where it can collapse stages together",
+      "start": 54.36,
+      "duration": 2.240000000000002
+    },
+    {
+      "text": "and make it very efficient for the processing",
+      "start": 56.6,
+      "duration": 2.479999999999997
+    },
+    {
+      "text": "that's going to happen.",
+      "start": 59.08,
+      "duration": 1.240000000000002
+    },
+    {
+      "text": "However, it's not the best experience",
+      "start": 60.32,
+      "duration": 2.200000000000003
+    },
+    {
+      "text": "when you're first developing your pipeline",
+      "start": 62.52,
+      "duration": 1.759999999999998
+    },
+    {
+      "text": "because we often get into this write, submit job,",
+      "start": 64.28,
+      "duration": 4.159999999999997
+    },
+    {
+      "text": "read, waiting for logs, waiting for print statements.",
+      "start": 68.44,
+      "duration": 4.680000000000007
+    },
+    {
+      "text": "This is especially true when we're still exploring our data,",
+      "start": 73.12,
+      "duration": 3.519999999999996
+    },
+    {
+      "text": "where we would not only like access to the data",
+      "start": 78.0,
+      "duration": 2.280000000000001
+    },
+    {
+      "text": "as we process it, but access to the data",
+      "start": 80.28,
+      "duration": 2.239999999999995
+    },
+    {
+      "text": "as our transforms are transforming that data.",
+      "start": 82.52,
+      "duration": 3.240000000000009
+    },
+    {
+      "text": "Now with Apache Beam, we do have the interactive runner",
+      "start": 86.72,
+      "duration": 5.0
+    },
+    {
+      "text": "that's available and the interactive runner",
+      "start": 91.92,
+      "duration": 2.5999999999999943
+    },
+    {
+      "text": "allows us to be able to get access to the pipeline.",
+      "start": 94.52,
+      "duration": 5.0
+    },
+    {
+      "text": "So specifically, it gives us access",
+      "start": 100.48,
+      "duration": 2.6400000000000006
+    },
+    {
+      "text": "to the intermediate results that are available",
+      "start": 103.12,
+      "duration": 2.239999999999995
+    },
+    {
+      "text": "from our transformations, allowing us to do exploration",
+      "start": 105.36,
+      "duration": 3.239999999999995
+    },
+    {
+      "text": "and the next stages of our development.",
+      "start": 108.6,
+      "duration": 3.680000000000007
+    },
+    {
+      "text": "Importantly, as you would expect with Apache Beam,",
+      "start": 113.16,
+      "duration": 2.4399999999999977
+    },
+    {
+      "text": "the interactive runner also works",
+      "start": 115.6,
+      "duration": 1.5600000000000023
+    },
+    {
+      "text": "with batch and stream sources.",
+      "start": 117.16,
+      "duration": 2.480000000000004
+    },
+    {
+      "text": "So we no longer have to mock out our objects",
+      "start": 119.64,
+      "duration": 2.239999999999995
+    },
+    {
+      "text": "as we're doing our development,",
+      "start": 121.88,
+      "duration": 1.0400000000000063
+    },
+    {
+      "text": "we can actually, when needed,",
+      "start": 122.92,
+      "duration": 1.480000000000004
+    },
+    {
+      "text": "run directly against the real data,",
+      "start": 124.4,
+      "duration": 3.5999999999999943
+    },
+    {
+      "text": "even if that source is unbounded and in stream.",
+      "start": 128.0,
+      "duration": 4.099999999999994
+    },
+    {
+      "text": "So going on to the, how we get to run this,",
+      "start": 133.24,
+      "duration": 4.9199999999999875
+    },
+    {
+      "text": "we'll look at the Beam notebooks.",
+      "start": 138.16,
+      "duration": 2.039999999999992
+    },
+    {
+      "text": "And on this slide, you actually see the various steps",
+      "start": 140.2,
+      "duration": 3.8400000000000034
+    },
+    {
+      "text": "we need to take with the Dataflow Service UI",
+      "start": 144.04,
+      "duration": 3.3200000000000216
+    },
+    {
+      "text": "to be able to set up a notebook environment.",
+      "start": 147.36,
+      "duration": 2.2799999999999727
+    },
+    {
+      "text": "So we start the Dataflow notebooks,",
+      "start": 149.64,
+      "duration": 2.920000000000016
+    },
+    {
+      "text": "that gives us access to creating new instances.",
+      "start": 152.56,
+      "duration": 3.240000000000009
+    },
+    {
+      "text": "And the nice thing there is that once a new instance",
+      "start": 155.8,
+      "duration": 2.9199999999999875
+    },
+    {
+      "text": "has been created, which is the host for our notebooks,",
+      "start": 158.72,
+      "duration": 3.5999999999999943
+    },
+    {
+      "text": "all of the libraries and things that we need",
+      "start": 162.32,
+      "duration": 1.7199999999999989
+    },
+    {
+      "text": "for Beam already in place.",
+      "start": 164.04,
+      "duration": 1.3600000000000136
+    },
+    {
+      "text": "So we can immediately start doing our development.",
+      "start": 165.4,
+      "duration": 3.359999999999985
+    },
+    {
+      "text": "The notebooks environment also comes",
+      "start": 169.64,
+      "duration": 2.6000000000000227
+    },
+    {
+      "text": "with some ready-made examples,",
+      "start": 172.28,
+      "duration": 2.0
+    },
+    {
+      "text": "which are great for exploration and learning,",
+      "start": 174.28,
+      "duration": 2.0800000000000125
+    },
+    {
+      "text": "but also very useful for code snippets.",
+      "start": 176.36,
+      "duration": 3.039999999999992
+    },
+    {
+      "text": "Specifically, we'll talk a little bit more",
+      "start": 179.4,
+      "duration": 2.079999999999984
+    },
+    {
+      "text": "about one of the examples, the WordCount example,",
+      "start": 181.48,
+      "duration": 2.4399999999999977
+    },
+    {
+      "text": "and we won't reproduce it completely in this session.",
+      "start": 183.92,
+      "duration": 3.719999999999999
+    },
+    {
+      "text": "That's for you to hopefully do",
+      "start": 187.64,
+      "duration": 1.5600000000000023
+    },
+    {
+      "text": "once you start exploring the notebooks directly.",
+      "start": 189.2,
+      "duration": 3.0400000000000205
+    },
+    {
+      "text": "But just to take a few snippets",
+      "start": 192.24,
+      "duration": 1.3199999999999932
+    },
+    {
+      "text": "and some of the options that will be available",
+      "start": 193.56,
+      "duration": 2.5600000000000023
+    },
+    {
+      "text": "when you do start making use of the notebooks.",
+      "start": 196.12,
+      "duration": 2.759999999999991
+    },
+    {
+      "text": "So in this slide,",
+      "start": 198.88,
+      "duration": 1.8400000000000034
+    },
+    {
+      "text": "we can actually see some of the transformations",
+      "start": 200.72,
+      "duration": 2.280000000000001
+    },
+    {
+      "text": "in that WordCount example.",
+      "start": 203.0,
+      "duration": 1.8400000000000034
+    },
+    {
+      "text": "First, we need to read from our unbounded source,",
+      "start": 204.84,
+      "duration": 2.039999999999992
+    },
+    {
+      "text": "which we do with read from Pub-Sub.",
+      "start": 206.88,
+      "duration": 1.8000000000000114
+    },
+    {
+      "text": "This puts it into the words P collection.",
+      "start": 208.68,
+      "duration": 2.4799999999999898
+    },
+    {
+      "text": "We then apply a fixed window to those elements,",
+      "start": 211.16,
+      "duration": 3.8000000000000114
+    },
+    {
+      "text": "a fixed window of 10 seconds.",
+      "start": 214.96,
+      "duration": 1.759999999999991
+    },
+    {
+      "text": "This puts it into the window words P collection.",
+      "start": 216.72,
+      "duration": 2.4399999999999977
+    },
+    {
+      "text": "And finally, we do a count.",
+      "start": 219.16,
+      "duration": 2.5999999999999943
+    },
+    {
+      "text": "Now, if we were doing this without the interactive runner,",
+      "start": 221.76,
+      "duration": 2.680000000000007
+    },
+    {
+      "text": "at this point, we'd have the fourth transform",
+      "start": 224.44,
+      "duration": 1.7199999999999989
+    },
+    {
+      "text": "would do some logging or turn it converted to a sync",
+      "start": 226.16,
+      "duration": 2.8799999999999955
+    },
+    {
+      "text": "where we can then look at the data.",
+      "start": 229.04,
+      "duration": 2.240000000000009
+    },
+    {
+      "text": "But because we are using the interactive runner,",
+      "start": 231.28,
+      "duration": 1.5600000000000023
+    },
+    {
+      "text": "we can access intermediate results.",
+      "start": 232.84,
+      "duration": 1.960000000000008
+    },
+    {
+      "text": "However, we do need a way to tell the system",
+      "start": 234.8,
+      "duration": 1.9199999999999875
+    },
+    {
+      "text": "when to stop reading",
+      "start": 236.72,
+      "duration": 1.1200000000000045
+    },
+    {
+      "text": "from this unbounded source of information.",
+      "start": 237.84,
+      "duration": 2.6399999999999864
+    },
+    {
+      "text": "And the way that we do that is",
+      "start": 240.48,
+      "duration": 1.3600000000000136
+    },
+    {
+      "text": "with a couple of options from the interactive runner,",
+      "start": 241.84,
+      "duration": 2.0
+    },
+    {
+      "text": "which is the IB options,",
+      "start": 243.84,
+      "duration": 2.799999999999983
+    },
+    {
+      "text": "either recording duration to be said,",
+      "start": 246.64,
+      "duration": 2.1200000000000045
+    },
+    {
+      "text": "or recording size limits.",
+      "start": 248.76,
+      "duration": 2.719999999999999
+    },
+    {
+      "text": "The duration gives a fixed amount of time",
+      "start": 251.48,
+      "duration": 2.719999999999999
+    },
+    {
+      "text": "for the interactive runner to record data.",
+      "start": 254.2,
+      "duration": 2.1999999999999886
+    },
+    {
+      "text": "And the recording size limit",
+      "start": 256.64,
+      "duration": 2.840000000000032
+    },
+    {
+      "text": "gives us a fixed amount of bytes to read.",
+      "start": 259.48,
+      "duration": 2.759999999999991
+    },
+    {
+      "text": "The latter is very useful",
+      "start": 262.24,
+      "duration": 1.1599999999999682
+    },
+    {
+      "text": "when you're working with a real stream of information",
+      "start": 263.4,
+      "duration": 2.0
+    },
+    {
+      "text": "where you might have a very large volume of data.",
+      "start": 265.4,
+      "duration": 2.0400000000000205
+    },
+    {
+      "text": "And you don't want all of that to be put into your notebook",
+      "start": 267.44,
+      "duration": 2.480000000000018
+    },
+    {
+      "text": "as you're doing the experimentation.",
+      "start": 269.92,
+      "duration": 2.919999999999959
+    },
+    {
+      "text": "The other important factor is that",
+      "start": 274.08,
+      "duration": 3.5200000000000387
+    },
+    {
+      "text": "we have the option to actually reuse",
+      "start": 277.6,
+      "duration": 4.439999999999998
+    },
+    {
+      "text": "the stream of information that we've gathered",
+      "start": 282.04,
+      "duration": 2.7999999999999545
+    },
+    {
+      "text": "or to get fresh data.",
+      "start": 284.84,
+      "duration": 2.2800000000000296
+    },
+    {
+      "text": "So the reuse is useful",
+      "start": 287.12,
+      "duration": 1.5199999999999818
+    },
+    {
+      "text": "because then as we're exploring data and manipulating it,",
+      "start": 288.64,
+      "duration": 2.759999999999991
+    },
+    {
+      "text": "we're working with the same dataset.",
+      "start": 291.4,
+      "duration": 2.680000000000007
+    },
+    {
+      "text": "In terms of looking at those peak collections",
+      "start": 294.08,
+      "duration": 3.8000000000000114
+    },
+    {
+      "text": "and looking at that intermediate result,",
+      "start": 297.88,
+      "duration": 2.3600000000000136
+    },
+    {
+      "text": "IB.show allows us to visually see the information,",
+      "start": 300.24,
+      "duration": 4.9599999999999795
+    },
+    {
+      "text": "as we can see in this slide example here.",
+      "start": 305.2,
+      "duration": 3.920000000000016
+    },
+    {
+      "text": "The option include window info",
+      "start": 309.12,
+      "duration": 1.9599999999999795
+    },
+    {
+      "text": "will also give us some extra metadata",
+      "start": 311.08,
+      "duration": 2.400000000000034
+    },
+    {
+      "text": "about each element, for example, the event time",
+      "start": 313.48,
+      "duration": 2.3999999999999773
+    },
+    {
+      "text": "and the window that that data belongs to.",
+      "start": 315.88,
+      "duration": 2.480000000000018
+    },
+    {
+      "text": "Visualization is obviously very useful,",
+      "start": 319.48,
+      "duration": 1.6800000000000068
+    },
+    {
+      "text": "but we also then want to be able to use this data",
+      "start": 321.16,
+      "duration": 2.7999999999999545
+    },
+    {
+      "text": "and manipulate it directly within our code.",
+      "start": 323.96,
+      "duration": 3.840000000000032
+    },
+    {
+      "text": "And for that, we can use IB.collect,",
+      "start": 327.8,
+      "duration": 1.6399999999999864
+    },
+    {
+      "text": "which allows us to then output this",
+      "start": 329.44,
+      "duration": 1.9599999999999795
+    },
+    {
+      "text": "into a pandas data frame,",
+      "start": 331.4,
+      "duration": 2.400000000000034
+    },
+    {
+      "text": "which then we can do our manipulation against.",
+      "start": 333.8,
+      "duration": 2.839999999999975
+    },
+    {
+      "text": "If we wanted to actually do further visualization",
+      "start": 336.64,
+      "duration": 2.759999999999991
+    },
+    {
+      "text": "of data with graphs, et cetera,",
+      "start": 339.4,
+      "duration": 1.6000000000000227
+    },
+    {
+      "text": "the notebook comes in built with a feature via IB.show,",
+      "start": 341.0,
+      "duration": 5.0
+    },
+    {
+      "text": "which is to set visualize data to true.",
+      "start": 346.24,
+      "duration": 2.759999999999991
+    },
+    {
+      "text": "This gives us access to the UI that you're seeing here",
+      "start": 349.0,
+      "duration": 4.0
+    },
+    {
+      "text": "and you can do various visual exploration of the information.",
+      "start": 353.0,
+      "duration": 5.0
+    },
+    {
+      "text": "With these core primitives,",
+      "start": 359.2,
+      "duration": 1.5600000000000023
+    },
+    {
+      "text": "we can now start getting out of that right,",
+      "start": 360.76,
+      "duration": 2.5600000000000023
+    },
+    {
+      "text": "submit to service life cycle",
+      "start": 363.32,
+      "duration": 1.6399999999999864
+    },
+    {
+      "text": "when we are dealing with our data.",
+      "start": 364.96,
+      "duration": 2.240000000000009
+    },
+    {
+      "text": "But obviously once we complete our development,",
+      "start": 368.04,
+      "duration": 2.2399999999999523
+    },
+    {
+      "text": "we then want to be able to submit the job to the service.",
+      "start": 370.28,
+      "duration": 3.3600000000000136
+    },
+    {
+      "text": "And we want to do that with as little as code as possible.",
+      "start": 373.64,
+      "duration": 3.5600000000000023
+    },
+    {
+      "text": "So finally, until we're going from development to production,",
+      "start": 377.2,
+      "duration": 2.840000000000032
+    },
+    {
+      "text": "there's very little we actually need to do with the code",
+      "start": 381.24,
+      "duration": 2.0399999999999636
+    },
+    {
+      "text": "because at the end of the day,",
+      "start": 383.28,
+      "duration": 1.2000000000000455
+    },
+    {
+      "text": "we're just writing a beam SDK code for this whole process.",
+      "start": 384.48,
+      "duration": 5.0
+    },
+    {
+      "text": "We just need to enable running on the service",
+      "start": 389.72,
+      "duration": 4.239999999999952
+    },
+    {
+      "text": "by importing the data flow runner,",
+      "start": 393.96,
+      "duration": 2.8799999999999955
+    },
+    {
+      "text": "by providing options, pipeline options,",
+      "start": 396.84,
+      "duration": 3.0400000000000205
+    },
+    {
+      "text": "for example, the project and the staging directory, et cetera.",
+      "start": 399.88,
+      "duration": 3.840000000000032
+    },
+    {
+      "text": "And then we just do a runner done run pipeline,",
+      "start": 403.72,
+      "duration": 3.4399999999999977
+    },
+    {
+      "text": "which will submit that job to the service.",
+      "start": 407.16,
+      "duration": 3.1199999999999477
+    },
+    {
+      "text": "So hopefully with this, you've had a nice overview",
+      "start": 410.28,
+      "duration": 2.0400000000000205
+    },
+    {
+      "text": "of what will be available when you start working",
+      "start": 412.32,
+      "duration": 3.400000000000034
+    },
+    {
+      "text": "with the notebooks and thank you.",
+      "start": 415.72,
+      "duration": 3.6399999999999864
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

@@ -1,0 +1,133 @@
+{
+  "language": "en",
+  "language_probability": 0.9991281628608704,
+  "segments": [
+    {
+      "text": "Managed Airflow acts as a central orchestrator, seamlessly integrating your pipelines across",
+      "start": 0.9,
+      "duration": 5.84,
+      "avg_logprob": -0.1043,
+      "no_speech_prob": 0.0072
+    },
+    {
+      "text": "diverse systems, whether on Google Cloud, on-premises, or even multi-cloud environments.",
+      "start": 6.74,
+      "duration": 5.6,
+      "avg_logprob": -0.1043,
+      "no_speech_prob": 0.0072
+    },
+    {
+      "text": "Managed Airflow leverages Apache Airflow, incorporating essential elements like operators,",
+      "start": 14.64,
+      "duration": 5.76,
+      "avg_logprob": -0.1043,
+      "no_speech_prob": 0.0072
+    },
+    {
+      "text": "tasks, and dependencies to define and manage your workflows.",
+      "start": 20.4,
+      "duration": 3.68,
+      "avg_logprob": -0.1043,
+      "no_speech_prob": 0.0072
+    },
+    {
+      "text": "Additionally, Managed Airflow offers robust features for triggering,",
+      "start": 24.72,
+      "duration": 4.16,
+      "avg_logprob": -0.1043,
+      "no_speech_prob": 0.0072
+    },
+    {
+      "text": "monitoring, and logging, ensuring comprehensive control over your pipeline executions.",
+      "start": 28.88,
+      "duration": 4.72,
+      "avg_logprob": -0.0881,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "Developing and executing workflows using Apache Airflow and Managed Airflow is easily done using",
+      "start": 36.0,
+      "duration": 6.48,
+      "avg_logprob": -0.0881,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "Python. First, you leverage Apache Airflow operators to craft your directed acyclic graph,",
+      "start": 42.48,
+      "duration": 6.48,
+      "avg_logprob": -0.0881,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "or DAG, defining the tasks and their dependencies. Next, the DAG is deployed to Managed Airflow,",
+      "start": 48.96,
+      "duration": 6.8,
+      "avg_logprob": -0.0881,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "which handles the parsing and scheduling of your workflow.",
+      "start": 55.76,
+      "duration": 2.72,
+      "avg_logprob": -0.0716,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "Managed Airflow further manages the execution of your tasks, incorporating features like",
+      "start": 59.28,
+      "duration": 4.8,
+      "avg_logprob": -0.0716,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "error handling, retries, and monitoring to ensure smooth operation.",
+      "start": 64.08,
+      "duration": 4.16,
+      "avg_logprob": -0.0716,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "With minimal effort, Managed Airflow can be used to run a data analytics DAG.",
+      "start": 70.21,
+      "duration": 4.72,
+      "avg_logprob": -0.0716,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "In the example code, the workflow retrieves a file from cloud storage,",
+      "start": 75.57,
+      "duration": 3.92,
+      "avg_logprob": -0.0716,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "loads it into BigQuery, and then performs a join operation with an existing BigQuery table.",
+      "start": 79.49,
+      "duration": 4.8,
+      "avg_logprob": -0.0716,
+      "no_speech_prob": 0.0061
+    },
+    {
+      "text": "table. The joined results are then inserted into a new BigQuery table. Finally, Manage",
+      "start": 84.29,
+      "duration": 5.66,
+      "avg_logprob": -0.2157,
+      "no_speech_prob": 0.0091
+    },
+    {
+      "text": "Service for Apache Spark is used for further data transformation.",
+      "start": 89.95,
+      "duration": 3.46,
+      "avg_logprob": -0.2157,
+      "no_speech_prob": 0.0091
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

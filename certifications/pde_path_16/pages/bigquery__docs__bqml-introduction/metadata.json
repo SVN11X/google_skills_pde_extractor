@@ -1,0 +1,758 @@
+{
+  "url": "https://docs.cloud.google.com/bigquery/docs/bqml-introduction",
+  "title": "Introduction to ML in BigQuery Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Understand BigQuery ML, BigQuery's platform for creating, running, and managing generative AI and ML models.",
+  "extracted_at": "2026-11-04T12:50:59+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/editions-intro",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/e2e-journey",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/generative-ai-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/ai-application-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/gemini-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/create-machine-learning-model-console",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/programmatic-analysis",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/forecasting-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/anomaly-detection-overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/contribution-analysis",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reservations-assignments",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-contribution-analysis",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-glm",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-kmeans",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-matrix-factorization",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-pca",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-time-series",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-multivariate-time-series",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-forecast",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/timesfm-model",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/running-queries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-dnn-models",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-wnd-models",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-autoencoder",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-boosted-tree",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-random-forest",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-automl",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-remote-model",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-onnx",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-tensorflow",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-tflite",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-xgboost",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/managing-models-vertex",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/create-notebooks",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/locations",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/quotas",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/create-machine-learning-model",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/learn/training/data-engineering-and-analytics",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/e2e-journey-genai",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/e2e-journey-forecast",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/bigquery/docs/e2e-journey-import",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs",
+      "kind": "link",
+      "label": "BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/editions-intro",
+      "kind": "link",
+      "label": "Standard edition",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/e2e-journey",
+      "kind": "link",
+      "label": "End-to-end user journeys for ML models",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/generative-ai-overview",
+      "kind": "link",
+      "label": "Gemini Enterprise Agent Platform models",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/ai-application-overview",
+      "kind": "link",
+      "label": "Cloud AI APIs",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/gemini-overview",
+      "kind": "link",
+      "label": "Gemini in BigQuery overview",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/create-machine-learning-model-console",
+      "kind": "link",
+      "label": "work with models by using a UI",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/products",
+      "kind": "link",
+      "label": "Preview",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/programmatic-analysis",
+      "kind": "link",
+      "label": "Colab Enterprise notebooks in BigQuery",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=EUPBVv9tp38",
+      "kind": "link",
+      "label": "How to accelerate machine learning development with BigQuery ML",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/crash-course",
+      "kind": "link",
+      "label": "Machine Learning Crash Course",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+      "kind": "link",
+      "label": "Intro to Machine Learning",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.kaggle.com/learn/data-cleaning",
+      "kind": "link",
+      "label": "Data Cleaning",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.kaggle.com/learn/feature-engineering",
+      "kind": "link",
+      "label": "Feature Engineering",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.kaggle.com/learn/intermediate-machine-learning",
+      "kind": "link",
+      "label": "Intermediate Machine Learning",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/forecasting-overview",
+      "kind": "link",
+      "label": "forecasting",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/anomaly-detection-overview",
+      "kind": "link",
+      "label": "anomaly detection",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/contribution-analysis",
+      "kind": "link",
+      "label": "Contribution analysis user journey",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/",
+      "kind": "link",
+      "label": "Machine learning glossary",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reservations-assignments",
+      "kind": "link",
+      "label": "Assign slots to BigQuery ML workloads",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-contribution-analysis",
+      "kind": "link",
+      "label": "Contribution analysis",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-glm",
+      "kind": "link",
+      "label": "Logistic regression",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-kmeans",
+      "kind": "link",
+      "label": "K-means clustering",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-matrix-factorization",
+      "kind": "link",
+      "label": "Matrix factorization",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-pca",
+      "kind": "link",
+      "label": "Principal component analysis (PCA)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-time-series",
+      "kind": "link",
+      "label": "ARIMA_PLUS",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-multivariate-time-series",
+      "kind": "link",
+      "label": "ARIMA_PLUS_XREG",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-forecast",
+      "kind": "link",
+      "label": "AI.FORECAST function",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/timesfm-model",
+      "kind": "link",
+      "label": "TimesFM time series model",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/running-queries",
+      "kind": "link",
+      "label": "dry run",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-dnn-models",
+      "kind": "link",
+      "label": "Deep neural network (DNN)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-wnd-models",
+      "kind": "link",
+      "label": "Wide & Deep",
+      "tag": "a"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Categorical_variable",
+      "kind": "link",
+      "label": "categorical features",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-autoencoder",
+      "kind": "link",
+      "label": "Autoencoder",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-boosted-tree",
+      "kind": "link",
+      "label": "Boosted trees",
+      "tag": "a"
+    },
+    {
+      "url": "https://xgboost.readthedocs.io/en/latest/",
+      "kind": "link",
+      "label": "XGBoost",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-random-forest",
+      "kind": "link",
+      "label": "Random forest",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-automl",
+      "kind": "link",
+      "label": "AutoML",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-remote-model",
+      "kind": "link",
+      "label": "remote models",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/overview",
+      "kind": "link",
+      "label": "Agent Platform",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/general/deployment",
+      "kind": "link",
+      "label": "HTTPS endpoint",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/storage",
+      "kind": "link",
+      "label": "Cloud Storage",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-onnx",
+      "kind": "link",
+      "label": "Open Neural Network Exchange (ONNX)",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-tensorflow",
+      "kind": "link",
+      "label": "TensorFlow",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-tflite",
+      "kind": "link",
+      "label": "TensorFlow Lite",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-create-xgboost",
+      "kind": "link",
+      "label": "XGBoost",
+      "tag": "a"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Gradient_boosting",
+      "kind": "link",
+      "label": "gradient boosting",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/bigquery/images/ml-model-cheatsheet.pdf",
+      "kind": "link",
+      "label": "Download the model selection decision tree.",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/static/bigquery/images/ml-model-cheatsheet.svg",
+      "kind": "image",
+      "label": "This decision tree maps ML models to actions that you want to accomplish.",
+      "tag": "img"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/managing-models-vertex",
+      "kind": "link",
+      "label": "Manage BigQuery ML models in Agent Platform",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/beginner/bqml",
+      "kind": "link",
+      "label": "Agent Platform for BigQuery users",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=AVwwkqLOito",
+      "kind": "link",
+      "label": "How to simplify AI models with Agent Platform and BigQuery ML",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/create-notebooks",
+      "kind": "link",
+      "label": "Create notebooks",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/locations",
+      "kind": "link",
+      "label": "BigQuery ML locations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/bigquery/pricing",
+      "kind": "link",
+      "label": "BigQuery ML pricing",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/quotas",
+      "kind": "link",
+      "label": "query jobs",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/create-machine-learning-model",
+      "kind": "link",
+      "label": "Create machine learning models in BigQuery ML",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/learn/training/data-engineering-and-analytics",
+      "kind": "link",
+      "label": "Smart analytics and data management",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/crash-course/",
+      "kind": "link",
+      "label": "Machine learning crash course",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/e2e-journey-genai",
+      "kind": "link",
+      "label": "End-to-end user journeys for generative AI models",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/e2e-journey-forecast",
+      "kind": "link",
+      "label": "End-to-end user journeys for time series forecasting models",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/e2e-journey-import",
+      "kind": "link",
+      "label": "End-to-end user journeys for imported models",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://docs.cloud.google.com/static/bigquery/images/ml-model-cheatsheet.svg",
+      "kind": "image",
+      "label": "This decision tree maps ML models to actions that you want to accomplish.",
+      "tag": "img"
+    }
+  ],
+  "videos": [
+    {
+      "id": "AVwwkqLOito",
+      "url": "https://www.youtube.com/watch?v=AVwwkqLOito"
+    },
+    {
+      "id": "EUPBVv9tp38",
+      "url": "https://www.youtube.com/watch?v=EUPBVv9tp38"
+    }
+  ],
+  "text_length": 13094
+}

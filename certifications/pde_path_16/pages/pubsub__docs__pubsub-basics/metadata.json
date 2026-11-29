@@ -1,0 +1,216 @@
+{
+  "url": "https://cloud.google.com/pubsub/docs/pubsub-basics",
+  "title": "Overview of the Pub/ Sub service Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "Understand the basics of the Pub/Sub service.",
+  "extracted_at": "2026-11-04T12:26:00+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/pubsub/docs/overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions/modifyAckDeadline",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/subscription-retry-policy",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/libraries",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/reference/service_apis_overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/publish-receive-messages-gcloud",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/publish-receive-messages-console",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/pubsub/docs/publish-receive-messages-client-library",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs",
+      "kind": "link",
+      "label": "Pub/Sub",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/pubsub/docs/overview",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/pubsub/images/pubsub-components.png",
+      "kind": "image",
+      "label": "Figure showing\n  different components of a Pub/Sub service and how they connect to each\n  other.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/pubsub/images/pub_sub_flow.svg",
+      "kind": "image",
+      "label": "Figure showing\n  how a message flows within Pub/Sub.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions/modifyAckDeadline",
+      "kind": "link",
+      "label": "modifyAckDeadline",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/subscription-retry-policy",
+      "kind": "link",
+      "label": "default retry\nsettings",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/pubsub/images/pubsub-patterns.png",
+      "kind": "image",
+      "label": "Figure showing\n  different publish and subscribe patterns.",
+      "tag": "img"
+    },
+    {
+      "url": "https://grpc.io/docs/what-is-grpc/core-concepts/",
+      "kind": "link",
+      "label": "StreamingPull API",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/libraries",
+      "kind": "link",
+      "label": "client libraries",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/reference/service_apis_overview",
+      "kind": "link",
+      "label": "Pub/Sub APIs overview",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/publish-receive-messages-gcloud",
+      "kind": "link",
+      "label": "Quickstart: Publish and receive messages in Pub/Sub by using the gcloud CLI",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/publish-receive-messages-console",
+      "kind": "link",
+      "label": "Quickstart: Publish and receive messages in Pub/Sub using the Google Cloud console",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/pubsub/docs/publish-receive-messages-client-library",
+      "kind": "link",
+      "label": "Quickstart: Publish and receive messages in Pub/Sub using the client library",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cloud.google.com/static/pubsub/images/pubsub-components.png",
+      "kind": "image",
+      "label": "Figure showing\n  different components of a Pub/Sub service and how they connect to each\n  other.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/pubsub/images/pub_sub_flow.svg",
+      "kind": "image",
+      "label": "Figure showing\n  how a message flows within Pub/Sub.",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/pubsub/images/pubsub-patterns.png",
+      "kind": "image",
+      "label": "Figure showing\n  different publish and subscribe patterns.",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 12505
+}

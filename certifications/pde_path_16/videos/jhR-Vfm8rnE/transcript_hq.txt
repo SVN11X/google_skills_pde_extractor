@@ -1,0 +1,73 @@
+[0.0s] BigQuery's data access capabilities extend beyond its own storage.
+[7.0s] BigQuery allows you to query data residing in sources like Cloud Storage, Google Sheets, and Bigtable using external tables.
+[16.0s] Additionally, lakehouse tables provide a way to query data across cloud storage and even other cloud object stores,
+[23.2s] expanding BigQuery's reach and flexibility for data analysis.
+[28.2s] BigQuery offers flexibility in analyzing structured data.
+[33.6s] You can load data into permanent BigQuery tables
+[36.6s] for high-performance analytics, but with data movement
+[39.7s] involved.
+[41.4s] External tables allow you to query data directly
+[44.5s] in Cloud Storage without loading it
+[46.4s] into BigQuery, which is suitable for less frequent access.
+[50.6s] Lakehouse tables provide the best of both worlds,
+[54.1s] high-performance analytics on data in Cloud Storage
+[57.4s] without the need to load it into BigQuery
+[60.0s] and without data movement.
+[63.6s] BigQuery external tables bridge the gap
+[66.4s] between Google Sheets and BigQuery,
+[68.7s] enabling direct querying of Sheets data within BigQuery.
+[72.6s] By specifying the Google Sheets URL and format,
+[75.9s] users can treat the sheet as a table in BigQuery,
+[79.0s] simplifying data analysis across platforms.
+[82.3s] However, be aware that querying external tables
+[85.3s] may have limitations, like slower performance
+[88.3s] and the unavailability of cost estimation, table preview,
+[92.0s] and query caching.
+[95.1s] Lakehouse extends BigQuery's capabilities,
+[98.1s] providing a unified interface to query data directly
+[101.4s] from your data lake and other sources
+[103.5s] without moving or copying it.
+[106.0s] Lakehouse leverages Apache Arrow for efficient data handling
+[109.7s] and offers fine-grained security and metadata caching.
+[113.4s] With Lakehouse, you can seamlessly
+[115.4s] access data across data lakes and data warehouses
+[118.8s] using familiar BigQuery tools.
+[122.7s] Lakehouse Tables provide a seamless querying experience,
+[126.6s] allowing you to interact with data stored
+[128.6s] in external sources, like cloud storage,
+[131.2s] just like you would with data in native BigQuery tables.
+[134.8s] You can use standard SQL queries to access and analyze
+[138.2s] the data within Lakehouse Tables,
+[140.3s] including select statements and joins.
+[143.1s] Behind the scenes, Lakehouse leverages metadata caching
+[146.3s] to enhance query performance, even though the data
+[148.8s] data physically resides outside BigQuery.
+[151.9s] However, some features, like query cost estimation and table
+[155.7s] preview, are not available for Lakehouse tables
+[158.5s] due to the external nature of the data.
+[162.4s] Lakehouse maintains a metadata cache.
+[165.4s] The cache stores details about external data.
+[168.5s] For example, it can contain details
+[170.4s] about Parquet files stored in Cloud Storage,
+[173.3s] such as file size, row count, and column statistics,
+[176.9s] like minimum, maximum values.
+[179.5s] This cache allows querying via BigQuery to skip listing all objects, prune files and
+[185.3s] partitions faster, and enable dynamic predicate pushdown, resulting in improved query performance.
+[192.0s] The cache allows querying by Spark to access metadata statistics that the Spark BigQuery
+[196.9s] connector can leverage to speed up queries.
+[200.2s] The metadata cache has configurable staleness, from 30 minutes to 7 days, and it can be refreshed
+[205.7s] automatically or manually.
+[209.9s] External tables in BigQuery require users to have separate permissions for both the
+[213.9s] table itself and the underlying data source.
+[217.3s] This can lead to more complex access management.
+[221.0s] Lakehouse tables offer a streamlined approach.
+[224.0s] Access is delegated through a service account, decoupling table access from the data source.
+[229.2s] This simplifies permission management and enhances security.
+[234.3s] In summary, both external and lakehouse tables enable querying data residing outside of BigQuery,
+[241.5s] but lakehouse offers broader capabilities.
+[244.9s] Lakehouse supports a wider range of data formats and storage locations, including object stores
+[250.0s] across multiple cloud providers, and provides advanced security features, like column-level
+[255.4s] and row-level security.
+[258.1s] External tables are simpler to set up, but lack fine-grained security controls.
+[263.3s] Those tables offer enhanced performance, security, and flexibility for querying external data,
+[269.3s] making them suitable for enterprise data lake use cases.

@@ -1,0 +1,133 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "In this section, we'll talk about how selecting the location of your Dataflow processing can impact the reliability of your pipeline.",
+      "start": 0.18,
+      "duration": 7.0
+    },
+    {
+      "text": "Dataflow is a regional service. When a user submits a job to a regional endpoint without explicitly specifying a zone,",
+      "start": 7.18,
+      "duration": 8.0
+    },
+    {
+      "text": "the Dataflow service routes the job to a zone in a specified region based on resource availability.",
+      "start": 15.18,
+      "duration": 7.0
+    },
+    {
+      "text": "In other words, Dataflow will pick the best zone for the job based on available capacity.",
+      "start": 22.18,
+      "duration": 6.0
+    },
+    {
+      "text": "If you explicitly specify a zone, you will not get this benefit.",
+      "start": 28.18,
+      "duration": 4.0
+    },
+    {
+      "text": "If a job submission fails due to a zone issue, retrying without explicitly specifying a zone will usually fix the issue.",
+      "start": 32.18,
+      "duration": 8.0
+    },
+    {
+      "text": "This is a helpful technique in the event of a zonal outage.",
+      "start": 40.18,
+      "duration": 5.0
+    },
+    {
+      "text": "Note that you cannot change the location of a job after you are started.",
+      "start": 45.18,
+      "duration": 4.0
+    },
+    {
+      "text": "If it is a streaming job, you will have to drain or cancel the pipeline first before launching it again.",
+      "start": 49.18,
+      "duration": 6.0
+    },
+    {
+      "text": "This applies to when you relaunch a job in the same region without the zone specified",
+      "start": 55.18,
+      "duration": 5.0
+    },
+    {
+      "text": "or if you choose to relaunch a job in an entirely different region.",
+      "start": 60.18,
+      "duration": 4.000000000000007
+    },
+    {
+      "text": "When thinking about the locations of your Dataflow job, there are three elements to be aware.",
+      "start": 64.18,
+      "duration": 6.0
+    },
+    {
+      "text": "Your sources, your processing and your things.",
+      "start": 70.18,
+      "duration": 3.0
+    },
+    {
+      "text": "You should always locate your resources in the same region.",
+      "start": 73.18,
+      "duration": 4.0
+    },
+    {
+      "text": "For an additional layer of reliability, you can also elect to use multi-regional sources and things.",
+      "start": 77.18,
+      "duration": 7.0
+    },
+    {
+      "text": "Services like Google Cloud Storage, BigQuery and PubSaf provide georedental options",
+      "start": 84.18,
+      "duration": 6.0
+    },
+    {
+      "text": "that make your data seamlessly accessible in multiple regions.",
+      "start": 90.18,
+      "duration": 4.0
+    },
+    {
+      "text": "Dataflow processing can only occur in one region,",
+      "start": 94.18,
+      "duration": 3.0
+    },
+    {
+      "text": "but in the event of a regional outage, using multi-regional sources and things",
+      "start": 97.18,
+      "duration": 4.0
+    },
+    {
+      "text": "allows you to move your data processing to a different region without suffering from performance penalties.",
+      "start": 101.18,
+      "duration": 7.0
+    },
+    {
+      "text": "You should try to avoid any configurations that have critical cross-region dependencies.",
+      "start": 108.18,
+      "duration": 5.0
+    },
+    {
+      "text": "If you have a pipeline that has a critical dependency on services from multiple regions,",
+      "start": 113.18,
+      "duration": 6.0
+    },
+    {
+      "text": "your pipeline is likely to be affected by a failure in any of those regions.",
+      "start": 119.18,
+      "duration": 5.0
+    },
+    {
+      "text": "For example, a pipeline that is reading from a cloud storage bucket in US Central 1",
+      "start": 124.18,
+      "duration": 5.0
+    },
+    {
+      "text": "and writing to a BigQuery table in US East 4 could go down if either one of those two regions are down.",
+      "start": 129.18,
+      "duration": 6.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

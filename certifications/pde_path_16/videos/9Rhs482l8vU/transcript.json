@@ -1,0 +1,103 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Another security feature you can use with Dataflow is SharedVPC.",
+      "start": 0.0,
+      "duration": 5.1
+    },
+    {
+      "text": "Dataflow can run in networks that are either in the same project or in a separate project,",
+      "start": 5.1,
+      "duration": 5.300000000000001
+    },
+    {
+      "text": "which we call the host project.",
+      "start": 10.4,
+      "duration": 2.5999999999999996
+    },
+    {
+      "text": "When a network exists in a host project, we call the networking setup SharedVPC.",
+      "start": 13.0,
+      "duration": 6.899999999999999
+    },
+    {
+      "text": "SharedVPC lets organization admins delegate administrative responsibilities,",
+      "start": 19.9,
+      "duration": 6.400000000000002
+    },
+    {
+      "text": "such as creating and managing instances to others while maintaining centralized control over network resources",
+      "start": 26.3,
+      "duration": 7.300000000000001
+    },
+    {
+      "text": "like subnets, routes, and firewalls.",
+      "start": 33.6,
+      "duration": 3.799999999999997
+    },
+    {
+      "text": "When set to run in a SharedVPC, Dataflow works in either a default or custom network.",
+      "start": 37.4,
+      "duration": 6.5
+    },
+    {
+      "text": "The default network is the one automatically set by Google Cloud when you create a project.",
+      "start": 43.9,
+      "duration": 6.300000000000004
+    },
+    {
+      "text": "A custom network is one where you create the network and define the regions and the subnets in the network.",
+      "start": 50.2,
+      "duration": 7.199999999999996
+    },
+    {
+      "text": "When setting the number of workers to use, remember to have enough IP addresses available.",
+      "start": 57.4,
+      "duration": 5.700000000000003
+    },
+    {
+      "text": "For example, if you have a subnet with a slash 29 subnet and no other VMs running in it,",
+      "start": 63.1,
+      "duration": 6.999999999999993
+    },
+    {
+      "text": "the maximum number of Dataflow workers that you can launch is 4.",
+      "start": 70.1,
+      "duration": 4.700000000000003
+    },
+    {
+      "text": "Finally, the Dataflow service account needs the compute network user role in the host project on either a project level or subnet level.",
+      "start": 74.9,
+      "duration": 10.199999999999989
+    },
+    {
+      "text": "We show the difference between using the network and subnetwork flags here.",
+      "start": 85.1,
+      "duration": 4.5
+    },
+    {
+      "text": "In the Python example, the Dataflow service account has a compute network role set at the project level",
+      "start": 89.6,
+      "duration": 6.5
+    },
+    {
+      "text": "and the user wants to deploy to the default network.",
+      "start": 96.1,
+      "duration": 3.5
+    },
+    {
+      "text": "In the Java example, the Dataflow service accounts permissions are defined at the subnet level",
+      "start": 99.6,
+      "duration": 5.800000000000011
+    },
+    {
+      "text": "and the user is launching the job in a custom subnet.",
+      "start": 105.4,
+      "duration": 3.5
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

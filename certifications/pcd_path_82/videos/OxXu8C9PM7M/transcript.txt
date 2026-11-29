@@ -1,0 +1,161 @@
+[0.2s] First, we look at the different managed storage
+services that might be useful in your applications.
+[6.0s] You have a full range of cost-effective storage
+services to choose from 
+[9.9s] when developing with 
+Google Cloud.
+[12.3s] No one size fits all, and your choice of storage
+and database solutions
+[16.5s]  will depend on your application 
+and workload.
+[19.7s] Cloud Storage is a unified object storage
+that lets you serve, analyze, and archive
+[25.2s] data anywhere in the world.
+[27.5s] Objects are accessed by using 
+HTTP requests,
+[30.6s] including ranged GETs to retrieve 
+portions of the data.
+[34.8s] The only key is the object name.
+[37.3s] There is object metadata but the object itself
+is treated as unstructured bytes.
+[42.2s] The scale of the system allows for serving
+large static content and accepting user uploaded
+[47.2s] content including videos, photos, and files.
+[51.0s] Objects can be up to 5 TB each.
+[54.0s] Cloud Storage is built for availability, durability,
+scalability, and consistency.
+[59.9s] It's an ideal solution for hosting static
+websites and storing images, videos, objects
+[65.5s] and blobs, and any unstructured data.
+[68.6s] Firestore is a fast, fully managed, serverless,
+NoSQL document database built for automatic
+[75.1s] scaling, high performance, and ease of application
+development.
+[79.4s] Firestore provides features such as:
+A strongly consistent storage layer,
+[84.4s] A hierarchical collection and document-based
+data model,
+[89.7s] Real-time updates and offline features, and
+Mobile and Web client libraries.
+[95.7s] Firestore is built to scale and takes advantage
+of Google Cloud’s powerful infrastructure,
+[100.8s] with automatic scaling, in response to your
+application's load.
+[104.8s] Firestore is an excellent choice for mobile
+and web apps, especially those that require
+[109.3s] flexible data storage or have external user
+accounts.
+[113.5s] The data model for Firestore supports flexible,
+hierarchical data structures.
+[118.5s] Store your data in documents, organized into
+collections.
+[122.4s] Documents can contain complex nested objects
+in addition to subcollections.
+[128.2s] Bigtable is a high-performance, NoSQL
+database service.
+[132.2s] It’s a sparsely populated table that can
+scale to billions of rows
+[136.1s] and thousands of columns.
+[137.9s] Bigtable can store terabytes to 
+petabytes of data.
+[141.4s] Bigtable is built for fast key-value lookup
+and supports consistent sub-10ms latency.
+[148.0s] Due to the fast lookup and write speed of
+Bigtable, it's great for storing user behavior.
+[153.2s] Bigtable is ideal for operational and
+analytical applications and is ideal for storing
+[158.3s] large amounts of single-keyed data and performing
+MapReduce operations.
+[162.8s] Bigtable offers seamless scaling:
+[165.6s] changes to the deployment configuration
+ are immediate,
+[168.6s] so there’s no downtime 
+during reconfiguration.
+[172.2s] Bigtable supports the open source industry
+standard HBase API.
+[177.4s] Cloud SQL is Google Cloud’s managed relational
+database service.
+[181.5s] With Cloud SQL, Google manages replication,
+failover, and backups of your databases so
+[187.8s] you can focus on your MySQL, PostgreSQL, or
+SQL Server-compatible applications.
+[195.2s] Cloud SQL lets you easily configure replication
+and backups to protect your data.
+[199.9s] You can replicate a primary instance to one
+or more read replicas.
+[204.4s] A read replica is a copy of the primary that
+reflects changes to the primary instance in
+[209.3s] almost-real time.
+[211.1s] You can enable automatic failover to make
+your database highly available.
+[216.7s] The Cloud SQL Auth Proxy works by having a
+local client, called the proxy, running in
+[222.0s] the local environment.
+[224.0s] An application communicates with the proxy
+by using the standard database protocol for
+[228.2s] your database.
+[229.5s] The proxy uses a secure tunnel to communicate
+with its companion process running on the
+[234.5s] server.
+[235.5s] Cloud SQL Auth Proxy provides secure access
+to your Cloud SQL instances without you having
+[241.2s] to configure allowed IP addresses or SSL certificates.
+[244.9s] Cloud SQL is ideal for web frameworks, applications
+requiring structured data, and online transaction
+[251.2s] processing (OLTP) workloads.
+[255.3s] It is ideal for applications using MySQL,
+PostgreSQL, or SQL Server, with minimal refactoring
+[262.0s] required for migration to Google Cloud.
+[265.6s] AlloyDB is a fully managed, high performance
+PostgreSQL database service from Google Cloud.
+[272.2s] It combines the best of Google with PostgreSQL.
+[275.6s] Historically, a PostgreSQL database runs on
+a single VM with an attached disk.
+[282.8s] Scaling this type of architecture is difficult.
+[286.0s] With AlloyDB, Google separates the compute
+and storage for the database.
+[291.3s] Google databases like Bigtable and Spanner
+have traditionally used this same approach,
+[296.5s] allowing them to scale extremely well.
+[298.8s] AlloyDB gains the same benefits, allowing
+the database to scale while maintaining high
+[304.0s] performance for both reads and writes.
+[307.1s] AlloyDB is four times faster than standard PostgreSQL
+for transactional workloads.
+[313.7s] The Columnar Engine of AlloyDB results in
+100 times faster performance than standard
+[319.3s] PostgreSQL for analytical queries, with zero
+impact on performance when running business
+[324.8s] intelligence, reporting, and hybrid transactional
+and analytical processing workloads.
+[331.4s] AlloyDB has full PostgreSQL compatibility
+and high availability with automatic scaling.
+[338.2s] Google manages replication, failover, and
+backups of your databases so you can focus
+[343.5s] on your applications.
+[346.2s] The AlloyDB Auth Proxy, which is similar to
+the Cloud SQL Auth Proxy, provides secure
+[351.6s] access to the database without having to configure
+allowed IP addresses or SSL certificates.
+[359.1s] AlloyDB is ideal for applications requiring
+high performance and PostgreSQL compatibility.
+[365.4s] The predictable and high performance is perfect
+for applications that want to perform a mix
+[370.5s] of transactional and analytical processing.
+[374.6s] Spanner is Google Cloud’s fully managed
+relational database service that offers both
+[379.8s] strong consistency and horizontal scalability.
+[383.3s] It's designed for mission-critical online
+transactional processing, or OLTP, applications.
+[389.6s] Spanner provides automatic, synchronous
+replication for high availability.
+[394.5s] Spanner is built for multi-region 
+replication and offers
+[397.5s] one of the highest SLAs 
+in the industry: 99.999%.
+[402.8s] Spanner is ideal for applications with
+relational, structured,
+[406.5s] and semi-structured data 
+that require high availability,
+[410.1s] strong consistency, 
+and transactional reads and writes.

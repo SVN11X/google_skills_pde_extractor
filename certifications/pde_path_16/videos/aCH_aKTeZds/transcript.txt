@@ -1,0 +1,22 @@
+[0.0s] Hi, my name is Pratap. I'm a cloud data engineer at Google.
+[4.3s] Welcome to Dataflow Flex Templates module.
+[7.5s] In this module, we will cover review of Dataflow templates,
+[15.2s] what are Flex templates, how to create a Flex template,
+[19.4s] and Google provided templates.
+[22.4s] Let's start with classic templates.
+[25.4s] You might already know about Dataflow templates and why are they required,
+[30.9s] as covered in our earlier course, serverless data processing with Dataflow.
+[35.9s] Let us do a quick recap.
+[37.9s] In normal cases, when a developer executes a beam pipeline,
+[41.9s] the SDK stages all the pipeline dependencies on Google Cloud Storage
+[46.9s] and calls the Dataflow Jobs API to create a job by passing a job request object.
+[52.9s] To launch a pipeline, this workflow requires runtime dependencies to be installed
+[57.9s] which can be challenging for non-technical users.
+[61.9s] This dependency also limits using cloud-native services like Cloud Scheduler for scheduling.
+[68.9s] Dataflow templates enables the separation of development activities and the execution activities.
+[75.9s] The initial version of templates are now referred to as classic templates.
+[80.9s] With classic templates, the developer stages the pipeline as a template file on Google Cloud Storage.
+[86.9s] Now, users can launch the pipeline referring to the template file
+[90.9s] without need for any runtime dependencies.
+[93.9s] This new approach facilitates more opportunities for automation
+[98.9s] and reusability of pipelines across the teams.

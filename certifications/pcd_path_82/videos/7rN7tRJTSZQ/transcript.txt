@@ -1,0 +1,60 @@
+[0.2s] Next, we look at BigQuery and Memorystore,
+and then compare the storage services.
+[5.6s] BigQuery is a fully managed, serverless enterprise
+data warehouse for analytics.
+[10.8s] BigQuery has built-in features like machine
+learning, geospatial analysis, and business
+[15.4s] intelligence.
+[17.0s] BigQuery can scan terabytes in seconds, and
+petabytes in minutes.
+[20.9s] It's a great solution for Online Analytical
+Processing, or OLAP, workloads, for big data
+[26.3s] exploration and processing, and for reporting
+with Business Intelligence tools.
+[31.7s] Applications that you run on Google Cloud
+can achieve high levels of performance by
+[35.7s] using either Redis or Memcached without the
+burden of managing complex deployments.
+[41.9s] Memorystore supports both of these highly
+scalable, available, and secure open source
+[46.6s] caching engines, and is fully protocol compatible
+with each engine.
+[51.1s] Memorystore is ideal for scalable web applications,
+gaming, and stream processing, where a distributed
+[56.7s] in-memory data store allows for fast, real-time
+access or processing of data.
+[62.2s] As a fully managed service, provisioning,
+replication, failover, and patching are all
+[67.8s] automated.
+[68.9s] You can also monitor instances and set up
+alerts with Cloud Monitoring.
+[73.0s] Memorystore can be protected from the internet
+by using VPC networks and internal IP addresses.
+[78.9s] Memorystore also integrates with Identity
+and Access Management (IAM).
+[82.7s] Here are the Google Cloud storage options
+at a glance.
+[87.5s] To choose the right storage option for your
+application, it’s important to understand
+[91.1s] what a product is and isn’t ideal for by
+design.
+[94.8s] This slide includes a simple description of
+the products and use cases that are ideal
+[98.8s] for each product.
+[100.2s] Use cases that are not ideal for each product
+are also listed.
+[105.2s] Other considerations for choosing a storage
+option for your application include read/write
+[109.4s] latency, typical size of your data, and storage
+type.
+[112.8s] When you're designing the database needs of
+your applications, remember that you are not
+[116.2s] limited to a single database.
+[118.6s] Choose the database that is most suitable
+for each use case.
+[121.7s] Size limits are per database, so you can exceed
+the size limits shown here by splitting your
+[126.5s] data into multiple databases.
+[128.9s] Refer to the table or Google Cloud documentation
+to identify the best storage option for your
+[133.8s] application.

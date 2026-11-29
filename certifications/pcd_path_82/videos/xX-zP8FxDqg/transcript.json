@@ -1,0 +1,371 @@
+{
+  "language": "en",
+  "language_probability": 0.9997912049293518,
+  "segments": [
+    {
+      "text": "Now that you've learned how choreography and orchestration work in Google Cloud,",
+      "start": 0.05,
+      "duration": 4.0,
+      "avg_logprob": -0.1037,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "which pattern is better, choreography or orchestration?",
+      "start": 4.05,
+      "duration": 4.0,
+      "avg_logprob": -0.1037,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "Like many application architecture decisions, the answer is",
+      "start": 8.05,
+      "duration": 4.0,
+      "avg_logprob": -0.1037,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "it depends. The better question is, when should I use",
+      "start": 12.05,
+      "duration": 4.0,
+      "avg_logprob": -0.1037,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "choreography, and when should I use orchestration? When you use",
+      "start": 16.05,
+      "duration": 4.0,
+      "avg_logprob": -0.1037,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "event-based choreography, you rely on the receiving service to control the communication.",
+      "start": 20.05,
+      "duration": 4.0,
+      "avg_logprob": -0.1037,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "When Service A completes some work and sends an event,",
+      "start": 24.05,
+      "duration": 4.0,
+      "avg_logprob": -0.1037,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "Service A has no idea whether any other service will act on that event.",
+      "start": 28.05,
+      "duration": 3.76,
+      "avg_logprob": -0.0817,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "It is not the responsibility of Service A to know whether any downstream service or services",
+      "start": 32.93,
+      "duration": 4.88,
+      "avg_logprob": -0.0817,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "are consuming the event. Using EventArc, most Google Cloud or custom services can act as an",
+      "start": 37.81,
+      "duration": 6.16,
+      "avg_logprob": -0.0817,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "event producer. A receiver of an event, though, must understand the details of the event to be",
+      "start": 43.97,
+      "duration": 5.84,
+      "avg_logprob": -0.0817,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "consumed. In the example shown here, Service B consumes the event that was sent by Service A.",
+      "start": 49.81,
+      "duration": 5.76,
+      "avg_logprob": -0.0817,
+      "no_speech_prob": 0.0009
+    },
+    {
+      "text": "Service B understands the formatting of the event and how to act on the event.",
+      "start": 55.57,
+      "duration": 4.0,
+      "avg_logprob": -0.0766,
+      "no_speech_prob": 0.0068
+    },
+    {
+      "text": "Service B might also know that the event was sent by Service A, but it is not directly coupled to Service A.",
+      "start": 59.57,
+      "duration": 7.0,
+      "avg_logprob": -0.0766,
+      "no_speech_prob": 0.0068
+    },
+    {
+      "text": "It is possible to implement the product ordering flow using choreography.",
+      "start": 66.57,
+      "duration": 4.0,
+      "avg_logprob": -0.0766,
+      "no_speech_prob": 0.0068
+    },
+    {
+      "text": "Each service would send an event to indicate readiness for the next step in the process.",
+      "start": 70.57,
+      "duration": 5.0,
+      "avg_logprob": -0.0766,
+      "no_speech_prob": 0.0068
+    },
+    {
+      "text": "The out-of-stock decision points could be implemented by specific services, deciding whether to send the in-stock or out-of-stock events.",
+      "start": 75.57,
+      "duration": 8.0,
+      "avg_logprob": -0.0766,
+      "no_speech_prob": 0.0068
+    },
+    {
+      "text": "stock events. However, an enterprise order system requires visibility, error",
+      "start": 83.57,
+      "duration": 5.34,
+      "avg_logprob": -0.0791,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "handling, and retries. Implementing these features in an event-based solution can",
+      "start": 88.91,
+      "duration": 4.56,
+      "avg_logprob": -0.0791,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "be difficult. How would you troubleshoot issues with an event-based system? What",
+      "start": 93.47,
+      "duration": 4.38,
+      "avg_logprob": -0.0791,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "happens if the process somehow aborts between locking the inventory in the",
+      "start": 97.85,
+      "duration": 3.5,
+      "avg_logprob": -0.0791,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "database and updating the inventory in order? How do you make sure that requests",
+      "start": 101.35,
+      "duration": 4.42,
+      "avg_logprob": -0.0791,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "are successfully sent to suppliers? With orchestration, each workflow execution is",
+      "start": 105.77,
+      "duration": 5.28,
+      "avg_logprob": -0.0791,
+      "no_speech_prob": 0.0047
+    },
+    {
+      "text": "tracked separately the ordering process logic which may be built using many",
+      "start": 111.05,
+      "duration": 4.02,
+      "avg_logprob": -0.0853,
+      "no_speech_prob": 0.0073
+    },
+    {
+      "text": "services or functions is defined in a single location retries and error",
+      "start": 115.07,
+      "duration": 4.86,
+      "avg_logprob": -0.0853,
+      "no_speech_prob": 0.0073
+    },
+    {
+      "text": "handling can provide a reliable order handling flow sometimes your",
+      "start": 119.93,
+      "duration": 4.26,
+      "avg_logprob": -0.0853,
+      "no_speech_prob": 0.0073
+    },
+    {
+      "text": "architecture requires decentralized control which cannot be provided by a",
+      "start": 124.19,
+      "duration": 3.58,
+      "avg_logprob": -0.0853,
+      "no_speech_prob": 0.0073
+    },
+    {
+      "text": "single orchestrated workflow with orchestration if these services are",
+      "start": 127.77,
+      "duration": 4.82,
+      "avg_logprob": -0.0853,
+      "no_speech_prob": 0.0073
+    },
+    {
+      "text": "built and managed by different teams or organizations shared management of the",
+      "start": 132.59,
+      "duration": 4.32,
+      "avg_logprob": -0.0853,
+      "no_speech_prob": 0.0073
+    },
+    {
+      "text": "central orchestration process can be difficult.",
+      "start": 136.91,
+      "duration": 3.06,
+      "avg_logprob": -0.1087,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "Choreography provides decentralized control,",
+      "start": 139.97,
+      "duration": 2.94,
+      "avg_logprob": -0.1087,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "where each of the services or applications",
+      "start": 142.91,
+      "duration": 1.86,
+      "avg_logprob": -0.1087,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "connects to the others using events.",
+      "start": 144.77,
+      "duration": 2.64,
+      "avg_logprob": -0.1087,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "Each service can be separately managed",
+      "start": 147.41,
+      "duration": 1.72,
+      "avg_logprob": -0.1087,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "by a different team or organization.",
+      "start": 149.13,
+      "duration": 2.8,
+      "avg_logprob": -0.1087,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "Orchestration is a strong pattern",
+      "start": 151.93,
+      "duration": 1.62,
+      "avg_logprob": -0.1087,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "when you want to control a complex process that you",
+      "start": 153.55,
+      "duration": 2.38,
+      "avg_logprob": -0.1087,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "can manage centrally.",
+      "start": 155.93,
+      "duration": 1.66,
+      "avg_logprob": -0.1087,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "Choreography is more appropriate when",
+      "start": 157.59,
+      "duration": 1.66,
+      "avg_logprob": -0.1087,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "combining separate, decentralized services",
+      "start": 159.25,
+      "duration": 2.34,
+      "avg_logprob": -0.1087,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "and applications using events, or when",
+      "start": 161.59,
+      "duration": 2.68,
+      "avg_logprob": -0.1087,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "you want to leverage events from Google Cloud Services.",
+      "start": 164.27,
+      "duration": 3.36,
+      "avg_logprob": -0.0957,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "You may find that using workflows and orchestration",
+      "start": 167.63,
+      "duration": 2.34,
+      "avg_logprob": -0.0957,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "provides a visibility, air handling, and reliability",
+      "start": 169.97,
+      "duration": 3.56,
+      "avg_logprob": -0.0957,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "required to create your complex services.",
+      "start": 173.53,
+      "duration": 2.8,
+      "avg_logprob": -0.0957,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "You can use Event Arc to send events between the services.",
+      "start": 176.33,
+      "duration": 3.58,
+      "avg_logprob": -0.0957,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "In the example shown here, the order, fulfillment,",
+      "start": 179.91,
+      "duration": 3.02,
+      "avg_logprob": -0.0957,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "and marketing services are implemented using workflows.",
+      "start": 182.93,
+      "duration": 3.78,
+      "avg_logprob": -0.0957,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "Event triggers between the services",
+      "start": 186.71,
+      "duration": 1.98,
+      "avg_logprob": -0.0957,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "and the detection of new order files being uploaded",
+      "start": 188.69,
+      "duration": 2.74,
+      "avg_logprob": -0.0957,
+      "no_speech_prob": 0.002
+    },
+    {
+      "text": "into a cloud storage bucket are implemented using Event Arc.",
+      "start": 191.43,
+      "duration": 3.4,
+      "avg_logprob": -0.3131,
+      "no_speech_prob": 0.0026
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": false,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

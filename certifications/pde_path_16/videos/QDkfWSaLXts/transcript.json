@@ -1,0 +1,68 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Next section is handling unprocessable or erroneous records in a pipeline.",
+      "start": 0.0,
+      "duration": 6.0
+    },
+    {
+      "text": "When working in a real-world use case, we should design our pipelines to handle data that is not in the desired or expected format.",
+      "start": 6.0,
+      "duration": 9.0
+    },
+    {
+      "text": "Erroneous records may cause our pipeline to fail if not handled properly.",
+      "start": 15.0,
+      "duration": 6.0
+    },
+    {
+      "text": "When faced with erroneous records, rather than just log the issue, send the raw data into a persistent storage medium such as BigQuery or Cloud Storage to handle them separately.",
+      "start": 21.0,
+      "duration": 12.0
+    },
+    {
+      "text": "Tip, use double tags to access multiple outputs from the resulting P collection.",
+      "start": 33.0,
+      "duration": 6.0
+    },
+    {
+      "text": "Here we can see the pseudo code to implement the dead-letter sync pattern.",
+      "start": 39.0,
+      "duration": 6.0
+    },
+    {
+      "text": "Consider wrapping user code inside a process element function with a try-catch block.",
+      "start": 45.0,
+      "duration": 6.0
+    },
+    {
+      "text": "Inside the try-catch block, avoid logging every error exception as it may overwhelm the whole pipeline,",
+      "start": 51.0,
+      "duration": 7.0
+    },
+    {
+      "text": "especially when the percentage of errors increases.",
+      "start": 58.0,
+      "duration": 5.0
+    },
+    {
+      "text": "Instead, send the erroneous records to an alternative dead-letter sync line 11.",
+      "start": 63.0,
+      "duration": 7.0
+    },
+    {
+      "text": "In this snippet shows the erroneous records is being sent to a side output using dead-letter tag.",
+      "start": 70.0,
+      "duration": 7.0
+    },
+    {
+      "text": "Finally, it is written to a different sync at line 15.",
+      "start": 77.0,
+      "duration": 5.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

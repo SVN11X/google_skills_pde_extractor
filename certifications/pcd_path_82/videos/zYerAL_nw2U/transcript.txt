@@ -1,0 +1,287 @@
+[0.5s] SPEAKER: Welcome to Developing
+Applications with Google Cloud--
+[3.5s] Foundations.
+[4.7s] Module 1-- Best Practices for
+Cloud Application Development.
+[9.7s] Before we discuss the details
+of Google Cloud application
+[12.7s] development, we look at some
+best practices for application
+[16.1s] development in the cloud.
+[19.2s] Applications that
+run in the cloud
+[21.2s] must be built to
+handle global reach.
+[24.7s] Your application should be
+responsive and accessible
+[27.8s] to users across the world.
+[30.7s] Scalability and
+high availability--
+[33.5s] your application should be
+able to handle high traffic
+[35.9s] volumes reliably.
+[37.8s] The application architecture
+should use the capabilities
+[41.0s] of the underlying cloud
+platform to scale elastically
+[44.5s] in response to changes in load.
+[47.2s] Security-- your application and
+the underlying infrastructure
+[51.4s] should implement
+security best practices.
+[54.7s] Depending on the
+use case, you might
+[56.7s] be required to
+isolate your user data
+[59.0s] in a specific region for
+security and compliance reasons.
+[63.5s] Here are some best practices for
+managing your application code
+[67.0s] and environment.
+[68.2s] First, store your code in a code
+repository in a version control
+[72.9s] system such as Git.
+[75.1s] Using a code
+repository will enable
+[77.3s] you to track changes
+to your source code
+[79.3s] and set up systems for
+continuous integration
+[82.2s] and delivery.
+[83.5s] Second, do not store
+external dependencies
+[86.5s] such as JAR files
+or external packages
+[89.4s] in your code repository.
+[91.4s] Instead, depending on
+your application platform,
+[94.6s] explicitly declare
+your dependencies
+[96.6s] with their versions,
+and install them
+[98.8s] by using a dependency manager.
+[101.9s] For example, in a
+Node.js application,
+[104.9s] you can declare your application
+dependencies in a package.json
+[108.8s] file and later install them by
+using the npm install command.
+[113.5s] Third, separate your
+configuration settings
+[116.2s] from your code.
+[117.7s] Do not store
+configuration settings
+[119.6s] as constants in
+your source code.
+[122.2s] Instead, specify
+configuration settings
+[124.7s] as environment variables.
+[126.7s] Passing configuration by
+using environment variables
+[129.6s] lets you modify settings
+between development, test,
+[132.8s] and production
+environments, which
+[135.0s] ensures that the tested
+code is used in production.
+[138.8s] Instead of implementing
+a monolithic application,
+[141.7s] consider implementing or
+refactoring your application
+[144.8s] as a set of microservices.
+[147.2s] Most applications are changed
+significantly over time.
+[150.7s] In a monolithic application, the
+code base might become bloated.
+[154.6s] It can be difficult to
+determine all code that
+[157.1s] needs to change when
+implementing a new feature.
+[160.7s] Packages or components
+of the application
+[162.8s] can have tangled dependencies.
+[165.1s] The entire application must
+be deployed and tested,
+[168.4s] even if a change is only made to
+a small part of the code base.
+[171.7s] Monolithic applications
+increase the effort and risk
+[174.8s] when feature changes
+and bug fixes are done.
+[178.3s] Microservices let you
+restructure your application
+[181.0s] components in relation to
+your business boundaries.
+[184.4s] Refactoring a monolithic
+application into microservices
+[187.8s] may require significant
+time and effort.
+[190.2s] But the benefits gained
+can be worth the cost.
+[192.8s] The code base for each
+microservice is modular.
+[195.9s] It's easy to determine where
+the code needs to be changed.
+[199.9s] Each service can
+be updated, tested,
+[202.5s] and deployed independently
+without requiring its customers
+[206.3s] to change simultaneously.
+[208.1s] Each service can be
+scaled independently,
+[210.2s] depending on the load.
+[212.1s] Ensure that you evaluate the
+costs and benefits of optimizing
+[215.8s] and converting a monolithic
+application into one
+[218.4s] that uses a microservices
+architecture.
+[222.2s] Remote operations can have
+unpredictable response times
+[225.8s] and can make your 
+applications seem slow.
+[229.1s] Keep the operations that happen
+in the user thread at a minimum.
+[232.9s] Perform backend
+operations asynchronously.
+[236.9s] Use event-driven
+processing where possible.
+[239.9s] For example, if your application
+processes uploaded images,
+[244.0s] you can use a Cloud
+Storage bucket
+[245.7s] to store the uploaded images.
+[247.9s] You can then implement
+a function or service
+[249.9s] in Cloud Run that is
+triggered whenever
+[252.1s] a new image is uploaded.
+[254.8s] The function processes the
+image and uploads the results
+[257.9s] to a different cloud
+storage location.
+[260.9s] Design application components
+[262.9s] so that they are loosely
+coupled at runtime.
+[265.4s] Tightly coupled components
+can make an application
+[267.6s] less resilient to failures,
+spikes in traffic, 
+[270.9s] and changes to services.
+[273.0s] An event or message
+queue can be used
+[275.2s] to implement loose coupling,
+perform asynchronous processing,
+[279.2s] and buffer requests
+if traffic spikes.
+[282.0s] You can use an Eventarc trigger
+as an event queue 
+[285.3s] or a Pub/Sub topic as 
+a message queue.
+[287.9s] The order and inventory
+services are loosely coupled,
+[291.3s] which allows them to
+operate independently.
+[293.8s] In the context of HTTP API
+payloads, customers of HTTP APIs
+[299.2s] should bind loosely with
+the publishers of the API.
+[303.0s] In the example,
+the email service
+[305.2s] retrieves information
+about each customer
+[307.8s] from the customer service.
+[309.8s] The customer service returns
+the name, age, and email address
+[313.5s] of the customer in its payload.
+[315.9s] To send an email,
+the email service
+[318.4s] should only reference the name
+and email fields in the payload.
+[322.0s] It should not attempt to bind
+with all fields in the payload.
+[325.9s] This method of
+loosely binding fields
+[328.2s] allows the publisher
+to evolve the API
+[330.8s] and add fields to the payload
+in a backward-compatible manner.
+[336.4s] Implement application components
+so that they do not store state
+[340.3s] internally or share state.
+[342.6s] Accessing a shared state
+is a common bottleneck
+[345.4s] for scalability.
+[346.7s] Design each
+application component
+[349.0s] so that it focuses on
+compute tasks only.
+[352.0s] This approach allows you
+to use a worker pattern
+[354.7s] to add or remove additional
+instances of the component
+[358.5s] for scalability.
+[360.0s] Application components
+should start up quickly
+[362.4s] to enable efficient
+scaling and then shut
+[364.8s] down gracefully when they
+receive a termination signal.
+[368.8s] For example, if traffic
+to your application
+[371.8s] can vary significantly,
+you can use
+[374.2s] Cloud Run for your
+application and scale capacity
+[377.1s] based on traffic.
+[379.0s] The Cloud Run services
+process the incoming requests
+[382.4s] but don't store or share state.
+[384.3s] So they can be shut down
+easily when traffic is reduced.
+[388.0s] Data should be persisted
+in a separate database,
+[390.2s] like Firestore.
+[391.5s] When accessing services and
+resources in a distributed system,
+[395.3s] applications need to
+be resilient to temporary
+[397.9s] and long-lasting errors.
+[399.7s] Resources can sometimes
+become unavailable due
+[402.4s] to transient network errors.
+[404.7s] In this case, applications
+should implement retry logic
+[408.3s] with exponential backoff
+and fail gracefully
+[410.9s] if the errors persist.
+[413.1s] Exponential backoff helps
+ensure that applications
+[416.1s] don't make the problem worse
+by overloading the backend
+[419.2s] or network.
+[420.9s] The cloud client libraries retry
+failed requests automatically.
+[425.6s] When services are down
+with long-lasting errors,
+[428.3s] the application should
+not generate traffic
+[430.0s] or waste CPU cycles attempting
+to retry the request.
+[434.4s] In this case,
+applications should
+[436.2s] implement a circuit breaker and
+handle the failure gracefully.
+[439.8s] For errors that are
+propagated back to the user,
+[442.4s] consider degrading the
+application gracefully
+[444.6s] instead of explicitly
+displaying the error message.
+[447.7s] For example, if the
+recommendation engine is down,
+[450.8s] consider hiding the
+recommendation section
+[453.3s] instead of displaying
+error messages every time
+[456.2s] the page is displayed.

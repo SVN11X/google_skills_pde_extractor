@@ -1,0 +1,602 @@
+{
+  "language": "en",
+  "language_probability": 0.9993429780006409,
+  "segments": [
+    {
+      "text": "Managed service for Apache Spark allows you to seamlessly run your Apache Hadoop and Spark workloads on Google Cloud.",
+      "start": 0.4,
+      "duration": 7.24,
+      "avg_logprob": -0.1414,
+      "no_speech_prob": 0.0113
+    },
+    {
+      "text": "You can leverage HDFS data stored on cloud storage and use managed service for Apache Spark to perform transformations with Spark jobs.",
+      "start": 7.96,
+      "duration": 10.14,
+      "avg_logprob": -0.1414,
+      "no_speech_prob": 0.0113
+    },
+    {
+      "text": "The results can then be easily stored in various destinations like cloud storage, BigQuery, or NoSQL databases like Bigtable, all within the Google Cloud ecosystem.",
+      "start": 18.78,
+      "duration": 10.04,
+      "avg_logprob": -0.1414,
+      "no_speech_prob": 0.0113
+    },
+    {
+      "text": "Managed Service for Apache Spark is Google Cloud's managed service for data processing",
+      "start": 31.04,
+      "duration": 5.12,
+      "avg_logprob": -0.0997,
+      "no_speech_prob": 0.2394
+    },
+    {
+      "text": "using Hadoop and Spark. It offers flexibility with runtimes on Compute Engine, GKE,",
+      "start": 36.16,
+      "duration": 5.92,
+      "avg_logprob": -0.0997,
+      "no_speech_prob": 0.2394
+    },
+    {
+      "text": "and Serverless Spark, and provides a rich open-source ecosystem.",
+      "start": 42.08,
+      "duration": 3.84,
+      "avg_logprob": -0.0997,
+      "no_speech_prob": 0.2394
+    },
+    {
+      "text": "Managed Service for Apache Spark simplifies cluster management with workflow templates,",
+      "start": 46.8,
+      "duration": 4.8,
+      "avg_logprob": -0.0997,
+      "no_speech_prob": 0.2394
+    },
+    {
+      "text": "autoscaling, and the option for both permanent and ephemeral clusters. It also integrates",
+      "start": 51.6,
+      "duration": 5.6,
+      "avg_logprob": -0.0997,
+      "no_speech_prob": 0.2394
+    },
+    {
+      "text": "seamlessly with other Google Cloud Storage services,",
+      "start": 57.2,
+      "duration": 2.94,
+      "avg_logprob": -0.1326,
+      "no_speech_prob": 0.0125
+    },
+    {
+      "text": "eliminating the need for disk-based HDFS.",
+      "start": 60.14,
+      "duration": 4.6,
+      "avg_logprob": -0.1326,
+      "no_speech_prob": 0.0125
+    },
+    {
+      "text": "Managed service for Apache Spark clusters on Compute Engine",
+      "start": 64.74,
+      "duration": 3.48,
+      "avg_logprob": -0.1326,
+      "no_speech_prob": 0.0125
+    },
+    {
+      "text": "offer flexible storage options.",
+      "start": 68.22,
+      "duration": 2.32,
+      "avg_logprob": -0.1326,
+      "no_speech_prob": 0.0125
+    },
+    {
+      "text": "Clusters can utilize HDFS on persistent disks",
+      "start": 70.54,
+      "duration": 3.24,
+      "avg_logprob": -0.1326,
+      "no_speech_prob": 0.0125
+    },
+    {
+      "text": "for cluster storage or leverage other Google Cloud Storage",
+      "start": 73.78,
+      "duration": 3.24,
+      "avg_logprob": -0.1326,
+      "no_speech_prob": 0.0125
+    },
+    {
+      "text": "services, like Cloud Storage for persistent data.",
+      "start": 77.02,
+      "duration": 3.54,
+      "avg_logprob": -0.1326,
+      "no_speech_prob": 0.0125
+    },
+    {
+      "text": "Additionally, managed service for Apache Spark",
+      "start": 80.56,
+      "duration": 2.78,
+      "avg_logprob": -0.1326,
+      "no_speech_prob": 0.0125
+    },
+    {
+      "text": "integrates with BigQuery and Bigtable using connectors,",
+      "start": 83.34,
+      "duration": 3.46,
+      "avg_logprob": -0.1326,
+      "no_speech_prob": 0.0125
+    },
+    {
+      "text": "enabling seamless interaction with these data stores.",
+      "start": 86.8,
+      "duration": 3.18,
+      "avg_logprob": -0.0913,
+      "no_speech_prob": 0.0117
+    },
+    {
+      "text": "This setup allows users to choose",
+      "start": 89.98,
+      "duration": 1.76,
+      "avg_logprob": -0.0913,
+      "no_speech_prob": 0.0117
+    },
+    {
+      "text": "the most suitable storage solution for their specific needs",
+      "start": 91.74,
+      "duration": 3.22,
+      "avg_logprob": -0.0913,
+      "no_speech_prob": 0.0117
+    },
+    {
+      "text": "while taking advantage of Managed Service",
+      "start": 94.96,
+      "duration": 1.82,
+      "avg_logprob": -0.0913,
+      "no_speech_prob": 0.0117
+    },
+    {
+      "text": "for Apache Spark's processing capabilities.",
+      "start": 96.78,
+      "duration": 2.4,
+      "avg_logprob": -0.0913,
+      "no_speech_prob": 0.0117
+    },
+    {
+      "text": "Managed Service for Apache Spark workflow templates",
+      "start": 101.0,
+      "duration": 3.08,
+      "avg_logprob": -0.0913,
+      "no_speech_prob": 0.0117
+    },
+    {
+      "text": "allow you to define and manage",
+      "start": 104.08,
+      "duration": 1.92,
+      "avg_logprob": -0.0913,
+      "no_speech_prob": 0.0117
+    },
+    {
+      "text": "complex data processing workflows",
+      "start": 106.0,
+      "duration": 2.16,
+      "avg_logprob": -0.0913,
+      "no_speech_prob": 0.0117
+    },
+    {
+      "text": "with dependencies between jobs.",
+      "start": 108.16,
+      "duration": 2.28,
+      "avg_logprob": -0.0913,
+      "no_speech_prob": 0.0117
+    },
+    {
+      "text": "You can specify these workflows in a YAML file,",
+      "start": 110.44,
+      "duration": 2.82,
+      "avg_logprob": -0.0913,
+      "no_speech_prob": 0.0117
+    },
+    {
+      "text": "providing details about the jobs like Hadoop or Spark,",
+      "start": 113.26,
+      "duration": 3.36,
+      "avg_logprob": -0.0913,
+      "no_speech_prob": 0.0117
+    },
+    {
+      "text": "their order of execution, and any required parameters.",
+      "start": 116.62,
+      "duration": 3.6,
+      "avg_logprob": -0.1096,
+      "no_speech_prob": 0.0164
+    },
+    {
+      "text": "These templates can then be submitted to Google Cloud",
+      "start": 120.22,
+      "duration": 2.52,
+      "avg_logprob": -0.1096,
+      "no_speech_prob": 0.0164
+    },
+    {
+      "text": "using the gcloud command line tool,",
+      "start": 122.74,
+      "duration": 2.12,
+      "avg_logprob": -0.1096,
+      "no_speech_prob": 0.0164
+    },
+    {
+      "text": "where they will be executed",
+      "start": 124.86,
+      "duration": 1.2,
+      "avg_logprob": -0.1096,
+      "no_speech_prob": 0.0164
+    },
+    {
+      "text": "on either a managed ephemeral cluster",
+      "start": 126.06,
+      "duration": 2.34,
+      "avg_logprob": -0.1096,
+      "no_speech_prob": 0.0164
+    },
+    {
+      "text": "or an existing predefined cluster.",
+      "start": 128.4,
+      "duration": 3.86,
+      "avg_logprob": -0.1096,
+      "no_speech_prob": 0.0164
+    },
+    {
+      "text": "Apache Spark is a versatile framework for data processing,",
+      "start": 132.26,
+      "duration": 3.94,
+      "avg_logprob": -0.1096,
+      "no_speech_prob": 0.0164
+    },
+    {
+      "text": "offering various capabilities through its components",
+      "start": 136.2,
+      "duration": 2.9,
+      "avg_logprob": -0.1096,
+      "no_speech_prob": 0.0164
+    },
+    {
+      "text": "like Spark SQL for structured data,",
+      "start": 139.1,
+      "duration": 2.64,
+      "avg_logprob": -0.1096,
+      "no_speech_prob": 0.0164
+    },
+    {
+      "text": "Spark Streaming for real-time data,",
+      "start": 141.74,
+      "duration": 2.48,
+      "avg_logprob": -0.1096,
+      "no_speech_prob": 0.0164
+    },
+    {
+      "text": "MLlib for machine learning,",
+      "start": 144.22,
+      "duration": 2.08,
+      "avg_logprob": -0.1096,
+      "no_speech_prob": 0.0164
+    },
+    {
+      "text": "and GraphX for graph processing.",
+      "start": 146.3,
+      "duration": 2.66,
+      "avg_logprob": -0.0839,
+      "no_speech_prob": 0.0134
+    },
+    {
+      "text": "Spark supports multiple languages,",
+      "start": 148.96,
+      "duration": 2.24,
+      "avg_logprob": -0.0839,
+      "no_speech_prob": 0.0134
+    },
+    {
+      "text": "including R, SQL, Python, Scala, and Java,",
+      "start": 151.2,
+      "duration": 4.4,
+      "avg_logprob": -0.0839,
+      "no_speech_prob": 0.0134
+    },
+    {
+      "text": "making it accessible to a wide range of users.",
+      "start": 155.6,
+      "duration": 3.28,
+      "avg_logprob": -0.0839,
+      "no_speech_prob": 0.0134
+    },
+    {
+      "text": "With these features, Spark excels in tasks",
+      "start": 158.88,
+      "duration": 2.88,
+      "avg_logprob": -0.0839,
+      "no_speech_prob": 0.0134
+    },
+    {
+      "text": "like data engineering, machine learning,",
+      "start": 161.76,
+      "duration": 2.44,
+      "avg_logprob": -0.0839,
+      "no_speech_prob": 0.0134
+    },
+    {
+      "text": "analytics, and many more.",
+      "start": 164.2,
+      "duration": 3.68,
+      "avg_logprob": -0.0839,
+      "no_speech_prob": 0.0134
+    },
+    {
+      "text": "Managed service for Apache Spark Serverless",
+      "start": 167.88,
+      "duration": 2.86,
+      "avg_logprob": -0.0839,
+      "no_speech_prob": 0.0134
+    },
+    {
+      "text": "simplifies Spark workload execution",
+      "start": 170.74,
+      "duration": 2.4,
+      "avg_logprob": -0.0839,
+      "no_speech_prob": 0.0134
+    },
+    {
+      "text": "by eliminating cluster management.",
+      "start": 173.14,
+      "duration": 2.28,
+      "avg_logprob": -0.0839,
+      "no_speech_prob": 0.0134
+    },
+    {
+      "text": "It offers automatic scaling, cost efficiency",
+      "start": 175.42,
+      "duration": 2.76,
+      "avg_logprob": -0.1012,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "with pay-per-execution pricing, faster deployment,",
+      "start": 178.18,
+      "duration": 3.06,
+      "avg_logprob": -0.1012,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "and no resource contention.",
+      "start": 181.24,
+      "duration": 2.26,
+      "avg_logprob": -0.1012,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "Users can focus solely on writing and executing their code,",
+      "start": 183.5,
+      "duration": 3.78,
+      "avg_logprob": -0.1012,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "making it ideal for various Spark use cases,",
+      "start": 187.28,
+      "duration": 3.02,
+      "avg_logprob": -0.1012,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "like batch processing, interactive notebooks,",
+      "start": 190.3,
+      "duration": 2.52,
+      "avg_logprob": -0.1012,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "and Gemini Enterprise Agent Platform pipelines.",
+      "start": 192.82,
+      "duration": 4.95,
+      "avg_logprob": -0.1012,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "Managed service for Apache Spark Serverless",
+      "start": 197.77,
+      "duration": 2.88,
+      "avg_logprob": -0.1012,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "offers two main execution modes,",
+      "start": 200.65,
+      "duration": 2.48,
+      "avg_logprob": -0.1012,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "serverless for batches",
+      "start": 203.13,
+      "duration": 1.44,
+      "avg_logprob": -0.1012,
+      "no_speech_prob": 0.0019
+    },
+    {
+      "text": "and serverless for interactive notebook sessions.",
+      "start": 204.57,
+      "duration": 3.18,
+      "avg_logprob": -0.0883,
+      "no_speech_prob": 0.0197
+    },
+    {
+      "text": "Batches are submitted using the gcloud command line tool",
+      "start": 207.75,
+      "duration": 3.16,
+      "avg_logprob": -0.0883,
+      "no_speech_prob": 0.0197
+    },
+    {
+      "text": "and are ideal for automated or scheduled jobs.",
+      "start": 210.91,
+      "duration": 3.52,
+      "avg_logprob": -0.0883,
+      "no_speech_prob": 0.0197
+    },
+    {
+      "text": "Interactive sessions leverage JupyterLab,",
+      "start": 214.43,
+      "duration": 2.68,
+      "avg_logprob": -0.0883,
+      "no_speech_prob": 0.0197
+    },
+    {
+      "text": "either locally or within the Google Cloud environment,",
+      "start": 217.11,
+      "duration": 2.9,
+      "avg_logprob": -0.0883,
+      "no_speech_prob": 0.0197
+    },
+    {
+      "text": "for interactive development and exploration.",
+      "start": 220.01,
+      "duration": 3.0,
+      "avg_logprob": -0.0883,
+      "no_speech_prob": 0.0197
+    },
+    {
+      "text": "The platform also supports features",
+      "start": 223.01,
+      "duration": 1.78,
+      "avg_logprob": -0.0883,
+      "no_speech_prob": 0.0197
+    },
+    {
+      "text": "like BigQuery external procedures, templates,",
+      "start": 224.79,
+      "duration": 3.12,
+      "avg_logprob": -0.0883,
+      "no_speech_prob": 0.0197
+    },
+    {
+      "text": "custom containers, and a pay-as-you-go pricing model.",
+      "start": 227.91,
+      "duration": 4.74,
+      "avg_logprob": -0.0883,
+      "no_speech_prob": 0.0197
+    },
+    {
+      "text": "Managed service for Apache Spark serverless",
+      "start": 232.65,
+      "duration": 2.82,
+      "avg_logprob": -0.0883,
+      "no_speech_prob": 0.0197
+    },
+    {
+      "text": "It seamlessly integrates with various Google Cloud services, enhancing its functionality",
+      "start": 235.47,
+      "duration": 4.78,
+      "avg_logprob": -0.1233,
+      "no_speech_prob": 0.0409
+    },
+    {
+      "text": "and usability.",
+      "start": 240.25,
+      "duration": 1.66,
+      "avg_logprob": -0.1233,
+      "no_speech_prob": 0.0409
+    },
+    {
+      "text": "It leverages managed service for Apache Spark History Server and Dataproc Metastore for",
+      "start": 241.91,
+      "duration": 5.1,
+      "avg_logprob": -0.1233,
+      "no_speech_prob": 0.0409
+    },
+    {
+      "text": "persistent storage and metadata management.",
+      "start": 247.01,
+      "duration": 3.18,
+      "avg_logprob": -0.1233,
+      "no_speech_prob": 0.0409
+    },
+    {
+      "text": "It interacts with BigQuery for data warehousing and analytics, and with Gemini Enterprise",
+      "start": 250.19,
+      "duration": 5.1,
+      "avg_logprob": -0.1233,
+      "no_speech_prob": 0.0409
+    },
+    {
+      "text": "Agent Platform Workbench for machine learning tasks.",
+      "start": 255.29,
+      "duration": 3.24,
+      "avg_logprob": -0.1233,
+      "no_speech_prob": 0.0409
+    },
+    {
+      "text": "Additionally, it utilizes cloud storage and other storage services for data storage and",
+      "start": 258.53,
+      "duration": 5.0,
+      "avg_logprob": -0.1233,
+      "no_speech_prob": 0.0409
+    },
+    {
+      "text": "retrieval.",
+      "start": 263.53,
+      "duration": 1.0,
+      "avg_logprob": -0.1233,
+      "no_speech_prob": 0.0409
+    },
+    {
+      "text": "Behind the scenes, it creates and manages ephemeral clusters for efficient job execution.",
+      "start": 264.53,
+      "duration": 7.24,
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "The lifecycle of an interactive notebook session begins with its creation, where various configurations",
+      "start": 271.77,
+      "duration": 5.68,
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "like runtime version and network settings are defined.",
+      "start": 277.45,
+      "duration": 3.54,
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "Once active, the session allows for code development and execution, with the kernel transitioning",
+      "start": 280.99,
+      "duration": 4.8,
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "between idle and busy states.",
+      "start": 285.79,
+      "duration": 2.54,
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "The session eventually reaches a shutdown phase, either manually triggered or due to",
+      "start": 288.33,
+      "duration": 4.08,
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "inactivity, leading to the kernel being shut down and its state becoming unknown.",
+      "start": 292.41,
+      "duration": 4.16,
+      "avg_logprob": -0.1805,
+      "no_speech_prob": 0.0624
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

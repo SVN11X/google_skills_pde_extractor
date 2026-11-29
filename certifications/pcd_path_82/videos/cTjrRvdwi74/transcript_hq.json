@@ -1,0 +1,1414 @@
+{
+  "language": "en",
+  "language_probability": 0.9987350106239319,
+  "segments": [
+    {
+      "text": "Welcome to the first module of this course on Cloud Run Functions.",
+      "start": 0.72,
+      "duration": 3.52,
+      "avg_logprob": -0.1029,
+      "no_speech_prob": 0.0126
+    },
+    {
+      "text": "In this module, we introduce Cloud Run Functions and discuss their features and benefits. We also",
+      "start": 5.36,
+      "duration": 6.64,
+      "avg_logprob": -0.1029,
+      "no_speech_prob": 0.0126
+    },
+    {
+      "text": "review some of the use cases for Cloud Run Functions and do a lab to create your first",
+      "start": 12.0,
+      "duration": 5.36,
+      "avg_logprob": -0.1029,
+      "no_speech_prob": 0.0126
+    },
+    {
+      "text": "function in the Google Cloud Console. In this module, you learn about Cloud Run Functions,",
+      "start": 17.36,
+      "duration": 6.96,
+      "avg_logprob": -0.1029,
+      "no_speech_prob": 0.0126
+    },
+    {
+      "text": "their features and benefits, and their use cases. We'll discuss the supported language",
+      "start": 25.28,
+      "duration": 5.36,
+      "avg_logprob": -0.1199,
+      "no_speech_prob": 0.017
+    },
+    {
+      "text": "runtimes and regions for deploying cloud functions, and how they are built and deployed",
+      "start": 30.64,
+      "duration": 5.36,
+      "avg_logprob": -0.1199,
+      "no_speech_prob": 0.017
+    },
+    {
+      "text": "on Google Cloud. You'll also complete a lab to develop and deploy Cloud Run functions",
+      "start": 36.0,
+      "duration": 5.44,
+      "avg_logprob": -0.1199,
+      "no_speech_prob": 0.017
+    },
+    {
+      "text": "from the Google Cloud Console and the GCloud CLI. Finally, we review what was discussed in this",
+      "start": 42.0,
+      "duration": 6.4,
+      "avg_logprob": -0.1199,
+      "no_speech_prob": 0.017
+    },
+    {
+      "text": "module. Let's start by first discussing what are cloud run functions. Cloud run functions is a",
+      "start": 48.4,
+      "duration": 7.84,
+      "avg_logprob": -0.0859,
+      "no_speech_prob": 0.0232
+    },
+    {
+      "text": "fully managed serverless execution environment on Google Cloud for you to build deploy and run",
+      "start": 56.24,
+      "duration": 5.84,
+      "avg_logprob": -0.0859,
+      "no_speech_prob": 0.0232
+    },
+    {
+      "text": "functions. It is a scalable functions as a service platform where there is no need to provision any",
+      "start": 62.08,
+      "duration": 6.48,
+      "avg_logprob": -0.0859,
+      "no_speech_prob": 0.0232
+    },
+    {
+      "text": "infrastructure or manage individual servers. Depending on your requirements you can connect",
+      "start": 68.56,
+      "duration": 5.92,
+      "avg_logprob": -0.0859,
+      "no_speech_prob": 0.0232
+    },
+    {
+      "text": "to other cloud services from Cloud Run Functions. It's fully integrated with Google Cloud",
+      "start": 74.48,
+      "duration": 6.16,
+      "avg_logprob": -0.1023,
+      "no_speech_prob": 0.0523
+    },
+    {
+      "text": "Observability for observability and diagnosis. There are two versions of Cloud Run Functions.",
+      "start": 80.64,
+      "duration": 6.48,
+      "avg_logprob": -0.1023,
+      "no_speech_prob": 0.0523
+    },
+    {
+      "text": "Cloud Run Functions, formerly known as Cloud Functions Second Generation,",
+      "start": 87.84,
+      "duration": 3.92,
+      "avg_logprob": -0.1023,
+      "no_speech_prob": 0.0523
+    },
+    {
+      "text": "which deploys your functions as services on Cloud Run, allowing you to trigger them using",
+      "start": 92.4,
+      "duration": 4.88,
+      "avg_logprob": -0.1023,
+      "no_speech_prob": 0.0523
+    },
+    {
+      "text": "Event Arc and PubSub. Cloud Run Functions First Generation, formerly known as Cloud Functions",
+      "start": 97.28,
+      "duration": 6.72,
+      "avg_logprob": -0.1023,
+      "no_speech_prob": 0.0523
+    },
+    {
+      "text": "first generation, the original version of Functions with limited event triggers and",
+      "start": 104.0,
+      "duration": 4.64,
+      "avg_logprob": -0.0786,
+      "no_speech_prob": 0.0397
+    },
+    {
+      "text": "configurability. See Cloud Run Functions version comparison for more information.",
+      "start": 108.64,
+      "duration": 5.52,
+      "avg_logprob": -0.0786,
+      "no_speech_prob": 0.0397
+    },
+    {
+      "text": "Cloud Run is a managed compute platform that lets you run containers directly on top of Google's",
+      "start": 115.6,
+      "duration": 5.36,
+      "avg_logprob": -0.0786,
+      "no_speech_prob": 0.0397
+    },
+    {
+      "text": "scalable infrastructure. You can deploy code written in any programming language on Cloud Run",
+      "start": 120.96,
+      "duration": 5.84,
+      "avg_logprob": -0.0786,
+      "no_speech_prob": 0.0397
+    },
+    {
+      "text": "if you can build a container image from it. You can use the source-based deployment option that",
+      "start": 126.8,
+      "duration": 6.4,
+      "avg_logprob": -0.0786,
+      "no_speech_prob": 0.0397
+    },
+    {
+      "text": "builds the container for you when developing your application in Go, Node.js, Python, Java,",
+      "start": 133.2,
+      "duration": 7.2,
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": ".NET Core or Ruby. Cloud Run works well with other services on Google Cloud so you can build",
+      "start": 140.4,
+      "duration": 7.76,
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "full-featured applications without spending too much time operating, configuring and scaling your",
+      "start": 148.16,
+      "duration": 6.24,
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "Cloud Run service. A Cloud Function is simple code that you write that serves a single piece",
+      "start": 154.4,
+      "duration": 6.96,
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "of functionality. It's triggered by an event that is generated by cloud infrastructure and other",
+      "start": 161.36,
+      "duration": 6.24,
+      "avg_logprob": -0.0824,
+      "no_speech_prob": 0.0213
+    },
+    {
+      "text": "services. Cloud functions execute in a fully managed serverless environment.",
+      "start": 167.6,
+      "duration": 5.12,
+      "avg_logprob": -0.0824,
+      "no_speech_prob": 0.0213
+    },
+    {
+      "text": "You can develop cloud functions in any supported language.",
+      "start": 173.76,
+      "duration": 3.44,
+      "avg_logprob": -0.0824,
+      "no_speech_prob": 0.0213
+    },
+    {
+      "text": "Cloud run functions provides a connective layer of logic that lets you write code to connect and",
+      "start": 179.2,
+      "duration": 5.68,
+      "avg_logprob": -0.0824,
+      "no_speech_prob": 0.0213
+    },
+    {
+      "text": "extend cloud services. For example, a cloud function can respond to a file upload to cloud",
+      "start": 184.88,
+      "duration": 7.92,
+      "avg_logprob": -0.1125,
+      "no_speech_prob": 0.0075
+    },
+    {
+      "text": "storage or an incoming message on a PubSub topic. To set up and use Cloud Run functions,",
+      "start": 192.8,
+      "duration": 7.04,
+      "avg_logprob": -0.1125,
+      "no_speech_prob": 0.0075
+    },
+    {
+      "text": "you develop the function code or logic in one of the supported programming languages.",
+      "start": 200.56,
+      "duration": 4.72,
+      "avg_logprob": -0.1125,
+      "no_speech_prob": 0.0075
+    },
+    {
+      "text": "Deploy the function. You can deploy the function using the Google Cloud Console or the gcloud CLI.",
+      "start": 206.16,
+      "duration": 6.4,
+      "avg_logprob": -0.1125,
+      "no_speech_prob": 0.0075
+    },
+    {
+      "text": "set up a trigger for the function to execute in response to HTTP requests or supported cloud",
+      "start": 212.56,
+      "duration": 7.28,
+      "avg_logprob": -0.1031,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "events. Let's now discuss the features and benefits of Cloud Run functions and the use",
+      "start": 219.84,
+      "duration": 5.42,
+      "avg_logprob": -0.1031,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "cases for deploying them. Here are some of the features and benefits of using Cloud Run functions.",
+      "start": 225.26,
+      "duration": 5.9,
+      "avg_logprob": -0.1031,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "Features of Cloud Run functions include local development and testing. You can develop and",
+      "start": 231.16,
+      "duration": 6.3,
+      "avg_logprob": -0.1031,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "test functions in a local development environment before deploying to Cloud Run functions.",
+      "start": 237.46,
+      "duration": 4.92,
+      "avg_logprob": -0.1031,
+      "no_speech_prob": 0.0041
+    },
+    {
+      "text": "• Seamlessly authenticate your cloud functions with other Google Cloud services using service accounts.",
+      "start": 242.38,
+      "duration": 6.0,
+      "avg_logprob": -0.1743,
+      "no_speech_prob": 0.0402
+    },
+    {
+      "text": "• HTTP and event-driven – Cloud-run functions execute and respond to cloud events and HTTP requests.",
+      "start": 248.38,
+      "duration": 8.0,
+      "avg_logprob": -0.1743,
+      "no_speech_prob": 0.0402
+    },
+    {
+      "text": "• Integration with Cloud SQL, Bigtable, Spanner and Firestore databases.",
+      "start": 256.38,
+      "duration": 6.0,
+      "avg_logprob": -0.1743,
+      "no_speech_prob": 0.0402
+    },
+    {
+      "text": "• Portability – A function can run in any standard runtime environment for one of the supported languages.",
+      "start": 262.38,
+      "duration": 8.0,
+      "avg_logprob": -0.1743,
+      "no_speech_prob": 0.0402
+    },
+    {
+      "text": "Benefits of cloud-run functions include",
+      "start": 270.38,
+      "duration": 3.32,
+      "avg_logprob": -0.1785,
+      "no_speech_prob": 0.0358
+    },
+    {
+      "text": "Augmenting and extending existing cloud services with programming logic",
+      "start": 273.7,
+      "duration": 5.02,
+      "avg_logprob": -0.1785,
+      "no_speech_prob": 0.0358
+    },
+    {
+      "text": "Serverless",
+      "start": 278.72,
+      "duration": 1.46,
+      "avg_logprob": -0.1785,
+      "no_speech_prob": 0.0358
+    },
+    {
+      "text": "The software and infrastructure are fully managed by Google",
+      "start": 280.18,
+      "duration": 3.5,
+      "avg_logprob": -0.1785,
+      "no_speech_prob": 0.0358
+    },
+    {
+      "text": "You don't need to manage servers, update frameworks or patch operating systems",
+      "start": 283.68,
+      "duration": 5.06,
+      "avg_logprob": -0.1785,
+      "no_speech_prob": 0.0358
+    },
+    {
+      "text": "Autoscaling",
+      "start": 288.74,
+      "duration": 1.94,
+      "avg_logprob": -0.1785,
+      "no_speech_prob": 0.0358
+    },
+    {
+      "text": "Resources are automatically provisioned in response to events",
+      "start": 290.68,
+      "duration": 3.94,
+      "avg_logprob": -0.1785,
+      "no_speech_prob": 0.0358
+    },
+    {
+      "text": "A function can scale from a few invocations a day",
+      "start": 294.62,
+      "duration": 3.64,
+      "avg_logprob": -0.1785,
+      "no_speech_prob": 0.0358
+    },
+    {
+      "text": "to many millions of invocations without requiring any additional work.",
+      "start": 298.26,
+      "duration": 4.46,
+      "avg_logprob": -0.1971,
+      "no_speech_prob": 0.0123
+    },
+    {
+      "text": "Observable",
+      "start": 303.96,
+      "duration": 0.6,
+      "avg_logprob": -0.1971,
+      "no_speech_prob": 0.0123
+    },
+    {
+      "text": "Cloud-run functions are integrated with Google Cloud Observability",
+      "start": 304.56,
+      "duration": 4.58,
+      "avg_logprob": -0.1971,
+      "no_speech_prob": 0.0123
+    },
+    {
+      "text": "monitoring and logging tools for observability and error diagnosis.",
+      "start": 309.14,
+      "duration": 4.54,
+      "avg_logprob": -0.1971,
+      "no_speech_prob": 0.0123
+    },
+    {
+      "text": "Pricing",
+      "start": 315.22,
+      "duration": 0.42,
+      "avg_logprob": -0.1971,
+      "no_speech_prob": 0.0123
+    },
+    {
+      "text": "A pay-as-you-go pricing model is used.",
+      "start": 315.64,
+      "duration": 2.98,
+      "avg_logprob": -0.1971,
+      "no_speech_prob": 0.0123
+    },
+    {
+      "text": "The cost is based on the number of function invocations,",
+      "start": 319.28,
+      "duration": 2.6,
+      "avg_logprob": -0.1971,
+      "no_speech_prob": 0.0123
+    },
+    {
+      "text": "how long the function runs, compute time,",
+      "start": 321.88,
+      "duration": 2.88,
+      "avg_logprob": -0.1971,
+      "no_speech_prob": 0.0123
+    },
+    {
+      "text": "and any data transfer fees for outbound network traffic.",
+      "start": 324.76,
+      "duration": 4.0,
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.0075
+    },
+    {
+      "text": "There are two types of Cloud Run functions.",
+      "start": 328.76,
+      "duration": 4.0,
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.0075
+    },
+    {
+      "text": "HTTP functions, which handle HTTP requests,",
+      "start": 332.76,
+      "duration": 4.0,
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.0075
+    },
+    {
+      "text": "and event-driven functions, which handle events from your cloud environment.",
+      "start": 336.76,
+      "duration": 4.0,
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.0075
+    },
+    {
+      "text": "Use HTTP functions with HTTP triggers",
+      "start": 340.76,
+      "duration": 4.0,
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.0075
+    },
+    {
+      "text": "when you want to invoke a function with an HTTPS request.",
+      "start": 344.76,
+      "duration": 4.0,
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.0075
+    },
+    {
+      "text": "When you specify an HTTP trigger for a function,",
+      "start": 348.76,
+      "duration": 4.0,
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.0075
+    },
+    {
+      "text": "the function is assigned a URL at which it can receive requests.",
+      "start": 352.76,
+      "duration": 3.84,
+      "avg_logprob": -0.1867,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "An HTTP trigger enables a function to run in response to HTTPS requests.",
+      "start": 357.62,
+      "duration": 4.68,
+      "avg_logprob": -0.1867,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "A good use case for using HTTP functions is to implement a webhook or API",
+      "start": 362.3,
+      "duration": 6.32,
+      "avg_logprob": -0.1867,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "that handles HTTP requests from other services.",
+      "start": 368.62,
+      "duration": 3.34,
+      "avg_logprob": -0.1867,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "By default, requests to HTTP functions require authentication.",
+      "start": 372.96,
+      "duration": 3.64,
+      "avg_logprob": -0.1867,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "You can choose to allow unauthenticated requests in function deployment.",
+      "start": 377.7,
+      "duration": 3.76,
+      "avg_logprob": -0.1867,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "We discussed securing Cloud Run functions in more detail in a later module of this course.",
+      "start": 381.46,
+      "duration": 6.44,
+      "avg_logprob": -0.1175,
+      "no_speech_prob": 0.0399
+    },
+    {
+      "text": "To implement an HTTP function, you write an HTTP handler function and register it with",
+      "start": 387.9,
+      "duration": 5.96,
+      "avg_logprob": -0.1175,
+      "no_speech_prob": 0.0399
+    },
+    {
+      "text": "the function's framework for your programming language.",
+      "start": 393.86,
+      "duration": 3.64,
+      "avg_logprob": -0.1175,
+      "no_speech_prob": 0.0399
+    },
+    {
+      "text": "The handler accepts the request and response arguments, processes the request based on",
+      "start": 397.5,
+      "duration": 5.36,
+      "avg_logprob": -0.1175,
+      "no_speech_prob": 0.0399
+    },
+    {
+      "text": "the request method, and sends back an HTTP response.",
+      "start": 402.86,
+      "duration": 4.56,
+      "avg_logprob": -0.1175,
+      "no_speech_prob": 0.0399
+    },
+    {
+      "text": "If the function creates any background tasks, like threads, processes, or promise objects,",
+      "start": 407.42,
+      "duration": 5.48,
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "they must be terminated before the response is sent.",
+      "start": 412.9,
+      "duration": 4.28,
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "Use event-driven functions when you want a function to be invoked automatically in response",
+      "start": 417.18,
+      "duration": 4.56,
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "to an event that occurs in your cloud environment.",
+      "start": 421.74,
+      "duration": 3.36,
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "You implement event-driven functions using cloud event functions or background functions",
+      "start": 425.1,
+      "duration": 4.9,
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "depending on your chosen language runtime and if you are using cloud run functions or",
+      "start": 430.0,
+      "duration": 5.5,
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "or Cloud Run Functions first generation.",
+      "start": 435.5,
+      "duration": 2.88,
+      "avg_logprob": -0.1568,
+      "no_speech_prob": 0.0158
+    },
+    {
+      "text": "Event-driven functions use event triggers,",
+      "start": 438.38,
+      "duration": 3.28,
+      "avg_logprob": -0.1568,
+      "no_speech_prob": 0.0158
+    },
+    {
+      "text": "which react to events within your Google Cloud project.",
+      "start": 441.66,
+      "duration": 3.62,
+      "avg_logprob": -0.1568,
+      "no_speech_prob": 0.0158
+    },
+    {
+      "text": "Event triggers are supported by many Google Cloud services",
+      "start": 445.28,
+      "duration": 3.9,
+      "avg_logprob": -0.1568,
+      "no_speech_prob": 0.0158
+    },
+    {
+      "text": "based on if the Cloud Function is from Cloud Run Functions",
+      "start": 449.18,
+      "duration": 4.08,
+      "avg_logprob": -0.1568,
+      "no_speech_prob": 0.0158
+    },
+    {
+      "text": "or Cloud Run Functions first generation.",
+      "start": 453.26,
+      "duration": 3.12,
+      "avg_logprob": -0.1568,
+      "no_speech_prob": 0.0158
+    },
+    {
+      "text": "You can use event triggers for PubSub, Cloud Storage, Fire",
+      "start": 456.38,
+      "duration": 4.98,
+      "avg_logprob": -0.1568,
+      "no_speech_prob": 0.0158
+    },
+    {
+      "text": "App Store, Firebase, and Event Arc sources.",
+      "start": 461.36,
+      "duration": 4.9,
+      "avg_logprob": -0.1365,
+      "no_speech_prob": 0.0425
+    },
+    {
+      "text": "You can also integrate Cloud Run functions",
+      "start": 466.26,
+      "duration": 1.98,
+      "avg_logprob": -0.1365,
+      "no_speech_prob": 0.0425
+    },
+    {
+      "text": "with any other Google Cloud service that",
+      "start": 468.24,
+      "duration": 1.98,
+      "avg_logprob": -0.1365,
+      "no_speech_prob": 0.0425
+    },
+    {
+      "text": "supports PubSub as an event bus.",
+      "start": 470.22,
+      "duration": 2.82,
+      "avg_logprob": -0.1365,
+      "no_speech_prob": 0.0425
+    },
+    {
+      "text": "We discuss triggers in more detail",
+      "start": 473.04,
+      "duration": 1.78,
+      "avg_logprob": -0.1365,
+      "no_speech_prob": 0.0425
+    },
+    {
+      "text": "in a later module of this course.",
+      "start": 474.82,
+      "duration": 2.5,
+      "avg_logprob": -0.1365,
+      "no_speech_prob": 0.0425
+    },
+    {
+      "text": "Event-driven functions are executed",
+      "start": 477.32,
+      "duration": 2.0,
+      "avg_logprob": -0.1365,
+      "no_speech_prob": 0.0425
+    },
+    {
+      "text": "in response to an event, like receipt of a new PubSub",
+      "start": 479.32,
+      "duration": 3.88,
+      "avg_logprob": -0.1365,
+      "no_speech_prob": 0.0425
+    },
+    {
+      "text": "message or deletion of a file in Cloud Storage.",
+      "start": 483.2,
+      "duration": 3.94,
+      "avg_logprob": -0.1365,
+      "no_speech_prob": 0.0425
+    },
+    {
+      "text": "You implement an event-driven function",
+      "start": 487.14,
+      "duration": 1.98,
+      "avg_logprob": -0.1365,
+      "no_speech_prob": 0.0425
+    },
+    {
+      "text": "as a Cloud Event function or a background function.",
+      "start": 489.12,
+      "duration": 3.66,
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.0273
+    },
+    {
+      "text": "Cloud Event functions are based on the Cloud Events industry",
+      "start": 492.78,
+      "duration": 3.6,
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.0273
+    },
+    {
+      "text": "standard specification for describing event data,",
+      "start": 496.38,
+      "duration": 3.78,
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.0273
+    },
+    {
+      "text": "registered with the functions framework, an open source",
+      "start": 500.16,
+      "duration": 2.48,
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.0273
+    },
+    {
+      "text": "library that wraps user functions",
+      "start": 502.64,
+      "duration": 1.96,
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.0273
+    },
+    {
+      "text": "within a persistent HTTP application,",
+      "start": 504.6,
+      "duration": 3.58,
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.0273
+    },
+    {
+      "text": "used by Cloud Run functions with all language runtimes,",
+      "start": 508.18,
+      "duration": 3.94,
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.0273
+    },
+    {
+      "text": "used by Cloud Run functions first generation",
+      "start": 512.12,
+      "duration": 2.74,
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.0273
+    },
+    {
+      "text": "with .NET, Ruby, and PHP.",
+      "start": 514.86,
+      "duration": 3.7,
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.0273
+    },
+    {
+      "text": "Background functions are older style event driven functions",
+      "start": 518.56,
+      "duration": 3.68,
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "that receive event data based on the type of event",
+      "start": 522.24,
+      "duration": 3.26,
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "used by Cloud Run functions first generation",
+      "start": 525.5,
+      "duration": 3.02,
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "with Node.js, Python, Go and Java runtimes.",
+      "start": 528.52,
+      "duration": 3.82,
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "Cloud Run functions have the following features.",
+      "start": 533.26,
+      "duration": 3.22,
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "Function instances with up to 32 GB of RAM and four vCPUs.",
+      "start": 536.48,
+      "duration": 5.0,
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "Process up to a thousand concurrent requests",
+      "start": 542.24,
+      "duration": 3.12,
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "with a single function instance.",
+      "start": 545.36,
+      "duration": 2.36,
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "This capability reduces cold starts",
+      "start": 547.72,
+      "duration": 2.56,
+      "avg_logprob": -0.1058,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "and improves overall latency when scaling.",
+      "start": 550.28,
+      "duration": 4.2,
+      "avg_logprob": -0.1058,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "Runtime limit of up to 60 minutes for HTTP functions",
+      "start": 554.48,
+      "duration": 3.92,
+      "avg_logprob": -0.1058,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "and up to 10 minutes for event-driven functions",
+      "start": 558.4,
+      "duration": 2.16,
+      "avg_logprob": -0.1058,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "to process longer request workloads.",
+      "start": 560.56,
+      "duration": 3.04,
+      "avg_logprob": -0.1058,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "With the new revision created every time",
+      "start": 563.6,
+      "duration": 1.88,
+      "avg_logprob": -0.1058,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "you deploy your function, you can split traffic",
+      "start": 565.48,
+      "duration": 2.88,
+      "avg_logprob": -0.1058,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "between different revisions or rollback your function",
+      "start": 568.36,
+      "duration": 2.6,
+      "avg_logprob": -0.1058,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "to a prior revision.",
+      "start": 570.96,
+      "duration": 1.92,
+      "avg_logprob": -0.1058,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "Leverage Cloud Run's scalable container platform",
+      "start": 572.88,
+      "duration": 3.08,
+      "avg_logprob": -0.1058,
+      "no_speech_prob": 0.0012
+    },
+    {
+      "text": "to move your function to Cloud Run or to Kubernetes.",
+      "start": 575.96,
+      "duration": 3.6,
+      "avg_logprob": -0.1289,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "With Event Arc, event-driven functions",
+      "start": 579.56,
+      "duration": 2.46,
+      "avg_logprob": -0.1289,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "can be triggered from more than 90 Google external SAS event",
+      "start": 582.02,
+      "duration": 4.3,
+      "avg_logprob": -0.1289,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "sources and custom sources by publishing to PubSub.",
+      "start": 586.32,
+      "duration": 4.38,
+      "avg_logprob": -0.1289,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "With the industry standard Cloud events format,",
+      "start": 590.7,
+      "duration": 2.12,
+      "avg_logprob": -0.1289,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "you can simplify your event handling code.",
+      "start": 592.82,
+      "duration": 3.1,
+      "avg_logprob": -0.1289,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "In Google Cloud Console, configure your functions",
+      "start": 595.92,
+      "duration": 2.48,
+      "avg_logprob": -0.1289,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "triggers, track deployments, and test your functions",
+      "start": 598.4,
+      "duration": 2.76,
+      "avg_logprob": -0.1289,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "and view function metrics.",
+      "start": 601.16,
+      "duration": 2.2,
+      "avg_logprob": -0.1289,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "View the documentation on the comparison",
+      "start": 603.36,
+      "duration": 2.18,
+      "avg_logprob": -0.1289,
+      "no_speech_prob": 0.0046
+    },
+    {
+      "text": "between Cloud Run Functions and Cloud Run Functions",
+      "start": 605.54,
+      "duration": 3.16,
+      "avg_logprob": -0.1433,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "first generation.",
+      "start": 608.7,
+      "duration": 2.24,
+      "avg_logprob": -0.1433,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "Some of the use cases for Cloud Run Functions",
+      "start": 610.94,
+      "duration": 2.42,
+      "avg_logprob": -0.1433,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "include data processing, where responding to cloud storage",
+      "start": 613.36,
+      "duration": 4.4,
+      "avg_logprob": -0.1433,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "events on files and objects, you can validate and transform",
+      "start": 617.76,
+      "duration": 3.6,
+      "avg_logprob": -0.1433,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "data, process images, and videos for further downstream",
+      "start": 621.36,
+      "duration": 3.3,
+      "avg_logprob": -0.1433,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "processing.",
+      "start": 624.66,
+      "duration": 1.48,
+      "avg_logprob": -0.1433,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "Webhooks and APIs.",
+      "start": 626.14,
+      "duration": 2.32,
+      "avg_logprob": -0.1433,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "With HTTP functions, you can support webhook and API calls",
+      "start": 628.46,
+      "duration": 3.54,
+      "avg_logprob": -0.1433,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "that originate from external systems",
+      "start": 632.0,
+      "duration": 2.02,
+      "avg_logprob": -0.1433,
+      "no_speech_prob": 0.0062
+    },
+    {
+      "text": "by processing HTTP requests.",
+      "start": 634.02,
+      "duration": 2.46,
+      "avg_logprob": -0.1462,
+      "no_speech_prob": 0.0324
+    },
+    {
+      "text": "Mobile device backend that responds to events",
+      "start": 636.48,
+      "duration": 2.4,
+      "avg_logprob": -0.1462,
+      "no_speech_prob": 0.0324
+    },
+    {
+      "text": "triggered by Firebase.",
+      "start": 638.88,
+      "duration": 1.92,
+      "avg_logprob": -0.1462,
+      "no_speech_prob": 0.0324
+    },
+    {
+      "text": "With Cloud Run functions, you can develop mobile device",
+      "start": 640.8,
+      "duration": 2.9,
+      "avg_logprob": -0.1462,
+      "no_speech_prob": 0.0324
+    },
+    {
+      "text": "backend services that responds to events triggered",
+      "start": 643.7,
+      "duration": 3.1,
+      "avg_logprob": -0.1462,
+      "no_speech_prob": 0.0324
+    },
+    {
+      "text": "by Firebase and Firestore.",
+      "start": 646.8,
+      "duration": 2.46,
+      "avg_logprob": -0.1462,
+      "no_speech_prob": 0.0324
+    },
+    {
+      "text": "IoT.",
+      "start": 649.26,
+      "duration": 1.28,
+      "avg_logprob": -0.1462,
+      "no_speech_prob": 0.0324
+    },
+    {
+      "text": "You can develop IoT, Internet of Things, applications",
+      "start": 650.54,
+      "duration": 3.34,
+      "avg_logprob": -0.1462,
+      "no_speech_prob": 0.0324
+    },
+    {
+      "text": "with Cloud Run functions by processing and storing data",
+      "start": 653.88,
+      "duration": 3.12,
+      "avg_logprob": -0.1462,
+      "no_speech_prob": 0.0324
+    },
+    {
+      "text": "from devices streamed into PubSub.",
+      "start": 657.0,
+      "duration": 3.3,
+      "avg_logprob": -0.1462,
+      "no_speech_prob": 0.0324
+    },
+    {
+      "text": "In this section, we discuss the language runtimes",
+      "start": 660.3,
+      "duration": 2.64,
+      "avg_logprob": -0.1462,
+      "no_speech_prob": 0.0324
+    },
+    {
+      "text": "and regions supported by Cloud Run functions.",
+      "start": 662.94,
+      "duration": 3.76,
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "You can develop Cloud Run functions",
+      "start": 666.7,
+      "duration": 1.7,
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "in any of these supported languages.",
+      "start": 668.4,
+      "duration": 2.52,
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "There are specific versions of each language runtime",
+      "start": 670.92,
+      "duration": 2.4,
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "that is supported.",
+      "start": 673.32,
+      "duration": 1.72,
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "Please refer to the Cloud Run functions documentation",
+      "start": 675.04,
+      "duration": 2.84,
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "for the version numbers.",
+      "start": 677.88,
+      "duration": 2.38,
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "The language runtime that you choose and the type of function",
+      "start": 680.26,
+      "duration": 2.74,
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "that you want to write determine the structure of your code",
+      "start": 683.0,
+      "duration": 2.96,
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "and function implementation.",
+      "start": 685.96,
+      "duration": 2.1,
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "For Cloud Run functions to locate your function",
+      "start": 688.06,
+      "duration": 2.12,
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.0098
+    },
+    {
+      "text": "definition, each language runtime has specific requirements for structuring",
+      "start": 690.18,
+      "duration": 5.22,
+      "avg_logprob": -0.0916,
+      "no_speech_prob": 0.0725
+    },
+    {
+      "text": "your source code. Here are the basic directory structures for some of the",
+      "start": 695.4,
+      "duration": 3.96,
+      "avg_logprob": -0.0916,
+      "no_speech_prob": 0.0725
+    },
+    {
+      "text": "languages. For Node.js, by default, Cloud Run functions load source code from a",
+      "start": 699.36,
+      "duration": 6.42,
+      "avg_logprob": -0.0916,
+      "no_speech_prob": 0.0725
+    },
+    {
+      "text": "file named index.js at the root of your function directory. To specify a",
+      "start": 705.78,
+      "duration": 5.18,
+      "avg_logprob": -0.0916,
+      "no_speech_prob": 0.0725
+    },
+    {
+      "text": "different main source file, use the main field in your package.json file. The",
+      "start": 710.96,
+      "duration": 6.0,
+      "avg_logprob": -0.0916,
+      "no_speech_prob": 0.0725
+    },
+    {
+      "text": "The package.json file also includes the function's framework for Node.js as a dependency, along",
+      "start": 716.96,
+      "duration": 5.96,
+      "avg_logprob": -0.1001,
+      "no_speech_prob": 0.0096
+    },
+    {
+      "text": "with any additional library dependencies needed by a function.",
+      "start": 722.92,
+      "duration": 4.7,
+      "avg_logprob": -0.1001,
+      "no_speech_prob": 0.0096
+    },
+    {
+      "text": "For Python, Cloud Run functions load source code from a file named main.py at the root",
+      "start": 727.62,
+      "duration": 5.66,
+      "avg_logprob": -0.1001,
+      "no_speech_prob": 0.0096
+    },
+    {
+      "text": "of your function directory.",
+      "start": 733.28,
+      "duration": 2.2,
+      "avg_logprob": -0.1001,
+      "no_speech_prob": 0.0096
+    },
+    {
+      "text": "The requirements.txt file also includes the function's framework for Python as a dependency",
+      "start": 735.48,
+      "duration": 5.68,
+      "avg_logprob": -0.1001,
+      "no_speech_prob": 0.0096
+    },
+    {
+      "text": "and any additional library dependencies needed by a function.",
+      "start": 741.16,
+      "duration": 4.48,
+      "avg_logprob": -0.1001,
+      "no_speech_prob": 0.0096
+    },
+    {
+      "text": "For Go, your function must be in a Go package at the root of your project.",
+      "start": 745.64,
+      "duration": 4.76,
+      "avg_logprob": -0.1177,
+      "no_speech_prob": 0.0126
+    },
+    {
+      "text": "The go.mod file includes the function's framework for Go as a dependency and any additional",
+      "start": 750.4,
+      "duration": 5.34,
+      "avg_logprob": -0.1177,
+      "no_speech_prob": 0.0126
+    },
+    {
+      "text": "library dependencies needed by a function.",
+      "start": 755.74,
+      "duration": 3.08,
+      "avg_logprob": -0.1177,
+      "no_speech_prob": 0.0126
+    },
+    {
+      "text": "For more details on creating your source code directory structure for your preferred language,",
+      "start": 758.82,
+      "duration": 4.3,
+      "avg_logprob": -0.1177,
+      "no_speech_prob": 0.0126
+    },
+    {
+      "text": "refer to the Cloud Run function's documentation.",
+      "start": 763.12,
+      "duration": 3.82,
+      "avg_logprob": -0.1177,
+      "no_speech_prob": 0.0126
+    },
+    {
+      "text": "The function entry point is the code that is executed when the Cloud Run function is",
+      "start": 766.94,
+      "duration": 4.86,
+      "avg_logprob": -0.1177,
+      "no_speech_prob": 0.0126
+    },
+    {
+      "text": "invoked.",
+      "start": 771.8,
+      "duration": 1.56,
+      "avg_logprob": -0.1177,
+      "no_speech_prob": 0.0126
+    },
+    {
+      "text": "Your source code must define an entry point for your function, and must be defined in",
+      "start": 773.36,
+      "duration": 4.34,
+      "avg_logprob": -0.0835,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "your main file or root package.",
+      "start": 777.7,
+      "duration": 2.98,
+      "avg_logprob": -0.0835,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "Depending on the programming language, the entry point is a function or a class.",
+      "start": 780.68,
+      "duration": 4.76,
+      "avg_logprob": -0.0835,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "You specify this entry point when you deploy your function.",
+      "start": 785.44,
+      "duration": 3.6,
+      "avg_logprob": -0.0835,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "The infrastructure that runs Cloud Run functions is located in a specific region and is managed",
+      "start": 789.04,
+      "duration": 5.3,
+      "avg_logprob": -0.0835,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "by Google to be redundantly available across all the zones within that region.",
+      "start": 794.34,
+      "duration": 5.06,
+      "avg_logprob": -0.0835,
+      "no_speech_prob": 0.0051
+    },
+    {
+      "text": "When selecting a region to run your Cloud Run Functions, your primary considerations",
+      "start": 799.4,
+      "duration": 4.48,
+      "avg_logprob": -0.1201,
+      "no_speech_prob": 0.0064
+    },
+    {
+      "text": "should be latency and availability.",
+      "start": 803.88,
+      "duration": 2.88,
+      "avg_logprob": -0.1201,
+      "no_speech_prob": 0.0064
+    },
+    {
+      "text": "You can generally select the region closest to your Cloud Run Functions users, but you",
+      "start": 806.76,
+      "duration": 4.68,
+      "avg_logprob": -0.1201,
+      "no_speech_prob": 0.0064
+    },
+    {
+      "text": "should also consider the location of the other Google Cloud products and services that your",
+      "start": 811.44,
+      "duration": 4.78,
+      "avg_logprob": -0.1201,
+      "no_speech_prob": 0.0064
+    },
+    {
+      "text": "app uses.",
+      "start": 816.22,
+      "duration": 1.52,
+      "avg_logprob": -0.1201,
+      "no_speech_prob": 0.0064
+    },
+    {
+      "text": "Using services across multiple locations can affect your app's latency and pricing.",
+      "start": 817.74,
+      "duration": 5.14,
+      "avg_logprob": -0.1201,
+      "no_speech_prob": 0.0064
+    },
+    {
+      "text": "Cloud Run Functions and Cloud Run Functions First Generation have different regional availability.",
+      "start": 822.88,
+      "duration": 5.56,
+      "avg_logprob": -0.1201,
+      "no_speech_prob": 0.0064
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

@@ -1,0 +1,56 @@
+{
+  "language": "en",
+  "language_probability": 0.9977341890335083,
+  "segments": [
+    {
+      "text": "In this lab, you practice loading data into BigQuery.",
+      "start": 0.27,
+      "duration": 4.08,
+      "avg_logprob": -0.1848,
+      "no_speech_prob": 0.009
+    },
+    {
+      "text": "The primary objective of this lab",
+      "start": 4.35,
+      "duration": 2.0,
+      "avg_logprob": -0.1848,
+      "no_speech_prob": 0.009
+    },
+    {
+      "text": "is to load data into BigQuery using both the command line",
+      "start": 6.35,
+      "duration": 3.6,
+      "avg_logprob": -0.1848,
+      "no_speech_prob": 0.009
+    },
+    {
+      "text": "interface and the Google Cloud Console.",
+      "start": 9.95,
+      "duration": 2.96,
+      "avg_logprob": -0.1848,
+      "no_speech_prob": 0.009
+    },
+    {
+      "text": "You also experience loading several data sets into BigQuery",
+      "start": 12.91,
+      "duration": 3.92,
+      "avg_logprob": -0.1848,
+      "no_speech_prob": 0.009
+    },
+    {
+      "text": "and using the Data Description Language, or DVL.",
+      "start": 16.83,
+      "duration": 2.72,
+      "avg_logprob": -0.1848,
+      "no_speech_prob": 0.009
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

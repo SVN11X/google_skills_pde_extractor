@@ -1,0 +1,126 @@
+{
+  "language": "en",
+  "language_probability": 0.9992801547050476,
+  "segments": [
+    {
+      "text": "Sharing data is challenging,",
+      "start": 2.22,
+      "duration": 1.92,
+      "avg_logprob": -0.1551,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "especially outside of your organization.",
+      "start": 4.14,
+      "duration": 2.68,
+      "avg_logprob": -0.1551,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "You need to consider security and permissions,",
+      "start": 6.82,
+      "duration": 3.0,
+      "avg_logprob": -0.1551,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "destination options for data pipelines,",
+      "start": 9.82,
+      "duration": 2.5,
+      "avg_logprob": -0.1551,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "data freshness and accuracy,",
+      "start": 12.32,
+      "duration": 2.26,
+      "avg_logprob": -0.1551,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "and finally, usage monitoring.",
+      "start": 14.58,
+      "duration": 2.76,
+      "avg_logprob": -0.1551,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "Analytics Hub was created to meet these data sharing challenges.",
+      "start": 17.34,
+      "duration": 4.54,
+      "avg_logprob": -0.1551,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "Analytics Hub helps organizations unlock the value of data sharing,",
+      "start": 21.88,
+      "duration": 4.54,
+      "avg_logprob": -0.1551,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "leading to new insights and business value.",
+      "start": 26.42,
+      "duration": 2.96,
+      "avg_logprob": -0.1551,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "With Analytics Hub,",
+      "start": 29.38,
+      "duration": 1.68,
+      "avg_logprob": -0.1551,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "you create a rich data ecosystem by publishing and subscribing to analytics ready data sets",
+      "start": 31.06,
+      "duration": 6.08,
+      "avg_logprob": -0.062,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "because data is shared in place data providers are able to control and monitor how their data",
+      "start": 37.14,
+      "duration": 5.68,
+      "avg_logprob": -0.062,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "is being used analytics hub provides a self-service way to access valuable and trusted",
+      "start": 42.82,
+      "duration": 6.72,
+      "avg_logprob": -0.062,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "data assets including data provided by google finally analytics hub provides an opportunity",
+      "start": 49.54,
+      "duration": 6.88,
+      "avg_logprob": -0.062,
+      "no_speech_prob": 0.0031
+    },
+    {
+      "text": "to monetize data assets.",
+      "start": 56.42,
+      "duration": 2.9,
+      "avg_logprob": -0.2489,
+      "no_speech_prob": 0.0085
+    },
+    {
+      "text": "Analytics Hub removes the tasks of building the infrastructure required for monetization.",
+      "start": 59.32,
+      "duration": 4.48,
+      "avg_logprob": -0.2489,
+      "no_speech_prob": 0.0085
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

@@ -1,0 +1,98 @@
+{
+  "language": "en",
+  "language_probability": 0.9996770620346069,
+  "segments": [
+    {
+      "text": "Let's now do a lab to develop and deploy Cloud Run functions.",
+      "start": 0.34,
+      "duration": 5.32,
+      "avg_logprob": -0.1707,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "In this lab, you create and deploy simple Cloud Run functions with the Google Cloud",
+      "start": 5.66,
+      "duration": 4.6,
+      "avg_logprob": -0.1707,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "Console and the Gcloud CLI.",
+      "start": 10.26,
+      "duration": 2.8,
+      "avg_logprob": -0.1707,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "You'll first write an HTTP function to process and respond to HTTP requests, and deploy the",
+      "start": 13.06,
+      "duration": 6.66,
+      "avg_logprob": -0.1707,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "function in Google Cloud Console to Cloud Run functions.",
+      "start": 19.72,
+      "duration": 3.62,
+      "avg_logprob": -0.1707,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "Next, you'll write an event-driven function to respond to cloud storage events when a",
+      "start": 23.34,
+      "duration": 5.1,
+      "avg_logprob": -0.1707,
+      "no_speech_prob": 0.001
+    },
+    {
+      "text": "file is copied to a cloud storage bucket. You will deploy this function using the Gcloud CLI.",
+      "start": 28.44,
+      "duration": 5.44,
+      "avg_logprob": -0.0636,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "When developing functions, it's a good practice to develop unit tests for your function before",
+      "start": 35.0,
+      "duration": 4.48,
+      "avg_logprob": -0.0636,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "deploying them. In this task in the lab, you write unit tests for your function and test",
+      "start": 39.48,
+      "duration": 5.52,
+      "avg_logprob": -0.0636,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "them locally before deploying the function. Cloud Run functions support multiple deployed",
+      "start": 45.0,
+      "duration": 5.52,
+      "avg_logprob": -0.0636,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "revisions of a function. In this task in the lab, you deploy more than one revision of a function",
+      "start": 50.52,
+      "duration": 5.76,
+      "avg_logprob": -0.0636,
+      "no_speech_prob": 0.0025
+    },
+    {
+      "text": "and split traffic between the two revisions.",
+      "start": 56.28,
+      "duration": 2.32,
+      "avg_logprob": -0.3417,
+      "no_speech_prob": 0.0077
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

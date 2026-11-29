@@ -1,0 +1,28 @@
+[0.0s] Hi, my name is Ajay. I'm a strategic cloud engineer at Google.
+[4.0s] Till now, you have covered different building blocks of a Dataflow pipeline like
+[10.0s] Beam Basic Concepts, Windows, Watermarks and Triggers
+[15.0s] and their usage in creating data processing pipelines.
+[19.0s] Different sources and syncs supported in Dataflow.
+[25.0s] Beam Schemas for processing structured data, pipeline state and timers.
+[31.0s] In this chapter, we'll take a deep dive into some of the best practices involved in Dataflow.
+[38.0s] We will begin with introduction of Beam Schemas.
+[42.0s] We will explore how using Schemas we can process structured data more efficiently.
+[49.0s] Then we will explore best practices for handling unprocessable or erroneous records in a pipeline.
+[56.0s] We will also cover some best practices around error handling and generation of pojos,
+[62.0s] also known as plain old Java objects.
+[66.0s] We will wrap up this section with an overview of DAG optimization
+[70.0s] and ways to exploit the life cycle of Doofens to do batch processing.
+[76.0s] Let's start by looking into Beam Schemas.
+[79.0s] As we have discussed in previous chapters, a schema describes a type in terms of fields and values.
+[86.0s] Each field is named and has a type. Schemas can be nested arbitrarily
+[92.0s] and can contain repeated or complex fields as well.
+[96.0s] When you use Schemas in Dataflow jobs, you make your code more readable and easier to manage.
+[105.0s] Also, it allows the Dataflow service to make optimizations behind the scenes
+[110.0s] as it is aware of the type and structure of data being processed.
+[115.0s] For example, the Dataflow service optimizes the encoder and decoder
+[120.0s] required for serialization and deserialization of data,
+[124.0s] as it moves from one phase to another.
+[127.0s] Here is an example of using Schemas in Java and Python SDK.
+[131.0s] Each code snippet shows an example of a class with the name, purchase,
+[136.0s] and in Java and Python respectively.
+[139.0s] It has five fields, user ID, item ID, share shipping address, cost sense, and transactions.

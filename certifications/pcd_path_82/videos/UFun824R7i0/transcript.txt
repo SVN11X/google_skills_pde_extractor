@@ -1,0 +1,68 @@
+[0.0s] Now we compare the platforms to understand their relative strengths.
+[4.9s] After we've talked about those platforms, the question remains, where should I run my applications?
+[10.8s] And the answer is still, it depends.
+[13.7s] The first question that you might ask is, how much infrastructure control do I need?
+[19.6s] If you want to lift and shift legacy systems to the cloud,
+[23.0s] or you have specific licensing requirements that depend on specific hardware,
+[27.2s] you might need to use Compute Engine.
+[30.0s] If you can run containers and have hybrid systems on multiple clouds or data centers,
+[36.2s] or if you have applications that are not HTTP-based, Google Kubernetes Engine might be the right choice.
+[43.6s] If you want to run stateless containers but not manage the infrastructure at all,
+[48.5s] or you just need to write event-driven functions to connect cloud services, Cloud Run is probably the best choice.
+[54.7s] Gaining more control of infrastructure requires more operational effort.
+[60.7s] When you create a Compute Engine virtual machine, you control the updates for the operating system and software.
+[67.7s] With GKE, Google manages the virtual machine nodes for your cluster,
+[71.7s] but you still manage the size of the cluster and decide how to scale each application within the cluster.
+[77.7s] Cloud Run is serverless.
+[79.7s] For Cloud Run, you just need to deploy your application,
+[83.0s] and Google manages the infrastructure and auto-scaling.
+[88.8s] Another question is, how are my teams structured?
+[92.5s] If your teams are mostly developer-focused,
+[95.5s] Cloud Run is probably best for you.
+[98.2s] If you have both developers and operations teams,
+[101.2s] you might still use Cloud Run services and functions when appropriate.
+[105.5s] You might also decide to use Google Kubernetes Engine
+[108.5s] to integrate with your hybrid systems
+[110.7s] and have more control over your workloads.
+[113.7s] Stateful applications and non-HCP network protocols
+[117.7s] can also be used with GKE, but not with Cloud Run.
+[121.7s] If you're modernizing your applications over time,
+[124.7s] you might need to manage Compute Engine VMs
+[127.7s] that have been migrated from on-premises data centers.
+[130.7s] Your operations team must be able to manage the health and security
+[133.7s] of these virtual machines.
+[135.7s] Pricing for the platforms is different,
+[139.3s] which might affect your choice as well.
+[142.3s] Compute Engine and Google Kubernetes Engine charges
+[145.3s] are based on the usage of dedicated VMs.
+[148.3s] Charges are predictable, and these platforms can be ideal
+[151.3s] when you require consistent capacity for your applications.
+[156.3s] Cloud Run services and functions are pay-per-use,
+[159.3s] which can result in significant savings,
+[161.3s] especially when your traffic patterns are inconsistent.
+[164.3s] App Engine is a fully managed serverless compute environment.
+[170.4s] App Engine supports two environments, standard and flexible.
+[174.4s] Cloud Run is the latest evolution of Google Cloud Serverless,
+[179.4s] building on the experience of running App Engine for more than a decade.
+[183.4s] Cloud Run services can handle the same workloads as App Engine services,
+[188.4s] but Cloud Run offers customers much more flexibility in implementing these services.
+[193.4s] This flexibility, along with improved integrations with Google Cloud and third-party services,
+[199.4s] also enables Cloud Run to handle workloads that cannot run on App Engine.
+[203.9s] Unlike App Engine, Cloud Run can scale up and down almost immediately in response to traffic spikes.
+[210.4s] And, by default, you pay for Cloud Run services only when requests are being processed.
+[216.9s] If you are creating a new service, you should use Cloud Run instead of App Engine.
+[221.9s] Returning to the question, where should I run my applications?
+[227.5s] The best answer is that you should run each workload on the platform that best fits its requirements.
+[233.5s] You don't need to standardize on a single platform, even within a single application.
+[238.5s] Larger applications might benefit from using multiple platforms that allow them to solve each problem with the correct tool.
+[246.5s] In general, as you move toward the left, you have more control over your application and infrastructure,
+[252.5s] but managing that infrastructure requires more operational cost and effort.
+[258.4s] Most applications written with the cloud client libraries
+[261.3s] can be easily moved from platform to platform,
+[264.0s] so you can change your decision later.
+[266.3s] If you do not have complex infrastructure requirements,
+[269.6s] start with a serverless platform that lets you focus on the application
+[273.0s] instead of the infrastructure.
+[275.2s] If you later want more control over the infrastructure,
+[278.2s] you can move your application to a platform
+[280.1s] that requires more operational effort but provides the needed control or flexibility.

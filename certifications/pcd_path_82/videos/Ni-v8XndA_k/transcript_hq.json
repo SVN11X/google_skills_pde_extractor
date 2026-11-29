@@ -1,0 +1,49 @@
+{
+  "language": "en",
+  "language_probability": 0.9992020726203918,
+  "segments": [
+    {
+      "text": "In this lab, adding user authentication and intelligence to your application, you enhance",
+      "start": 0.32,
+      "duration": 4.88,
+      "avg_logprob": -0.1451,
+      "no_speech_prob": 0.0074
+    },
+    {
+      "text": "the Bookshelf application by using OAuth to authenticate users.",
+      "start": 5.2,
+      "duration": 4.76,
+      "avg_logprob": -0.1451,
+      "no_speech_prob": 0.0074
+    },
+    {
+      "text": "You use Secret Manager to store sensitive application data.",
+      "start": 9.96,
+      "duration": 3.64,
+      "avg_logprob": -0.1451,
+      "no_speech_prob": 0.0074
+    },
+    {
+      "text": "Finally, you use the Cloud Translation API to translate the description of the book to",
+      "start": 13.6,
+      "duration": 5.44,
+      "avg_logprob": -0.1451,
+      "no_speech_prob": 0.0074
+    },
+    {
+      "text": "to the preferred language of the logged in user.",
+      "start": 19.04,
+      "duration": 3.0,
+      "avg_logprob": -0.3021,
+      "no_speech_prob": 0.0024
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

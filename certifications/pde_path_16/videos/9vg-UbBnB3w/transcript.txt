@@ -1,0 +1,85 @@
+[0.2s] In this video, we will look at disaster recovery methods with data flow.
+[5.0s] These methods only apply to streaming pipelines.
+[8.3s] Data is your most prized asset, which is why it is essential to have a disaster recovery
+[13.0s] strategy in place for your production systems.
+[16.5s] One way is to take snapshots of your data source.
+[19.4s] This capability is supported in many popular relations on the other bases in data warehouses,
+[24.1s] but what if you are using a messaging application?
+[26.7s] PAPSAP offers this capability.
+[29.7s] You can implement a disaster recovery strategies with two features.
+[33.5s] PAPSAP snapshots, which allows you to capture the message acknowledgement state of a subscription,
+[38.9s] and PAPSAPsick, which allows you to alter the acknowledgement state of messages in bulk.
+[44.8s] If you are using this strategy, you will have to reprocess messages in the event of a pipeline failure.
+[50.7s] This means you will have to consider how to reconcile this in your data sync
+[54.9s] and duplicate some records that have been written twice.
+[58.8s] Let's go over what we need to do to use PAPSAP snapshots to support our disaster recovery requirements.
+[65.2s] First, you should take snapshots of the PAPSAP subscription.
+[68.9s] To do this, you can use the common line interface CLI in short, or the cloud console.
+[74.8s] After your PAPSAP snapshot has been created, you can stop and drain your dataflow pipeline.
+[80.8s] You can do this using the common line interface or in the job details page of the dataflow you are.
+[86.8s] Once your pipeline has stopped processing messages,
+[89.2s] you can use PAPSAPsick functionality to revert the acknowledgement of messages in your subscription.
+[95.3s] Again, you can achieve this using the common line tool.
+[98.8s] Finally, you are ready to resubmit your pipeline.
+[101.9s] You can launch your pipeline using any of the ways that you use to deploy your dataflow job,
+[107.1s] either directly from the development environment or by using the common line tool to launch a template.
+[112.8s] The example on the slide shows a simple command for a template that job that has been launched with the common line interface.
+[119.7s] An important caveat to consider is that PAPSAP messages have a maximum data retention of 7 days.
+[126.3s] This means that after 7 days, a PAPSAP snapshot no longer has any use for your string processing.
+[132.2s] If you choose to use PAPSAP snapshots for your disaster recovery,
+[135.8s] we recommend that you take snapshots weekly, at a minimum,
+[139.1s] to ensure that you do not lose any data in the event of a pipeline failure.
+[144.2s] Using PAPSAP snapshots in conjunction with SICK is a good starting point.
+[148.9s] But when you are using PAPSAP and dataflow for your streaming analytics, there are important things to consider.
+[155.7s] When you use PAPSAP SICK to restart your data pipeline from a PAPSAP snapshot,
+[160.6s] messages will be reprocessed.
+[163.1s] This creates a few challenges.
+[165.2s] First, you might observe duplicate records in your sync.
+[168.6s] The amount of duplication depends on how many messages were processed between the time of when the snapshots was taken
+[174.7s] and the time the project line was terminated.
+[178.0s] In addition to that, data that has been read by your pipeline but yet to be processed and written to sync
+[183.5s] will need to be processed over again.
+[186.1s] Remember that dataflow acknowledges a message from PAPSAP when it has read the message,
+[191.3s] not when the record has been written to the sync.
+[194.4s] This presents a challenge for pipelines with complex transformation logic.
+[199.0s] For example, if your pipeline is processing millions of messages per second and goes through multiple processing steps,
+[206.3s] having to reprocess the data represents a significant amount of loss compute.
+[212.2s] Lastly, if your pipeline has implemented exactly one's processing,
+[216.4s] windowing logic will be interrupted when you drain and restart your pipeline.
+[220.9s] Since you have to lose the buffered state when you drain your pipeline,
+[224.2s] you must conduct a tedious reconciliation exercise if exactly one's processing is a requirement for your reduced case.
+[231.9s] Luckily, dataflow also has snapshot capabilities.
+[235.6s] If you recall, we introduced dataflow snapshots as a useful tool for testing and rolling back updates to streaming pipelines in our testing NCICD module.
+[244.3s] Dataflow snapshots can also be used over disaster recovery scenarios.
+[248.6s] Since dataflow snapshots save streaming pipeline state, we can restart the pipeline without reprocessing in-flight data.
+[254.9s] This saves you money whenever you have to restart your pipeline.
+[258.7s] Moreover, you can restore your pipeline much faster than using the PAPSAP snapshots in NCICD strategy.
+[265.0s] This ensures that you have minimal downtime.
+[268.7s] Dataflow snapshots can be created with a corresponding PAPSAP source snapshot.
+[273.3s] This helps you coordinate the snapshot of your pipeline with your source.
+[277.7s] In other words, you can pick up your processing where you left off when you restart the pipeline.
+[282.9s] This saves you the hassle of having to manage PAPSAP snapshots.
+[287.2s] Let's take a look at how we can use dataflow snapshots for disaster recovery scenarios.
+[292.0s] Our first step involves creating the snapshot of the dataflow pipeline.
+[296.0s] We can do this directly in the UI with the create snapshot button in the menu bar.
+[300.6s] You will be prompted to create a snapshot with or without sources.
+[304.6s] If your pipeline is using PAPSAP, we recommend that you select the with sources option.
+[309.3s] You can also create a snapshot using the command line interface.
+[313.8s] Next, we need to stop and drain your dataflow pipeline.
+[317.0s] This is also possible in both the UI and using the command line interface.
+[322.1s] Lastly, we create a new job from the snapshot.
+[325.4s] This is accomplished by passing in the snapshot ID into a parameter when you deploy your job from your deployment environment.
+[333.6s] Since dataflow snapshots, like its PAPSAP counterpart as a maximum retention of seven days,
+[339.0s] we recommend scheduling a coordinated dataflow and PAPSAP snapshot at least once a week.
+[345.1s] This means that if your pipeline goes down, you have a point in time in the past seven days
+[350.2s] from which you can restart processing, ensuring you can almost always avoid any data loss scenario.
+[356.8s] You can use Cloud Composer or Cloud Scheduler to schedule this weekly snapshot.
+[361.8s] Snapshots are located in the region of their origin job.
+[365.4s] When you create a job from a snapshot, you must launch the job in the same region.
+[369.7s] This is useful for zonal outages.
+[372.0s] If a zone goes down, you can relaunch the job from a snapshot in a different zone in the same region.
+[377.5s] This protects your workloads against zonal outages.
+[381.3s] However, dataflow snapshots cannot help you migrate in a different region in the event of a regional outage.
+[388.4s] The best action to take in that event is to wait for the region to come back online
+[392.7s] or to relaunch the job in a new region without a snapshot.
+[396.3s] If you've taken a snapshot, though, you can ensure that your data is not lost.

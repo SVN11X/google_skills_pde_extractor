@@ -1,0 +1,28 @@
+[0.6s] FEDERICO PATOTA Hi, I'm Federico Patotta, a cloud consultant here at Google.
+[4.6s] In this module, we will learn how to implement reliability in data flow pipelines.
+[9.6s] There are different approaches for reliability based on the type of pipeline you are running.
+[15.6s] Batch jobs are simple. If a batch job does not launch or if it fails during execution, you can always rerun the job.
+[22.6s] Source data is not lost and partial data written to sinks can be rewritten if it was written at all.
+[28.6s] all. Streaming jobs, on the other hand, are more complex. Streaming jobs are
+[34.0s] continuously processing data and behave like a long-lived application. Thus,
+[39.0s] reliability is of the utmost importance. You must be vigilant for various failure
+[44.5s] modes and when a failure inevitably occurs, you must act fast to minimize
+[49.1s] data loss and downtime. Most of the reliability best practices in this
+[54.0s] specific module are for streaming pipelines. In particular, the second half
+[59.3s] of this module focuses on disaster recovery and high availability
+[62.9s] configurations. With that being said, lessons covered in the monitoring and
+[67.8s] geolocation sections are also relevant for your batch workloads. We can classify
+[73.3s] the pipeline's failures in two broad categories. Failures related to user code
+[78.3s] data shapes and failures caused by autoges. Software bugs are a reality of software engineering,
+[85.9s] including data processing applications. Transient errors and corrupted data can impact your data
+[92.2s] processing jobs, so it's important to know how to mitigate the adverse effects that can be produced
+[97.6s] unintentionally by software bugs. Dataflow sits at the center of multiple Google Cloud services.
+[104.0s] That also means that Dataflow is susceptible to various outage modalities, including service
+[110.6s] outages, zonal outages, and regional outages.
+[115.5s] If a network service is down, Dataflow will likely be impacted by it.
+[120.2s] Similarly, if Compute Engine instances are inaccessible in a particular zone or region
+[125.0s] where Dataflow workers are running, the data processing jobs will be affected.
+[130.7s] Since Dataflow is often connected between different parts of a customer application
+[135.6s] running on GCP, users need to be especially vigilant for any service disruptions.
+[142.0s] In the following modules, we will discuss different strategies to mitigate the risk
+[145.7s] of these incidents and increase the reliability of your Dataflow workloads.

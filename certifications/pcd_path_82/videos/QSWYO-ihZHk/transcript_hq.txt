@@ -1,0 +1,162 @@
+[0.0s] There are multiple ways to authenticate to Google Cloud APIs from an application.
+[5.2s] This diagram will help you choose which method you should use based on your situation.
+[9.8s] The first question that you need to answer is whether your application is running on Google
+[13.6s] Cloud. If your app is running on Google Cloud and your app is not running on Google Kubernetes
+[18.6s] Engine, there are two recommended methods for authentication. For development work in a local
+[23.6s] environment, you should use the gcloud auth application default login command to let the
+[29.1s] the application use your user credentials.
+[32.2s] For applications that are not running in a local development environment, attach a service
+[36.2s] account directly to the compute or serverless instance on Google Cloud.
+[40.7s] If your application is running on GKE, workload identity is the best solution.
+[46.3s] Workload identity allows workloads in your GKE clusters to impersonate IAM service accounts
+[51.5s] to access Google Cloud APIs.
+[54.0s] If you're not running your application on Google Cloud, you need to decide whether
+[57.4s] Federation is possible.
+[59.4s] You're able to set up Workload Identity Federation for
+[61.9s] workloads running in other clouds or running on-premises
+[64.9s] as long as the cloud provider or on-premises deployment can
+[68.4s] generate an ID token.
+[71.0s] Workload Identity Federation lets you exchange an external
+[73.9s] provider token for a Google Cloud access token.
+[77.7s] With that access token, you can impersonate a regular service
+[80.7s] account and its permissions without requiring a service
+[83.7s] account key.
+[85.5s] If federation is not possible, your last resort
+[88.3s] is to use service account keys.
+[90.6s] Take great care to secure any service account
+[93.0s] keys that are used.
+[95.7s] Cloud Client Libraries use Application Default Credentials,
+[99.3s] or ADC, to find your application's credentials
+[102.5s] and let you access Google Cloud APIs.
+[105.4s] ADC uses a specific process to search for the application
+[108.8s] credentials.
+[110.4s] Your code will not need to change
+[112.0s] when you move it from your local development environment
+[114.6s] to a Google Cloud service like Cloud Run or GKE.
+[118.9s] Apps not running in Google Cloud can also use the same code.
+[122.4s] ADC checks credential locations in the following order.
+[126.1s] The existence of a Google application credentials
+[128.9s] environment variable is checked first.
+[132.0s] If the environment variable is set,
+[134.0s] ADC will use the service account file
+[136.1s] at the path specified by the environment variable.
+[139.1s] If the environment variable isn't set,
+[141.6s] ADC next checks a well-known location
+[144.0s] for user credentials that are set using the G Cloud CLI.
+[147.9s] Finally, ADC will use an attached service account.
+[152.4s] Some services let you attach service accounts
+[154.8s] to a specific resource on the service.
+[157.5s] For example, Cloud Run allows the attachment
+[159.9s] of a service account to a specific service or function.
+[164.2s] ADC will use the service account attached to the service
+[167.1s] or function.
+[169.0s] If there is not a service account attached
+[170.8s] to the specific resource, ADC will use the default service
+[174.6s] account for the service being used,
+[176.8s] like Compute Engine, GKE, or Cloud Run.
+[181.1s] If no credentials are found during all these checks,
+[184.1s] an error will be raised.
+[186.5s] The example shows a Python function that automatically
+[189.4s] finds the credentials.
+[191.5s] The code makes an authenticated API request
+[194.1s] without specifying credentials, so ADC
+[197.1s] will search for the credentials.
+[201.9s] Returning to our diagram, we explore each
+[204.4s] of the authentication methods.
+[206.5s] When you're using a local development environment,
+[209.1s] you can use the gcloud cli command gcloud auth application
+[213.3s] default login.
+[215.3s] This command generates a JSON file containing user access
+[218.6s] credentials and places it in the well-known location
+[221.5s] for ADC to find.
+[223.6s] These user access credentials allow the application
+[226.1s] to make API calls with your user identity.
+[229.1s] The JSON file is secure, does not include your password,
+[232.4s] and is time bound.
+[234.8s] If you have used the G Cloud CLI before,
+[237.7s] you might be familiar with a similar command,
+[240.2s] gcloud auth login.
+[242.7s] G Cloud auth login uses your credentials
+[245.1s] when you run G Cloud CLI commands,
+[247.4s] but G Cloud auth application default login
+[250.1s] uses your credentials when calling from your code.
+[253.9s] The preferred way to call Google Cloud APIs from applications
+[257.2s] running on Google Cloud Serverless products
+[259.5s] or Compute Engine is to use attached service accounts.
+[264.3s] When you run on a Compute Engine VM,
+[266.8s] replace the default service account for the VM
+[269.4s] with the service account created specifically
+[271.4s] for the application.
+[273.3s] That service account should be given
+[275.1s] only the privileges needed by your application.
+[279.6s] Similarly, when you deploy a service to Cloud Run
+[282.9s] or create a function on Cloud Run Functions,
+[285.9s] Attach a service account to the service or function.
+[289.9s] Attaching a user-managed service account
+[292.3s] is the preferred way to provide credentials
+[294.3s] to ADC for production code that runs on Google Cloud.
+[299.2s] If you're running your application in GKE,
+[301.6s] workload identity is the recommended way
+[303.8s] to access Google Cloud APIs in a secure and manageable way.
+[308.7s] Workload identity allows a Kubernetes service account
+[311.3s] in your GKE cluster to act as the IAM service account
+[315.0s] when your application calls Google Cloud APIs.
+[318.7s] Using Workload Identity lets you assign distinct,
+[321.3s] fine-grained identities and authorization
+[323.9s] for each application in your cluster.
+[326.9s] Workload Identity will automatically exchange
+[329.2s] Kubernetes service account tokens for IAM tokens
+[332.8s] when calling Google Cloud APIs.
+[336.0s] The first step for using Workload Identity
+[338.2s] is to enable Workload Identity on your cluster.
+[341.4s] You then allow the Kubernetes service account
+[343.3s] to impersonate the IAM service account you have created.
+[347.2s] ADC will manage the rest.
+[349.4s] Sometimes you need to run applications
+[351.0s] outside of Google Cloud, whether you're running
+[353.2s] multi-cloud or on-premises.
+[356.0s] Identity Federation for your workloads
+[358.0s] lets you grant on-premises or multi-cloud workloads access
+[361.2s] to Google Cloud APIs without requiring a service account
+[364.3s] key.
+[365.5s] Traditionally, applications running outside Google Cloud
+[368.6s] have used service account keys for access.
+[371.4s] Service account keys are powerful credentials
+[373.7s] which can present a security risk
+[375.6s] when they are not managed correctly.
+[378.1s] Workload Identity Federation removes the need
+[380.5s] for service account keys for external applications
+[383.5s] that use an identity provider that supports OpenID Connect.
+[388.1s] An OpenID Connect ID token can be
+[390.4s] exchanged for a short-lived Google Cloud Access
+[392.7s] token, which allows impersonation of an IAM
+[395.5s] service account.
+[397.2s] This process allows the external app
+[398.8s] to call Google Cloud Services without having
+[401.3s] to secure or rotate a service account key.
+[404.9s] When you can't use Federation, you
+[406.7s] might need to use a service account key
+[408.4s] to provide external applications with access to Google Cloud
+[411.4s] APIs.
+[413.0s] Using service account keys really is a last resort.
+[416.8s] If you must use service account keys,
+[419.2s] make sure you're using the best security practices.
+[423.4s] You should upload a public key for your service account
+[426.0s] instead of downloading a private key created by Google.
+[429.3s] You can use your own infrastructure
+[431.2s] to generate a public and private key pair,
+[433.8s] and then upload the public key to Google
+[436.0s] and securely deliver the private key to your runtime
+[438.4s] environment.
+[439.7s] This leaves less chance of error when handling your private key.
+[444.1s] Another best practice for service account keys
+[446.5s] is to never embed them in program source code or binaries.
+[450.8s] Keys can be extracted from binaries,
+[453.1s] and source code might be hosted in repositories,
+[456.0s] which makes keys more likely to be compromised.
+[459.7s] Finally, ensure that your service accounts
+[462.0s] follow the principle of least privilege.
+[464.5s] Grant only the minimum set of permissions necessary
+[467.4s] for the associated application.
+[469.7s] If the service account key is somehow compromised,
+[472.5s] you will limit the access for the bad actor.

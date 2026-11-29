@@ -1,0 +1,718 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "In the previous lesson, I learned how to explore and prepare data using Gemini and BigQuery.",
+      "start": 0.02,
+      "duration": 5.5
+    },
+    {
+      "text": "But how can it assist more complex code development, like joining multiple tables?",
+      "start": 5.52,
+      "duration": 5.0
+    },
+    {
+      "text": "Think of Gemini and BigQuery as a coding partner.",
+      "start": 10.52,
+      "duration": 3.0
+    },
+    {
+      "text": "It aids in every step of code development and troubleshooting.",
+      "start": 13.52,
+      "duration": 3.0
+    },
+    {
+      "text": "I've found it particularly helpful recently.",
+      "start": 16.52,
+      "duration": 2.5
+    },
+    {
+      "text": "Want to hear more?",
+      "start": 19.02,
+      "duration": 1.0
+    },
+    {
+      "text": "Absolutely.",
+      "start": 20.02,
+      "duration": 1.5
+    },
+    {
+      "text": "In terms of code development, you can prompt with natural language to generate and complete code.",
+      "start": 21.52,
+      "duration": 7.5
+    },
+    {
+      "text": "There are multiple ways to access code assistance.",
+      "start": 29.02,
+      "duration": 3.0000000000000036
+    },
+    {
+      "text": "The first option is to use the SQL generation tool button.",
+      "start": 32.02,
+      "duration": 4.0
+    },
+    {
+      "text": "Click the SQL generation tool button and type in your natural language prompt in the pop-up window.",
+      "start": 36.02,
+      "duration": 7.0
+    },
+    {
+      "text": "You can also use natural language prompts.",
+      "start": 43.02,
+      "duration": 3.0
+    },
+    {
+      "text": "Start a line with a hashtag sign, type natural language prompts directly into the query editor, and press enter.",
+      "start": 46.02,
+      "duration": 8.0
+    },
+    {
+      "text": "You may need to wait a few seconds.",
+      "start": 54.02,
+      "duration": 2.0
+    },
+    {
+      "text": "SQL code will then be automatically generated.",
+      "start": 56.02,
+      "duration": 3.0
+    },
+    {
+      "text": "Press Tab to accept the generated query.",
+      "start": 59.02,
+      "duration": 3.0
+    },
+    {
+      "text": "Note that once the query is generated, you can further modify the code.",
+      "start": 62.02,
+      "duration": 4.999999999999993
+    },
+    {
+      "text": "You know what else Gemini can do?",
+      "start": 67.02,
+      "duration": 2.0
+    },
+    {
+      "text": "Explain code.",
+      "start": 69.02,
+      "duration": 2.0
+    },
+    {
+      "text": "I asked it about GroupBy and SQL, and it gave me a breakdown of its purpose, how it works in my query,",
+      "start": 71.02,
+      "duration": 6.0
+    },
+    {
+      "text": "the summary, the result, and even more examples.",
+      "start": 77.02,
+      "duration": 3.0
+    },
+    {
+      "text": "It was like having a personal SQL tutor.",
+      "start": 80.02,
+      "duration": 3.0
+    },
+    {
+      "text": "This would be extremely helpful.",
+      "start": 83.02,
+      "duration": 2.0
+    },
+    {
+      "text": "I'm often hesitant to ask my colleagues for help because they're usually preoccupied,",
+      "start": 85.02,
+      "duration": 4.0
+    },
+    {
+      "text": "and I don't want them to question my competence.",
+      "start": 89.02,
+      "duration": 3.0
+    },
+    {
+      "text": "Totally.",
+      "start": 92.02,
+      "duration": 2.0
+    },
+    {
+      "text": "By the way, how does Gemini handle troubleshooting?",
+      "start": 94.02,
+      "duration": 3.0
+    },
+    {
+      "text": "Similar to the code development, you can prompt Gemini to review code,",
+      "start": 97.02,
+      "duration": 4.0
+    },
+    {
+      "text": "optimize for better performance, identify errors, and debug code.",
+      "start": 101.02,
+      "duration": 5.0
+    },
+    {
+      "text": "Can Gemini help with both SQL and Python in BigQuery?",
+      "start": 106.02,
+      "duration": 4.0
+    },
+    {
+      "text": "Yes, it can. However, please be patient with Python assistance as Gemini is still learning.",
+      "start": 110.02,
+      "duration": 6.0
+    },
+    {
+      "text": "Awesome.",
+      "start": 116.02,
+      "duration": 1.0
+    },
+    {
+      "text": "Feels like I can use natural language to get anything.",
+      "start": 117.02,
+      "duration": 3.0
+    },
+    {
+      "text": "Any tips on how to prompt effectively?",
+      "start": 120.02,
+      "duration": 3.0
+    },
+    {
+      "text": "Absolutely, Diane.",
+      "start": 123.02,
+      "duration": 2.0
+    },
+    {
+      "text": "Here are a few best practices for prompting Gemini in BigQuery.",
+      "start": 125.02,
+      "duration": 4.000000000000014
+    },
+    {
+      "text": "First, clarity is key.",
+      "start": 129.02,
+      "duration": 2.0
+    },
+    {
+      "text": "Choose precision over ambiguity.",
+      "start": 131.02,
+      "duration": 2.0
+    },
+    {
+      "text": "State your request clearly.",
+      "start": 133.02,
+      "duration": 2.0
+    },
+    {
+      "text": "For example, instead of prompting tell me about sales,",
+      "start": 135.02,
+      "duration": 4.0
+    },
+    {
+      "text": "a more clear prompt is show me a breakdown of total sales by product category for the last quarter.",
+      "start": 139.02,
+      "duration": 6.0
+    },
+    {
+      "text": "Context matters.",
+      "start": 145.02,
+      "duration": 2.0
+    },
+    {
+      "text": "Provide any relevant background information to help Gemini understand your request.",
+      "start": 147.02,
+      "duration": 5.0
+    },
+    {
+      "text": "Instead of using what's the trend,",
+      "start": 152.02,
+      "duration": 2.0
+    },
+    {
+      "text": "use what's the trend of monthly active users for our mobile app over the past year.",
+      "start": 154.02,
+      "duration": 6.0
+    },
+    {
+      "text": "Second, ask direct questions.",
+      "start": 160.02,
+      "duration": 3.0
+    },
+    {
+      "text": "Ask one question at a time.",
+      "start": 163.02,
+      "duration": 2.0
+    },
+    {
+      "text": "Be concise.",
+      "start": 165.02,
+      "duration": 1.0
+    },
+    {
+      "text": "Avoid overloading Gemini with too much information.",
+      "start": 166.02,
+      "duration": 4.0
+    },
+    {
+      "text": "Third, give explicit instructions.",
+      "start": 170.02,
+      "duration": 2.0
+    },
+    {
+      "text": "Explain key terms and algorithms.",
+      "start": 172.02,
+      "duration": 2.0
+    },
+    {
+      "text": "For example, sales equals the column unit price times the column quantity.",
+      "start": 174.02,
+      "duration": 6.0
+    },
+    {
+      "text": "Layout steps and the order.",
+      "start": 180.02,
+      "duration": 2.0
+    },
+    {
+      "text": "Fourth, refine and iterate.",
+      "start": 182.02,
+      "duration": 2.0
+    },
+    {
+      "text": "You may need to experiment a lot.",
+      "start": 184.02,
+      "duration": 3.0
+    },
+    {
+      "text": "Learn from feedback.",
+      "start": 187.02,
+      "duration": 2.0
+    },
+    {
+      "text": "Got it.",
+      "start": 189.02,
+      "duration": 1.0
+    },
+    {
+      "text": "All in all, practice makes perfect prompts.",
+      "start": 190.02,
+      "duration": 3.0
+    },
+    {
+      "text": "True.",
+      "start": 193.02,
+      "duration": 2.0
+    },
+    {
+      "text": "In this demo, let's see how Gemini can be used in BigQuery to develop, transform,",
+      "start": 195.02,
+      "duration": 5.0
+    },
+    {
+      "text": "explain, debug, and troubleshoot code.",
+      "start": 200.02,
+      "duration": 3.0
+    },
+    {
+      "text": "Let's say you are interested in finding orders,",
+      "start": 203.02,
+      "duration": 3.0
+    },
+    {
+      "text": "specifically you want to find the total number of orders for each menu item.",
+      "start": 206.02,
+      "duration": 5.0
+    },
+    {
+      "text": "Start by creating a new query using the SQL generation tool with this prompt.",
+      "start": 211.02,
+      "duration": 4.0
+    },
+    {
+      "text": "Find the total number of orders for each menu item.",
+      "start": 215.02,
+      "duration": 4.0
+    },
+    {
+      "text": "The results include menu item name, price, and size.",
+      "start": 219.02,
+      "duration": 4.0
+    },
+    {
+      "text": "Click generate.",
+      "start": 223.02,
+      "duration": 1.0
+    },
+    {
+      "text": "Review the generated SQL and click insert.",
+      "start": 224.02,
+      "duration": 4.0
+    },
+    {
+      "text": "Cool.",
+      "start": 228.02,
+      "duration": 1.0
+    },
+    {
+      "text": "Your query is added to the query workspace and ready to run.",
+      "start": 229.02,
+      "duration": 4.0
+    },
+    {
+      "text": "Run the query.",
+      "start": 233.02,
+      "duration": 1.0
+    },
+    {
+      "text": "Fantastic.",
+      "start": 234.02,
+      "duration": 1.0
+    },
+    {
+      "text": "You get the results.",
+      "start": 235.02,
+      "duration": 2.0
+    },
+    {
+      "text": "These results are helpful, but notice the results aren't in any alphabetical order.",
+      "start": 237.02,
+      "duration": 5.0
+    },
+    {
+      "text": "You can fix that using the transform feature.",
+      "start": 242.02,
+      "duration": 3.0
+    },
+    {
+      "text": "Select the query.",
+      "start": 245.02,
+      "duration": 1.0
+    },
+    {
+      "text": "Click the Gemini button.",
+      "start": 246.02,
+      "duration": 2.0
+    },
+    {
+      "text": "Select transform.",
+      "start": 248.02,
+      "duration": 1.0
+    },
+    {
+      "text": "In the pop-up, enter order the results as menu item ascending.",
+      "start": 249.02,
+      "duration": 5.0
+    },
+    {
+      "text": "Click generate.",
+      "start": 254.02,
+      "duration": 1.9999999999999716
+    },
+    {
+      "text": "Review the transformed query and click insert.",
+      "start": 256.02,
+      "duration": 4.0
+    },
+    {
+      "text": "And then run the query.",
+      "start": 260.02,
+      "duration": 2.0
+    },
+    {
+      "text": "Awesome.",
+      "start": 262.02,
+      "duration": 1.0
+    },
+    {
+      "text": "Your transformed query now alphabetizes the results.",
+      "start": 263.02,
+      "duration": 4.0
+    },
+    {
+      "text": "You can also use Gemini to explain queries or parts of a larger query.",
+      "start": 267.02,
+      "duration": 5.0
+    },
+    {
+      "text": "Imagine a teammate provides you with a custom query they wrote,",
+      "start": 272.02,
+      "duration": 4.0
+    },
+    {
+      "text": "but you don't fully understand it.",
+      "start": 276.02,
+      "duration": 2.0
+    },
+    {
+      "text": "You then select the query and click the Gemini button.",
+      "start": 278.02,
+      "duration": 3.0
+    },
+    {
+      "text": "Then you select the explain this query option.",
+      "start": 281.02,
+      "duration": 3.0
+    },
+    {
+      "text": "Super.",
+      "start": 284.02,
+      "duration": 2.0
+    },
+    {
+      "text": "Gemini provides a detailed explanation in the chat window",
+      "start": 286.02,
+      "duration": 3.0
+    },
+    {
+      "text": "and you get a summary at the bottom.",
+      "start": 289.02,
+      "duration": 2.0
+    },
+    {
+      "text": "You can also use Gemini to debug and troubleshoot your code",
+      "start": 291.02,
+      "duration": 4.0
+    },
+    {
+      "text": "by selecting the code and using prompts in the chat window.",
+      "start": 295.02,
+      "duration": 3.0
+    },
+    {
+      "text": "Let's say you're interested in locations",
+      "start": 298.02,
+      "duration": 2.0
+    },
+    {
+      "text": "and you want to know the total number of locations in each city",
+      "start": 300.02,
+      "duration": 3.0
+    },
+    {
+      "text": "and then find the top five cities with the highest number of locations.",
+      "start": 303.02,
+      "duration": 5.0
+    },
+    {
+      "text": "You created the SQL code, but you get an error when you run it.",
+      "start": 308.02,
+      "duration": 4.0
+    },
+    {
+      "text": "Let's troubleshoot it.",
+      "start": 312.02,
+      "duration": 2.0
+    },
+    {
+      "text": "Access the Gemini chat panel.",
+      "start": 314.02,
+      "duration": 2.0
+    },
+    {
+      "text": "Enter the first part of the prompt.",
+      "start": 316.02,
+      "duration": 3.0
+    },
+    {
+      "text": "Why am I getting this error?",
+      "start": 319.02,
+      "duration": 2.0
+    },
+    {
+      "text": "Table location must be qualified with a data set.",
+      "start": 321.02,
+      "duration": 3.0
+    },
+    {
+      "text": "Use shift enter or shift return on Mac",
+      "start": 324.02,
+      "duration": 3.0
+    },
+    {
+      "text": "to create a new line for the prompt.",
+      "start": 327.02,
+      "duration": 3.0
+    },
+    {
+      "text": "Copy and paste the query you want to troubleshoot into this new line",
+      "start": 330.02,
+      "duration": 4.0
+    },
+    {
+      "text": "and then click send prompt.",
+      "start": 334.02,
+      "duration": 3.0
+    },
+    {
+      "text": "Excellent.",
+      "start": 337.02,
+      "duration": 2.0
+    },
+    {
+      "text": "Gemini generates an explanation of the error,",
+      "start": 339.02,
+      "duration": 3.0
+    },
+    {
+      "text": "suggests a fix, and provides a key takeaway.",
+      "start": 342.02,
+      "duration": 3.0
+    },
+    {
+      "text": "You use these to troubleshoot and resolve the error.",
+      "start": 345.02,
+      "duration": 3.0
+    },
+    {
+      "text": "This is just a quick overview of the major features.",
+      "start": 348.02,
+      "duration": 3.0
+    },
+    {
+      "text": "Feel free to explore more on your own.",
+      "start": 351.02,
+      "duration": 3.0
+    },
+    {
+      "text": "Impressive.",
+      "start": 354.02,
+      "duration": 2.0
+    },
+    {
+      "text": "I can't wait to try it out myself.",
+      "start": 356.02,
+      "duration": 2.0
+    },
+    {
+      "text": "Great. Here's a hands-on lab where you can practice using Gemini",
+      "start": 358.02,
+      "duration": 4.0
+    },
+    {
+      "text": "in BigQuery for code development.",
+      "start": 362.02,
+      "duration": 2.0
+    },
+    {
+      "text": "Up for another challenge?",
+      "start": 364.02,
+      "duration": 2.0
+    },
+    {
+      "text": "I'm ready.",
+      "start": 366.02,
+      "duration": 2.0
+    },
+    {
+      "text": "Which prompt would you use to identify best products in coffee on wheels?",
+      "start": 368.02,
+      "duration": 5.0
+    },
+    {
+      "text": "A. Find popular products on the market",
+      "start": 373.02,
+      "duration": 3.0
+    },
+    {
+      "text": "B. Find top three products",
+      "start": 376.02,
+      "duration": 2.0
+    },
+    {
+      "text": "C. Find top three products by profit, sales minus costs",
+      "start": 378.02,
+      "duration": 5.0
+    },
+    {
+      "text": "Or D. Find top three products, worse three trucks, and top three locations.",
+      "start": 383.02,
+      "duration": 8.650000000000034
+    },
+    {
+      "text": "C for sure.",
+      "start": 391.67,
+      "duration": 2.0
+    },
+    {
+      "text": "A is too broad and against rule number one.",
+      "start": 393.67,
+      "duration": 3.0
+    },
+    {
+      "text": "B does not explain the meaning of top products,",
+      "start": 396.67,
+      "duration": 3.0
+    },
+    {
+      "text": "which can be different criteria such as sales, profits, and customer likes.",
+      "start": 399.67,
+      "duration": 5.0
+    },
+    {
+      "text": "This is against rule number three, a giving explicit instructions.",
+      "start": 404.67,
+      "duration": 4.0
+    },
+    {
+      "text": "D asks multiple questions in one prompt,",
+      "start": 408.67,
+      "duration": 3.0
+    },
+    {
+      "text": "which is against rule number two.",
+      "start": 411.67,
+      "duration": 2.0
+    },
+    {
+      "text": "D also doesn't explain the exact meaning,",
+      "start": 413.67,
+      "duration": 2.0
+    },
+    {
+      "text": "which is also against rule number three.",
+      "start": 415.67,
+      "duration": 2.0
+    },
+    {
+      "text": "So C is perfect, accurate, and concise.",
+      "start": 417.67,
+      "duration": 4.0
+    },
+    {
+      "text": "To ensure, I'll guess I'll try all of them in the lab",
+      "start": 421.67,
+      "duration": 3.0
+    },
+    {
+      "text": "to see how Gemini interacts.",
+      "start": 424.67,
+      "duration": 2.0
+    },
+    {
+      "text": "Good idea.",
+      "start": 426.67,
+      "duration": 2.0
+    },
+    {
+      "text": "I learned a lot. Thanks, Tate, for sharing.",
+      "start": 428.67,
+      "duration": 2.0
+    },
+    {
+      "text": "One more question. I'm a visual thinker,",
+      "start": 430.67,
+      "duration": 3.0
+    },
+    {
+      "text": "so is it possible to sketch the workflow visually?",
+      "start": 433.67,
+      "duration": 3.0
+    },
+    {
+      "text": "That's precisely what Data Canvas is for.",
+      "start": 436.67,
+      "duration": 3.0
+    },
+    {
+      "text": "Let's check it out in the next lesson.",
+      "start": 439.67,
+      "duration": 2.0
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

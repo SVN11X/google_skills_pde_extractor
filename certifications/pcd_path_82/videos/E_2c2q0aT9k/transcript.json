@@ -1,0 +1,98 @@
+{
+  "language": "en",
+  "language_probability": 0.999666690826416,
+  "segments": [
+    {
+      "text": "Let's review the topics that were discussed in this module.",
+      "start": 0.02,
+      "duration": 4.24,
+      "avg_logprob": -0.0958,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "In this module, we discussed how to securely access and authenticate to Cloud Run functions",
+      "start": 4.26,
+      "duration": 5.16,
+      "avg_logprob": -0.0958,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "with identity and network-based access controls.",
+      "start": 9.42,
+      "duration": 4.0,
+      "avg_logprob": -0.0958,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "You also learned about function identity and how to protect Cloud Run functions with customer-managed",
+      "start": 13.42,
+      "duration": 5.02,
+      "avg_logprob": -0.0958,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "encryption keys.",
+      "start": 18.44,
+      "duration": 2.46,
+      "avg_logprob": -0.0958,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "You learned how to use identity and network ingress and egress settings to secure access",
+      "start": 20.9,
+      "duration": 5.0,
+      "avg_logprob": -0.0958,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "to Cloud Run functions.",
+      "start": 25.9,
+      "duration": 2.88,
+      "avg_logprob": -0.0958,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "We learned how to use service and user accounts with appropriate roles to authenticate to",
+      "start": 28.78,
+      "duration": 4.68,
+      "avg_logprob": -0.1317,
+      "no_speech_prob": 0.0032
+    },
+    {
+      "text": "Cloud Run functions, and how to use a function's runtime service account or function identity",
+      "start": 33.46,
+      "duration": 5.84,
+      "avg_logprob": -0.1317,
+      "no_speech_prob": 0.0032
+    },
+    {
+      "text": "to authenticate to other functions.",
+      "start": 39.3,
+      "duration": 3.0,
+      "avg_logprob": -0.1317,
+      "no_speech_prob": 0.0032
+    },
+    {
+      "text": "We also discussed how you can use customer-managed encryption keys to protect Cloud Run functions",
+      "start": 42.3,
+      "duration": 5.1,
+      "avg_logprob": -0.1317,
+      "no_speech_prob": 0.0032
+    },
+    {
+      "text": "and their data, and reviewed a sample function's use case of using CMEKs with cloud storage.",
+      "start": 47.4,
+      "duration": 6.62,
+      "avg_logprob": -0.1317,
+      "no_speech_prob": 0.0032
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": false,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

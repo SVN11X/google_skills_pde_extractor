@@ -1,0 +1,16 @@
+[0.2s] Splitable Do Functions, or Do Funds, enhance the sources and generic Do Function capabilities.
+[7.2s] Sources, going forward, will be able to utilize Splitable Do Functions for both streaming and batch.
+[14.2s] This brings beams, unified batch, and streaming programming model closer to fruition.
+[20.2s] Splitable Do Functions are a generalization of a Do Function that gives it core capabilities of a source,
+[27.2s] splitability, and the ability to report back the metrics that you learned about earlier in this module, such as progress.
+[35.2s] Progress and other metrics then allow you to know how far along a bundle is and how far it has to go.
+[42.2s] This enables the ability for the work to be split into multiple bundles.
+[47.2s] The Splitable Do Functions also keeps the syntax, flexibility, modularity, and ease of coding from the Do Function syntax.
+[56.2s] When you read a file, the Splitable Do Function allows you to set the restrictions, such as a sequence of blocks, on where the files are read to.
+[66.2s] Splitable Do Functions allow you to build custom sources with ease.
+[70.2s] The Function is a Do Function with additional parameters, such as restriction tracker, as shown in this Java example.
+[78.2s] You need to define an initial restriction that will create a restriction describing a complete unit of work.
+[85.2s] This is shown with the Function Def Initial Restriction in this Python example.
+[91.2s] One way to accelerate your development of a dataflow pipeline is to refer to the open source code as a basis for your code.
+[99.2s] There are many examples in Python and in Java in the links provided.
+[105.2s] Thanks for listening.

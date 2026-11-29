@@ -1,0 +1,70 @@
+{
+  "language": "en",
+  "language_probability": 0.9992291927337646,
+  "segments": [
+    {
+      "text": "This concludes our course Introduction to Data Engineering on Google Cloud.",
+      "start": 0.82,
+      "duration": 6.63,
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "In this course, you learned about the duties and responsibilities of a data engineer.",
+      "start": 7.45,
+      "duration": 6.08,
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "How to identify data engineering tasks and core components used on Google Cloud to accomplish",
+      "start": 13.53,
+      "duration": 5.78,
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "those tasks.",
+      "start": 19.31,
+      "duration": 1.94,
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "How to create and deploy data pipelines of varying patterns on Google Cloud.",
+      "start": 21.25,
+      "duration": 5.78,
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.0038
+    },
+    {
+      "text": "how to identify and utilize various automation techniques on Google Cloud to complete data",
+      "start": 27.03,
+      "duration": 5.66,
+      "avg_logprob": -0.1438,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "engineering tasks.",
+      "start": 32.69,
+      "duration": 1.88,
+      "avg_logprob": -0.1438,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "We hope you had a great learning experience!",
+      "start": 34.57,
+      "duration": 2.02,
+      "avg_logprob": -0.1438,
+      "no_speech_prob": 0.0042
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

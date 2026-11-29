@@ -1,0 +1,366 @@
+{
+  "url": "https://partner.skills.google/paths/82/course_templates/559",
+  "title": "Developing Applications with Cloud Run on Google Cloud: Fundamentals",
+  "description": "&lt;p&gt;This course introduces the Cloud Run serverless platform for running applications. &lt;/p&gt;\n\n&lt;p&gt;In this course, you learn about the fundamentals of Cloud Run, its resource model and the container lifecycle. &lt;/p&gt;\n\n&lt;p&gt;You learn about service identities, how to control access to services, and how to develop and test your &lt;/p&gt;\n\n&lt;p&gt;application locally before deploying it to Cloud Run. The course also teaches you how to integrate &lt;/p&gt;\n\n&lt;p&gt;with other services on Google Cloud so you can build full-featured applications.&lt;/p&gt;",
+  "extracted_at": "2026-11-28T13:40:32+00:00",
+  "activities": [
+    {
+      "title": "Introduction to course structure and contents.",
+      "url": "https://partner.skills.google/paths/82/course_templates/559/documents/564946",
+      "description": "",
+      "is_locked": false,
+      "id": "564946"
+    },
+    {
+      "title": "Overview",
+      "url": "https://partner.skills.google/paths/82/course_templates/559/documents/564947",
+      "description": "",
+      "is_locked": false,
+      "id": "564947"
+    },
+    {
+      "title": "Resource model",
+      "url": "https://partner.skills.google/paths/82/course_templates/559/documents/564948",
+      "description": "",
+      "is_locked": false,
+      "id": "564948"
+    },
+    {
+      "title": "Container lifecycle",
+      "url": "https://partner.skills.google/paths/82/course_templates/559/documents/564949",
+      "description": "",
+      "is_locked": false,
+      "id": "564949"
+    },
+    {
+      "title": "Autoscaling",
+      "url": "https://partner.skills.google/paths/82/course_templates/559/documents/564950",
+      "description": "",
+      "is_locked": false,
+      "id": "564950"
+    },
+    {
+      "title": "Access control with IAM",
+      "url": "https://partner.skills.google/paths/82/course_templates/559/documents/564951",
+      "description": "",
+      "is_locked": false,
+      "id": "564951"
+    },
+    {
+      "title": "Quiz",
+      "url": "https://partner.skills.google/paths/82/course_templates/559/quizzes/564952",
+      "description": "",
+      "is_locked": false,
+      "id": "564952"
+    },
+    {
+      "title": "Module review",
+      "url": "https://partner.skills.google/paths/82/course_templates/559/documents/564953",
+      "description": "",
+      "is_locked": false,
+      "id": "564953"
+    },
+    {
+      "title": "Service accounts and identity",
+      "url": "https://partner.skills.google/paths/82/course_templates/559/documents/564954",
+      "description": "",
+      "is_locked": false,
+      "id": "564954"
+    },
+    {
+      "title": "Resource hierarchy",
+      "url": "https://partner.skills.google/paths/82/course_templates/559/documents/564955",
+      "description": "",
+      "is_locked": false,
+      "id": "564955"
+    },
+    {
+      "title": "Principle of least privilege",
+      "url": "https://partner.skills.google/paths/82/course_templates/559/documents/564956",
+      "description": "",
+      "is_locked": false,
+      "id": "564956"
+    },
+    {
+      "title": "Implementing Least Privilege IAM Policy Bindings in Cloud Run [APPRUN]",
+      "url": "https://partner.skills.google/paths/82/course_templates/559/labs/564957",
+      "description": "This lab teaches you how to implement IAM policy bindings in Cloud Run to adhere to the security principle of least privilege.",
+      "is_locked": false,
+      "id": "564957"
+    },
+    {
+      "title": "Secrets and environment variables",
+      "url": "https://partner.skills.google/paths/82/course_templates/559/documents/564958",
+      "description": "",
+      "is_locked": false,
+      "id": "564958"
+    },
+    {
+      "title": "Quiz",
+      "url": "https://partner.skills.google/paths/82/course_templates/559/quizzes/564959",
+      "description": "",
+      "is_locked": false,
+      "id": "564959"
+    },
+    {
+      "title": "Module review",
+      "url": "https://partner.skills.google/paths/82/course_templates/559/documents/564960",
+      "description": "",
+      "is_locked": false,
+      "id": "564960"
+    },
+    {
+      "title": "Development and testing",
+      "url": "https://partner.skills.google/paths/82/course_templates/559/documents/564961",
+      "description": "",
+      "is_locked": false,
+      "id": "564961"
+    },
+    {
+      "title": "Managing service deployments and revisions",
+      "url": "https://partner.skills.google/paths/82/course_templates/559/documents/564962",
+      "description": "",
+      "is_locked": false,
+      "id": "564962"
+    },
+    {
+      "title": "Integrating with Google Cloud services",
+      "url": "https://partner.skills.google/paths/82/course_templates/559/documents/564963",
+      "description": "",
+      "is_locked": false,
+      "id": "564963"
+    },
+    {
+      "title": "Using Cloud PubSub with Cloud Run [APPRUN]",
+      "url": "https://partner.skills.google/paths/82/course_templates/559/labs/564964",
+      "description": "In this lab you will learn how Cloud Pub/Sub can be used with Cloud Run.",
+      "is_locked": false,
+      "id": "564964"
+    },
+    {
+      "title": "Quiz",
+      "url": "https://partner.skills.google/paths/82/course_templates/559/quizzes/564965",
+      "description": "",
+      "is_locked": false,
+      "id": "564965"
+    },
+    {
+      "title": "Module review",
+      "url": "https://partner.skills.google/paths/82/course_templates/559/documents/564966",
+      "description": "",
+      "is_locked": false,
+      "id": "564966"
+    },
+    {
+      "title": "Review course topics",
+      "url": "https://partner.skills.google/paths/82/course_templates/559/documents/564967",
+      "description": "",
+      "is_locked": false,
+      "id": "564967"
+    }
+  ],
+  "links": [
+    {
+      "url": "https://cdn.qwiklabs.com/assets/courses/shapes-activities-chip-7672170a090f2a4d334f3d0d47468e520e8534c7.svg",
+      "kind": "image",
+      "label": "Course Path Icon",
+      "tag": "img"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/assets/courses/shapes-activities-5b6ad5d706a5803056d637d8cbe25cdd6f33fa88.svg",
+      "kind": "image",
+      "label": "Course Path Shape",
+      "tag": "img"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_templates/559/enroll",
+      "kind": "link",
+      "label": "Start",
+      "tag": "ql-button"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_templates/559/documents/564946",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_templates/559/documents/564947",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_templates/559/documents/564948",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_templates/559/documents/564949",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_templates/559/documents/564950",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_templates/559/documents/564951",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_templates/559/quizzes/564952",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_templates/559/documents/564953",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_templates/559/documents/564954",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_templates/559/documents/564955",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_templates/559/documents/564956",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_templates/559/labs/564957",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_templates/559/documents/564958",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_templates/559/quizzes/564959",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_templates/559/documents/564960",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_templates/559/documents/564961",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_templates/559/documents/564962",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_templates/559/documents/564963",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_templates/559/labs/564964",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_templates/559/quizzes/564965",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_templates/559/documents/564966",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://partner.skills.google/paths/82/course_templates/559/documents/564967",
+      "kind": "link",
+      "label": "",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/lesson-activity-shape-chip_050825e3771494686db1e8326ac8b9ca94edabc89f440f2805e9b6ad52436924.svg",
+      "kind": "image",
+      "label": "document icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/check-activity-shape-chip_eae0844309819f43f41843b9b1de510916323b96d254a03b7b11e2d52e9f5116.svg",
+      "kind": "image",
+      "label": "quiz icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/lab-activity-shape-chip_6497bf2298bff35931b545cbd8eb1c38f584c64ca69c06f8a94b4fa1ad0b7ffe.svg",
+      "kind": "image",
+      "label": "lab icon",
+      "tag": "shadow-dom"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cdn.qwiklabs.com/assets/courses/shapes-activities-chip-7672170a090f2a4d334f3d0d47468e520e8534c7.svg",
+      "kind": "image",
+      "label": "Course Path Icon",
+      "tag": "img"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/assets/courses/shapes-activities-5b6ad5d706a5803056d637d8cbe25cdd6f33fa88.svg",
+      "kind": "image",
+      "label": "Course Path Shape",
+      "tag": "img"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/lesson-activity-shape-chip_050825e3771494686db1e8326ac8b9ca94edabc89f440f2805e9b6ad52436924.svg",
+      "kind": "image",
+      "label": "document icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/check-activity-shape-chip_eae0844309819f43f41843b9b1de510916323b96d254a03b7b11e2d52e9f5116.svg",
+      "kind": "image",
+      "label": "quiz icon",
+      "tag": "shadow-dom"
+    },
+    {
+      "url": "https://cdn.qwiklabs.com/hallofmirrors/lab-activity-shape-chip_6497bf2298bff35931b545cbd8eb1c38f584c64ca69c06f8a94b4fa1ad0b7ffe.svg",
+      "kind": "image",
+      "label": "lab icon",
+      "tag": "shadow-dom"
+    }
+  ],
+  "videos": [],
+  "text_length": 624
+}

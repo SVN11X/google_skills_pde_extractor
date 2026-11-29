@@ -1,0 +1,518 @@
+{
+  "language": "en",
+  "language_probability": 0.9976766705513,
+  "segments": [
+    {
+      "text": "Hi, my name is Reza Rokni and I'm a Google Cloud Developer Advocate for Google Cloud Dataflow and",
+      "start": 0.56,
+      "duration": 6.56,
+      "avg_logprob": -0.1515,
+      "no_speech_prob": 0.0111
+    },
+    {
+      "text": "today as we can see on the agenda we're going to be looking at Beam Notebooks and running them on",
+      "start": 7.12,
+      "duration": 5.76,
+      "avg_logprob": -0.1515,
+      "no_speech_prob": 0.0111
+    },
+    {
+      "text": "the Dataflow service. If we think about the way that we would normally develop a Apache Beam",
+      "start": 12.88,
+      "duration": 5.36,
+      "avg_logprob": -0.1515,
+      "no_speech_prob": 0.0111
+    },
+    {
+      "text": "pipeline, the SDK allows us to declaratively describe the pipeline that we would like",
+      "start": 18.24,
+      "duration": 5.6,
+      "avg_logprob": -0.1515,
+      "no_speech_prob": 0.0111
+    },
+    {
+      "text": "the service to run as we can see in this example here with the store sales and the online sales",
+      "start": 24.56,
+      "duration": 5.04,
+      "avg_logprob": -0.1515,
+      "no_speech_prob": 0.0111
+    },
+    {
+      "text": "which comes and describes a direct-to-day cyclic graph of computation, a DAG.",
+      "start": 30.24,
+      "duration": 5.62,
+      "avg_logprob": -0.1492,
+      "no_speech_prob": 0.0702
+    },
+    {
+      "text": "Once we've done this, we actually submit it to the service,",
+      "start": 36.38,
+      "duration": 2.82,
+      "avg_logprob": -0.1492,
+      "no_speech_prob": 0.0702
+    },
+    {
+      "text": "and the service goes ahead and runs that pipeline for us.",
+      "start": 39.5,
+      "duration": 3.06,
+      "avg_logprob": -0.1492,
+      "no_speech_prob": 0.0702
+    },
+    {
+      "text": "This is fantastic for production use cases",
+      "start": 45.08,
+      "duration": 2.2,
+      "avg_logprob": -0.1492,
+      "no_speech_prob": 0.0702
+    },
+    {
+      "text": "because it allows the runner to be able to do fancy optimizations",
+      "start": 47.28,
+      "duration": 5.5,
+      "avg_logprob": -0.1492,
+      "no_speech_prob": 0.0702
+    },
+    {
+      "text": "like data flow fusion, where it can collapse stages together",
+      "start": 52.78,
+      "duration": 3.36,
+      "avg_logprob": -0.1492,
+      "no_speech_prob": 0.0702
+    },
+    {
+      "text": "and make it very efficient for the processing that's going to happen.",
+      "start": 56.14,
+      "duration": 3.7,
+      "avg_logprob": -0.1492,
+      "no_speech_prob": 0.0702
+    },
+    {
+      "text": "however it's not the best experience when you're first developing your pipeline because we often",
+      "start": 60.24,
+      "duration": 4.48,
+      "avg_logprob": -0.0765,
+      "no_speech_prob": 0.0131
+    },
+    {
+      "text": "get into this write submit job read waiting for logs waiting for print statements this is",
+      "start": 64.72,
+      "duration": 8.64,
+      "avg_logprob": -0.0765,
+      "no_speech_prob": 0.0131
+    },
+    {
+      "text": "especially true when we're still exploring our data where we would not only like access to the",
+      "start": 73.36,
+      "duration": 6.48,
+      "avg_logprob": -0.0765,
+      "no_speech_prob": 0.0131
+    },
+    {
+      "text": "data as we process it but access to the data as our transforms are transforming that data",
+      "start": 79.84,
+      "duration": 5.6,
+      "avg_logprob": -0.0765,
+      "no_speech_prob": 0.0131
+    },
+    {
+      "text": "now with apache beam we do have the interactive runner that's available and the interactive",
+      "start": 85.44,
+      "duration": 8.22,
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.0257
+    },
+    {
+      "text": "runner allows us to be able to get access to the pipeline so specifically it gives us access to the",
+      "start": 93.66,
+      "duration": 9.68,
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.0257
+    },
+    {
+      "text": "intermediate results that are available from our transformations allowing us to do exploration",
+      "start": 103.34,
+      "duration": 4.7,
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.0257
+    },
+    {
+      "text": "and the next stages of our development importantly as you would expect with apache beam",
+      "start": 108.04,
+      "duration": 7.18,
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.0257
+    },
+    {
+      "text": "the interactive runner also works with batch and stream sources so we no longer have to mock out",
+      "start": 115.22,
+      "duration": 5.98,
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.0323
+    },
+    {
+      "text": "our objects as we're doing our development we can actually when needed run directly against",
+      "start": 121.2,
+      "duration": 4.52,
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.0323
+    },
+    {
+      "text": "the the real data even if that source is unbounded and and in stream so um going on to the uh you know",
+      "start": 125.72,
+      "duration": 10.56,
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.0323
+    },
+    {
+      "text": "how we get to run this we'll look at the the beam notebooks and um on this slide you actually see",
+      "start": 136.28,
+      "duration": 6.36,
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.0323
+    },
+    {
+      "text": "the various steps we need to take with the data flow service ui to be able to set up a notebook",
+      "start": 142.64,
+      "duration": 6.0,
+      "avg_logprob": -0.0939,
+      "no_speech_prob": 0.0538
+    },
+    {
+      "text": "environment so we start the data flow notebooks that gives us access to creating new instances",
+      "start": 148.64,
+      "duration": 6.48,
+      "avg_logprob": -0.0939,
+      "no_speech_prob": 0.0538
+    },
+    {
+      "text": "and the nice thing there is that once a new instance has been created which is the host for",
+      "start": 155.68,
+      "duration": 4.88,
+      "avg_logprob": -0.0939,
+      "no_speech_prob": 0.0538
+    },
+    {
+      "text": "our notebooks all the libraries and things that we need for be more ready in place so we can",
+      "start": 161.36,
+      "duration": 4.24,
+      "avg_logprob": -0.0939,
+      "no_speech_prob": 0.0538
+    },
+    {
+      "text": "immediately start doing our development the notebooks environment also comes",
+      "start": 165.6,
+      "duration": 6.48,
+      "avg_logprob": -0.1184,
+      "no_speech_prob": 0.0315
+    },
+    {
+      "text": "with some ready-made examples which are great for exploration and learning but",
+      "start": 172.08,
+      "duration": 4.32,
+      "avg_logprob": -0.1184,
+      "no_speech_prob": 0.0315
+    },
+    {
+      "text": "also very useful for code snippets specifically we'll talk a little bit",
+      "start": 176.4,
+      "duration": 4.76,
+      "avg_logprob": -0.1184,
+      "no_speech_prob": 0.0315
+    },
+    {
+      "text": "more about one of the examples the word count example and we won't reproduce it",
+      "start": 181.16,
+      "duration": 3.8,
+      "avg_logprob": -0.1184,
+      "no_speech_prob": 0.0315
+    },
+    {
+      "text": "completely in in this session that's for you to hopefully do once you start",
+      "start": 184.96,
+      "duration": 4.82,
+      "avg_logprob": -0.1184,
+      "no_speech_prob": 0.0315
+    },
+    {
+      "text": "exploring the notebooks directly but just to take a few snippets and some of",
+      "start": 189.78,
+      "duration": 4.02,
+      "avg_logprob": -0.1184,
+      "no_speech_prob": 0.0315
+    },
+    {
+      "text": "the options that will be available when you do start making use of the notebooks",
+      "start": 193.8,
+      "duration": 4.28,
+      "avg_logprob": -0.1227,
+      "no_speech_prob": 0.038
+    },
+    {
+      "text": "so in this slide we can actually see some of the transformations in that",
+      "start": 198.08,
+      "duration": 5.14,
+      "avg_logprob": -0.1227,
+      "no_speech_prob": 0.038
+    },
+    {
+      "text": "word count example first we need to read from our unbounded source which we do",
+      "start": 203.22,
+      "duration": 3.96,
+      "avg_logprob": -0.1227,
+      "no_speech_prob": 0.038
+    },
+    {
+      "text": "with read from PubSub this puts it into the words P collection we then apply a",
+      "start": 207.18,
+      "duration": 5.7,
+      "avg_logprob": -0.1227,
+      "no_speech_prob": 0.038
+    },
+    {
+      "text": "fixed window to those elements a fixed window of 10 seconds this puts it into",
+      "start": 212.88,
+      "duration": 4.68,
+      "avg_logprob": -0.1227,
+      "no_speech_prob": 0.038
+    },
+    {
+      "text": "the window words P collection and finally we do a count now if we were",
+      "start": 217.56,
+      "duration": 5.42,
+      "avg_logprob": -0.1227,
+      "no_speech_prob": 0.038
+    },
+    {
+      "text": "doing this without the interactive runner at this point we'd have the fourth transform we'd do some",
+      "start": 222.98,
+      "duration": 3.58,
+      "avg_logprob": -0.0824,
+      "no_speech_prob": 0.0305
+    },
+    {
+      "text": "logging or turn it convert it to a sync where we can then look at the data but because we are using",
+      "start": 226.56,
+      "duration": 5.48,
+      "avg_logprob": -0.0824,
+      "no_speech_prob": 0.0305
+    },
+    {
+      "text": "the interactive runner we can access intermediate results however we do need a way to tell the",
+      "start": 232.04,
+      "duration": 4.32,
+      "avg_logprob": -0.0824,
+      "no_speech_prob": 0.0305
+    },
+    {
+      "text": "system when to stop reading from this unbounded source of information and the way that we do that",
+      "start": 236.36,
+      "duration": 5.16,
+      "avg_logprob": -0.0824,
+      "no_speech_prob": 0.0305
+    },
+    {
+      "text": "is with a couple of options from the interactive runner which is the ib options either recording",
+      "start": 241.52,
+      "duration": 5.96,
+      "avg_logprob": -0.0824,
+      "no_speech_prob": 0.0305
+    },
+    {
+      "text": "duration to be said or recording size limit. The duration gives a fixed amount of time for",
+      "start": 247.48,
+      "duration": 6.64,
+      "avg_logprob": -0.0733,
+      "no_speech_prob": 0.0185
+    },
+    {
+      "text": "the interactive runner to record data and the recording size limit gives us a fixed amount of",
+      "start": 254.12,
+      "duration": 6.64,
+      "avg_logprob": -0.0733,
+      "no_speech_prob": 0.0185
+    },
+    {
+      "text": "bytes to read. The latter is very useful when you're working with a real stream of information",
+      "start": 260.76,
+      "duration": 4.48,
+      "avg_logprob": -0.0733,
+      "no_speech_prob": 0.0185
+    },
+    {
+      "text": "where you might have a very large volume of data and you don't want all of that to be put into your",
+      "start": 265.24,
+      "duration": 4.08,
+      "avg_logprob": -0.0733,
+      "no_speech_prob": 0.0185
+    },
+    {
+      "text": "notebook as you're doing the experimentation. The other important factor is that we have the",
+      "start": 269.32,
+      "duration": 8.56,
+      "avg_logprob": -0.1074,
+      "no_speech_prob": 0.0091
+    },
+    {
+      "text": "option to actually reuse the stream of information that we've gathered or to get fresh data.",
+      "start": 277.88,
+      "duration": 8.24,
+      "avg_logprob": -0.1074,
+      "no_speech_prob": 0.0091
+    },
+    {
+      "text": "So the reuse is useful because then as we're exploring data and manipulating it,",
+      "start": 287.0,
+      "duration": 4.16,
+      "avg_logprob": -0.1074,
+      "no_speech_prob": 0.0091
+    },
+    {
+      "text": "we're working with the same data set. In terms of looking at those p-collections and looking",
+      "start": 291.16,
+      "duration": 6.88,
+      "avg_logprob": -0.1074,
+      "no_speech_prob": 0.0091
+    },
+    {
+      "text": "at that intermediate result ib.show allows us to visually see the information as we can see",
+      "start": 298.04,
+      "duration": 7.76,
+      "avg_logprob": -0.0561,
+      "no_speech_prob": 0.0172
+    },
+    {
+      "text": "in this slide example here the option include window info will also give us some extra metadata",
+      "start": 306.44,
+      "duration": 6.88,
+      "avg_logprob": -0.0561,
+      "no_speech_prob": 0.0172
+    },
+    {
+      "text": "about each element for example the event time and the window that that data belongs to",
+      "start": 313.32,
+      "duration": 4.64,
+      "avg_logprob": -0.0561,
+      "no_speech_prob": 0.0172
+    },
+    {
+      "text": "visualization is obviously very useful but we also then want to be able to use this data and",
+      "start": 319.32,
+      "duration": 4.56,
+      "avg_logprob": -0.0561,
+      "no_speech_prob": 0.0172
+    },
+    {
+      "text": "manipulate it directly within our code and for that we can use ib collect which allows us to",
+      "start": 323.88,
+      "duration": 6.32,
+      "avg_logprob": -0.0892,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "then output this into a pandas data frame which then we can do our manipulation against if we",
+      "start": 330.2,
+      "duration": 6.72,
+      "avg_logprob": -0.0892,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "wanted to actually do further visualization of data with graphs etc the notebook comes in built",
+      "start": 336.92,
+      "duration": 5.28,
+      "avg_logprob": -0.0892,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "with a feature via ib.show which is to set visualize data to true this gives us access to",
+      "start": 342.2,
+      "duration": 9.12,
+      "avg_logprob": -0.0892,
+      "no_speech_prob": 0.0066
+    },
+    {
+      "text": "the the ui that you're seeing here and you can do various visual exploration of of the information",
+      "start": 351.32,
+      "duration": 6.4,
+      "avg_logprob": -0.0818,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "with these core primitives we can now start getting out of that right submit to service",
+      "start": 359.08,
+      "duration": 5.04,
+      "avg_logprob": -0.0818,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "life cycle when we are dealing with our data but obviously once we complete our development we then",
+      "start": 364.12,
+      "duration": 6.24,
+      "avg_logprob": -0.0818,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "want to be able to submit the the the job to the service and we want to do that with as little as",
+      "start": 370.36,
+      "duration": 4.8,
+      "avg_logprob": -0.0818,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "code as possible so finally in terms of going from development to production um there's very",
+      "start": 375.16,
+      "duration": 6.48,
+      "avg_logprob": -0.1023,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "little we actually need to do with the code because at the end of the day we're just writing",
+      "start": 381.64,
+      "duration": 3.84,
+      "avg_logprob": -0.1023,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "uh beam sdk code for this whole process we just need to enable uh running on the service by",
+      "start": 385.48,
+      "duration": 8.96,
+      "avg_logprob": -0.1023,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "importing the data flow runner by providing options through pipeline options for example",
+      "start": 394.44,
+      "duration": 5.84,
+      "avg_logprob": -0.1023,
+      "no_speech_prob": 0.0063
+    },
+    {
+      "text": "the project and the the staging directory etc and then we just do a runner done run pipeline",
+      "start": 400.28,
+      "duration": 6.72,
+      "avg_logprob": -0.1761,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "which will submit that job to the service so hopefully with this you've had a nice overview of",
+      "start": 407.0,
+      "duration": 5.92,
+      "avg_logprob": -0.1761,
+      "no_speech_prob": 0.0013
+    },
+    {
+      "text": "um what will be available when we when you start working with the notebooks and thank you",
+      "start": 412.92,
+      "duration": 14.0,
+      "avg_logprob": -0.1761,
+      "no_speech_prob": 0.0013
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "Transcripción automática: puede contener errores; cotejar con audio y material del curso."
+}

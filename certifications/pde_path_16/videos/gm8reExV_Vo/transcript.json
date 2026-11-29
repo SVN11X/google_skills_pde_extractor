@@ -1,0 +1,578 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "You've reached the end of the developing pipelines with Dataflow course.",
+      "start": 0.34,
+      "duration": 4.2
+    },
+    {
+      "text": "Let's do a brief recap of what we've covered.",
+      "start": 4.54,
+      "duration": 2.88
+    },
+    {
+      "text": "We started by reviewing core Apache Beam concepts,",
+      "start": 7.42,
+      "duration": 3.3599999999999994
+    },
+    {
+      "text": "defining key terms like pipelines,",
+      "start": 10.78,
+      "duration": 2.4400000000000013
+    },
+    {
+      "text": "p-collections, p-transforms, and runners.",
+      "start": 13.22,
+      "duration": 3.3599999999999977
+    },
+    {
+      "text": "We also covered utility transforms like par-do,",
+      "start": 16.58,
+      "duration": 3.200000000000003
+    },
+    {
+      "text": "grouped by key and flatten,",
+      "start": 19.78,
+      "duration": 1.879999999999999
+    },
+    {
+      "text": "and concluded with the breakdown of the lifecycle of a do-fun.",
+      "start": 21.66,
+      "duration": 3.3599999999999994
+    },
+    {
+      "text": "We can put these pieces together to build basic Beam pipelines.",
+      "start": 25.02,
+      "duration": 4.719999999999999
+    },
+    {
+      "text": "We looked at how Windows, Watermarks,",
+      "start": 29.74,
+      "duration": 2.4400000000000013
+    },
+    {
+      "text": "and Triggers work together to deal with streaming data.",
+      "start": 32.18,
+      "duration": 2.960000000000001
+    },
+    {
+      "text": "With the flexibility of the Beam model,",
+      "start": 35.14,
+      "duration": 2.3399999999999963
+    },
+    {
+      "text": "you can decide how your pipeline emits",
+      "start": 37.48,
+      "duration": 1.8200000000000003
+    },
+    {
+      "text": "results and manages late arriving data.",
+      "start": 39.3,
+      "duration": 2.8800000000000026
+    },
+    {
+      "text": "These concepts can help you translate",
+      "start": 42.18,
+      "duration": 2.3999999999999986
+    },
+    {
+      "text": "your business logic into a streaming pipeline that'll",
+      "start": 44.58,
+      "duration": 2.9200000000000017
+    },
+    {
+      "text": "deliver real-time insights for",
+      "start": 47.5,
+      "duration": 1.3599999999999994
+    },
+    {
+      "text": "your applications and end users.",
+      "start": 48.86,
+      "duration": 2.5600000000000023
+    },
+    {
+      "text": "Dataflow jobs read from sources and write to syncs.",
+      "start": 51.42,
+      "duration": 3.559999999999995
+    },
+    {
+      "text": "We covered a wide range of IOs",
+      "start": 54.98,
+      "duration": 1.9600000000000009
+    },
+    {
+      "text": "available to you through the Beam SDK.",
+      "start": 56.94,
+      "duration": 2.280000000000001
+    },
+    {
+      "text": "From text.io and file.io for text and file sets,",
+      "start": 59.22,
+      "duration": 3.759999999999998
+    },
+    {
+      "text": "respectively, to Google Cloud IOs like BigQuery,",
+      "start": 62.98,
+      "duration": 4.32
+    },
+    {
+      "text": "PubSub, and Bigtable.",
+      "start": 67.3,
+      "duration": 2.0400000000000063
+    },
+    {
+      "text": "We also covered popular open-source connectors like Kafka.io and Avro.",
+      "start": 69.34,
+      "duration": 5.560000000000002
+    },
+    {
+      "text": "These sources and syncs almost all have their own nuances,",
+      "start": 74.9,
+      "duration": 3.839999999999989
+    },
+    {
+      "text": "so it's important to reference the documentation to",
+      "start": 78.74,
+      "duration": 2.960000000000008
+    },
+    {
+      "text": "review what tuning parameters are",
+      "start": 81.7,
+      "duration": 1.480000000000004
+    },
+    {
+      "text": "available to you for your use case.",
+      "start": 83.18,
+      "duration": 2.6399999999999864
+    },
+    {
+      "text": "Your organization might also need to build",
+      "start": 85.82,
+      "duration": 2.1200000000000045
+    },
+    {
+      "text": "their own connectors for proprietary IOs.",
+      "start": 87.94,
+      "duration": 2.680000000000007
+    },
+    {
+      "text": "With splitable do funds,",
+      "start": 90.62,
+      "duration": 1.8399999999999892
+    },
+    {
+      "text": "you can write your own source that",
+      "start": 92.46,
+      "duration": 2.0400000000000063
+    },
+    {
+      "text": "leverages the utilization benefits of",
+      "start": 94.5,
+      "duration": 1.8799999999999955
+    },
+    {
+      "text": "distributed processing to maximize throughput.",
+      "start": 96.38,
+      "duration": 3.3599999999999994
+    },
+    {
+      "text": "Schemas help express the structure of",
+      "start": 99.74,
+      "duration": 2.480000000000004
+    },
+    {
+      "text": "your data in the language of Beam,",
+      "start": 102.22,
+      "duration": 1.7999999999999972
+    },
+    {
+      "text": "making your code easier to",
+      "start": 104.02,
+      "duration": 1.960000000000008
+    },
+    {
+      "text": "manage and more efficient to run.",
+      "start": 105.98,
+      "duration": 2.0799999999999983
+    },
+    {
+      "text": "Statentimers provide a way for",
+      "start": 108.06,
+      "duration": 2.200000000000003
+    },
+    {
+      "text": "developers to manage per key state,",
+      "start": 110.26,
+      "duration": 2.3599999999999994
+    },
+    {
+      "text": "which gives more fine-grained control over aggregations.",
+      "start": 112.62,
+      "duration": 3.6400000000000006
+    },
+    {
+      "text": "By manipulating the state of",
+      "start": 116.26,
+      "duration": 1.8799999999999955
+    },
+    {
+      "text": "in-flight data and controlling",
+      "start": 118.14,
+      "duration": 1.7000000000000028
+    },
+    {
+      "text": "when data is processed using timers,",
+      "start": 119.84,
+      "duration": 2.3799999999999955
+    },
+    {
+      "text": "you can effectively enable",
+      "start": 122.22,
+      "duration": 1.5600000000000023
+    },
+    {
+      "text": "any use case you can imagine,",
+      "start": 123.78,
+      "duration": 1.7999999999999972
+    },
+    {
+      "text": "no longer limited by the limitations",
+      "start": 125.58,
+      "duration": 2.0799999999999983
+    },
+    {
+      "text": "of Pardew and Group by Keys.",
+      "start": 127.66,
+      "duration": 2.4000000000000057
+    },
+    {
+      "text": "We combine all of these building blocks in",
+      "start": 130.06,
+      "duration": 2.5
+    },
+    {
+      "text": "the Beam SDK to develop",
+      "start": 132.56,
+      "duration": 1.460000000000008
+    },
+    {
+      "text": "pipelines that are executed on the Dataflow service.",
+      "start": 134.02,
+      "duration": 2.9599999999999795
+    },
+    {
+      "text": "We share a number of best practices",
+      "start": 136.98,
+      "duration": 2.3200000000000216
+    },
+    {
+      "text": "based on years of experience working with",
+      "start": 139.3,
+      "duration": 1.8799999999999955
+    },
+    {
+      "text": "data engineers across a wide range of use cases.",
+      "start": 141.18,
+      "duration": 3.4799999999999898
+    },
+    {
+      "text": "Some of the highlights include implementing",
+      "start": 144.66,
+      "duration": 2.680000000000007
+    },
+    {
+      "text": "a dead-letter queue,",
+      "start": 147.34,
+      "duration": 1.240000000000009
+    },
+    {
+      "text": "which can ensure that your pipeline does not",
+      "start": 148.58,
+      "duration": 1.8799999999999955
+    },
+    {
+      "text": "stall indefinitely if it",
+      "start": 150.46,
+      "duration": 1.4399999999999977
+    },
+    {
+      "text": "encounters corrupted input data,",
+      "start": 151.9,
+      "duration": 2.359999999999985
+    },
+    {
+      "text": "devising an error handling strategy for your do funds,",
+      "start": 154.26,
+      "duration": 3.719999999999999
+    },
+    {
+      "text": "handle JSON data using",
+      "start": 157.98,
+      "duration": 1.8800000000000239
+    },
+    {
+      "text": "Beam's built-in JSON utility transforms,",
+      "start": 159.86,
+      "duration": 3.1599999999999966
+    },
+    {
+      "text": "batch calls to external APIs",
+      "start": 163.02,
+      "duration": 2.359999999999985
+    },
+    {
+      "text": "so you don't disrupt external services,",
+      "start": 165.38,
+      "duration": 3.039999999999992
+    },
+    {
+      "text": "and employing various pipeline optimization techniques",
+      "start": 168.42,
+      "duration": 3.440000000000026
+    },
+    {
+      "text": "that are discussed in more details in the module.",
+      "start": 171.86,
+      "duration": 3.2799999999999727
+    },
+    {
+      "text": "We explore an alternative way to",
+      "start": 175.14,
+      "duration": 2.200000000000017
+    },
+    {
+      "text": "launch Dataflow pipelines using SQL.",
+      "start": 177.34,
+      "duration": 2.780000000000001
+    },
+    {
+      "text": "Dataflow SQL provides an interface",
+      "start": 180.12,
+      "duration": 2.4799999999999898
+    },
+    {
+      "text": "integrated into the BigQuery UI to select your sources,",
+      "start": 182.6,
+      "duration": 3.9399999999999977
+    },
+    {
+      "text": "write a SQL statement with streaming extensions",
+      "start": 186.54,
+      "duration": 2.480000000000018
+    },
+    {
+      "text": "that describe your windowing logic,",
+      "start": 189.02,
+      "duration": 1.799999999999983
+    },
+    {
+      "text": "then write to a BigQuery table for further analysis.",
+      "start": 190.82,
+      "duration": 3.240000000000009
+    },
+    {
+      "text": "However, if you want to invoke",
+      "start": 194.06,
+      "duration": 1.9199999999999875
+    },
+    {
+      "text": "Dataflow jobs via SQL programmatically,",
+      "start": 195.98,
+      "duration": 2.4000000000000057
+    },
+    {
+      "text": "we also offer a command line interface to do just that.",
+      "start": 198.38,
+      "duration": 3.319999999999993
+    },
+    {
+      "text": "If you want to integrate SQL into",
+      "start": 201.7,
+      "duration": 1.960000000000008
+    },
+    {
+      "text": "your handcrafted Beam pipeline,",
+      "start": 203.66,
+      "duration": 1.7199999999999989
+    },
+    {
+      "text": "you can do that with Beam SQL.",
+      "start": 205.38,
+      "duration": 2.1599999999999966
+    },
+    {
+      "text": "We introduced Beam DataFrames,",
+      "start": 207.54,
+      "duration": 2.4399999999999977
+    },
+    {
+      "text": "which allows you to convert a P collection to",
+      "start": 209.98,
+      "duration": 2.7600000000000193
+    },
+    {
+      "text": "a DataFrame and interact with it using",
+      "start": 212.74,
+      "duration": 2.280000000000001
+    },
+    {
+      "text": "the standard methods available in",
+      "start": 215.02,
+      "duration": 1.799999999999983
+    },
+    {
+      "text": "the popular Pandas DataFrame API.",
+      "start": 216.82,
+      "duration": 2.8799999999999955
+    },
+    {
+      "text": "If you are a Python developer and data scientist,",
+      "start": 219.7,
+      "duration": 3.0400000000000205
+    },
+    {
+      "text": "this API can offer a familiar entry point into",
+      "start": 222.74,
+      "duration": 2.4799999999999898
+    },
+    {
+      "text": "Beam and Dataflow that looks like your existing toolkit.",
+      "start": 225.22,
+      "duration": 3.4799999999999898
+    },
+    {
+      "text": "We finished the course by covering Beam Notebooks,",
+      "start": 228.7,
+      "duration": 2.960000000000008
+    },
+    {
+      "text": "which merges the Beam Python SDK with",
+      "start": 231.66,
+      "duration": 2.539999999999992
+    },
+    {
+      "text": "the JupyterLab interface enabling",
+      "start": 234.2,
+      "duration": 2.0600000000000023
+    },
+    {
+      "text": "a completely different way of offering Beam pipelines.",
+      "start": 236.26,
+      "duration": 3.200000000000017
+    },
+    {
+      "text": "The interactive runner that is deployed on Beam Notebooks,",
+      "start": 239.46,
+      "duration": 3.4000000000000057
+    },
+    {
+      "text": "allow you to inspect an intermediate P collection",
+      "start": 242.86,
+      "duration": 2.5999999999999943
+    },
+    {
+      "text": "so that you can validate your transformations",
+      "start": 245.46,
+      "duration": 2.1999999999999886
+    },
+    {
+      "text": "before you launch your pipeline onto the Dataflow service.",
+      "start": 247.66,
+      "duration": 3.319999999999993
+    },
+    {
+      "text": "Beam Notebooks also contains",
+      "start": 250.98,
+      "duration": 2.8000000000000114
+    },
+    {
+      "text": "source recording features that allow",
+      "start": 253.78,
+      "duration": 2.039999999999992
+    },
+    {
+      "text": "developers to prototype streaming pipelines",
+      "start": 255.82,
+      "duration": 2.319999999999993
+    },
+    {
+      "text": "that read from unbounded data sources.",
+      "start": 258.22,
+      "duration": 2.3999999999999773
+    },
+    {
+      "text": "A Beam Notebook VM can be launched",
+      "start": 260.62,
+      "duration": 1.839999999999975
+    },
+    {
+      "text": "directly from the console UI.",
+      "start": 262.46,
+      "duration": 2.2000000000000455
+    },
+    {
+      "text": "If you're just starting with the Python SDK,",
+      "start": 264.66,
+      "duration": 2.839999999999975
+    },
+    {
+      "text": "the Beam Notebook is the place to start.",
+      "start": 267.5,
+      "duration": 2.4399999999999977
+    },
+    {
+      "text": "It comes preloaded with",
+      "start": 269.94,
+      "duration": 1.4800000000000182
+    },
+    {
+      "text": "several tutorials and walkthroughs of the SDK,",
+      "start": 271.42,
+      "duration": 2.5600000000000023
+    },
+    {
+      "text": "offering a learning path that is",
+      "start": 273.98,
+      "duration": 1.3599999999999568
+    },
+    {
+      "text": "available and no other SDK.",
+      "start": 275.34,
+      "duration": 2.400000000000034
+    },
+    {
+      "text": "In summary, Apache Beam and Dataflow",
+      "start": 277.74,
+      "duration": 3.3999999999999773
+    },
+    {
+      "text": "offers a compelling platform for",
+      "start": 281.14,
+      "duration": 1.6399999999999864
+    },
+    {
+      "text": "all your data processing needs",
+      "start": 282.78,
+      "duration": 1.7200000000000273
+    },
+    {
+      "text": "and without the fear of vendor lock-in.",
+      "start": 284.5,
+      "duration": 2.3999999999999773
+    },
+    {
+      "text": "We're excited to see what applications you",
+      "start": 286.9,
+      "duration": 2.3799999999999955
+    },
+    {
+      "text": "build with the concepts from this course.",
+      "start": 289.28,
+      "duration": 3.2200000000000273
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

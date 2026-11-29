@@ -1,0 +1,53 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "text": "Kafka I.O. is an unbounded source and is generally used for streaming.",
+      "start": 0.0,
+      "duration": 5.2
+    },
+    {
+      "text": "You are able to use checkpoints with Kafka to bookmark your read so you can resume where you left off.",
+      "start": 6.0,
+      "duration": 6.199999999999999
+    },
+    {
+      "text": "Kafka topics are where streams of records are stored.",
+      "start": 13.4,
+      "duration": 3.4000000000000004
+    },
+    {
+      "text": "You can choose which topics to subscribe to with Kafka I.O. by submitting the parameter with topics and a list of topics of interest.",
+      "start": 17.6,
+      "duration": 8.599999999999998
+    },
+    {
+      "text": "Alternatively, you can use with topic to submit a read for a single topic.",
+      "start": 27.0,
+      "duration": 5.200000000000003
+    },
+    {
+      "text": "Kafka I.O. is built in Java, but Beam has a concept of cross-language transforms.",
+      "start": 33.2,
+      "duration": 5.599999999999994
+    },
+    {
+      "text": "Python's Kafka I.O. module uses the cross-language transform to enable Kafka I.O. on Python.",
+      "start": 40.0,
+      "duration": 6.0
+    },
+    {
+      "text": "The cross-language transformation enables transforms like sources and syncs across multiple software development kits or SDKs.",
+      "start": 47.0,
+      "duration": 8.0
+    },
+    {
+      "text": "You can see in this example that the call uses a Python function from a library that implements the external calls.",
+      "start": 55.0,
+      "duration": 7.799999999999997
+    }
+  ],
+  "method": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8"
+}

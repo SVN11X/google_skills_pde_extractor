@@ -1,0 +1,66 @@
+[0.0s] Today, many new enterprise applications are being designed using a microservices architecture.
+[6.0s] What are microservices?
+[8.0s] First, we should understand how applications were traditionally designed.
+[13.0s] Early enterprise applications were developed as large, self-contained applications.
+[19.0s] These applications included the user interface, business logic, and data access code,
+[25.0s] with data persisted in a large relational database.
+[29.0s] These applications were designed to handle many tasks, and the codebase was necessarily complex.
+[36.0s] Each major change to the application tended to make the codebase even more complex.
+[42.0s] And because the code was all in a single application, the application code was often tightly coupled.
+[49.0s] This interdependent code was hard to maintain, making it difficult to fix bugs without introducing new ones.
+[56.0s] We now call these monolithic applications, or monoliths.
+[61.0s] Service-oriented architecture, or SOA, was an attempt to solve the challenges of monolithic applications.
+[69.0s] SOA is an architectural style that focuses on building reusable software components called services.
+[76.0s] Each service in a service-oriented architecture should execute a discrete business function,
+[82.0s] and communication between the services was implemented using messaging over defined service interfaces.
+[90.7s] SOA was typically implemented at an enterprise level.
+[94.7s] Organizations would map business activities into services
+[97.5s] and mandate interoperability and discoverability standards for their services.
+[104.3s] SOA did provide tangible benefits, but it typically produced mixed results.
+[109.5s] One clear benefit was that services were smaller and more loosely coupled than in large monolithic applications.
+[117.5s] Smaller services often led to smaller development teams focused on a single service and a smaller problem domain, which could improve efficiency.
+[128.5s] Service reuse was also a large focus of SOA.
+[132.5s] Applications were created by combining services.
+[136.5s] The messages between services were handled by a messaging middleware component called the Enterprise Service Bus, or ESB.
+[145.5s] By managing connectivity, security, and message routing and transformation, the ESB enabled applications to be integrated, even for applications outside the organization.
+[157.5s] organization.
+[160.2s] Applications would connect to the ESB, and the ESB would transform protocols, route messages
+[166.0s] between services, and transform data.
+[170.0s] Though SOA reduced complexity in the service code, the complexity was typically shifted
+[174.9s] to ESB integrations.
+[177.2s] ESB integrations became the bottleneck in successfully launching and updating applications.
+[184.1s] The ESB was typically managed by a central team, and ESB integration work could face
+[189.4s] significant delays because all application and service teams needed ESB work.
+[196.4s] Changing an integration for one application might destabilize other applications using
+[201.2s] the integration.
+[203.4s] Even updates to the ESB software itself could break existing integrations, so ESB updates
+[209.8s] required significant testing.
+[214.3s] Microservices are an alternative, decentralized approach to decomposing applications into
+[219.8s] services.
+[222.2s] Microservices are separate services limited in scope.
+[225.5s] In this example, each of the business domains is in its
+[232.2s] own microservice with its own database.
+[235.8s] A microservice specifies an interface, typically an API, that is used by other services when
+[242.0s] calling the operations of the microservice.
+[245.0s] The separation of microservices tends to lead to loose coupling between the microservices.
+[251.2s] Loosely coupled services are easier to maintain, update, and deploy.
+[256.9s] When you're starting to design a new application, you may decide to start with microservices
+[261.6s] instead of a monolith.
+[264.4s] One of the most difficult parts of architecting a new microservices application is designing
+[269.4s] the service boundaries.
+[271.6s] If you're designing an application and you do not have expertise in the problem domain,
+[276.6s] choosing the separate services to create might be difficult.
+[280.8s] If you start with a monolithic application, you can build your application before you
+[285.7s] fully understand how to separate the services.
+[289.1s] You can migrate to a microservices architecture later as you gain more experience with the
+[293.6s] problem domain.
+[296.4s] It's easier to deliver microservices in an agile fashion than it is to deliver monoliths.
+[302.6s] If you require the ability to quickly release changes to your services, it probably makes
+[307.9s] sense to start with microservices.
+[311.6s] If you plan to grow the size of your team, microservices allow new team members to focus
+[317.1s] on smaller parts of the overall application.
+[320.9s] Team members aren't required to learn a large monolithic codebase.
+[325.3s] A microservices application provides natural service boundaries that allow for smaller
+[330.0s] teams with each team having reduced scope.
+[335.2s] When starting with a monolith, design your application to be modular so it's easier to
+[339.8s] to migrate to microservices in the future.

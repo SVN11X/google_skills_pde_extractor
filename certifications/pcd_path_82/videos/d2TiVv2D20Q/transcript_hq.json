@@ -1,0 +1,532 @@
+{
+  "language": "en",
+  "language_probability": 0.9997089505195618,
+  "segments": [
+    {
+      "text": "Now we discuss containerized applications and how they can be built on Google Cloud.",
+      "start": 0.08,
+      "duration": 6.44,
+      "avg_logprob": -0.1407,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "Containers are a preferred method for packaging and deploying your applications.",
+      "start": 6.52,
+      "duration": 4.12,
+      "avg_logprob": -0.1407,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "Here's a quick refresher on containers.",
+      "start": 10.64,
+      "duration": 2.82,
+      "avg_logprob": -0.1407,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "Container-based virtualization is an alternative to hardware virtualization as used in traditional",
+      "start": 13.46,
+      "duration": 4.48,
+      "avg_logprob": -0.1407,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "virtual machines.",
+      "start": 17.94,
+      "duration": 2.24,
+      "avg_logprob": -0.1407,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "Virtual machines are isolated from one another in part by having each virtual machine have",
+      "start": 20.18,
+      "duration": 4.34,
+      "avg_logprob": -0.1407,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "its own instance of the operating system.",
+      "start": 24.52,
+      "duration": 3.42,
+      "avg_logprob": -0.1407,
+      "no_speech_prob": 0.0003
+    },
+    {
+      "text": "But operating systems can be slow to boot and can be resource heavy.",
+      "start": 27.94,
+      "duration": 4.9,
+      "avg_logprob": -0.0982,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "Containers respond to these problems by using built-in capabilities of modern operating",
+      "start": 32.84,
+      "duration": 4.04,
+      "avg_logprob": -0.0982,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "systems to isolate container environments from one another.",
+      "start": 36.88,
+      "duration": 4.22,
+      "avg_logprob": -0.0982,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "A process is a running program.",
+      "start": 41.1,
+      "duration": 2.36,
+      "avg_logprob": -0.0982,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "In Linux and Windows, the memory address spaces of running processes have long been isolated",
+      "start": 43.46,
+      "duration": 5.1,
+      "avg_logprob": -0.0982,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "from one another.",
+      "start": 48.56,
+      "duration": 2.06,
+      "avg_logprob": -0.0982,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "Popular implementations of software containers build on this isolation.",
+      "start": 50.62,
+      "duration": 4.4,
+      "avg_logprob": -0.0982,
+      "no_speech_prob": 0.0014
+    },
+    {
+      "text": "to take advantage of additional operating system features that give processes the capability",
+      "start": 55.02,
+      "duration": 5.18,
+      "avg_logprob": -0.1196,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "to have their own namespaces and limit other processes' access to resources.",
+      "start": 60.2,
+      "duration": 5.92,
+      "avg_logprob": -0.1196,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "Containers start much faster than virtual machines and use fewer resources, because",
+      "start": 66.12,
+      "duration": 4.74,
+      "avg_logprob": -0.1196,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "each container does not have its own instance of the operating system.",
+      "start": 70.86,
+      "duration": 4.04,
+      "avg_logprob": -0.1196,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "Instead, developers configure each container with a minimal set of software libraries to",
+      "start": 74.9,
+      "duration": 4.52,
+      "avg_logprob": -0.1196,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "do the job.",
+      "start": 79.42,
+      "duration": 1.94,
+      "avg_logprob": -0.1196,
+      "no_speech_prob": 0.003
+    },
+    {
+      "text": "A lightweight container runtime does the plumbing jobs needed to allow that container to launch",
+      "start": 81.36,
+      "duration": 4.98,
+      "avg_logprob": -0.1084,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "and run, calling into the kernel as necessary.",
+      "start": 86.34,
+      "duration": 3.66,
+      "avg_logprob": -0.1084,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "The container runtime also determines the image format.",
+      "start": 90.0,
+      "duration": 4.6,
+      "avg_logprob": -0.1084,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "Containers can be deployed to both Cloud Run and GKE.",
+      "start": 94.6,
+      "duration": 4.7,
+      "avg_logprob": -0.1084,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "So what does a container provide that a virtual machine does not?",
+      "start": 99.3,
+      "duration": 3.56,
+      "avg_logprob": -0.1084,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "First, containers provide a clear separation of responsibility.",
+      "start": 102.86,
+      "duration": 4.88,
+      "avg_logprob": -0.1084,
+      "no_speech_prob": 0.0002
+    },
+    {
+      "text": "Containers can focus on the application logic and any dependencies that are required for",
+      "start": 107.74,
+      "duration": 3.9,
+      "avg_logprob": -0.1169,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "the application.",
+      "start": 111.64,
+      "duration": 1.58,
+      "avg_logprob": -0.1169,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "The IT operations teams that will deploy and manage the application don't need to worry",
+      "start": 113.22,
+      "duration": 4.58,
+      "avg_logprob": -0.1169,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "about application details like software versions and configurations.",
+      "start": 117.8,
+      "duration": 4.22,
+      "avg_logprob": -0.1169,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "Second, containers provide workload portability.",
+      "start": 122.02,
+      "duration": 4.24,
+      "avg_logprob": -0.1169,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "Containers are lightweight and can run virtually anywhere, from a developer's laptop to a VM",
+      "start": 126.26,
+      "duration": 5.28,
+      "avg_logprob": -0.1169,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "running on-premises or in any cloud.",
+      "start": 131.54,
+      "duration": 2.84,
+      "avg_logprob": -0.1169,
+      "no_speech_prob": 0.0016
+    },
+    {
+      "text": "The same application that is tested by a developer on their laptop and tested in an integration",
+      "start": 134.38,
+      "duration": 4.72,
+      "avg_logprob": -0.1196,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "environment can run in the production environment.",
+      "start": 139.1,
+      "duration": 3.58,
+      "avg_logprob": -0.1196,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "This workload portability simplifies promotion of the app during the development lifecycle",
+      "start": 142.68,
+      "duration": 4.78,
+      "avg_logprob": -0.1196,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "and lets you move workloads between clouds and data centers with minimal effort.",
+      "start": 147.46,
+      "duration": 4.94,
+      "avg_logprob": -0.1196,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "Third, containers provide application isolation.",
+      "start": 152.4,
+      "duration": 4.8,
+      "avg_logprob": -0.1196,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "Containers virtualize CPU, memory, storage, and network resources at the operating system",
+      "start": 157.2,
+      "duration": 6.16,
+      "avg_logprob": -0.1196,
+      "no_speech_prob": 0.0011
+    },
+    {
+      "text": "level. Applications are effectively running in their own environments, which",
+      "start": 163.36,
+      "duration": 4.48,
+      "avg_logprob": -0.0775,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "lets containerized applications running on the same hardware use different",
+      "start": 167.84,
+      "duration": 3.98,
+      "avg_logprob": -0.0775,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "versions of dependencies without affecting each other. By abstracting just",
+      "start": 171.82,
+      "duration": 4.74,
+      "avg_logprob": -0.0775,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "the OS instead of the whole virtual computer, a container can boot in a",
+      "start": 176.56,
+      "duration": 4.3,
+      "avg_logprob": -0.0775,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "fraction of a second. A virtual machine typically takes a minute or more to boot.",
+      "start": 180.86,
+      "duration": 4.76,
+      "avg_logprob": -0.0775,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "The container image for your application is a complete package that contains the",
+      "start": 185.62,
+      "duration": 6.45,
+      "avg_logprob": -0.0775,
+      "no_speech_prob": 0.0042
+    },
+    {
+      "text": "application binary and all the software required for the application to run.",
+      "start": 192.07,
+      "duration": 5.64,
+      "avg_logprob": -0.1123,
+      "no_speech_prob": 0.0064
+    },
+    {
+      "text": "When you deploy the same container image in your development, test, and production",
+      "start": 197.71,
+      "duration": 3.3,
+      "avg_logprob": -0.1123,
+      "no_speech_prob": 0.0064
+    },
+    {
+      "text": "environments, your application will perform the same way in each environment.",
+      "start": 201.01,
+      "duration": 5.04,
+      "avg_logprob": -0.1123,
+      "no_speech_prob": 0.0064
+    },
+    {
+      "text": "Cloud Build is a fully managed service that lets you set up build pipelines to",
+      "start": 206.05,
+      "duration": 5.06,
+      "avg_logprob": -0.1123,
+      "no_speech_prob": 0.0064
+    },
+    {
+      "text": "create a Docker container image for your application and push the image to",
+      "start": 211.11,
+      "duration": 4.14,
+      "avg_logprob": -0.1123,
+      "no_speech_prob": 0.0064
+    },
+    {
+      "text": "artifact registry. You don't need to download build tools and container",
+      "start": 215.25,
+      "duration": 4.62,
+      "avg_logprob": -0.1123,
+      "no_speech_prob": 0.0064
+    },
+    {
+      "text": "images to a build machine or manage your own build infrastructure.",
+      "start": 219.87,
+      "duration": 5.26,
+      "avg_logprob": -0.0905,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "By using Artifact Registry in Cloud Build, you can create build pipelines that are automatically",
+      "start": 225.13,
+      "duration": 4.74,
+      "avg_logprob": -0.0905,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "triggered when you commit code to a repository.",
+      "start": 229.87,
+      "duration": 3.48,
+      "avg_logprob": -0.0905,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "In Cloud Build, you can create a build trigger that is executed based on a trigger type.",
+      "start": 233.35,
+      "duration": 5.7,
+      "avg_logprob": -0.0905,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "A trigger type specifies whether a build should be triggered based on commits to a particular",
+      "start": 239.05,
+      "duration": 4.4,
+      "avg_logprob": -0.0905,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "branch in a repository or commits that contain a particular tag.",
+      "start": 243.45,
+      "duration": 5.86,
+      "avg_logprob": -0.0905,
+      "no_speech_prob": 0.0017
+    },
+    {
+      "text": "You create a build configuration file that specifies the steps in the build pipeline.",
+      "start": 249.31,
+      "duration": 5.38,
+      "avg_logprob": -0.0757,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "Steps are analogous to commands or scripts that you execute to build your application.",
+      "start": 254.69,
+      "duration": 5.9,
+      "avg_logprob": -0.0757,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "Each build step is a Docker container that's invoked by Cloud Build when the build is executed.",
+      "start": 260.59,
+      "duration": 6.26,
+      "avg_logprob": -0.0757,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "The step name identifies the container to invoke for the build step.",
+      "start": 266.85,
+      "duration": 4.84,
+      "avg_logprob": -0.0757,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "The images attribute contains the name of the container image to be created by this",
+      "start": 271.69,
+      "duration": 4.4,
+      "avg_logprob": -0.0757,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "build configuration.",
+      "start": 276.09,
+      "duration": 2.98,
+      "avg_logprob": -0.0757,
+      "no_speech_prob": 0.0035
+    },
+    {
+      "text": "Cloud Build lets you use different code repositories, tag container images to enable searches, and",
+      "start": 279.07,
+      "duration": 6.24,
+      "avg_logprob": -0.1039,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "create build steps that perform operations like downloading and processing data.",
+      "start": 285.31,
+      "duration": 5.68,
+      "avg_logprob": -0.1039,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "The build configuration can be specified in a YAML or JSON format.",
+      "start": 290.99,
+      "duration": 6.41,
+      "avg_logprob": -0.1039,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "Cloud Build mounts your source code into the slash workspace directory of the Docker container",
+      "start": 297.4,
+      "duration": 5.22,
+      "avg_logprob": -0.1039,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "associated with a build step.",
+      "start": 302.62,
+      "duration": 2.8,
+      "avg_logprob": -0.1039,
+      "no_speech_prob": 0.0018
+    },
+    {
+      "text": "The artifacts produced by each build step are persisted in the slash workspace folder",
+      "start": 305.42,
+      "duration": 5.32,
+      "avg_logprob": -0.1086,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "and can be used by the following build step.",
+      "start": 310.74,
+      "duration": 3.28,
+      "avg_logprob": -0.1086,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "Cloud Build automatically pushes the built container image to Artifact Registry.",
+      "start": 314.02,
+      "duration": 5.76,
+      "avg_logprob": -0.1086,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "In Artifact Registry, you can view the status and history of builds for a given container.",
+      "start": 319.78,
+      "duration": 6.34,
+      "avg_logprob": -0.1086,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "Cloud Build can also publish build status notifications to PubSub.",
+      "start": 326.12,
+      "duration": 4.5,
+      "avg_logprob": -0.1086,
+      "no_speech_prob": 0.0015
+    },
+    {
+      "text": "You can subscribe to these notifications to act based on build status or other attributes.",
+      "start": 330.62,
+      "duration": 5.46,
+      "avg_logprob": -0.1469,
+      "no_speech_prob": 0.0021
+    }
+  ],
+  "method": "faster-whisper",
+  "model": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "beam_size": 5,
+  "source_media": "source.mp4",
+  "quality_mode": true,
+  "note": "ASR automatico: contrastar con audio y material original."
+}

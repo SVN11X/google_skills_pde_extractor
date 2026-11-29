@@ -1,0 +1,261 @@
+{
+  "url": "https://cloud.google.com/dataflow/docs/samples/join-streaming-data-with-sql",
+  "title": "Use Apache Beam notebook advanced features Stay organized with collections Save and categorize content based on your preferences.",
+  "description": "",
+  "extracted_at": "2026-11-04T12:25:27+00:00",
+  "activities": [
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/docs/data",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://docs.cloud.google.com/dataflow/docs/overview",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/gpu/use-l4-gpus",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/interactive-pipeline-development",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/gpu/use-gpus",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    },
+    {
+      "title": "",
+      "url": "https://cloud.google.com/dataflow/docs/guides/using-custom-containers",
+      "description": "",
+      "is_locked": false,
+      "id": null
+    }
+  ],
+  "links": [
+    {
+      "url": "https://docs.cloud.google.com/",
+      "kind": "link",
+      "label": "Home",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "kind": "link",
+      "label": "Documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/data",
+      "kind": "link",
+      "label": "Data analytics",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs",
+      "kind": "link",
+      "label": "Cloud Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://docs.cloud.google.com/dataflow/docs/overview",
+      "kind": "link",
+      "label": "Guides",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/gpu/use-l4-gpus",
+      "kind": "link",
+      "label": "Use the NVIDIA® L4 GPU type",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/compute/docs/deprecations",
+      "kind": "link",
+      "label": "Compute Engine feature deprecations",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/interactive-pipeline-development",
+      "kind": "link",
+      "label": "Use GPUs with Apache Beam",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/documentation/dsls/sql/overview/",
+      "kind": "link",
+      "label": "Beam SQL",
+      "tag": "a"
+    },
+    {
+      "url": "https://ipython.readthedocs.io/en/stable/config/custommagics.html",
+      "kind": "link",
+      "label": "custom\nmagic",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/beam_sql_help.png",
+      "kind": "image",
+      "label": "Check the beam_sql help",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/beam_sql_constant.png",
+      "kind": "image",
+      "label": "Create PCollection from constant values",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/beam_sql_join.png",
+      "kind": "image",
+      "label": "Join multiple PCollections",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/beam_sql_on_df.png",
+      "kind": "image",
+      "label": "Launch Dataflow job with Apache Beam SQL",
+      "tag": "img"
+    },
+    {
+      "url": "https://numba.pydata.org/",
+      "kind": "link",
+      "label": "numba",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/gpu/use-gpus",
+      "kind": "link",
+      "label": "GPUs",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/gpu_sampler_result.png",
+      "kind": "image",
+      "label": "Run DoFn on GPU",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/artifact-registry/docs/access-control",
+      "kind": "link",
+      "label": "Artifact Registry Writer access",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/artifact-registry/docs/repositories/repo-locations",
+      "kind": "link",
+      "label": "location",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/documentation/runtime/environments/",
+      "kind": "link",
+      "label": "Container environments",
+      "tag": "a"
+    },
+    {
+      "url": "https://beam.apache.org/documentation/sdks/python-pipeline-dependencies/",
+      "kind": "link",
+      "label": "Managing Python Pipeline Dependencies",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/dataflow/docs/guides/using-custom-containers",
+      "kind": "link",
+      "label": "Use custom containers in Dataflow",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/artifact-registry/docs/overview",
+      "kind": "link",
+      "label": "Artifact Registry",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/nat/docs/gce-example",
+      "kind": "link",
+      "label": "create a Cloud NAT gateway for this VPC network",
+      "tag": "a"
+    },
+    {
+      "url": "https://cloud.google.com/nat/docs/overview",
+      "kind": "link",
+      "label": "Cloud NAT documentation",
+      "tag": "a"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "link",
+      "label": "Creative Commons Attribution 4.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "kind": "link",
+      "label": "Apache 2.0 License",
+      "tag": "a"
+    },
+    {
+      "url": "https://developers.google.com/site-policies",
+      "kind": "link",
+      "label": "Google Developers Site Policies",
+      "tag": "a"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/beam_sql_help.png",
+      "kind": "image",
+      "label": "Check the beam_sql help",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/beam_sql_constant.png",
+      "kind": "image",
+      "label": "Create PCollection from constant values",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/beam_sql_join.png",
+      "kind": "image",
+      "label": "Join multiple PCollections",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/beam_sql_on_df.png",
+      "kind": "image",
+      "label": "Launch Dataflow job with Apache Beam SQL",
+      "tag": "img"
+    },
+    {
+      "url": "https://cloud.google.com/static/dataflow/images/gpu_sampler_result.png",
+      "kind": "image",
+      "label": "Run DoFn on GPU",
+      "tag": "img"
+    }
+  ],
+  "videos": [],
+  "text_length": 17341
+}
