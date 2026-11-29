@@ -16,6 +16,7 @@ from urllib.parse import urlparse, urlunparse
 
 from recover_path_resources import sanitized_origin, timestamp
 from build_ai_corpus import path_id_for
+from skills_paths import DEFAULT_OUT_DIR
 
 
 EXCLUDED_DIRS = {'ai_library', 'complete_archive', '.google_skills_browser', '.venv'}
@@ -43,7 +44,7 @@ def is_safe_file(rel: Path, include_media: bool):
 def package(out: Path, *, include_media=False, max_file_mb=400) -> dict:
     out = out.resolve()
     if not (out / 'pages').is_dir():
-        raise RuntimeError('Falta export_pde/pages; no se construirá un archivo vacío')
+        raise RuntimeError('Falta la carpeta pages de la exportación; no se construirá un archivo vacío')
     path_id = path_id_for(out)
     dest_dir = out / 'complete_archive'
     dest_dir.mkdir(parents=True, exist_ok=True)
@@ -102,7 +103,7 @@ def package(out: Path, *, include_media=False, max_file_mb=400) -> dict:
 
 def main():
     ap = argparse.ArgumentParser(description='Empaqueta páginas, PDF, imágenes, fotogramas, subtítulos y evidencias locales')
-    ap.add_argument('--out', type=Path, default=Path('export_pde'))
+    ap.add_argument('--out', type=Path, default=DEFAULT_OUT_DIR)
     ap.add_argument('--include-source-media', action='store_true', help='Incluir videos y audios pesados opcionalmente')
     ap.add_argument('--max-file-mb', type=int, default=400)
     args = ap.parse_args()

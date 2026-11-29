@@ -608,7 +608,7 @@ def process_videos(pages:dict,out:Path,frames=False,whisper=False,model='small',
 def main_cli():
     global START, BASE
     ap=argparse.ArgumentParser(description='Extrae enlaces, cursos, texto, imágenes y videos públicos/accesibles de Google Skills PDE')
-    ap.add_argument('--out',default=None,help='Carpeta de salida (default: out_dir de config/certifications.json, o export_paths/path_ID si la ruta no está registrada)')
+    ap.add_argument('--out',default=None,help='Carpeta de salida (default: out_dir de config/certifications.json, o certifications/path_ID si la ruta no está registrada)')
     ap.add_argument('--path-url',default=START,help='URL de la ruta: https://www.skills.google/paths/NUMERO o https://partner.skills.google/paths/NUMERO')
     ap.add_argument('--seed-html',help='HTML de la ruta guardado desde Chrome; opcional')
     ap.add_argument('--seed-file',default=str(Path(__file__).resolve().parents[1]/'config'/'seed_catalog.json'))

@@ -16,9 +16,11 @@ import time
 from datetime import datetime, timezone
 from pathlib import Path
 
+from skills_paths import DEFAULT_OUT_DIR
+
 SRC_DIR = Path(__file__).resolve().parent
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / 'export_pde'
+OUT = ROOT / DEFAULT_OUT_DIR
 OUT.mkdir(parents=True, exist_ok=True)
 LOG = OUT / 'execution.log'
 INFLIGHT = OUT / 'inflight_page.json'
@@ -246,7 +248,7 @@ def run(path_url: str | None = None, profile_dir: str | None = None):
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description='Supervisa la extracción base y la reanuda si se bloquea')
     parser.add_argument('--path-url', default=None, help='Ruta a extraer (default: www.skills.google/paths/16)')
-    parser.add_argument('--out', type=Path, default=None, help='Carpeta de salida (default: export_pde)')
+    parser.add_argument('--out', type=Path, default=None, help='Carpeta de salida (default: certifications/pde_path_16)')
     parser.add_argument('--profile-dir', default=None, help='Perfil local de Playwright')
     args = parser.parse_args(argv)
     if args.out is not None:

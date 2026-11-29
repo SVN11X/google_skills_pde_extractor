@@ -12,6 +12,8 @@ from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
+from skills_paths import DEFAULT_OUT_DIR
+
 
 def _load(path: Path) -> dict:
     try:
@@ -137,7 +139,7 @@ def write_audit(out: Path) -> dict:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description='Auditar Rise (sin conexión ni descargas)')
-    parser.add_argument('--out', type=Path, default=Path('export_pde'))
+    parser.add_argument('--out', type=Path, default=DEFAULT_OUT_DIR)
     args = parser.parse_args()
     report = write_audit(args.out.resolve())
     print(json.dumps(report['summary'], indent=2, ensure_ascii=False))

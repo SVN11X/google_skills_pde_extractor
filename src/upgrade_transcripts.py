@@ -18,6 +18,7 @@ import tempfile
 import time
 
 from recover_transcripts import read_json, save_json, pick_media
+from skills_paths import DEFAULT_OUT_DIR
 
 EVENT_PREFIX = 'PDE_HQ_EVENT:'
 
@@ -214,7 +215,7 @@ def upgrade(out: Path, *, model='large-v3', beam_size=5, language='auto',
     out = out.resolve()
     manifest = read_json(out / 'videos_manifest.json', [])
     if not isinstance(manifest, list) or not manifest:
-        raise RuntimeError('Falta videos_manifest.json; usa export_pde existente')
+        raise RuntimeError('Falta videos_manifest.json; usa una exportación existente')
     out.mkdir(parents=True, exist_ok=True)
     if beam_size < 1 or beam_size > 10:
         raise ValueError('--beam-size debe estar entre 1 y 10')
@@ -277,7 +278,7 @@ def upgrade(out: Path, *, model='large-v3', beam_size=5, language='auto',
 
 def main() -> int:
     p = argparse.ArgumentParser(description='Transcribir videos locales con Whisper HQ paralelo y reanudable')
-    p.add_argument('--out', type=Path, default=Path('export_pde'))
+    p.add_argument('--out', type=Path, default=DEFAULT_OUT_DIR)
     p.add_argument('--model', default='large-v3')
     p.add_argument('--beam-size', type=int, default=5)
     p.add_argument('--language', default='auto')
