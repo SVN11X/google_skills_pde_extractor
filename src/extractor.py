@@ -122,7 +122,7 @@ def is_public_article_url(url: str) -> bool:
     p = urlparse(url)
     if p.hostname not in ('cloud.google.com', 'docs.cloud.google.com'):
         return False
-    return p.path.startswith(('/docs/', '/blog/', '/learn/', '/architecture/', '/dataflow/', '/bigquery/', '/pubsub/'))
+    return p.path.startswith(('/docs/', '/blog/', '/learn/', '/architecture/', '/dataflow/', '/bigquery/', '/pubsub/')) or '/docs/' in p.path
 
 
 def links_and_embeds(soup: BeautifulSoup, url: str):
@@ -274,6 +274,8 @@ def plan_resume_queue(seed: dict, state: dict, pages: dict, follow_articles: boo
         enqueue(address)
     # Rebuild links from saved content once, not every time we skip a visited page.
     for saved_page in pages.values():
+        if is_public_article_url(saved_page.get('url','')):
+            continue
         for activity in saved_page.get('activities', []):
             enqueue(activity.get('url'))
     return queue, enqueue

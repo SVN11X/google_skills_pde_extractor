@@ -15,6 +15,7 @@ from extractor import (
     extract_page,
     extract_youtube_ids,
     is_learning_url,
+    is_public_article_url,
     norm_url,
     process_videos,
     seed_from_html,
@@ -78,6 +79,25 @@ class ExtractorTests(unittest.TestCase):
         self.assertFalse(is_learning_url('https://www.skills.google/my_account/payments'))
         self.assertIsNone(norm_url('javascript:alert(1)'))
         self.assertEqual(extract_youtube_ids('https://www.youtube.com/watch?v=dQw4w9WgXcQ', []), ['dQw4w9WgXcQ'])
+
+    def test_public_article_url_accepts_docs_under_any_path(self):
+        accepted = (
+            'https://cloud.google.com/run/docs/quickstarts',
+            'https://cloud.google.com/functions/docs/concepts/overview',
+            'https://docs.cloud.google.com/workflows/docs/overview',
+            'https://cloud.google.com/bigquery/pricing',
+        )
+        rejected = (
+            'https://cloud.google.com/run',
+            'https://example.com/docs/run',
+            'https://cloud.google.com.evil.test/docs/x',
+        )
+        for address in accepted:
+            with self.subTest(address=address):
+                self.assertTrue(is_public_article_url(address))
+        for address in rejected:
+            with self.subTest(address=address):
+                self.assertFalse(is_public_article_url(address))
 
     def test_saved_seed_is_13(self):
         path = Path(__file__).resolve().parents[1] / 'config' / 'seed_catalog.json'

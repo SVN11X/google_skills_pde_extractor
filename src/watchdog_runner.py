@@ -155,8 +155,8 @@ def run(path_url: str | None = None, profile_dir: str | None = None):
     print('\n=== CONTINUACIÓN SUPERVISADA GOOGLE SKILLS ===', flush=True)
     print(f'Conserva {OUT.name} y el perfil del navegador: NO se borrará tu avance.', flush=True)
     print('Se informará si Chrome, la sesión o la lectura de datos se bloquean.', flush=True)
-    flags = ['--all', '--retry-failed', '--max-pages', '2000', '--delay', '2',
-             '--frame-method', 'both', '--frame-seconds', '10', '--out', str(OUT)]
+    flags = ['--all', '--retry-failed', '--follow-public-articles', '--max-pages', '2000',
+             '--delay', '2', '--frame-method', 'both', '--frame-seconds', '10', '--out', str(OUT)]
     if path_url:
         flags += ['--path-url', path_url]
     if profile_dir:
