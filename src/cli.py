@@ -22,8 +22,10 @@ if str(SRC_DIR) not in sys.path:
     sys.path.insert(0, str(SRC_DIR))
 
 from skills_paths import (  # noqa: E402
+    DEFAULT_OUT_DIR,
     DEFAULT_PATHS_TXT,
     DEFAULT_REGISTRY,
+    EXPORTS_DIR,
     LEGACY_PDE_URL,
     add_certification,
     default_out_dir,
@@ -62,7 +64,7 @@ def run_stage(
 def _add_common_io(parser: argparse.ArgumentParser) -> None:
     parser.add_argument(
         '--out', default=None,
-        help='Output directory (default: the certification out_dir, or export_pde for Path 16)',
+        help='Output directory (default: the certification out_dir, or certifications/pde_path_16 for Path 16)',
     )
     parser.add_argument('--cert', default=None, help='Certification slug from config/certifications.json (e.g. pde, pcd)')
     parser.add_argument('--registry', type=Path, default=DEFAULT_REGISTRY, help=argparse.SUPPRESS)
@@ -142,7 +144,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_ai = sub.add_parser('build-ai', help='Stage 5a: build source-grounded AI corpus')
     _add_common_io(p_ai)
     p_ai.add_argument('--combine', type=Path, default=None, help='Combine multi-path exports directory')
-    p_ai.add_argument('--legacy-out', type=Path, default=None, help='Include legacy export_pde in combine')
+    p_ai.add_argument('--legacy-out', type=Path, default=None, help='Include an export that is outside the combine root')
 
     p_pkg = sub.add_parser('package', help='Stage 5b: package sanitized export ZIP')
     _add_common_io(p_pkg)
@@ -151,10 +153,10 @@ def build_parser() -> argparse.ArgumentParser:
 
     p_mp = sub.add_parser('multi-path', help='Sequential extraction across multiple paths in paths.txt')
     p_mp.add_argument('--paths-file', type=Path, default=Path('config/paths.txt'))
-    p_mp.add_argument('--root', type=Path, default=Path('export_paths'))
+    p_mp.add_argument('--root', type=Path, default=EXPORTS_DIR)
     p_mp.add_argument('--profile-dir', default='.google_skills_browser')
     p_mp.add_argument('--mode', choices=['crawl', 'ai-only'], default='crawl')
-    p_mp.add_argument('--legacy-dir', type=Path, default=Path('export_pde'))
+    p_mp.add_argument('--legacy-dir', type=Path, default=DEFAULT_OUT_DIR)
     p_mp.add_argument('--whisper-model', default='large-v3')
 
     p_all = sub.add_parser('all', help='Run complete 5-stage pipeline end-to-end')
@@ -175,7 +177,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_add.add_argument('--slug', required=True, help='Short id, for example pcd')
     p_add.add_argument('--name', required=True, help='Certification name')
     p_add.add_argument('--path-url', required=True, help='https://www.skills.google/paths/N or https://partner.skills.google/paths/N')
-    p_add.add_argument('--out', default=None, help='Output directory (default: export_paths/<slug>_path_<N>)')
+    p_add.add_argument('--out', default=None, help='Output directory (default: certifications/<slug>_path_<N>)')
     p_add.add_argument('--registry', type=Path, default=DEFAULT_REGISTRY, help=argparse.SUPPRESS)
     p_add.add_argument('--paths-file', type=Path, default=DEFAULT_PATHS_TXT, help=argparse.SUPPRESS)
 
@@ -200,7 +202,7 @@ def _resolve_target(args: argparse.Namespace) -> None:
         elif path_url:
             args.out = default_out_dir(path_url).as_posix()
         else:
-            args.out = 'export_pde'
+            args.out = DEFAULT_OUT_DIR.as_posix()
     if hasattr(args, 'path_url'):
         args.path_url = path_url or LEGACY_PDE_URL
 
