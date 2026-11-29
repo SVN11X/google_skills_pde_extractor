@@ -15,6 +15,7 @@ import shutil
 import time
 
 from recover_transcripts import pick_media, read_json, save_json
+from skills_paths import DEFAULT_OUT_DIR, EXPORTS_DIR
 from upgrade_transcripts import is_finished, upgrade
 
 VID_PATTERN = re.compile(r'[A-Za-z0-9_-]{11}\Z')
@@ -36,9 +37,9 @@ def videos_from_manifest(out: Path) -> list[str]:
 
 
 def locate_reusable_media(out: Path, vid: str, external_roots=()) -> Path | None:
-    """Look in sibling multipath archives; never scan arbitrary directories."""
-    roots = [out.parent / 'export_paths', *external_roots]
-    if out.parent.name == 'export_paths':
+    """Look in sibling certification exports and the given roots; never scan arbitrary directories."""
+    roots = list(external_roots)
+    if out.parent.name == EXPORTS_DIR.name:
         roots.insert(0, out.parent)
     unique = set()
     for base in roots:
@@ -46,7 +47,9 @@ def locate_reusable_media(out: Path, vid: str, external_roots=()) -> Path | None
         if str(base.resolve()) in unique:
             continue
         unique.add(str(base.resolve()))
-        for folder in sorted(base.glob('path_*/videos/' + vid)):
+        for folder in sorted(base.glob('*path_*/videos/' + vid)):
+            if folder.parent.parent.resolve() == out.resolve():
+                continue
             candidate = pick_media(folder)
             if candidate:
                 return candidate
@@ -187,7 +190,7 @@ def complete(out: Path, *, model='large-v3', fetch_missing=False,
 
 def main() -> int:
     p = argparse.ArgumentParser(description='Recuperar HQ pendientes con medios locales o audio selectivo')
-    p.add_argument('--out', type=Path, default=Path('export_pde'))
+    p.add_argument('--out', type=Path, default=DEFAULT_OUT_DIR)
     p.add_argument('--model', default='large-v3')
     p.add_argument('--fetch-missing', action='store_true', help='Permitir descargar SOLO audios de videos sin HQ ni medio local')
     p.add_argument('--max-downloads', type=int, default=3)
