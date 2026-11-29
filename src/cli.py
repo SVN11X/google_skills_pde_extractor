@@ -220,6 +220,7 @@ def _crawl_args(args: argparse.Namespace) -> tuple[str, list[str]]:
         '--profile-dir', args.profile_dir,
         '--max-pages', str(args.max_pages),
         '--delay', str(args.delay),
+        '--follow-public-articles',
     ]
     if args.headless:
         flags.append('--headless')
@@ -364,6 +365,7 @@ def dispatch(args: argparse.Namespace, runner: Callable[[str, list[str]], int] =
                     '--max-pages', str(args.max_pages),
                     '--delay', str(args.delay),
                     '--all', '--retry-failed',
+                    '--follow-public-articles',
                     '--whisper-model', args.whisper_model,
                     *(['--headless'] if args.headless else []),
                 ],

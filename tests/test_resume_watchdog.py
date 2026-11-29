@@ -46,6 +46,19 @@ class ResumeQueueTests(unittest.TestCase):
         queue, _ = plan_resume_queue(seed, state, {}, follow_articles=False)
         self.assertEqual(len(queue), 2)  # path + real video only
 
+    def test_documentation_pages_do_not_requeue_their_links(self):
+        learning = 'https://www.skills.google/paths/16/course_templates/1157'
+        doc = 'https://cloud.google.com/run/docs/a'
+        doc_child = 'https://cloud.google.com/run/docs/b'
+        pages = {
+            canonical(learning): {'url': learning, 'activities': [{'url': doc}]},
+            canonical(doc): {'url': doc, 'activities': [{'url': doc_child}]},
+        }
+        queue, _ = plan_resume_queue({'activities': []}, {'discovered': {}}, pages, follow_articles=True)
+        urls = list(queue)
+        self.assertIn(doc, urls)
+        self.assertNotIn(doc_child, urls)
+
     def test_real_saved_state_finishes_planning(self):
         # Optional fixture from user-export, never included in Git or patch.
         state_path = Path(os.environ.get('PDE_TEST_STATE', ''))

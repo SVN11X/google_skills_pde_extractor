@@ -55,6 +55,7 @@ class CliTests(unittest.TestCase):
             ],
         )
         self.assertIn('--headless', seen[1][1])
+        self.assertIn('--follow-public-articles', seen[1][1])
         self.assertIn('custom_out', seen[7][1])
 
     def test_all_stops_with_nonzero_on_stage_failure(self):
@@ -141,6 +142,13 @@ class CliTests(unittest.TestCase):
         self.assertEqual(script, 'extractor.py')
         self.assertEqual(flags[flags.index('--path-url') + 1], 'https://partner.skills.google/paths/82')
         self.assertEqual(flags[flags.index('--out') + 1], 'certifications/pcd_path_82')
+
+    def test_crawl_follows_public_articles(self):
+        seen = []
+        with tempfile.TemporaryDirectory() as td:
+            args = cli.build_parser().parse_args(['crawl', '--registry', str(self._registry(td))])
+            cli.dispatch(args, runner=lambda script, flags: seen.append((script, flags)) or 0)
+        self.assertIn('--follow-public-articles', seen[0][1])
 
     def test_crawl_without_cert_defaults_to_pde_folder(self):
         with tempfile.TemporaryDirectory() as td:
