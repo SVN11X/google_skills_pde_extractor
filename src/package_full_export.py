@@ -19,7 +19,7 @@ from build_ai_corpus import path_id_for
 from skills_paths import DEFAULT_OUT_DIR
 
 
-EXCLUDED_DIRS = {'ai_library', 'complete_archive', '.google_skills_browser', '.venv'}
+EXCLUDED_DIRS = {'complete_archive', '.google_skills_browser', '.venv'}
 EXCLUDED_NAMES = {'runtime_status.json', 'execution.log', 'inflight_page.json'}
 MEDIA_EXT = {'.mp4', '.m4a', '.mp3', '.webm', '.wav', '.opus', '.mov', '.mkv'}
 from package_security import scrub_data as redact_urls
@@ -71,7 +71,11 @@ def package(out: Path, *, include_media=False, max_file_mb=400) -> dict:
             skipped.append({'file': rel.as_posix(), 'bytes': size, 'reason': 'max_file_size'})
             continue
         # Only known, meaningful export content. Don't accidentally bundle local caches.
-        if rel.parts[0] not in ('pages', 'videos', 'assets') and rel.name not in manifest_names:
+        if rel.parts[0] == 'ai_library':
+            # Skip the study pack ZIP and its pointer so no ZIP nests inside the ZIP.
+            if rel.suffix.lower() == '.zip' or rel.name == 'latest_pack.json':
+                continue
+        elif rel.parts[0] not in ('pages', 'videos', 'assets') and rel.name not in manifest_names:
             continue
         files.append((source, rel))
     entries = []
@@ -91,6 +95,16 @@ def package(out: Path, *, include_media=False, max_file_mb=400) -> dict:
             digest = hashlib.sha256(data).hexdigest()
             archive.writestr(rel.as_posix(), data)
             entries.append({'file': rel.as_posix(), 'bytes': len(data), 'sha256': digest})
+        readme = out / 'ai_library' / 'README.md'
+        if readme.is_file():
+            data = readme.read_bytes()
+            try:
+                data = redact_urls(data.decode('utf-8-sig')).encode('utf-8')
+            except (UnicodeError, ValueError):
+                pass
+            digest = hashlib.sha256(data).hexdigest()
+            archive.writestr('README.md', data)
+            entries.append({'file': 'README.md', 'bytes': len(data), 'sha256': digest})
         report = {'generated_at': timestamp(), 'path_id': path_id,
                   'files_included': len(entries), 'files_skipped': len(skipped),
                   'source_media_included': include_media, 'included': entries,
