@@ -1,0 +1,76 @@
+# Errata: Develop Serverless Applications on Cloud Run (course_templates/741)
+
+Checked on 2026-12-14 against the official Google Cloud, Pub/Sub, Go and LibreOffice documentation for the gcp_pcd_fieldnotes module 08 deck.
+The extracted course text in this folder is left unchanged. Each row says what the course says, the current fact and the official source.
+Ids such as G13, O8 or "slide #22" point to the research notes and decks of the SVN11X/gcp_pcd_fieldnotes repository (docs/specs).
+
+## Lab GSP644, Build a Serverless App with Cloud Run that Creates PDF Files
+
+| # | Course says | Current fact | URL |
+|---|---|---|---|
+| E1 | Images are built and deployed as `gcr.io/$GOOGLE_CLOUD_PROJECT/pdf-converter` and "stores it in Artifact Registry" under the `gcr.io` repository | Still works: "All gcr.io URLs are hosted on Artifact Registry". Current Cloud Run docs use `REGION-docker.pkg.dev/PROJECT_ID/REPOSITORY/IMAGE`, as labs 03 and 04 do | https://docs.cloud.google.com/artifact-registry/docs/transition/gcr-repositories, https://docs.cloud.google.com/run/docs/tutorials/pubsub |
+| E2 | Overview: Cloud Run "supports custom binary packages in containers", the lab installs LibreOffice with `apt-get` | Correct and documented: the official system-packages tutorial uses the same `RUN apt-get update -y && apt-get install -y ... && apt-get clean` pattern | https://docs.cloud.google.com/run/docs/tutorials/system-packages |
+| E3 | Node code runs `exec("libreoffice --headless --convert-to pdf --outdir /tmp \"/tmp/${fileName}\"")` | A shell string built from the object name is open to command injection ("protect against command-injection attacks"). Lab 04's Go code passes arguments without a shell. Teach the Go form as the safer one | https://docs.cloud.google.com/run/docs/tutorials/system-packages |
+| E4 | `app.post` catches every error, logs it and always answers `res.send("\n\nOK\n\n")` | A 200 acknowledges the message, "Error codes, such as HTTP 400 or 500, indicate the message will be retried". The lab as written never retries a failed conversion (compare lab 02, which returns 500) | https://docs.cloud.google.com/pubsub/docs/push, https://docs.cloud.google.com/run/docs/tutorials/pubsub |
+| E5 | `gcloud pubsub subscriptions create pdf-conv-sub --topic new-doc --push-endpoint=$SERVICE_URL --push-auth-service-account=...` with no deadline flag | Default acknowledgment deadline is 10 seconds. Cloud Run docs add `--ack-deadline=600`. A slow LibreOffice run is delivered again | https://docs.cloud.google.com/pubsub/docs/subscription-properties, https://docs.cloud.google.com/run/docs/triggering/pubsub-triggers |
+| E6 | Step "Re-run the command if you don't see all converted PDF files" | Consequence of E4 and E5 plus `--max-instances=1`: failures are swallowed and slow runs overlap. Not a Google docs statement, treat as a lab note | (course text, task 7) |
+| E7 | Step 10 `gcloud beta services identity create --service=pubsub.googleapis.com` | The reference marks it "(BETA)" and names the GA command `gcloud workload-identity service-agents generate`. The push page says the service agent may need to be created by hand | https://docs.cloud.google.com/sdk/gcloud/reference/beta/services/identity/create, https://docs.cloud.google.com/sdk/gcloud/reference/workload-identity/service-agents/generate |
+| E8 | Step 11 checks that the Pub/Sub service agent has `roles/iam.serviceAccountTokenCreator` ("pre-configures") | For projects created after April 8, 2021 the agent already has `roles/pubsub.serviceAgent` with identical permissions, the explicit grant is only for older projects | https://docs.cloud.google.com/run/docs/triggering/pubsub-triggers |
+| E9 | `index.js` calls `fs.promises.access` and `fs.promises.unlink` but never requires `fs`; `pdfFileName = ...` has no declaration | From reading the code: `fs` is undefined, `fileExists` falls into its `catch` and always returns false, the leftover-file check never runs. Add `const fs = require("fs");` and `const pdfFileName`. Not run by this research | (course text, task 6) |
+| E10 | `gcloud storage buckets notifications create -t new-doc -f json -e OBJECT_FINALIZE gs://...` | Valid: short flags of `--topic`, `--payload-format` and `--event-types`. The command also creates the topic and grants the publish permission | https://docs.cloud.google.com/sdk/gcloud/reference/storage/buckets/notifications/create |
+| E11 | Lab 01 uses `$SERVICE_URL` from `--format="value(status.url)"` and lab 02 uses `value(status.address.url)` | Cloud Run docs show `--format 'value(status.url)'` ("The deterministic URL is given priority when displayed"). `status.address.url` is not in the docs | https://docs.cloud.google.com/run/docs/triggering/https-request |
+
+## Lab GSP650, Build a Resilient Asynchronous System with Cloud Run and Pub/Sub
+
+| # | Course says | Current fact | URL |
+|---|---|---|---|
+| E12 | "Pub/Sub kept retrying until it was finally successful. No data was lost" | True only inside the retention window (default 7 days, "Pub/Sub might discard the message independent of the acknowledgment state"). With the default "Retry immediately" policy and no dead-letter topic a message that never succeeds is retried until it expires | https://docs.cloud.google.com/pubsub/docs/subscription-properties, https://docs.cloud.google.com/pubsub/docs/dead-letter-topics |
+| E13 | "the service returns status code 500 so that Pub/Sub knows the message was not processed" | Any status outside 102, 200, 201, 202 and 204 is a negative acknowledgment, and an expired acknowledgment deadline also causes redelivery | https://docs.cloud.google.com/pubsub/docs/push |
+| E14 | Takeaway 3: "Cloud Pub/Sub handled the retries, the services didn't have to" | Delivery is at least once: "Retries might also occur before the acknowledgment deadline, or after a message has been acknowledged." Handlers must be idempotent. The lab only logs and never does | https://docs.cloud.google.com/dataflow/docs/concepts/streaming-with-cloud-pubsub |
+| E15 | `lab-report-service` deployed with `--allow-unauthenticated` | Works. Today's recommended public switch is `--no-invoker-iam-check`. Say the service is public on purpose because the lab company posts to it | https://docs.cloud.google.com/run/docs/authenticating/public |
+| E16 | `--format="value(status.address.url)"` for the three service URLs | See E11, docs use `value(status.url)` | https://docs.cloud.google.com/run/docs/triggering/https-request |
+| E17 | Task 1 list: item 2 "Email the test result to the client", item 3 "Send a text message (SMS) and an email" | Item 3 repeats the email. The design has one email service and one SMS service | (course text, task 1) |
+| E18 | Subscriptions `email-service-sub` and `sms-service-sub` get no `--ack-deadline`, retry policy or dead-letter topic | Defaults: 10 second deadline, retry immediately, no dead-letter topic. Add them as the "what the lab leaves out" slide (R2, R5) | https://docs.cloud.google.com/pubsub/docs/subscription-properties |
+| E19b | Step "gcloud iam service-accounts create pubsub-cloud-run-invoker" | Note in the lab itself: the account is "pre-created". Same as lab 01, so the learner only describes it | (course text, task 3) |
+
+## Lab GSP761, Developing a REST API with Go and Cloud Run
+
+| # | Course says | Current fact | URL |
+|---|---|---|---|
+| E19 | Ruby's plan has four steps and step 4 is "Add authentication to the REST API". The lab ends after step 3 and deploys with `--allow-unauthenticated` | No authentication is ever added. By default a Cloud Run request "must include a Google-signed ID token or access token", so the lab removes that on purpose. Do not present the result as "secure" | https://docs.cloud.google.com/run/docs/authenticating/overview |
+| E20 | Task numbers jump from Task 4 to Task 6 (no Task 5), then Task 7 | Course text numbering error, the "Pop quiz" is Task 6 | (course text) |
+| E21 | "A file named Dockerfile tells Cloud Run which Go version to use" | The lab's Dockerfile has no Go version, it copies a binary built in Cloud Shell onto a distroless base (`go build -o server`). Cloud Run needs x86_64 images only | https://docs.cloud.google.com/run/docs/container-contract |
+| E22 | Build with `go build -o server` then `COPY server .` | Works, but the official ways are a multi-stage build (`CGO_ENABLED=0`, static distroless image) or `gcloud run deploy --source .` | https://raw.githubusercontent.com/GoogleContainerTools/distroless/main/README.md, https://docs.cloud.google.com/run/docs/quickstarts/build-and-deploy/deploy-go-service |
+| E23 | Firestore step: "For Security rules, choose Open" | "Select Restrictive if you don't plan to use the Firebase mobile and web SDKs." Server client libraries "bypass all Firestore Security Rules" and use IAM | https://docs.cloud.google.com/firestore/native/docs/manage-databases, https://docs.cloud.google.com/firestore/native/docs/security/get-started |
+| E24 | Console says "Select Standard Edition" | Correct, Firestore has Standard and Enterprise editions | https://docs.cloud.google.com/firestore/native/docs/editions-overview |
+| E25 | `r.HandleFunc("/v1/customer/{id}", customerHandler)` with `gorilla/mux` | Go 1.22 added method and wildcard patterns and `Request.PathValue` to the standard library. The extra dependency is no longer needed | https://go.dev/doc/go1.22 |
+| E26 | `gcloud beta firestore import gs://...` | GA command `gcloud firestore import gs://mybucket/my/path` | https://docs.cloud.google.com/sdk/gcloud/reference/firestore/import |
+| E27 | Handler writes `fmt.Fprintf(w, fmt.Sprintf(...))`, JSON like `{status: 'running'}` and `{"status": "fail", "data": '%s'}` | `go vet` reports non-constant format strings since Go 1.24. The strings are not valid JSON (unquoted key, single quotes). Use `json.NewEncoder(w).Encode(...)` or `w.Write` | https://go.dev/doc/go1.24 |
+| E28 | Text says an unknown customer returns 404 and "an error message", the test step says 12345 should return "Query is nil" | From reading the code: `getCustomer` returns `&c` even when nothing matched, so `customer == nil` is never true and id 12345 reaches `getAmounts`, ends in a 500. The 404 branch is dead. Not run by this research | (course text, task 4 and 7) |
+| E29 | The API runs without `--service-account` and reads Firestore | It runs as the Compute Engine default service account, which may hold the Editor role. Use a dedicated account with `roles/datastore.user` | https://docs.cloud.google.com/run/docs/securing/service-identity, https://docs.cloud.google.com/firestore/native/docs/security/iam |
+
+## Lab GSP762, Create PDFs with Go and Cloud Run
+
+| # | Course says | Current fact | URL |
+|---|---|---|---|
+| E30 | Overview: "convert files stored in Google Drive into PDFs stored in segregated Google Drive folders" | The lab uses Cloud Storage buckets (`-upload`, `-processed`), no Google Drive | (course text) |
+| E31 | Task 3: "Building the invoice module requires the integration of two components", then no list. Task 2 refers to `notification.go` and `gcs.go` that are never shown. The source comes from `git clone https://github.com/Deleplace/pet-theory.git` | A personal GitHub repository, not a Google bucket like labs 01 to 03. Tell learners that the other two files are in that clone | (course text, tasks 1 to 3) |
+| E32 | `FROM amd64/debian` | The image tag is not pinned, so builds change over time. Cloud Run runs only x86_64, so `amd64` is the right architecture | https://docs.cloud.google.com/run/docs/container-contract |
+| E33 | Task 4 intro: "you update the code to notify the application when a file has been uploaded" | Nothing is changed in the code: the step creates a Cloud Storage notification (and the topic) with `gcloud storage buckets notifications create` | https://docs.cloud.google.com/sdk/gcloud/reference/storage/buckets/notifications/create |
+| E34 | Task 4 step 1 "verify that two buckets have been created" and Task 3 deploys with `PDF_BUCKET=$GOOGLE_CLOUD_PROJECT-processed` | No step creates the buckets (the lab pre-provisions them, as lab 01 creates them by hand). Say so | (course text) |
+| E35 | `--max-instances=3` and default concurrency while each request runs LibreOffice with `--memory=2Gi`; subscription again without `--ack-deadline` | Default concurrency is 80 per vCPU and "if your code cannot process parallel requests, set concurrency to 1". Same 10 second deadline problem as E5. In the Go code the upload error message says "Error downloading Cloud Storage file", copied from the download step | https://docs.cloud.google.com/run/docs/about-concurrency, https://docs.cloud.google.com/run/docs/triggering/pubsub-triggers |
+
+## Lab GSP328, Develop Serverless Applications on Cloud Run: Challenge Lab
+
+| # | Course says | Current fact | URL |
+|---|---|---|---|
+| E36 | `curl -X get -H "Authorization: Bearer $(gcloud auth print-identity-token)" $BILLING_URL` (also for `$PROD_BILLING_URL`) | "The method token is case-sensitive" and standard methods are uppercase, so `-X get` sends a method named `get`. Use `-X GET` or no `-X` | https://www.rfc-editor.org/rfc/rfc9110.html |
+| E37 | "Lab Last Tested November 28, 2023" next to "Manual Last Updated on November 20, 2026" | The challenge was last tested three years before the manual date. Expect other drift, check each hint before teaching it | (course text) |
+| E38 | Task 7 table: "Authentication: unauthenticated", bullets: "Enable Authentication", "Enable Service Account" | The table and the bullet disagree. The frontend must be reachable by browsers (unauthenticated) and call the private billing service with its service account. Teach that reading | https://docs.cloud.google.com/run/docs/authenticating/service-to-service |
+| E39 | Tasks 4 and 6 are titled "Create a ... service account" and show a table with "Service Account" blank | The notes say the accounts are "pre-provisioned": the learner updates the display name with `gcloud iam service-accounts update` and grants `roles/run.invoker` | https://docs.cloud.google.com/sdk/gcloud/reference/iam/service-accounts/update |
+| E40 | Repository column says `gcr.io` for tasks 3, 5 and 7 and is empty for tasks 1 and 2 | See E1. Use an Artifact Registry repository path in `pkg.dev` for the pistas, and say `gcr.io` still works | https://docs.cloud.google.com/artifact-registry/docs/transition/gcr-repositories |
+| E41 | Task 6: "Service Name: frontend-prod-service" but the production frontend is deployed in Task 7 | The account is bound before the service exists, the order of the tasks is the lab's, keep it for the checks | (course text) |
+
+## Renamed or deprecated names
+
+Cloud Run for Anthos to Knative serving (GKE Enterprise). Anthos to GKE Enterprise. Anthos Service Mesh and Traffic Director to Cloud Service Mesh. Cloud Functions to Cloud Run functions. Container Registry to Artifact Registry (`gcr.io` paths stay, served by Artifact Registry). `gcloud beta services identity create` to `gcloud workload-identity service-agents generate`. `gcloud beta firestore import` to `gcloud firestore import`. Open Firestore rules to Restrictive for server-only databases. `--allow-unauthenticated` to `--no-invoker-iam-check` as the recommended public switch. `gorilla/mux` route to Go 1.22 `ServeMux` patterns.
