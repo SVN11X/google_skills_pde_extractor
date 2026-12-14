@@ -27,3 +27,7 @@ __pycache__/
 venv/
 node_modules/
 target/
+certifications/**
+!certifications/**/
+!certifications/README.md
+!certifications/**/ERRATA.md
