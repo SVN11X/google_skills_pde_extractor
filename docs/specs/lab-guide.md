@@ -46,6 +46,7 @@ Observed on a public lab page (`#markdown-lab-instructions` inside `#lab-instruc
 | `ql-true-false-probe` | same, true or false (handle when present) |
 | `ql-infobox`, `ql-warningbox`, `ql-callout` | notes with tone info, warning and callout |
 | `img alt src` | screenshot hosted on cdn.qwiklabs.com |
+| `table` whose first `tr` has `th` cells | a settings table. The `th` cells become the header, each `td` row becomes a body row |
 
 ## index.json
 
@@ -101,6 +102,7 @@ Observed on a public lab page (`#markdown-lab-instructions` inside `#lab-instruc
         {"type": "code", "role": "output", "language": "plaintext", "text": "Updated property [compute/region]."},
         {"type": "note", "tone": "warning", "text": "Use an Incognito window."},
         {"type": "image", "alt": "Navigation menu", "src": "https://cdn.qwiklabs.com/..."},
+        {"type": "table", "header": ["Setting", "Value"], "rows": [["Region", "{{project_0.default_region}}"], ["Bucket", "demo-bucket"]]},
         {"type": "checkpoint", "step": 1, "title": "Create a bucket with the Cloud Storage JSON/REST API"},
         {"type": "quiz", "stem": "A computing device that makes a request...", "options": ["Client", "Server"], "answer_index": 0},
         {"type": "heading", "level": 3, "text": "View your bucket"},

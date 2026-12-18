@@ -262,6 +262,29 @@ class GuideBuilder:
             text = text.strip()
         return self.normalize(text)
 
+    def table_block(self, node: Tag) -> dict | None:
+        """Read a table into a th header row and td rows, or None when it has no cells."""
+        header: list[str] = []
+        rows: list[list[str]] = []
+        first = True
+        for row in node.find_all('tr'):
+            if row.find_parent('table') is not node:
+                continue
+            cells = row.find_all(['th', 'td'], recursive=False)
+            if not cells:
+                continue
+            texts = [self.clean(''.join(self.inline(part) for part in cell.children)) for cell in cells]
+            if not any(texts):
+                continue
+            if first and any(cell.name == 'th' for cell in cells):
+                header = [text for cell, text in zip(cells, texts) if cell.name == 'th']
+            else:
+                rows.append(texts)
+            first = False
+        if not header and not rows:
+            return None
+        return {'type': 'table', 'header': header, 'rows': rows}
+
     def quiz(self, node: Tag) -> dict:
         if node.name == 'ql-true-false-probe':
             options = ['True', 'False']
@@ -326,6 +349,11 @@ class GuideBuilder:
             elif name == 'img':
                 flush()
                 blocks.append({'type': 'image', 'alt': child.get('alt') or '', 'src': child.get('src') or ''})
+            elif name == 'table':
+                flush()
+                block = self.table_block(child)
+                if block:
+                    blocks.append(block)
             elif name == 'button' and child.find('img'):
                 flush()
                 self.walk(child, blocks)
@@ -440,6 +468,8 @@ def parse_chips(chips: list[str]) -> dict:
             facts['level'] = text
         elif text.startswith('ID:'):
             facts['code'] = text[3:].strip() or None
+        elif text.lower().startswith('updated'):
+            continue
         elif re.search(r'\b(hour|minute)s?\b', text, re.IGNORECASE):
             hours = re.search(r'(\d+)\s*hours?', text, re.IGNORECASE)
             minutes = re.search(r'(\d+)\s*minutes?', text, re.IGNORECASE)
