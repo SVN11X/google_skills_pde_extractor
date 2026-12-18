@@ -49,6 +49,9 @@ Observed on a public lab page (`#markdown-lab-instructions` inside `#lab-instruc
 | `img alt src` | screenshot hosted on cdn.qwiklabs.com |
 | `table` whose first `tr` has `th` cells | a settings table. The `th` cells become the header, each `td` row becomes a body row |
 | `table` without `th` whose first row is all bold | the first row becomes the header, with the `**` removed |
+| `ql-code-block` inside a `td` | inline code in that cell, with lab variables normalized |
+| `table` inside a single-cell row of another `table` | its header row and rows are flattened into the outer table's rows; nothing in it counts as skipped |
+| `ql-hint` | collapsed hint that is ignored |
 
 ## index.json
 
@@ -145,4 +148,4 @@ Written and read only by the app.
 }
 ```
 
-The app never stores a secret variable. `checkpoints` values are `passed` or `failed`, as the owner reports them after pressing the real button.
+The app never stores a secret variable. Each `done_steps` entry is `<section index>:<block index>`, both 0-based. Quiz answers are not stored. `checkpoints` values are `passed` or `failed`, as the owner reports them after pressing the real button.

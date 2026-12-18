@@ -228,6 +228,51 @@ class GuideBuildTests(unittest.TestCase):
         guide, skipped = lg.build_guide(html, {'title': 'x'}, 'focus_1')
         self.assertEqual(guide['sections'][0]['blocks'][0],
                          {'type': 'note', 'tone': 'info', 'text': 'Remember the region.'})
+    def test_code_block_in_table_cell_becomes_inline_code(self):
+        html = ('<div id="markdown-lab-instructions"><h2>Task 1. X</h2>'
+                '<table><tr><th>Bucket</th></tr>'
+                '<tr><td><ql-code-block language="ebnf" templated="">gcs-bucket-'
+                '{{{project_0.project_id | Project ID}}}_eds</ql-code-block></td></tr>'
+                '</table></div>')
+        guide, skipped = lg.build_guide(html, {'title': 'x'}, 'focus_1')
+        self.assertEqual(guide['sections'][0]['blocks'][0], {
+            'type': 'table', 'header': ['Bucket'],
+            'rows': [['`gcs-bucket-{{project_0.project_id}}_eds`']],
+        })
+        self.assertIn({'key': 'project_0.project_id', 'label': 'Project ID', 'secret': False}, guide['variables'])
+        self.assertNotIn('ql-code-block', skipped)
+
+    def test_code_block_in_table_cell_accepts_unquoted_label(self):
+        html = ('<div id="markdown-lab-instructions"><h2>Task 1. X</h2>'
+                '<table><tr><th>Region</th></tr>'
+                '<tr><td><ql-code-block language="ebnf" templated="">'
+                '{{{project_0.default_region | Region}}}</ql-code-block></td></tr>'
+                '</table></div>')
+        guide, _ = lg.build_guide(html, {'title': 'x'}, 'focus_1')
+        self.assertEqual(guide['sections'][0]['blocks'][0]['rows'], [['`{{project_0.default_region}}`']])
+        self.assertIn({'key': 'project_0.default_region', 'label': 'Region', 'secret': False}, guide['variables'])
+
+    def test_nested_table_rows_are_flattened(self):
+        html = ('<div id="markdown-lab-instructions"><h2>Task 1. X</h2>'
+                '<table><tbody>'
+                '<tr><td colspan="2"><table><tbody>'
+                '<tr><th>Connection</th><th>Type</th></tr>'
+                '<tr><td>Click <b>Connect</b></td><td>Peer</td></tr>'
+                '</tbody></table></td></tr>'
+                '<tr><td>Outer</td><td>Row</td></tr>'
+                '</tbody></table></div>')
+        guide, skipped = lg.build_guide(html, {'title': 'x'}, 'focus_1')
+        self.assertEqual(guide['sections'][0]['blocks'][0], {
+            'type': 'table', 'header': [],
+            'rows': [['Connection', 'Type'], ['Click **Connect**', 'Peer'], ['Outer', 'Row']],
+        })
+        self.assertEqual(dict(skipped), {})
+
+    def test_ql_hint_is_ignored_not_skipped(self):
+        html = ('<div id="markdown-lab-instructions"><h2>Task 1. X</h2>'
+                '<p>Try the command.</p><ql-hint state="hidden"></ql-hint></div>')
+        guide, skipped = lg.build_guide(html, {'title': 'x'}, 'focus_1')
+        self.assertEqual(guide['sections'][0]['blocks'], [{'type': 'paragraph', 'text': 'Try the command.'}])
         self.assertEqual(dict(skipped), {})
 
     def test_unknown_elements_are_skipped_and_counted(self):

@@ -36,7 +36,7 @@ LEVELS = ('Introductory', 'Fundamental', 'Intermediate', 'Advanced')
 NOTE_TONES = {'ql-infobox': 'info', 'ql-warningbox': 'warning', 'ql-callout': 'callout', 'aside': 'info'}
 TRANSPARENT_BLOCKS = {'div', 'section', 'blockquote', 'article', 'main'}
 TRANSPARENT_INLINE = {'span', 'u', 'sup', 'sub', 'kbd', 'small', 'mark', 'font', 'abbr', 'em', 'i', 's', 'del'}
-IGNORED_TAGS = {'script', 'style', 'hr', 'ql-spinner'}
+IGNORED_TAGS = {'script', 'style', 'hr', 'ql-spinner', 'ql-hint'}
 TEXT_BLOCKS = {'paragraph', 'step', 'bullet'}
 
 
@@ -239,6 +239,9 @@ class GuideBuilder:
             return f'{lead}**{inner.strip()}**{trail}'
         if name == 'code':
             return f'`{node.get_text()}`' if node.get_text().strip() else ''
+        if name == 'ql-code-block':
+            text = self.code_text(node)
+            return f'`{text}`' if text else ''
         if name == 'a':
             href = node.get('href')
             return f'[{inner.strip()}]({href})' if href and inner.strip() else inner
@@ -285,6 +288,16 @@ class GuideBuilder:
             cells = row.find_all(['th', 'td'], recursive=False)
             if not cells:
                 continue
+            if len(cells) == 1:
+                nested = cells[0].find('table', recursive=False)
+                if nested is not None:
+                    block = self.table_block(nested)
+                    if block:
+                        if block['header']:
+                            rows.append(block['header'])
+                        rows.extend(block['rows'])
+                    first = False
+                    continue
             texts = [self.cell_text(cell) for cell in cells]
             if not any(texts):
                 continue
