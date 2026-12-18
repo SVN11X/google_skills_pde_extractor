@@ -80,6 +80,10 @@ class LabDiscoveryTests(unittest.TestCase):
 
 
 class GuideBuildTests(unittest.TestCase):
+    def test_updated_chip_does_not_override_duration(self):
+        facts = lg.parse_chips(['5 Credits', '45 minutes', 'Intermediate', 'Updated 12 hours ago', 'ID: GSP000'])
+        self.assertEqual(facts['duration_minutes'], 45)
+
     def test_header_facts(self):
         guide, _ = build()
         self.assertEqual(guide['duration_minutes'], 90)

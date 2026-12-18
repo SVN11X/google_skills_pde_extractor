@@ -468,6 +468,8 @@ def parse_chips(chips: list[str]) -> dict:
             facts['level'] = text
         elif text.startswith('ID:'):
             facts['code'] = text[3:].strip() or None
+        elif text.lower().startswith('updated'):
+            continue
         elif re.search(r'\b(hour|minute)s?\b', text, re.IGNORECASE):
             hours = re.search(r'(\d+)\s*hours?', text, re.IGNORECASE)
             minutes = re.search(r'(\d+)\s*minutes?', text, re.IGNORECASE)
