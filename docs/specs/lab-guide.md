@@ -45,8 +45,10 @@ Observed on a public lab page (`#markdown-lab-instructions` inside `#lab-instruc
 | `ql-multiple-choice-probe stem=".." optiontitles='[..]' answerindex="N"` | an ungraded practice question |
 | `ql-true-false-probe` | same, true or false (handle when present) |
 | `ql-infobox`, `ql-warningbox`, `ql-callout` | notes with tone info, warning and callout |
+| `aside` | a note with tone info |
 | `img alt src` | screenshot hosted on cdn.qwiklabs.com |
 | `table` whose first `tr` has `th` cells | a settings table. The `th` cells become the header, each `td` row becomes a body row |
+| `table` without `th` whose first row is all bold | the first row becomes the header, with the `**` removed |
 
 ## index.json
 

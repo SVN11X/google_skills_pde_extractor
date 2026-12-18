@@ -193,6 +193,43 @@ class GuideBuildTests(unittest.TestCase):
                          {'type': 'table', 'header': [], 'rows': [['Only cell']]})
         self.assertNotIn('table', skipped)
 
+    def test_table_cells_with_block_content(self):
+        html = ('<div id="markdown-lab-instructions"><h2>Task 1. X</h2>'
+                '<table><tr>'
+                '<td><p>Field text</p></td>'
+                '<td><p><ql-variable key="project_0.x" placeholder="X"></ql-variable></p></td>'
+                '</tr><tr>'
+                '<td><button><img alt="Icon name"></button></td>'
+                '<td><p>Plain</p></td>'
+                '</tr></table></div>')
+        guide, skipped = lg.build_guide(html, {'title': 'x'}, 'focus_1')
+        self.assertEqual(guide['sections'][0]['blocks'][0], {
+            'type': 'table',
+            'header': [],
+            'rows': [['Field text', '{{project_0.x}}'], ['Icon name', 'Plain']],
+        })
+        self.assertEqual(dict(skipped), {})
+
+    def test_table_with_bold_first_row_uses_it_as_header(self):
+        html = ('<div id="markdown-lab-instructions"><h2>Task 1. X</h2>'
+                '<table><tr><td><strong>FIELD</strong></td><td><strong>VALUE</strong></td></tr>'
+                '<tr><td>Region</td><td>us-east1</td></tr></table></div>')
+        guide, skipped = lg.build_guide(html, {'title': 'x'}, 'focus_1')
+        self.assertEqual(guide['sections'][0]['blocks'][0], {
+            'type': 'table',
+            'header': ['FIELD', 'VALUE'],
+            'rows': [['Region', 'us-east1']],
+        })
+        self.assertEqual(dict(skipped), {})
+
+    def test_aside_is_an_info_note(self):
+        html = ('<div id="markdown-lab-instructions"><h2>Overview</h2>'
+                '<aside>Remember the region.</aside></div>')
+        guide, skipped = lg.build_guide(html, {'title': 'x'}, 'focus_1')
+        self.assertEqual(guide['sections'][0]['blocks'][0],
+                         {'type': 'note', 'tone': 'info', 'text': 'Remember the region.'})
+        self.assertEqual(dict(skipped), {})
+
     def test_unknown_elements_are_skipped_and_counted(self):
         guide, skipped = build()
         self.assertEqual(dict(skipped), {'ql-unknown-widget': 1})
