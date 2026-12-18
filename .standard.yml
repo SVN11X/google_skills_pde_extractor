@@ -27,6 +27,7 @@ extra_folders:
   config: Default pipeline inputs, including the learning-path list (paths.txt) and Path 16 seed catalog (seed_catalog.json).
   output_example: Sanitized sample export artifacts showing the layout of one certification folder for human and AI readers.
   certifications: Local exports, one subfolder per certification (pde_path_16, pcd_path_82). Only README.md and the per-module ERRATA.md files are tracked.
+  lab_guide: Rust desktop app (egui) that guides the owner through Google Skills labs done by hand. See docs/decisions/0002-rust-lab-guide-app.md.
 skills:
 - repo-improve
 - code-review

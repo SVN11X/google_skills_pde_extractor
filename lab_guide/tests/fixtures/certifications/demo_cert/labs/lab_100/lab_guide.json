@@ -1,0 +1,47 @@
+{
+  "format_version": 1,
+  "key": "lab_100",
+  "title": "Demo lab about buckets",
+  "code": "DEMO100",
+  "source_url": "https://example.com/labs/100",
+  "captured_at": "2026-01-01T00:00:00+00:00",
+  "duration_minutes": 45,
+  "level": "Introductory",
+  "variables": [
+    {"key": "project_0.project_id", "label": "PROJECT_ID", "secret": false},
+    {"key": "project_0.default_region", "label": "REGION", "secret": false},
+    {"key": "user_0.password", "label": "Password", "secret": true}
+  ],
+  "checkpoints": [
+    {"step": 1, "title": "Create a demo bucket", "section_index": 1}
+  ],
+  "sections": [
+    {
+      "kind": "intro",
+      "title": "Overview",
+      "blocks": [
+        {"type": "paragraph", "text": "This invented lab shows **bold**, `code` and a [link](https://example.com/docs)."},
+        {"type": "bullet", "text": "First invented item."}
+      ]
+    },
+    {
+      "kind": "task",
+      "title": "Task 1. Make a bucket",
+      "task_number": 1,
+      "blocks": [
+        {"type": "heading", "level": 3, "text": "Prepare"},
+        {"type": "step", "number": 1, "text": "Sign in with the password {{user_0.password}}."},
+        {"type": "step", "number": 2, "text": "Run this command in project {{project_0.project_id}}:"},
+        {"type": "code", "role": "command", "language": "bash", "text": "demo-tool make --project {{project_0.project_id}} --region {{project_0.default_region}}"},
+        {"type": "code", "role": "output", "language": "plaintext", "text": "Created demo bucket."},
+        {"type": "table", "header": ["Property", "Value"], "rows": [["Name", "demo-bucket"], ["Region", "{{project_0.default_region}}"], ["Login", "{{user_0.password}}"]]},
+        {"type": "table", "header": [], "rows": [["Only", "**rows**"]]},
+        {"type": "note", "tone": "warning", "text": "Invented warning text."},
+        {"type": "image", "alt": "Invented screenshot", "src": "https://example.com/img.png"},
+        {"type": "checkpoint", "step": 1, "title": "Create a demo bucket"},
+        {"type": "quiz", "stem": "Which one is a number?", "options": ["Seven", "Blue"], "answer_index": 0},
+        {"type": "hologram", "text": "A block type the app does not know."}
+      ]
+    }
+  ]
+}
