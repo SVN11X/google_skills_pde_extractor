@@ -80,6 +80,10 @@ class LabDiscoveryTests(unittest.TestCase):
 
 
 class GuideBuildTests(unittest.TestCase):
+    def test_updated_chip_does_not_override_duration(self):
+        facts = lg.parse_chips(['5 Credits', '45 minutes', 'Intermediate', 'Updated 12 hours ago', 'ID: GSP000'])
+        self.assertEqual(facts['duration_minutes'], 45)
+
     def test_header_facts(self):
         guide, _ = build()
         self.assertEqual(guide['duration_minutes'], 90)
@@ -172,9 +176,26 @@ class GuideBuildTests(unittest.TestCase):
         self.assertEqual([b['text'] for b in blocks if b['type'] == 'bullet'], ['First nested bullet', 'Second nested bullet'])
         self.assertEqual([b['text'] for b in blocks if b['type'] == 'heading'], ['Check the result'])
 
+    def test_table_block(self):
+        guide, _ = build()
+        tables = [b for b in blocks_of(guide, title='Task 2. Write a file') if b['type'] == 'table']
+        self.assertEqual(tables, [{
+            'type': 'table',
+            'header': ['Setting', 'Value'],
+            'rows': [['Region', '{{project_0.default_region}}'], ['Bucket', 'demo-bucket']],
+        }])
+
+    def test_table_without_th_has_empty_header(self):
+        html = ('<div id="markdown-lab-instructions"><h2>Task 1. X</h2>'
+                '<table><tr><td>Only cell</td></tr></table></div>')
+        guide, skipped = lg.build_guide(html, {'title': 'x'}, 'focus_1')
+        self.assertEqual(guide['sections'][0]['blocks'][0],
+                         {'type': 'table', 'header': [], 'rows': [['Only cell']]})
+        self.assertNotIn('table', skipped)
+
     def test_unknown_elements_are_skipped_and_counted(self):
         guide, skipped = build()
-        self.assertEqual(dict(skipped), {'table': 1})
+        self.assertEqual(dict(skipped), {'ql-unknown-widget': 1})
         self.assertNotIn('Unsupported table', json.dumps(guide))
 
     def test_guide_text_has_only_the_markdown_subset(self):
