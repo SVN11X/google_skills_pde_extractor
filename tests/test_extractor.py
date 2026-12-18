@@ -201,6 +201,69 @@ class ExtractorTests(unittest.TestCase):
                 cmd = yt_dlp_runner.yt_dlp_command(['--skip-download'])
             self.assertIn('deno:' + str(tool), cmd)
 
+    def test_detect_access_denial_and_auth_redirect(self):
+        denied_html = '<html><title>Dashboard | Google Skills for Partners</title><body>Sorry, access denied to this resource.</body></html>'
+        self.assertIsNotNone(extractor.detect_access_denial(
+            'https://partner.skills.google/paths/82/course_templates/663',
+            'https://partner.skills.google/',
+            denied_html,
+        ))
+        self.assertIsNotNone(extractor.detect_access_denial(
+            'https://partner.skills.google/paths/82/course_templates/663',
+            'https://partner.skills.google/dashboard',
+            '<html><body>Dashboard</body></html>',
+        ))
+        self.assertIsNone(extractor.detect_access_denial(
+            'https://www.skills.google/course_templates/663',
+            'https://www.skills.google/course_templates/663',
+            '<html><main><h1>Deploy Kubernetes Applications on Google Cloud</h1></main></html>',
+        ))
+        signin_html = '<html><title>Sign in | Google Skills</title><body>You need to sign in or sign up before continuing.</body></html>'
+        self.assertIsNotNone(extractor.detect_auth_redirect(
+            'https://www.skills.google/course_templates/663/labs/592456',
+            'https://www.skills.google/users/sign_in',
+            'Sign in | Google Skills',
+            signin_html,
+        ))
+        self.assertIsNone(extractor.detect_auth_redirect(
+            'https://www.skills.google/course_templates/663/labs/592456',
+            'https://www.skills.google/course_templates/663/labs/592456',
+            'Lab title',
+            '<html><main><h1>Lab title</h1><p>Instructions</p></main></html>',
+        ))
+
+    def test_public_skills_fallback_url_maps_partner_courses_only(self):
+        self.assertEqual(
+            extractor.public_skills_fallback_url('https://partner.skills.google/paths/82/course_templates/663'),
+            'https://www.skills.google/course_templates/663',
+        )
+        self.assertEqual(
+            extractor.public_skills_fallback_url('https://partner.skills.google/paths/82/course_templates/663/labs/592456'),
+            'https://www.skills.google/course_templates/663/labs/592456',
+        )
+        self.assertEqual(
+            extractor.public_skills_fallback_url('https://partner.skills.google/course_templates/741'),
+            'https://www.skills.google/course_templates/741',
+        )
+        self.assertIsNone(extractor.public_skills_fallback_url('https://partner.skills.google/paths/82'))
+        self.assertIsNone(extractor.public_skills_fallback_url('https://www.skills.google/course_templates/663'))
+
+    def test_write_page_records_fetched_url_when_different(self):
+        with tempfile.TemporaryDirectory() as td:
+            out = Path(td)
+            page = {
+                'url': 'https://partner.skills.google/paths/82/course_templates/663',
+                'fetched_url': 'https://www.skills.google/course_templates/663',
+                'title': 'Deploy Kubernetes Applications on Google Cloud',
+                'markdown': 'Lab list',
+            }
+            folder = extractor.write_page(out, page)
+            md = (folder / 'content.md').read_text(encoding='utf-8')
+            self.assertIn('Origen: https://partner.skills.google/paths/82/course_templates/663', md)
+            self.assertIn('Fuente recuperada: https://www.skills.google/course_templates/663', md)
+            meta = json.loads((folder / 'metadata.json').read_text(encoding='utf-8'))
+            self.assertEqual(meta['fetched_url'], 'https://www.skills.google/course_templates/663')
+
 
 if __name__ == '__main__':
     unittest.main()
