@@ -88,7 +88,9 @@ pub fn run(root: &Path) -> Result<(), String> {
     let options = eframe::NativeOptions {
         viewport: egui::ViewportBuilder::default()
             .with_title(title.clone())
-            .with_inner_size([1200.0, 760.0]),
+            .with_inner_size([1200.0, 760.0])
+            .with_min_inner_size([800.0, 500.0])
+            .with_maximized(true),
         ..Default::default()
     };
     eframe::run_native(&title, options, Box::new(|_| Ok(Box::new(app)))).map_err(|e| e.to_string())
