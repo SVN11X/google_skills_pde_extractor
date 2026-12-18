@@ -53,6 +53,7 @@ If the task contradicts the goals or a decision, treat it as red and say so.
 - `config/`: extra folder declared in .standard.yml. Default pipeline inputs, including the learning-path list (paths.txt) and Path 16 seed catalog (seed_catalog.json).
 - `output_example/`: extra folder declared in .standard.yml. Sanitized sample export artifacts showing the layout of one certification folder for human and AI readers.
 - `certifications/`: extra folder declared in .standard.yml. Local exports, one subfolder per certification (pde_path_16, pcd_path_82). Only README.md and the per-module ERRATA.md files are tracked.
+- `lab_guide/`: extra folder declared in .standard.yml. Rust desktop app (egui) that guides the owner through Google Skills labs done by hand. See docs/decisions/0002-rust-lab-guide-app.md.
 - Files created by the official tool of a language or framework are allowed where the tool puts them. Declare any other top-level folder in .standard.yml under extra_folders, with a reason.
 
 ## Fixed rules
