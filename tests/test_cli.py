@@ -70,6 +70,32 @@ class CliTests(unittest.TestCase):
         self.assertEqual(rc, 1)
         self.assertEqual(seen, ['bootstrap_deno.py', 'extractor.py', 'recover_path_resources.py'])
 
+    def test_labs_capture_passes_options_to_the_stage(self):
+        seen = []
+
+        def fake_runner(script, args):
+            seen.append((script, args))
+            return 3
+
+        args = cli.build_parser().parse_args(['labs', 'capture', '--out', 'custom_out', '--force', '--headless'])
+        self.assertEqual(cli.dispatch(args, runner=fake_runner), 3)
+        script, flags = seen[0]
+        self.assertEqual(script, 'lab_guides.py')
+        self.assertEqual(flags[:3], ['capture', '--out', 'custom_out'])
+        self.assertIn('--force', flags)
+        self.assertIn('--headless', flags)
+
+    def test_labs_build_needs_no_browser_options(self):
+        seen = []
+        args = cli.build_parser().parse_args(['labs', 'build', '--out', 'custom_out'])
+        cli.dispatch(args, runner=lambda script, flags: seen.append(flags) or 0)
+        self.assertEqual(seen, [['build', '--out', 'custom_out']])
+
+    def test_labs_rejects_unknown_action(self):
+        with self.assertRaises(SystemExit) as ctx:
+            cli.main(['labs', 'start'])
+        self.assertEqual(ctx.exception.code, 2)
+
     def test_run_stage_missing_script_returns_one(self):
         rc = cli.run_stage('nonexistent_module.py')
         self.assertEqual(rc, 1)

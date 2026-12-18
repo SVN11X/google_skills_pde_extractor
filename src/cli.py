@@ -4,7 +4,7 @@ Exit codes:
   0  Requested stage or full pipeline completed successfully.
   1  A pipeline stage returned a non-zero exit code or failed at runtime.
   2  Invalid CLI arguments or missing configuration.
-  3  Finished, but coverage is partial (for example videos without an HQ transcript). Stage reports name what is missing.
+  3  Finished, but coverage is partial (for example videos without an HQ transcript, or labs not captured). Stage reports name what is missing.
 """
 from __future__ import annotations
 
@@ -170,6 +170,12 @@ def build_parser() -> argparse.ArgumentParser:
     p_all.add_argument('--fetch-missing-audio', action='store_true', help='Allow bounded audio-only downloads for missing HQ')
     p_all.add_argument('--include-source-media', action='store_true')
 
+    p_labs = sub.add_parser('labs', help='Stage 6: capture lab instructions without starting labs, and build lab guides')
+    p_labs.add_argument('action', choices=['capture', 'build'], help='capture saves instructions, build writes lab_guide.json and index.json')
+    _add_common_io(p_labs)
+    _add_browser_args(p_labs)
+    p_labs.add_argument('--force', action='store_true', help='Capture again labs that already have instructions.html')
+
     p_list = sub.add_parser('list-certs', help='List certifications in config/certifications.json')
     p_list.add_argument('--registry', type=Path, default=DEFAULT_REGISTRY, help=argparse.SUPPRESS)
 
@@ -316,6 +322,12 @@ def dispatch(args: argparse.Namespace, runner: Callable[[str, list[str]], int] =
     if cmd == 'crawl':
         script, flags = _crawl_args(args)
         return runner(script, flags)
+    if cmd == 'labs':
+        flags = [args.action, '--out', str(args.out)]
+        if args.action == 'capture':
+            flags += ['--profile-dir', args.profile_dir, '--delay', str(args.delay)]
+            flags += (['--headless'] if args.headless else []) + (['--force'] if args.force else [])
+        return runner('lab_guides.py', flags)
     if cmd == 'recover':
         return runner('recover_path_resources.py', _recover_args(args))
     if cmd == 'deep-rise':

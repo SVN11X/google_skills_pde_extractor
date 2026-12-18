@@ -1,0 +1,85 @@
+<div class="markdown-lab-instructions js-markdown-instructions" id="markdown-lab-instructions">
+
+<h2 id="step1">ABC123</h2>
+<button class="js-img-container" aria-haspopup="true"><img alt="Sample lab badge" src="https://cdn.qwiklabs.com/badge-sample"></button>
+
+<h2 id="step2">Overview</h2>
+<p>This invented lab shows a <strong>tiny</strong> workflow with <code>widgets</code>. See the <a href="https://example.com/docs">sample docs</a>.</p>
+<ql-infobox>
+<strong>Note: </strong>Plain information for the reader.
+</ql-infobox>
+
+<h2 id="step3">Setup and requirements</h2>
+<p>Sign in with the temporary account.</p>
+<ol>
+<li>
+<p>Copy the username.</p>
+<ql-code-block nowrap="" templated="" language="cpp">
+ {{{user_0.username | "Username"}}}
+ </ql-code-block>
+<p>It also appears in the side panel.</p>
+</li>
+<li>
+<p>Copy the password.</p>
+<ql-code-block nowrap="" templated="" language="cpp">
+ {{{user_0.password | "Password"}}}
+ </ql-code-block>
+</li>
+</ol>
+<ql-warningbox>
+<strong>Note:</strong> Use a private window.
+</ql-warningbox>
+<p>Your project is <ql-variable key="project_0.project_id" placeholder="PROJECT_ID"></ql-variable>.</p>
+
+<h2 id="step4">Task 1. Configure the region</h2>
+<p>Pick a region for your widgets.</p>
+<ol>
+<li>Run the following command:</li>
+</ol>
+<ql-code-block language="bash">
+gcloud config set compute/region {{{project_0.default_region | "REGION"}}}
+</ql-code-block>
+<ql-code-block output="" language="plaintext">
+Updated property [compute/region].
+</ql-code-block>
+<h3 id="sub1">Check the result</h3>
+<ol>
+<li>Open the list:
+<ul>
+<li>First nested bullet</li>
+<li>Second nested bullet</li>
+</ul>
+<ol>
+<li>Inner step one</li>
+<li>Inner step two</li>
+</ol>
+</li>
+<li>Close the list.</li>
+</ol>
+<p><button class="js-img-container"><img alt="Region list" src="https://cdn.qwiklabs.com/region-sample"></button></p>
+<p>Click <strong>Check my progress</strong> to verify the task.</p>
+<ql-activity-tracking step="1">
+    Configure the region
+</ql-activity-tracking>
+
+<h2 id="step5">Task 2. Write a file</h2>
+<ql-code-block templated="" language="json">
+{
+    "name": "{{{project_0.project_id | PROJECT_ID}}}-bucket",
+	"tab": true
+}
+</ql-code-block>
+<ql-callout>Remember to save the file.</ql-callout>
+<table><tr><td>Unsupported table</td></tr></table>
+<ql-activity-tracking step="2">Write the file</ql-activity-tracking>
+
+<h2 id="step6">Test your understanding</h2>
+<p><ql-multiple-choice-probe answerindex="2" optiontitles="[
+&quot;Red&quot;,
+&quot;Green&quot;,
+&quot;Blue&quot;
+]" shuffle="" stem="Which color is the sky on a clear day?"> </ql-multiple-choice-probe></p>
+
+<h2 id="step7">Congratulations!</h2>
+<p>You finished the invented lab.</p>
+</div>
