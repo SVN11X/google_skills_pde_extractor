@@ -122,7 +122,52 @@ def is_public_article_url(url: str) -> bool:
     p = urlparse(url)
     if p.hostname not in ('cloud.google.com', 'docs.cloud.google.com'):
         return False
-    return p.path.startswith(('/docs/', '/blog/', '/learn/', '/architecture/', '/dataflow/', '/bigquery/', '/pubsub/'))
+    return p.path.startswith(('/docs/', '/blog/', '/learn/', '/architecture/', '/dataflow/', '/bigquery/', '/pubsub/')) or '/docs/' in p.path
+
+
+def course_template_id(url: str) -> str | None:
+    """Return the numeric course_templates id in a Google Skills URL, if any."""
+    match = re.search(r'/course_templates/(\d+)(?:/|$)', urlparse(str(url or '')).path)
+    return match.group(1) if match else None
+
+
+def public_skills_fallback_url(url: str) -> str | None:
+    """Map a partner.skills.google course or focus URL to its public www.skills.google equivalent."""
+    p = urlparse(str(url or ''))
+    if p.hostname != 'partner.skills.google':
+        return None
+    clean_path = re.sub(r'^/paths/\d+(?=/course_templates/|/focuses/)', '', p.path)
+    if not clean_path.startswith(('/course_templates/', '/focuses/')):
+        return None
+    query = p.query if clean_path.startswith('/focuses/') else ''
+    return urlunparse(('https', 'www.skills.google', clean_path, '', query, ''))
+
+
+def detect_access_denial(requested_url: str, final_url: str, html: str) -> str | None:
+    """Detect Google Skills soft redirects or access-denied banners that still return HTTP 200."""
+    lowered = (html or '').lower()
+    if 'access denied to this resource' in lowered:
+        return 'Acceso denegado por el sitio (Sorry, access denied to this resource)'
+    req_path = urlparse(str(requested_url or '')).path
+    final_parsed = urlparse(str(final_url or ''))
+    final_path = final_parsed.path.rstrip('/') or '/'
+    if any(part in req_path for part in COURSE_PATHS) and is_skills_host(final_parsed.hostname):
+        if final_path in ('/', '/dashboard'):
+            return f'Redirigido fuera del curso hacia {final_url}'
+    return None
+
+
+def detect_auth_redirect(requested_url: str, final_url: str, title: str, html: str) -> str | None:
+    """Detect when a Google Skills resource redirects to sign-in instead of serving content."""
+    final_path = urlparse(str(final_url or '')).path
+    if final_path.startswith('/users/sign_in'):
+        return f'Sitio solicita inicio de sesión ({final_url})'
+    if (title or '').strip().lower().startswith('sign in'):
+        return 'Sitio solicita inicio de sesión'
+    lowered = (html or '').lower()
+    if 'you need to sign in or sign up before continuing' in lowered:
+        return 'Sitio solicita inicio de sesión'
+    return None
 
 
 def links_and_embeds(soup: BeautifulSoup, url: str):
@@ -274,6 +319,8 @@ def plan_resume_queue(seed: dict, state: dict, pages: dict, follow_articles: boo
         enqueue(address)
     # Rebuild links from saved content once, not every time we skip a visited page.
     for saved_page in pages.values():
+        if is_public_article_url(saved_page.get('url','')):
+            continue
         for activity in saved_page.get('activities', []):
             enqueue(activity.get('url'))
     return queue, enqueue
@@ -327,7 +374,10 @@ def save_csv(path: Path, rows: list[dict], fields: list[str]):
 def write_page(out: Path, page: dict):
     folder=out/'pages'/page_key(page['url'])
     folder.mkdir(parents=True,exist_ok=True)
-    (folder/'content.md').write_text(f"# {page['title']}\n\nOrigen: {page['url']}\n\n"+page['markdown']+'\n',encoding='utf-8')
+    header=f"# {page['title']}\n\nOrigen: {page['url']}\n"
+    if page.get('fetched_url') and page['fetched_url'] != page['url']:
+        header+=f"Fuente recuperada: {page['fetched_url']}\n"
+    (folder/'content.md').write_text(header+'\n'+page['markdown']+'\n',encoding='utf-8')
     slim={k:v for k,v in page.items() if k!='markdown'}
     json_write(folder/'metadata.json',slim)
     return folder
@@ -608,7 +658,7 @@ def process_videos(pages:dict,out:Path,frames=False,whisper=False,model='small',
 def main_cli():
     global START, BASE
     ap=argparse.ArgumentParser(description='Extrae enlaces, cursos, texto, imágenes y videos públicos/accesibles de Google Skills PDE')
-    ap.add_argument('--out',default=None,help='Carpeta de salida (default: out_dir de config/certifications.json, o export_paths/path_ID si la ruta no está registrada)')
+    ap.add_argument('--out',default=None,help='Carpeta de salida (default: out_dir de config/certifications.json, o certifications/path_ID si la ruta no está registrada)')
     ap.add_argument('--path-url',default=START,help='URL de la ruta: https://www.skills.google/paths/NUMERO o https://partner.skills.google/paths/NUMERO')
     ap.add_argument('--seed-html',help='HTML de la ruta guardado desde Chrome; opcional')
     ap.add_argument('--seed-file',default=str(Path(__file__).resolve().parents[1]/'config'/'seed_catalog.json'))
@@ -724,6 +774,26 @@ def main_cli():
             if args.login_only:
                 context.close();return
         set_runtime_phase(out, 'recorriendo_paginas', f'Retomando el recorrido; {len(pages)} páginas recuperadas del disco')
+        fallback_courses={course_template_id(p.get('url','')) for p in pages.values()
+                          if p.get('fetched_url') and urlparse(p['fetched_url']).hostname=='www.skills.google'
+                          and course_template_id(p.get('url',''))}
+        public_login_prompted=False
+
+        def load_target(target_url: str):
+            resp=page.goto(target_url,wait_until='domcontentloaded',timeout=45000)
+            http_code=resp.status if resp else 0
+            if http_code and http_code<400:
+                page.wait_for_timeout(1000)
+                # Scroll for lazy assets. Do not auto-click start/quiz/launch buttons.
+                for offset in (0,900,2000,4500):
+                    page.locator('body').evaluate('(el,y) => window.scrollTo(0,y)',offset,timeout=12000)
+                    page.wait_for_timeout(250)
+                page.locator('body').evaluate('(el) => window.scrollTo(0,0)',timeout=12000)
+            final=page.url
+            page_title=page.title()
+            raw_html=page.locator('html').evaluate('(el) => el.outerHTML',timeout=12000)
+            return http_code, final, page_title, raw_html
+
         seen_now=set(); attempts=0; skipped_previous=0
         while targets and attempts<args.max_pages:
             u=targets.popleft();key=canonical(u)
@@ -739,23 +809,48 @@ def main_cli():
             LOG.info('Página %d/%d: %s',attempts,args.max_pages,u)
             record={'url':u,'checked_at':now(),'status':'error'}
             try:
-                response=page.goto(u,wait_until='domcontentloaded',timeout=45000)
-                status=response.status if response else 0
+                cid=course_template_id(u)
+                fallback=public_skills_fallback_url(u)
+                fetch_url=fallback if (cid and cid in fallback_courses and fallback) else u
+                status, final_url, page_title, html = load_target(fetch_url)
+                if fetch_url==u and fallback:
+                    partner_denial=detect_access_denial(u, final_url, html)
+                    if status==403 or partner_denial:
+                        LOG.info('Partner denegó acceso a %s; probando catálogo público %s', u, fallback)
+                        if cid:
+                            fallback_courses.add(cid)
+                        fetch_url=fallback
+                        status, final_url, page_title, html = load_target(fetch_url)
+                auth_issue=detect_auth_redirect(fetch_url, final_url, page_title, html)
+                if auth_issue and fetch_url!=u and args.login_if_needed and not args.headless and not public_login_prompted:
+                    public_login_prompted=True
+                    print('\nGoogle Skills (www.skills.google): inicia sesión en el navegador abierto para acceder a estos laboratorios.')
+                    print('Cuando hayas terminado de iniciar sesión, pulsa ENTER aquí para continuar.\n', flush=True)
+                    set_runtime_phase(out, 'esperando_login', 'Acción del usuario requerida: iniciar sesión en www.skills.google y pulsar ENTER')
+                    try: input()
+                    except EOFError: LOG.warning('Sin consola interactiva; no se pudo completar el inicio de sesión en www.skills.google')
+                    page.wait_for_timeout(1000)
+                    status, final_url, page_title, html = load_target(fetch_url)
+                    auth_issue=detect_auth_redirect(fetch_url, final_url, page_title, html)
                 record['http_status']=status
+                if fetch_url!=u:
+                    record['fetched_url']=fetch_url
+                denial=detect_access_denial(fetch_url, final_url, html)
                 if status in (401,403,429,503):
                     record['status']='restricted' if status!=401 else 'auth_required'
                     record['error']=f'HTTP {status}; no se intenta eludir restricciones'
-                    LOG.warning('%s en %s',record['error'],u)
+                    LOG.warning('%s en %s',record['error'],fetch_url)
                 elif status>=400:
                     record['error']=f'HTTP {status}'
+                elif auth_issue:
+                    record['status']='auth_required'
+                    record['error']=auth_issue
+                    LOG.warning('%s en %s',record['error'],fetch_url)
+                elif denial:
+                    record['status']='restricted'
+                    record['error']=denial
+                    LOG.warning('%s en %s',record['error'],fetch_url)
                 else:
-                    page.wait_for_timeout(1000)
-                    # Scroll for lazy assets. Do not auto-click start/quiz/launch buttons.
-                    for offset in (0,900,2000,4500):
-                        page.locator('body').evaluate('(el,y) => window.scrollTo(0,y)',offset,timeout=12000)
-                        page.wait_for_timeout(250)
-                    page.locator('body').evaluate('(el) => window.scrollTo(0,0)',timeout=12000)
-                    html=page.locator('html').evaluate('(el) => el.outerHTML',timeout=12000)
                     try:
                         shadow_resources=page.locator('body').evaluate("""(bodyEl) => {
                            const out=[];
@@ -775,6 +870,8 @@ def main_cli():
                     except Exception:
                         shadow_resources=[]
                     p=extract_page(html,u,follow_articles=args.follow_public_articles,extra_resources=shadow_resources)
+                    if fetch_url!=u:
+                        p['fetched_url']=fetch_url
                     has_content=p['text_length']>80 or len(p['activities'])>0
                     auth_signals=('sign in to access' in html.lower() or 'sign in to view' in html.lower())
                     if not has_content:
@@ -803,8 +900,6 @@ def main_cli():
                             dest=canonical(address)
                             state['discovered'][dest]=address
                             enqueue(address)
-                    if status in (200,301,302) and p.get('title','').lower().startswith('sign in'):
-                        record['status']='auth_required';record['error']='Sitio solicita inicio de sesión'
             except (Exception,) as exc:
                 record['status']='error';record['error']=f'{type(exc).__name__}: {str(exc)[:500]}'
                 LOG.warning('Error en %s: %s',u,record['error'])

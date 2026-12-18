@@ -1,7 +1,7 @@
 """Recover missing video transcripts from local media only; never launches Chrome.
 
 Stops immediately on the first systemic Whisper failure, with the full worker
-error saved in export_pde/whisper_recovery_diagnostic.txt. This prevents a
+error saved in <export folder>/whisper_recovery_diagnostic.txt. This prevents a
 repetition of a 131-video run when the speech engine is misconfigured.
 """
 from __future__ import annotations
@@ -14,6 +14,8 @@ import subprocess
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
+
+from skills_paths import DEFAULT_OUT_DIR
 
 
 def read_json(path: Path, fallback):
@@ -126,7 +128,7 @@ def recover(out: Path, *, model: str = 'small', timeout: int = 1800, runner=None
 
 def main() -> int:
     parser = argparse.ArgumentParser(description='Recuperar transcripciones locales sin navegar ni redescargar.')
-    parser.add_argument('--out', type=Path, default=Path('export_pde'))
+    parser.add_argument('--out', type=Path, default=DEFAULT_OUT_DIR)
     parser.add_argument('--model', default='small')
     parser.add_argument('--timeout', type=int, default=1800)
     args = parser.parse_args()

@@ -1,8 +1,9 @@
 """Shared rules for Google Skills learning-path URLs and the certifications registry.
 
 Both Google Skills (www.skills.google) and Google Skills for Partners
-(partner.skills.google) use the same /paths/<id> layout. Each certification
-keeps its own output folder so exports never mix.
+(partner.skills.google) use the same /paths/<id> layout. Every export lives
+under one parent folder, certifications/, with one subfolder per certification
+so exports never mix.
 """
 from __future__ import annotations
 
@@ -17,6 +18,8 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_REGISTRY = REPO_ROOT / 'config' / 'certifications.json'
 DEFAULT_PATHS_TXT = REPO_ROOT / 'config' / 'paths.txt'
 LEGACY_PDE_URL = 'https://www.skills.google/paths/16'
+EXPORTS_DIR = Path('certifications')
+DEFAULT_OUT_DIR = EXPORTS_DIR / 'pde_path_16'
 SLUG_RE = re.compile(r'^[a-z0-9][a-z0-9_-]{0,31}$')
 
 
@@ -50,11 +53,9 @@ def parse_path_url(value: str) -> tuple[str, str, str]:
 def default_out_dir(path_url: str, slug: str | None = None) -> Path:
     """Pick an isolated output folder so two certifications never share files."""
     _, path_id, canonical = parse_path_url(path_url)
-    if slug == 'pde' or (not slug and canonical == LEGACY_PDE_URL):
-        return Path('export_pde')
-    if slug:
-        return Path('export_paths') / f'{slug}_path_{path_id}'
-    return Path('export_paths') / f'path_{path_id}'
+    if not slug and canonical == LEGACY_PDE_URL:
+        slug = 'pde'
+    return EXPORTS_DIR / (f'{slug}_path_{path_id}' if slug else f'path_{path_id}')
 
 
 def _read_registry(registry_path: Path) -> dict:

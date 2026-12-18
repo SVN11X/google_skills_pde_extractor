@@ -15,6 +15,7 @@ from urllib.parse import urlparse
 from build_ai_corpus import path_id_for, read_json
 from recover_path_resources import write_inventory, timestamp
 from extractor import json_write
+from skills_paths import DEFAULT_OUT_DIR
 
 
 def exists_nonempty(out: Path, rel: str | None) -> bool:
@@ -132,7 +133,7 @@ def audit(out: Path) -> dict:
 
 def main():
     ap = argparse.ArgumentParser(description='Auditoría offline de la extracción completa')
-    ap.add_argument('--out', type=Path, default=Path('export_pde'))
+    ap.add_argument('--out', type=Path, default=DEFAULT_OUT_DIR)
     args = ap.parse_args()
     result = audit(args.out)
     print(json.dumps({

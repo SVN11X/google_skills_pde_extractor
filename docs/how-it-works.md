@@ -10,25 +10,25 @@ Status: draft.
 flowchart TD
     CFG["config/certifications.json + config/paths.txt + config/seed_catalog.json"] --> ST0["Stage 0: Deno setup<br/>src/bootstrap_deno.py"]
     ST0 --> ST1["Stage 1: Crawl pages & media<br/>src/extractor.py + src/watchdog_runner.py + src/yt_dlp_runner.py"]
-    ST1 --> OUT1["export_pde/pages/, videos/, crawl_state.json, coverage_report.json"]
+    ST1 --> OUT1["certifications/*/pages/, videos/, crawl_state.json, coverage_report.json"]
     OUT1 --> ST2["Stage 2: Recover docs, HTML5 bundles, Rise & quizzes<br/>src/recover_path_resources.py + src/deep_capture_path16.py"]
-    ST2 --> OUT2["export_pde/resource_coverage_report.json + rise_deep/"]
+    ST2 --> OUT2["certifications/*/resource_coverage_report.json + rise_deep/"]
     OUT2 --> ST3["Stage 3: Local Whisper HQ transcripts<br/>src/complete_hq.py + src/upgrade_transcripts.py + src/whisper_batch_worker.py"]
-    ST3 --> OUT3["export_pde/videos/*/transcript_hq.json + hq_upgrade_report.json"]
+    ST3 --> OUT3["certifications/*/videos/*/transcript_hq.json + hq_upgrade_report.json"]
     OUT3 --> ST4["Stage 4: Offline integrity & Rise gap audits<br/>src/audit_complete_path.py + src/auditar_rise_deep.py"]
-    ST4 --> OUT4["export_pde/extraction_integrity_report.json + rise_deep_gap_audit.json"]
+    ST4 --> OUT4["certifications/*/extraction_integrity_report.json + rise_deep_gap_audit.json"]
     OUT4 --> ST5["Stage 5: Sanitized AI corpus & full ZIP<br/>src/build_ai_corpus.py + src/package_full_export.py + src/package_security.py"]
-    OUT5["export_pde/ai_library/study_corpus.jsonl + study_pack_path_*.zip"]
+    OUT5["certifications/*/ai_library/study_corpus.jsonl + study_pack_path_*.zip"]
     OUT4 --> OUT5
     ST5 --> OUT5
 ```
 
 1. **Bootstrap runtime (`setup`)**: `src/bootstrap_deno.py` checks for Deno >= 2.3.0 locally in `.tools/deno/deno.exe` (or on `PATH`) and downloads the official Windows binary verified by SHA256 so `src/yt_dlp_runner.py` can resolve YouTube streams cleanly.
-2. **Base crawl & media (`crawl`)**: `src/extractor.py` loads `config/seed_catalog.json` (Path 16 only, other paths write `initial_catalog.json` from the activities on their path page after the crawl), opens a persistent Playwright Chromium profile (`.google_skills_browser/`), saves visible page markdown (`pages/**/content.md`), metadata (`metadata.json`), images, screenshots, YouTube transcripts, and FFmpeg video frames (`interval` and `scene`). `src/watchdog_runner.py` optionally supervises long runs and skips stalled URLs safely without deleting prior progress. `src/multi_path.py` runs crawls sequentially across multiple paths listed in `config/paths.txt`. Paths can live on `www.skills.google` or `partner.skills.google`, and a crawl never leaves the site of its start page. `--cert <slug>` in `src/cli.py` reads `config/certifications.json` (helpers in `src/skills_paths.py`) to pick the path URL and a separate output folder, so certifications never share files.
+2. **Base crawl & media (`crawl`)**: `src/extractor.py` loads `config/seed_catalog.json` (Path 16 only, other paths write `initial_catalog.json` from the activities on their path page after the crawl), opens a persistent Playwright Chromium profile (`.google_skills_browser/`), saves visible page markdown (`pages/**/content.md`), metadata (`metadata.json`), images, screenshots, YouTube transcripts, and FFmpeg video frames (`interval` and `scene`). `src/watchdog_runner.py` optionally supervises long runs and skips stalled URLs safely without deleting prior progress. `src/multi_path.py` runs crawls sequentially across multiple paths listed in `config/paths.txt`. Paths can live on `www.skills.google` or `partner.skills.google`, and a crawl stays on the site of its start page. If `partner.skills.google` denies access to a course template or lab (for example a Skill Badge) and redirects to the dashboard, `src/extractor.py` detects the redirect instead of marking the page `ok`, tries the matching public `www.skills.google` catalog URL with the user's own session, and records `fetched_url` in `metadata.json`. `crawl`, `all` and the watchdog always pass `--follow-public-articles`, so every certification also saves the cloud.google.com documentation pages that its course pages link to directly. Links found on those documentation pages are never followed, also after a resume. `--cert <slug>` in `src/cli.py` reads `config/certifications.json` (helpers in `src/skills_paths.py`) to pick the path URL and a separate output folder, so certifications never share files.
 3. **Deep resource & Rise capture (`recover`, `deep-rise`)**: `src/recover_path_resources.py` resumes incomplete documents, HTML5 bundles, and quiz previews from each page's `metadata.json`. `src/deep_capture_path16.py` safely expands non-destructive UI controls (accordions, tabs, flip cards) inside Articulate Rise iframes, validates public SVG assets via `src/rise_svg_asset.py`, and records block-level evidence in `lesson_blocks.json` and `lesson_content.md` under each page's `rise_deep` directory.
 4. **Local Whisper HQ transcription (`transcribe`)**: `src/recover_transcripts.py`, `src/upgrade_transcripts.py`, and `src/complete_hq.py` run Faster-Whisper on CPU (`int8`) in isolated worker subprocesses (`src/whisper_worker.py`, `src/whisper_batch_worker.py`) to avoid CUDA/cuDNN crashes and preserve original `transcript.txt` files while writing `transcript_hq.json` and `transcript_hq.txt`.
 5. **Offline verification (`audit`)**: `src/audit_complete_path.py` and `src/auditar_rise_deep.py` inspect the local export directory offline (no browser or network) and write `extraction_integrity_report.json`, `rise_deep_gap_audit.json`, and `rise_deep_gap_priority.csv`.
-6. **AI corpus & packaging (`build-ai`, `package`)**: `src/build_ai_corpus.py` merges page markdown, deep Rise observations, office/PDF extracts, and timestamped transcripts (preferring `transcript_hq.json`) into curriculum-ordered module/submodule Markdown files (`INDEX.md`, `hierarchy.json`, and per-submodule `.md` files under the output `by_path` directory), plus enriched `study_corpus.jsonl` and `study_pack_path_<ID>.zip`. `src/package_security.py` strips ephemeral signed URLs and session artifacts. `src/package_full_export.py` packages the sanitized export into a reproducible archive.
+6. **AI corpus & packaging (`build-ai`, `package`)**: `src/build_ai_corpus.py` merges page markdown, deep Rise observations, office/PDF extracts, and timestamped transcripts (preferring `transcript_hq.json`) into curriculum-ordered module/submodule Markdown files (`INDEX.md`, `hierarchy.json`, and per-submodule `.md` files under the output `by_path` directory), plus enriched `study_corpus.jsonl`, the learner study guide `README.md` (modules in curriculum order with their lessons and counts) and `study_pack_path_<ID>.zip`. `src/package_security.py` strips ephemeral signed URLs and session artifacts. `src/package_full_export.py` packages the sanitized export into a reproducible archive with pages, images, documents, frames, the organized AI library and the study guide as `README.md` at the archive root. Source video and audio stay out unless `--include-source-media` is passed.
 
 ## Parts
 
@@ -52,7 +52,7 @@ Start with `src/cli.py` to see the complete 5-stage orchestration order and exit
 Run the full pipeline:
 
 ```powershell
-python src/cli.py all --out export_pde
+python src/cli.py all --cert pde
 ```
 
 Run offline verification tests:

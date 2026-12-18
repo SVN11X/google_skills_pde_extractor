@@ -337,6 +337,26 @@ class ResourceTests(unittest.TestCase):
                 self.assertNotIn('VERYSECRET', text)
                 self.assertIn('FULL_ARCHIVE_MANIFEST.json', z.namelist())
 
+    def test_package_includes_ai_library_and_root_readme(self):
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td); self.fixture(root)
+            (root / 'pages' / 'x').mkdir(parents=True)
+            (root / 'pages' / 'x' / 'content.md').write_text('Course material', encoding='utf-8')
+            library = root / 'ai_library'
+            (library / 'by_path' / 'path_1').mkdir(parents=True)
+            (library / 'README.md').write_text('Library guide', encoding='utf-8')
+            (library / 'by_path' / 'path_1' / 'INDEX.md').write_text('Index', encoding='utf-8')
+            (library / 'study_pack_path_1.zip').write_bytes(b'PK fake')
+            (library / 'latest_pack.json').write_text(json.dumps({'file': 'study_pack_path_1.zip'}), encoding='utf-8')
+            result = package(root)
+            with zipfile.ZipFile(result['zip']) as z:
+                names = z.namelist()
+                self.assertIn('README.md', names)
+                self.assertIn('ai_library/README.md', names)
+                self.assertIn('ai_library/by_path/path_1/INDEX.md', names)
+                self.assertNotIn('ai_library/study_pack_path_1.zip', names)
+                self.assertNotIn('ai_library/latest_pack.json', names)
+
 
 if __name__ == '__main__':
     unittest.main()

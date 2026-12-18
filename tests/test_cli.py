@@ -55,6 +55,7 @@ class CliTests(unittest.TestCase):
             ],
         )
         self.assertIn('--headless', seen[1][1])
+        self.assertIn('--follow-public-articles', seen[1][1])
         self.assertIn('custom_out', seen[7][1])
 
     def test_all_stops_with_nonzero_on_stage_failure(self):
@@ -124,9 +125,9 @@ class CliTests(unittest.TestCase):
     def _registry(self, td: str) -> Path:
         registry = Path(td) / 'certifications.json'
         registry.write_text(json.dumps({'certifications': [
-            {'slug': 'pde', 'name': 'PDE', 'path_url': 'https://www.skills.google/paths/16', 'out_dir': 'export_pde'},
+            {'slug': 'pde', 'name': 'PDE', 'path_url': 'https://www.skills.google/paths/16', 'out_dir': 'certifications/pde_path_16'},
             {'slug': 'pcd', 'name': 'PCD', 'path_url': 'https://partner.skills.google/paths/82',
-             'out_dir': 'export_paths/pcd_path_82'},
+             'out_dir': 'certifications/pcd_path_82'},
         ]}), encoding='utf-8')
         return registry
 
@@ -140,7 +141,22 @@ class CliTests(unittest.TestCase):
         script, flags = seen[0]
         self.assertEqual(script, 'extractor.py')
         self.assertEqual(flags[flags.index('--path-url') + 1], 'https://partner.skills.google/paths/82')
-        self.assertEqual(flags[flags.index('--out') + 1], 'export_paths/pcd_path_82')
+        self.assertEqual(flags[flags.index('--out') + 1], 'certifications/pcd_path_82')
+
+    def test_crawl_follows_public_articles(self):
+        seen = []
+        with tempfile.TemporaryDirectory() as td:
+            args = cli.build_parser().parse_args(['crawl', '--registry', str(self._registry(td))])
+            cli.dispatch(args, runner=lambda script, flags: seen.append((script, flags)) or 0)
+        self.assertIn('--follow-public-articles', seen[0][1])
+
+    def test_crawl_without_cert_defaults_to_pde_folder(self):
+        with tempfile.TemporaryDirectory() as td:
+            args = cli.build_parser().parse_args(['crawl', '--registry', str(self._registry(td))])
+            rc = cli.dispatch(args, runner=lambda script, flags: 0)
+        self.assertEqual(rc, 0)
+        self.assertEqual(args.out, 'certifications/pde_path_16')
+        self.assertEqual(args.path_url, 'https://www.skills.google/paths/16')
 
     def test_registered_path_url_uses_its_out_dir(self):
         with tempfile.TemporaryDirectory() as td:
@@ -148,7 +164,7 @@ class CliTests(unittest.TestCase):
                 ['crawl', '--path-url', 'https://partner.skills.google/paths/82/',
                  '--registry', str(self._registry(td))])
             cli.dispatch(args, runner=lambda script, flags: 0)
-        self.assertEqual(args.out, 'export_paths/pcd_path_82')
+        self.assertEqual(args.out, 'certifications/pcd_path_82')
 
     def test_cert_only_sets_out_for_later_stages(self):
         seen = []
@@ -156,7 +172,7 @@ class CliTests(unittest.TestCase):
             args = cli.build_parser().parse_args(
                 ['build-ai', '--cert', 'pcd', '--registry', str(self._registry(td))])
             cli.dispatch(args, runner=lambda script, flags: seen.append(flags) or 0)
-        self.assertEqual(seen, [['--out', 'export_paths/pcd_path_82']])
+        self.assertEqual(seen, [['--out', 'certifications/pcd_path_82']])
 
     def test_watchdog_receives_path_out_and_profile(self):
         seen = []
@@ -165,7 +181,7 @@ class CliTests(unittest.TestCase):
                 ['crawl', '--cert', 'pcd', '--watchdog', '--registry', str(self._registry(td))])
             cli.dispatch(args, runner=lambda script, flags: seen.append((script, flags)) or 0)
         self.assertEqual(seen, [('watchdog_runner.py', [
-            '--out', 'export_paths/pcd_path_82',
+            '--out', 'certifications/pcd_path_82',
             '--path-url', 'https://partner.skills.google/paths/82',
             '--profile-dir', '.google_skills_browser',
         ])])
@@ -192,7 +208,7 @@ class CliTests(unittest.TestCase):
             out = io.StringIO()
             with redirect_stdout(out):
                 self.assertEqual(cli.main(['list-certs', '--registry', str(registry)]), 0)
-            self.assertIn('pca\tCloud Architect\thttps://partner.skills.google/paths/12\texport_paths/pca_path_12',
+            self.assertIn('pca\tCloud Architect\thttps://partner.skills.google/paths/12\tcertifications/pca_path_12',
                           out.getvalue())
             self.assertEqual(paths_txt.read_text(encoding='utf-8'), 'https://partner.skills.google/paths/12\n')
 

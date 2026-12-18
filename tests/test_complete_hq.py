@@ -36,7 +36,7 @@ class CompletionTests(unittest.TestCase):
         self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
         self.root = Path(self.temp.name)
-        self.out = self.root / 'export_pde'
+        self.out = self.root / 'certifications' / 'pde_path_16'
         save_json(self.out / 'videos_manifest.json', [
             {'id': vid, 'url': f'https://www.youtube.com/watch?v={vid}', 'sources': []}
             for vid in VIDEOS])
@@ -98,7 +98,7 @@ class CompletionTests(unittest.TestCase):
         self.assertEqual(states, ['rate_limited', 'skipped_after_rate_limit', 'skipped_after_rate_limit'])
 
     def test_local_reuse_from_another_path_before_downloading(self):
-        remote = self.root / 'export_paths' / 'path_90' / 'videos' / VIDEOS[0]
+        remote = self.root / 'certifications' / 'pcd_path_90' / 'videos' / VIDEOS[0]
         remote.mkdir(parents=True)
         (remote / 'source.webm').write_bytes(b'a' * 2048)
         calls = []
@@ -110,6 +110,12 @@ class CompletionTests(unittest.TestCase):
         self.assertTrue((remote / 'source.webm').exists())
         report = json.loads((self.out / 'hq_completion_report.json').read_text('utf8'))
         self.assertEqual(report['hq_complete'], 1)
+
+    def test_reuse_ignores_folders_outside_certifications(self):
+        outside = self.root / 'export_paths' / 'path_91' / 'videos' / VIDEOS[0]
+        outside.mkdir(parents=True)
+        (outside / 'source.webm').write_bytes(b'a' * 2048)
+        self.assertIsNone(complete_hq.locate_reusable_media(self.out, VIDEOS[0]))
 
     def test_source_and_hq_baseline_matches_build_stats(self):
         # A corrupt partial HQ (missing txt) must fall back to original.
