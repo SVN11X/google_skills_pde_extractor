@@ -21,6 +21,7 @@ All notable changes to this project are documented here. The format follows [Kee
 - The complete archive now carries the organized `ai_library/` next to pages, images and documents.
 
 ### Fixed
+- Lab guides keep table cells written as paragraphs, values to copy inside cells, nested tables and `aside` notes, so all 101 tables of the 67 captured labs come out complete.
 - `labs build` no longer reads a header chip like `Updated 12 hours ago` as the lab duration.
 - Resumed crawls no longer re-queue links found on documentation pages, so the crawl stays one hop away from the course pages.
 - `python src/cli.py all` keeps running after a stage with partial coverage (exit code 3, for example videos without HQ) and returns 3 at the end.

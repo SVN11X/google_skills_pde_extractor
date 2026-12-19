@@ -33,10 +33,10 @@ VARIABLE_RE = re.compile(r'\{\{\{\s*([\w.\-]+)\s*(?:\|\s*"?([^"}]*?)"?\s*)?\}\}\
 TASK_RE = re.compile(r'^Task\s+(\d+)\.', re.IGNORECASE)
 LAB_CODE_RE = re.compile(r'^[A-Z]{2,5}\d{2,5}$')
 LEVELS = ('Introductory', 'Fundamental', 'Intermediate', 'Advanced')
-NOTE_TONES = {'ql-infobox': 'info', 'ql-warningbox': 'warning', 'ql-callout': 'callout'}
+NOTE_TONES = {'ql-infobox': 'info', 'ql-warningbox': 'warning', 'ql-callout': 'callout', 'aside': 'info'}
 TRANSPARENT_BLOCKS = {'div', 'section', 'blockquote', 'article', 'main'}
 TRANSPARENT_INLINE = {'span', 'u', 'sup', 'sub', 'kbd', 'small', 'mark', 'font', 'abbr', 'em', 'i', 's', 'del'}
-IGNORED_TAGS = {'script', 'style', 'hr', 'ql-spinner'}
+IGNORED_TAGS = {'script', 'style', 'hr', 'ql-spinner', 'ql-hint'}
 TEXT_BLOCKS = {'paragraph', 'step', 'bullet'}
 
 
@@ -239,6 +239,9 @@ class GuideBuilder:
             return f'{lead}**{inner.strip()}**{trail}'
         if name == 'code':
             return f'`{node.get_text()}`' if node.get_text().strip() else ''
+        if name == 'ql-code-block':
+            text = self.code_text(node)
+            return f'`{text}`' if text else ''
         if name == 'a':
             href = node.get('href')
             return f'[{inner.strip()}]({href})' if href and inner.strip() else inner
@@ -262,6 +265,18 @@ class GuideBuilder:
             text = text.strip()
         return self.normalize(text)
 
+    def cell_text(self, cell: Tag) -> str:
+        """Render the text of a table cell, including content wrapped in block elements."""
+        parts: list[str] = []
+        for child in cell.children:
+            if isinstance(child, Tag) and child.name == 'img':
+                parts.append(child.get('alt') or '')
+            elif isinstance(child, Tag) and child.name in ('p', 'div', 'ul', 'ol', 'li', 'button'):
+                parts.append(f' {self.cell_text(child)} ')
+            else:
+                parts.append(self.inline(child))
+        return self.clean(''.join(parts))
+
     def table_block(self, node: Tag) -> dict | None:
         """Read a table into a th header row and td rows, or None when it has no cells."""
         header: list[str] = []
@@ -273,11 +288,23 @@ class GuideBuilder:
             cells = row.find_all(['th', 'td'], recursive=False)
             if not cells:
                 continue
-            texts = [self.clean(''.join(self.inline(part) for part in cell.children)) for cell in cells]
+            if len(cells) == 1:
+                nested = cells[0].find('table', recursive=False)
+                if nested is not None:
+                    block = self.table_block(nested)
+                    if block:
+                        if block['header']:
+                            rows.append(block['header'])
+                        rows.extend(block['rows'])
+                    first = False
+                    continue
+            texts = [self.cell_text(cell) for cell in cells]
             if not any(texts):
                 continue
             if first and any(cell.name == 'th' for cell in cells):
                 header = [text for cell, text in zip(cells, texts) if cell.name == 'th']
+            elif first and all(re.fullmatch(r'\*\*[^*]+\*\*', text) for text in texts if text):
+                header = [text[2:-2] if text else '' for text in texts]
             else:
                 rows.append(texts)
             first = False
