@@ -1,0 +1,28 @@
+# The content of each image. The style and the icons live in SVN11X/standards. Never edit an SVG by hand.
+# From a clone of standards: python scripts/diagrams.py build --folder ../google_skills_pde_extractor/docs/images
+
+diagrams:
+  idea:
+    format: before-after
+    marker: dot
+    title: {es: "¿Qué queda en tu equipo?", en: "What stays on your computer?"}
+    alt:
+      es: "Antes, el curso está solo en su sitio web. Después, tu equipo además guarda el texto de los videos, una guía de estudio y la lista de lo que falta."
+      en: "Before, the course is only on its web site. After, your computer also keeps the text of the videos, a study guide and the list of what is missing."
+    before:
+      es: {label: "Antes", places: [{name: "Sitio del curso", rows: ["videos", "páginas", "cuestionarios"]}, {name: "Tu equipo", rows: ["*nada guardado"]}]}
+      en: {label: "Before", places: [{name: "Course site", rows: ["videos", "pages", "quizzes"]}, {name: "Your computer", rows: ["*nothing saved"]}]}
+    after:
+      es: {label: "Después", places: [{name: "Sitio del curso", rows: ["videos", "páginas", "cuestionarios"]}, {name: "Tu equipo", rows: ["*texto de videos", "*guía de estudio", "*lo que falta"]}]}
+      en: {label: "After", places: [{name: "Course site", rows: ["videos", "pages", "quizzes"]}, {name: "Your computer", rows: ["*text of videos", "*study guide", "*what is missing"]}]}
+
+  how-it-works:
+    format: steps
+    title: {es: "¿Cómo se arma la carpeta?", en: "How is the folder built?"}
+    alt:
+      es: "El programa abre el curso con tu cuenta, convierte el audio en texto, revisa qué falta y ordena todo por módulos."
+      en: "The program opens the course with your account, turns the audio into text, checks what is missing and sorts everything by module."
+    cards:
+      - {role: work, icon: web, es: ["Recorre", "con tu cuenta"], en: ["Visit", "with your account"]}
+      - {role: work, icon: audio, es: ["Transcribe", "en tu equipo"], en: ["Transcribe", "on your computer"]}
+      - {role: ok, icon: folder, es: ["Revisa y ordena", "por módulos"], en: ["Check and sort", "by module"]}
